@@ -15359,6 +15359,54 @@
     },
     "fetchedAt": "2026-10-17T09:34:14.597Z"
   },
+  "matt shakman": {
+    "value": {
+      "tmdbId": 1212522,
+      "wiki": {
+        "lang": "it",
+        "title": "Matt Shakman",
+        "url": "https://it.wikipedia.org/wiki/Matt_Shakman",
+        "extract": "Matt Shakman (Ventura, 8 agosto 1975) è un regista e attore statunitense."
+      },
+      "bio": null,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Matt_Shakman.png/500px-Matt_Shakman.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Matt_Shakman.png",
+        "author": "Rotten Tomatoes TV",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      },
+      "tmdbPhoto": null,
+      "films": [
+        {
+          "id": 1647420,
+          "title": "The Last Orbit",
+          "year": null
+        },
+        {
+          "id": 1689608,
+          "title": "Untitled Planet of the Apes Film",
+          "year": null
+        },
+        {
+          "id": 617126,
+          "title": "I Fantastici 4 - Gli inizi",
+          "year": "2025"
+        },
+        {
+          "id": 276902,
+          "title": "Cut Bank - Crimine chiama crimine",
+          "year": "2014"
+        },
+        {
+          "id": 433103,
+          "title": "The Nightman Cometh: Live",
+          "year": "2009"
+        }
+      ]
+    },
+    "fetchedAt": "2026-11-29T13:28:19.699Z"
+  },
   "matthew walker": {
     "value": {
       "tmdbId": 5422659,

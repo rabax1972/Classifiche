@@ -13514,6 +13514,109 @@
     },
     "fetchedAt": "2026-11-22T12:40:48.860Z"
   },
+  "i fantastici 4 gli inizi|matt shakman 2025": {
+    "value": {
+      "tmdbId": 617126,
+      "title": "I Fantastici 4 - Gli inizi",
+      "overview": "Sullo sfondo di un vivace mondo retro-futuristico ispirato agli anni ’60, ecco la Prima Famiglia Marvel composta da Reed Richards/Mister Fantastic, Sue Storm/Donna Invisibile, Johnny Storm/Torcia Umana e Ben Grimm/la Cosa alle prese con la sfida più difficile mai affrontata. Costretti a bilanciare il loro ruolo di eroi con la forza del loro legame familiare, i protagonisti devono difendere la Terra da una vorace divinità spaziale chiamata Galactus e dal suo enigmatico Araldo, Silver Surfer. E se il piano di Galactus di divorare l'intero pianeta e tutti i suoi abitanti non fosse già abbastanza terribile, la situazione diventa all’improvviso una questione molto personale.",
+      "overviewLang": "it",
+      "tagline": "Benvenuti in famiglia",
+      "originalTitle": "The Fantastic 4: First Steps",
+      "genres": [
+        "Fantascienza",
+        "Avventura",
+        "Azione"
+      ],
+      "runtime": 130,
+      "released": "2025-07-23",
+      "vote": 6.9,
+      "votes": 4212,
+      "poster": "https://image.tmdb.org/t/p/w500/lnatQ2ZgpTJet7jqjGPRo2h9Xuw.jpg",
+      "directors": [
+        {
+          "id": 1212522,
+          "name": "Matt Shakman"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Pedro Pascal",
+          "character": "Reed Richards / Mister Fantastic"
+        },
+        {
+          "name": "Vanessa Kirby",
+          "character": "Sue Storm / Invisible Woman"
+        },
+        {
+          "name": "Ebon Moss-Bachrach",
+          "character": "Ben Grimm / The Thing"
+        },
+        {
+          "name": "Joseph Quinn",
+          "character": "Johnny Storm / Human Torch"
+        },
+        {
+          "name": "Ralph Ineson",
+          "character": "Galactus"
+        },
+        {
+          "name": "Julia Garner",
+          "character": "Shalla-Bal / Silver Surfer"
+        },
+        {
+          "name": "Paul Walter Hauser",
+          "character": "Harvey Elder / Mole Man"
+        },
+        {
+          "name": "Natasha Lyonne",
+          "character": "Rachel Rozman"
+        }
+      ],
+      "trailer": "HGE_zR8yhUE",
+      "watch": {
+        "link": "https://www.themoviedb.org/movie/617126-the-fantastic-4-first-steps/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Disney Plus",
+            "logo": "https://image.tmdb.org/t/p/w92/5eZ872CghnHFLB1j8grszbrx0dx.png"
+          },
+          {
+            "name": "Timvision",
+            "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+          }
+        ],
+        "rent": [
+          {
+            "name": "Apple TV Store",
+            "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+          },
+          {
+            "name": "Rakuten TV",
+            "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+          },
+          {
+            "name": "Amazon Video",
+            "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+          }
+        ],
+        "buy": [
+          {
+            "name": "Apple TV Store",
+            "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+          },
+          {
+            "name": "Rakuten TV",
+            "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+          },
+          {
+            "name": "Amazon Video",
+            "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+          }
+        ]
+      }
+    },
+    "fetchedAt": "2026-11-29T13:28:18.995Z"
+  },
   "i migliori anni della nostra vita|william wyler 1946": {
     "value": {
       "tmdbId": 887,
@@ -34909,6 +35012,87 @@
       "watch": null
     },
     "fetchedAt": "2026-10-18T17:56:48.846Z"
+  },
+  "the dog stars le stelle dopo la fine|ridley scott 2026": {
+    "value": {
+      "tmdbId": 1384216,
+      "title": "The Dog Stars - Le stelle dopo la fine",
+      "overview": "In un mondo post apocalittico, un virus annienta l'umanità. I sopravvissuti dovranno vedersela con degli spazzini vaganti chiamati Mietitori. Il protagonista Hig, un pilota, sopravvisse all'influenza ma perse la moglie.",
+      "overviewLang": "it",
+      "tagline": "La fine del mondo era solo l'inizio.",
+      "originalTitle": "The Dog Stars",
+      "genres": [
+        "Azione",
+        "Thriller",
+        "Fantascienza"
+      ],
+      "runtime": 118,
+      "released": "2026-08-26",
+      "vote": 7.2,
+      "votes": 1086,
+      "poster": "https://image.tmdb.org/t/p/w500/kNzWRhai5eMUC0NuybT4VdisqHF.jpg",
+      "directors": [
+        {
+          "id": 578,
+          "name": "Ridley Scott"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Jacob Elordi",
+          "character": "Hig"
+        },
+        {
+          "name": "Josh Brolin",
+          "character": "Bangley"
+        },
+        {
+          "name": "Margaret Qualley",
+          "character": "Cima"
+        },
+        {
+          "name": "Guy Pearce",
+          "character": "Pops"
+        },
+        {
+          "name": "Benedict Wong",
+          "character": "Aaron"
+        },
+        {
+          "name": "Allison Janney",
+          "character": "Darlene"
+        },
+        {
+          "name": "Ewen Bremner",
+          "character": "Crossbow Hunter"
+        },
+        {
+          "name": "Sam Spruell",
+          "character": "John"
+        }
+      ],
+      "trailer": "kf1XH8Elzr0",
+      "watch": {
+        "link": "https://www.themoviedb.org/movie/1384216-the-dog-stars/watch?locale=IT",
+        "flatrate": [],
+        "rent": [],
+        "buy": [
+          {
+            "name": "Apple TV Store",
+            "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+          },
+          {
+            "name": "Rakuten TV",
+            "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+          },
+          {
+            "name": "Amazon Video",
+            "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+          }
+        ]
+      }
+    },
+    "fetchedAt": "2026-11-29T13:28:18.832Z"
   },
   "the good lawyer|": {
     "value": {

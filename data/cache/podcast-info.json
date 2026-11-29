@@ -12,6 +12,12 @@
       "website": "https://www.radio24.ilsole24ore.com/programmi/2024",
       "latest": [
         {
+          "title": "Quantum Act – Dati e robot – ChipsIT",
+          "date": "2026-11-27",
+          "seconds": null,
+          "url": "https://podcast-radio24.ilsole24ore.com/radio24_audio/2026/261127-2024.mp3?awCollectionId=2024&awEpisodeId=261127-2024"
+        },
+        {
           "title": "Starship - GTA VI - AI e ritorno dell’investimento",
           "date": "2026-11-20",
           "seconds": null,
@@ -34,16 +40,10 @@
           "date": "2026-10-30",
           "seconds": null,
           "url": "https://podcast-radio24.ilsole24ore.com/radio24_audio/2026/261030-2024.mp3?awCollectionId=2024&awEpisodeId=261030-2024"
-        },
-        {
-          "title": "Cloud - PEC Q - AI e wearable",
-          "date": "2026-10-23",
-          "seconds": null,
-          "url": "https://podcast-radio24.ilsole24ore.com/radio24_audio/2026/261023-2024.mp3?awCollectionId=2024&awEpisodeId=261023-2024"
         }
       ]
     },
-    "fetchedAt": "2026-11-22T12:45:05.766Z"
+    "fetchedAt": "2026-11-29T13:32:31.146Z"
   },
   "podcast:24 mattino": {
     "value": {
@@ -90,101 +90,6 @@
       ]
     },
     "fetchedAt": "2026-11-24T15:02:07.766Z"
-  },
-  "podcast:3 fattori": {
-    "value": {
-      "appleUrl": "https://podcasts.apple.com/it/podcast/3-fattori-il-podcast-di-mariangela-pira/id1650539882",
-      "genres": [
-        "Notizie: approfondimenti",
-        "News"
-      ],
-      "episodes": 358,
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/9f/d6/1a/9fd61a8d-dcaf-3ea2-3864-39e1ace1e31f/mza_14160289162999991149.jpg/600x600bb.jpg",
-      "feedUrl": "https://feeds.megaphone.fm/SIS9501329551",
-      "description": "3 Fattori è il podcast nato dalla rubrica di Mariangela Pira, giornalista di Sky Tg24, su Linkedin. Ogni venerdì esce un nuovo episodio. Il proposito è quello di raccontare a chiunque, anche al lattaio dell'Ohio, ciò che accade in finanza, economia e in geopolitica economica. In ogni puntata, con un linguaggio chiaro e semplice, vengono snocciolate le tematiche di attualità: dall'energia all'inflazione, dalle banche centrali ai programmi economici del governo, dal commercio globale a ciò che banalmente accade alle nostre imprese e nel nostro quotidiano. Vi aspettiamo.",
-      "website": null,
-      "latest": [
-        {
-          "title": "L’Ipo di Anthropic e il crollo di Tokyo, Revolut Italia, Patrimoniale – Ep. 356",
-          "date": "2026-11-20",
-          "seconds": 2819,
-          "url": null
-        },
-        {
-          "title": "Nvidia, manovra e banche, il potere dell'IA - Ep.355",
-          "date": "2026-11-13",
-          "seconds": 2732,
-          "url": null
-        },
-        {
-          "title": "Post Midterm, Paraguay, tutto sulle banche – Ep.354",
-          "date": "2026-11-06",
-          "seconds": 2905,
-          "url": null
-        },
-        {
-          "title": "Lagarde, Manovra finanziaria, MPS – Ep.353",
-          "date": "2026-10-30",
-          "seconds": 3014,
-          "url": null
-        },
-        {
-          "title": "Proteste al Sud, il nodo del bilancio francese, il paradosso del tech - Ep.352",
-          "date": "2026-10-23",
-          "seconds": 1730,
-          "url": null
-        }
-      ]
-    },
-    "fetchedAt": "2026-11-22T12:45:16.834Z"
-  },
-  "podcast:actually": {
-    "value": {
-      "appleUrl": "https://podcasts.apple.com/it/podcast/actually/id1516817035",
-      "genres": [
-        "Notizie di tecnologia",
-        "News",
-        "Tecnologia"
-      ],
-      "episodes": 575,
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/e4/5b/1b/e45b1b1b-ba45-6122-4210-9d56c72b907b/mza_13101311386068929468.jpg/600x600bb.jpg",
-      "feedUrl": "https://feeds.megaphone.fm/ISM7167031904",
-      "description": "Il mondo non è mai stato così complesso, connesso e tecnologico. Actually è il podcast in cui Riccardo Haupt, CEO di Chora e Will, e Riccardo Bassetto, Head of Operations, parlano dei grandi cambiamenti che stanno stravolgendo il mondo, attraverso le voci e le storie di chi questo cambiamento lo sta vivendo da dentro.\nSeguici anche su Instagram @will_ita",
-      "website": "https://www.spreaker.com/show/actually",
-      "latest": [
-        {
-          "title": "Le CONSEGUENZE dell'IPO più grande di sempre",
-          "date": "2026-11-21",
-          "seconds": 2179,
-          "url": null
-        },
-        {
-          "title": "\"Ho sempre voluto fare l'amministratore delegato\" - Con Cristina Scocchia",
-          "date": "2026-11-18",
-          "seconds": 3634,
-          "url": null
-        },
-        {
-          "title": "QUADRUPLICARE i ricavi in 10 anni: la storia della crescita di TeamSystem",
-          "date": "2026-11-16",
-          "seconds": 2796,
-          "url": null
-        },
-        {
-          "title": "Come sarà NVIDIA senza Jensen Huang?",
-          "date": "2026-11-14",
-          "seconds": 2297,
-          "url": null
-        },
-        {
-          "title": "Così l’AI sta cambiando il modo in cui GUIDIAMO le nostre AUTO",
-          "date": "2026-11-11",
-          "seconds": 1825,
-          "url": null
-        }
-      ]
-    },
-    "fetchedAt": "2026-11-22T12:45:13.737Z"
   },
   "podcast:alessandro barbero podcast": {
     "value": {
@@ -1087,6 +992,53 @@
     },
     "fetchedAt": "2026-11-26T14:04:13.390Z"
   },
+  "podcast:democracy": {
+    "value": {
+      "appleUrl": "https://podcasts.apple.com/it/podcast/democracy-noi-siamo-politica/id6828918982",
+      "genres": [
+        "Cultura e società",
+        "Governo"
+      ],
+      "episodes": 23,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/3e/79/3e/3e793e97-3293-f18c-8360-a8208c7f386d/mza_5516374211580419187.jpg/600x600bb.jpg",
+      "feedUrl": "https://feeds.megaphone.fm/BCS5341846304",
+      "description": "Che cosa succede quando il rapporto tra cittadini e potere comincia a incrinarsi? Come si difende la democrazia quando il confronto lascia spazio allo scontro e alla legge del più forte? E quanto conta ancora la nostra voce nelle decisioni di chi governa?\nDemocracy è il podcast di Chora Media in cui Andrea Malaguti parte dalle notizie e dalle storie dell'attualità per raccontare il rapporto tra noi cittadini e chi esercita il potere. Un patto sempre più fragile, in Italia e nel mondo, che riguarda i nostri diritti e le nostre libertà.\nIn ogni puntata Malaguti affronta un tema diverso, si rivolge a chi esercita il potere e pone domande sulle scelte che riguardano la vita di tutti noi. L'obiettivo è capire che cosa sta cambiando nelle nostre democrazie e come possiamo difenderle, senza rinunciare al confronto con chi non la pensa come noi.\nPerché la democrazia è un patto che abbiamo bisogno di difendere e ripensare, continuando a farci domande e ad ascoltarci. Anche quando non siamo d'accordo.\nDemocracy. Noi siamo politica è un podcast di Chora Media condotto da Andrea Malaguti\nCREDITS\nDEMOCRACY è un podcast di Chora News prodotto da Chora Media.\nÈ scritto da Andrea Malaguti.",
+      "website": null,
+      "latest": [
+        {
+          "title": "Lo squalo: la vita di Gianni De Gennaro – parte 1",
+          "date": "2026-11-28",
+          "seconds": 2762,
+          "url": null
+        },
+        {
+          "title": "Vox e i Popolari, l’Europa teme l’onda nera",
+          "date": "2026-11-27",
+          "seconds": 782,
+          "url": null
+        },
+        {
+          "title": "Tassare i miliardari, sfida vitale per il “campo largo”",
+          "date": "2026-11-26",
+          "seconds": 686,
+          "url": null
+        },
+        {
+          "title": "La violenza sulle donne: “Ora lo racconto a Giulia”",
+          "date": "2026-11-25",
+          "seconds": 687,
+          "url": null
+        },
+        {
+          "title": "Noi, Kiev, la Libia e la mondializzazione del conflitto",
+          "date": "2026-11-24",
+          "seconds": 662,
+          "url": null
+        }
+      ]
+    },
+    "fetchedAt": "2026-11-29T13:32:36.054Z"
+  },
   "podcast:dentro il caso": {
     "value": {
       "appleUrl": "https://podcasts.apple.com/it/podcast/dentro-il-caso/id1816664859",
@@ -1140,12 +1092,18 @@
         "True crime",
         "Storia"
       ],
-      "episodes": 55,
+      "episodes": 56,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/2f/cd/2a/2fcd2a18-63bb-c96c-6808-cd7efc606572/mza_378064537378505191.jpg/600x600bb.jpg",
       "feedUrl": "https://feeds.megaphone.fm/MNTHA1677259258",
       "description": "Un podcast di giornalismo investigativo (o true crime, se preferite) che non si limita a raccontare una storia, ma compie un'analisi di ciò che è successo. Scomponendo e ricomponendo i pezzi, le verità, le possibilità, le psicologie, per cercare una risposta a ciò che accadde, per entrare dentro il mistero.\nForse hai paura di diventare una vittima. Forse hai paura di diventare un assassino. Quello che troverai qui sono tutte le risposte possibili al perché alcuni lo divennero.\nSenza dimenticare questo: che non avremo mai tutte le risposte.\n\"Dentro il mistero\" esce ogni due settimane, di sabato, per la precisione alle 7 di mattina.\nFabio Sanvitale è un giornalista investigativo, criminologo, scrittore di true crime e docente.\nPer contatti: dentroilmistero@hotmail.com YouTube\nLinkedinInstagramFacebook\nSubstack“Dentro il Mistero” ha finalità informative, giornalistiche, di intrattenimento e viene realizzato nell'esercizio del diritto di cronaca e critica tutelato dall'art. 21 della Costituzione.",
       "website": "https://www.spreaker.com/podcast/dentro-il-mistero--6661956",
       "latest": [
+        {
+          "title": "Gli hotel del crimine.",
+          "date": "2026-11-28",
+          "seconds": 1919,
+          "url": null
+        },
         {
           "title": "Arnaldo Graziosi. Il mistero della stanza 22.",
           "date": "2026-11-21",
@@ -1169,16 +1127,10 @@
           "date": "2026-10-31",
           "seconds": 1853,
           "url": null
-        },
-        {
-          "title": "Massimo Vichi. Il professore di Aosta.",
-          "date": "2026-10-24",
-          "seconds": 2064,
-          "url": null
         }
       ]
     },
-    "fetchedAt": "2026-11-22T12:45:10.935Z"
+    "fetchedAt": "2026-11-29T13:32:38.765Z"
   },
   "podcast:di nuovo barbero": {
     "value": {
@@ -1620,14 +1572,14 @@
       "genres": [
         "Narrativa"
       ],
-      "episodes": 56,
+      "episodes": 57,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/38/c9/7d/38c97d3b-b8b4-cce2-a022-d1de082d9958/mza_15644050176641938132.jpeg/600x600bb.jpg",
       "feedUrl": null,
       "description": null,
       "website": null,
       "latest": []
     },
-    "fetchedAt": "2026-11-22T12:44:52.888Z"
+    "fetchedAt": "2026-11-29T13:32:26.877Z"
   },
   "podcast:fuori dal buio": {
     "value": {
@@ -1921,12 +1873,18 @@
         "Economia",
         "Marketing"
       ],
-      "episodes": 141,
+      "episodes": 142,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/dc/4a/6a/dc4a6aab-660b-f7d2-7531-3c8a8f80b220/mza_5413545339081014451.jpeg/600x600bb.jpg",
       "feedUrl": "https://feeds.megaphone.fm/MCA5782672802",
       "description": "Intervistiamo il Guru di ogni settore 🎪🤹",
       "website": "https://gurulandia.buzzsprout.com",
       "latest": [
+        {
+          "title": "“DAL CARCERE AL FUTURO NAZIONALE” - Con Gianni Alemanno",
+          "date": "2026-11-24",
+          "seconds": 4140,
+          "url": null
+        },
         {
           "title": "\"FANTACALCIO, DE ROSSI, BOBBY MALEN E CANNE\" - Con Il Pancio e Luca Diddi",
           "date": "2026-11-10",
@@ -1950,16 +1908,10 @@
           "date": "2026-07-31",
           "seconds": 5477,
           "url": null
-        },
-        {
-          "title": "“COSA NON CI STANNO DICENDO SULL’INTELLIGENZA ARTIFICIALE” - Con Simone Rizzo",
-          "date": "2026-07-27",
-          "seconds": 7264,
-          "url": null
         }
       ]
     },
-    "fetchedAt": "2026-11-22T12:45:19.810Z"
+    "fetchedAt": "2026-11-29T13:32:44.852Z"
   },
   "podcast:il mondo": {
     "value": {
@@ -2099,52 +2051,6 @@
       ]
     },
     "fetchedAt": "2026-11-26T14:03:43.320Z"
-  },
-  "podcast:jeantoneria": {
-    "value": {
-      "appleUrl": "https://podcasts.apple.com/it/podcast/jeantoneria/id1609066518",
-      "genres": [
-        "Cultura e società"
-      ],
-      "episodes": 99,
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/7d/75/58/7d7558e7-e81d-3540-c90f-9042b2c6d055/mza_1235540526804850270.jpeg/600x600bb.jpg",
-      "feedUrl": "https://feeds.megaphone.fm/CSRL5747921680",
-      "description": "Un ospite e 2 gin tonic. Questo è Jeantoneria. Un podcast tutto d'un sorso.\nProdotto in collaborazione con Chora Media",
-      "website": null,
-      "latest": [
-        {
-          "title": "I SEGRETI DEGLI STATI UNITI con UN LOBBISTA ITALIANO IN AMERICA - Ep.88 Jeantoneria Podcast",
-          "date": "2026-11-19",
-          "seconds": 6871,
-          "url": null
-        },
-        {
-          "title": "LUCA RAVENNA - Ep.87 Jeantoneria Podcast",
-          "date": "2026-11-10",
-          "seconds": 6809,
-          "url": null
-        },
-        {
-          "title": "Da Garlasco a Emanuela Orlandi: MISTERI ITALIANI con Gianluigi Nuzzi - Ep.86 Jeantoneria Podcast",
-          "date": "2026-11-03",
-          "seconds": 6496,
-          "url": null
-        },
-        {
-          "title": "MANUALE DELLO SPORT ITALIANO con FRANCO BRAGAGNA - Ep.85 Jeantoneria Podcast",
-          "date": "2026-10-27",
-          "seconds": 7359,
-          "url": null
-        },
-        {
-          "title": "I SEGRETI DELLE GUERRE: DA GAZA ALL'UCRAINA con NELLO SCAVO - EP.84 Jeantoneria Podcast",
-          "date": "2026-10-20",
-          "seconds": 9607,
-          "url": null
-        }
-      ]
-    },
-    "fetchedAt": "2026-11-22T12:44:58.923Z"
   },
   "podcast:katia": {
     "value": {
@@ -3040,7 +2946,7 @@
         }
       ]
     },
-    "fetchedAt": "2026-11-22T12:44:55.854Z"
+    "fetchedAt": "2026-11-29T13:32:41.876Z"
   },
   "podcast:passa dal bsmt": {
     "value": {
@@ -3097,12 +3003,18 @@
         "News",
         "Politica"
       ],
-      "episodes": 333,
+      "episodes": 334,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/c5/19/a2/c519a21e-782f-808b-758a-f98e16c3b829/mza_7256711836556823119.jpg/600x600bb.jpg",
       "feedUrl": "https://www.spreaker.com/show/4672101/episodes/feed",
       "description": "\"Andrà molto peggio, prima di andare meglio\"\nUn post di Phastidio ma parlato anziché scritto\nDiventa un supporter di questo podcast: https://www.spreaker.com/podcast/phastidio-podcast--4672101/support.",
       "website": "https://phastidio.net",
       "latest": [
+        {
+          "title": "La settimana phastidiosa - 28 novembre 2026",
+          "date": "2026-11-28",
+          "seconds": 4967,
+          "url": "https://www.spreaker.com/episode/la-settimana-phastidiosa-28-novembre-2026--76642881"
+        },
         {
           "title": "La settimana phastidiosa - 21 novembre 2026",
           "date": "2026-11-21",
@@ -3126,16 +3038,10 @@
           "date": "2026-10-31",
           "seconds": 5122,
           "url": "https://www.spreaker.com/episode/la-settimana-phastidiosa-31-ottobre-2026--76084356"
-        },
-        {
-          "title": "La settimana phastidiosa - 24 ottobre 2026",
-          "date": "2026-10-24",
-          "seconds": 5165,
-          "url": "https://www.spreaker.com/episode/la-settimana-phastidiosa-24-ottobre-2026--75936466"
         }
       ]
     },
-    "fetchedAt": "2026-11-22T12:45:08.173Z"
+    "fetchedAt": "2026-11-29T13:32:32.851Z"
   },
   "podcast:pianeta b12": {
     "value": {
@@ -3182,6 +3088,52 @@
       ]
     },
     "fetchedAt": "2026-11-27T14:00:18.729Z"
+  },
+  "podcast:pop porno": {
+    "value": {
+      "appleUrl": "https://podcasts.apple.com/it/podcast/pop-porno/id1526808741",
+      "genres": [
+        "Cultura e società"
+      ],
+      "episodes": 63,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/22/f1/47/22f147c0-f695-5b37-f2c5-48fc6b22d801/mza_3138555192624852009.jpg/600x600bb.jpg",
+      "feedUrl": "https://anchor.fm/s/fb679458/podcast/rss",
+      "description": "Il podcast che mette il pop in tutte le posizioni.",
+      "website": "https://www.deejay.it/podcast/pop-porno/",
+      "latest": [
+        {
+          "title": "CHIARA FERRAGNI, da Pizzighettone a Hollywood – Ep. 56",
+          "date": "2026-11-24",
+          "seconds": 3030,
+          "url": "https://podcasters.spotify.com/pod/show/filippo-ferrari00/episodes/CHIARA-FERRAGNI--da-Pizzighettone-a-Hollywood--Ep--56-e3ssv6i"
+        },
+        {
+          "title": "GIORGIA: quando una stella rinasce – Ep. 55",
+          "date": "2026-11-09",
+          "seconds": 3360,
+          "url": "https://podcasters.spotify.com/pod/show/filippo-ferrari00/episodes/GIORGIA-quando-una-stella-rinasce--Ep--55-e3s0qdo"
+        },
+        {
+          "title": "LADY D: sbattimenti reali – Ep. 54",
+          "date": "2026-10-14",
+          "seconds": 4019,
+          "url": "https://podcasters.spotify.com/pod/show/filippo-ferrari00/episodes/LADY-D-sbattimenti-reali--Ep--54-e3qdue8"
+        },
+        {
+          "title": "LAURA PAUSINI e le forze del male (spiegate bene) - Ep. 53",
+          "date": "2026-08-08",
+          "seconds": 967,
+          "url": "https://podcasters.spotify.com/pod/show/filippo-ferrari00/episodes/LAURA-PAUSINI-e-le-forze-del-male-spiegate-bene---Ep--53-e3n4o5g"
+        },
+        {
+          "title": "MELANIE C: i 30 anni delle Spice Girls e quella volta a Buona Domenica – Ep. 52",
+          "date": "2026-07-09",
+          "seconds": 1925,
+          "url": "https://podcasters.spotify.com/pod/show/filippo-ferrari00/episodes/MELANIE-C-i-30-anni-delle-Spice-Girls-e-quella-volta-a-Buona-Domenica--Ep--52-e3lrq0t"
+        }
+      ]
+    },
+    "fetchedAt": "2026-11-29T13:32:24.350Z"
   },
   "podcast:poretcast di giacomo poretti": {
     "value": {
@@ -3462,19 +3414,6 @@
       ]
     },
     "fetchedAt": "2026-11-26T14:04:16.446Z"
-  },
-  "podcast:spiegato da will": {
-    "value": {
-      "appleUrl": null,
-      "genres": [],
-      "episodes": null,
-      "cover": null,
-      "feedUrl": null,
-      "description": null,
-      "website": null,
-      "latest": []
-    },
-    "fetchedAt": "2026-11-22T12:45:01.873Z"
   },
   "podcast:start": {
     "value": {
