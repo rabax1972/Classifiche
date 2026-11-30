@@ -713,6 +713,53 @@
     },
     "fetchedAt": "2026-11-27T14:00:09.716Z"
   },
+  "podcast:crime e comedy": {
+    "value": {
+      "appleUrl": "https://podcasts.apple.com/it/podcast/crime-comedy/id1542508909",
+      "genres": [
+        "True crime",
+        "Umorismo"
+      ],
+      "episodes": 373,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/10/0c/f4/100cf4e5-a0a3-ac67-c024-e085a4f287dc/mza_7498123032788726818.jpg/600x600bb.jpg",
+      "feedUrl": "https://feeds.megaphone.fm/crimeandcomedy",
+      "description": "Due comici, appassionati di Crime e Serial Killer, hanno deciso di parlarne seriamente... o quasi: Marco Champier e Clara Campi parlano dei casi di True Crime più sorprendenti, dei Serial Killer più efferati e di altre cose divertenti.\nOgni domenica mattina una nuova puntata del Podcast, così potete cominciare la giornata di slancio e fare colazione con i baiocchi mentre ascoltate parlare di morti ammazzati.\nPatreon: https://www.patreon.com/crimeandcomedy\nSpotify: https://spoti.fi/3aNw5GE\nTwitch: https://www.twitch.tv/crimeandcomedy\nApple Podcast: https://apple.co/3dZxD2g\nAmazon Music: https://amzn.to/3nxSVHb\nGoogle Podcast: https://bit.ly/3eznngc\nTelegram: https://t.me/crimeandcomedy\nSito: https://www.crimeandcomedy.it\n—\nQuesto podcast fa parte dell'universo di VOIS. Per scoprire di più, segui @vois.fm su Instagram o visita il sito https://vois.fm/\n—\n📩 Per Collaborazioni o Sponsorship: sales@vois.fm",
+      "website": "https://crimeandcomedy.it",
+      "latest": [
+        {
+          "title": "Franklin Delano Floyd - La Ragazza nella Foto - 232",
+          "date": "2026-11-29",
+          "seconds": 10504,
+          "url": null
+        },
+        {
+          "title": "Kimberly Kessler - Una, Nessuna, Diciotto! - 231",
+          "date": "2026-11-22",
+          "seconds": 7200,
+          "url": null
+        },
+        {
+          "title": "Travis Lewis - Omicidi in Casa Snowden - 230",
+          "date": "2026-11-15",
+          "seconds": 6282,
+          "url": null
+        },
+        {
+          "title": "Thor Christiansen - Il Killer delle Autostoppiste - 229",
+          "date": "2026-11-08",
+          "seconds": 5625,
+          "url": null
+        },
+        {
+          "title": "John Hinkley Jr. - Lo Stalker di Jodie Foster - 228",
+          "date": "2026-11-01",
+          "seconds": 8069,
+          "url": null
+        }
+      ]
+    },
+    "fetchedAt": "2026-11-30T15:37:28.963Z"
+  },
   "podcast:crime scene podcast": {
     "value": {
       "appleUrl": "https://podcasts.apple.com/it/podcast/crime-scene-podcast/id1839917426",
@@ -2382,45 +2429,45 @@
       "genres": [
         "Cultura e società"
       ],
-      "episodes": 934,
+      "episodes": 939,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/60/df/86/60df8673-646c-3f2a-f8b7-9760f600dde9/mza_14624240689900897619.jpg/600x600bb.jpg",
       "feedUrl": "https://www.omnycontent.com/d/playlist/60311b15-274a-4e3f-8ba9-ac3000834f37/79898bd7-e2b3-461d-ac48-b08c00647ce3/b231fed3-1e9e-4280-b585-b08c00647d45/podcast.rss",
       "description": "Miti da sfatare è una guida pratica per smontare le moltissime convinzioni che hanno influenzato le nostre vite sin da bambini e che, in molti casi, continuano ancora a condizionare. Il nostro obiettivo è quello di sfidare le nostre e le vostre certezze, offrendo un approccio basato su fonti autorevoli, ricerche approfondite e esperimenti concreti, al fine di promuovere una comprensione più accurata e informata della realtà. In ogni puntata analizzeremo un mito diverso: le sue origini storiche, quelle culturali, ma soprattutto la sua (spesso) totale infondatezza scientifica. Una possibile fonte per soddisfare la vostra sete di curiosità quotidiana o, se non altro, degli ottimi spunti di conversazione per ravvivare quelle cene piene di silenzi imbarazzanti che tutti odiamo.",
       "website": "https://video.repubblica.it/rss/miti-da-sfatare.rss",
       "latest": [
         {
-          "title": "Il garage dei miliardari | 872",
-          "date": "2026-11-22",
-          "seconds": 544,
-          "url": "https://video.onepodcast.it/audioseries/miti-da-sfatare/il-garage-dei-miliardari-%7C-872/4854/4857"
+          "title": "Scusate il francesismo | 878",
+          "date": "2026-11-29",
+          "seconds": 463,
+          "url": "https://video.onepodcast.it/audioseries/miti-da-sfatare/scusate-il-francesismo-%7C-878/4890/4893"
         },
         {
-          "title": "Proverbi molto umani con Gianpiero Kesten | 871",
-          "date": "2026-11-20",
-          "seconds": 615,
-          "url": "https://video.onepodcast.it/audioseries/miti-da-sfatare/proverbi-molto-umani-con-gianpiero-kesten-%7C-871/4816/4818"
+          "title": "La casa di brezel | 876",
+          "date": "2026-11-26",
+          "seconds": 451,
+          "url": "https://video.onepodcast.it/audioseries/miti-da-sfatare/la-casa-di-brezel-%7C-876/4858/4861"
         },
         {
-          "title": "Miti da spillare | 870",
-          "date": "2026-11-19",
-          "seconds": 384,
-          "url": "https://video.onepodcast.it/audioseries/miti-da-sfatare/miti-da-spillare-%7C-870/4847/4850"
+          "title": "Il dindarolo della parolaccia | 875",
+          "date": "2026-11-25",
+          "seconds": 459,
+          "url": "https://video.onepodcast.it/audioseries/miti-da-sfatare/il-dindarolo-della-parolaccia-%7C-875/4857/4860"
         },
         {
-          "title": "Miti da detoxare | 869",
-          "date": "2026-11-18",
-          "seconds": 523,
-          "url": "https://video.onepodcast.it/audioseries/miti-da-sfatare/miti-da-detoxare-%7C-869/4815/4817"
+          "title": "Cani che mangiano erba | 874",
+          "date": "2026-11-24",
+          "seconds": 482,
+          "url": "https://video.onepodcast.it/audioseries/miti-da-sfatare/cani-che-mangiano-erba-%7C-874/4856/4859"
         },
         {
-          "title": "La sconfitta dello zucchero di canna | 868",
-          "date": "2026-11-17",
-          "seconds": 508,
-          "url": "https://video.onepodcast.it/audioseries/miti-da-sfatare/la-sconfitta-dello-zucchero-di-canna-%7C-868/4814/4816"
+          "title": "I cileni ripieni di zucchero | 873",
+          "date": "2026-11-23",
+          "seconds": 545,
+          "url": "https://video.onepodcast.it/audioseries/miti-da-sfatare/i-cileni-ripieni-di-zucchero-%7C-873/4855/4858"
         }
       ]
     },
-    "fetchedAt": "2026-11-23T14:47:05.828Z"
+    "fetchedAt": "2026-11-30T15:37:25.933Z"
   },
   "podcast:nera": {
     "value": {
@@ -4007,7 +4054,7 @@
       "website": null,
       "latest": []
     },
-    "fetchedAt": "2026-11-23T14:47:02.769Z"
+    "fetchedAt": "2026-11-30T15:37:22.919Z"
   },
   "podcast:un avvertimento prima di iniziare": {
     "value": {

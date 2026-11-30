@@ -67,6 +67,48 @@
     },
     "fetchedAt": "2026-10-17T09:31:11.753Z"
   },
+  "abhishek pathak": {
+    "value": {
+      "tmdbId": 1323051,
+      "wiki": {
+        "lang": "en",
+        "title": "Abhishek Pathak",
+        "url": "https://en.wikipedia.org/wiki/Abhishek_Pathak",
+        "extract": "Abhishek Pathak (born (1987-07-01)July 1, 1987) is an Indian filmmaker who works in Hindi films. He has directed films such as Drishyam 2 and Ujda Chaman. He has also produced films such as Pyaar Ka Punchnama, Pyaar Ka Punchnama 2, Section 375 and Khuda Haafiz."
+      },
+      "bio": null,
+      "photo": null,
+      "tmdbPhoto": "https://image.tmdb.org/t/p/w300/ymvu4mglmm93DYvdaCAsdGlPU1m.jpg",
+      "films": [
+        {
+          "id": 1629062,
+          "title": "गृहिणी",
+          "year": null
+        },
+        {
+          "id": 1269325,
+          "title": "दृश्यम: आखिरी हिस्सा",
+          "year": "2026"
+        },
+        {
+          "id": 1029827,
+          "title": "दृश्यम 2",
+          "year": "2022"
+        },
+        {
+          "id": 636449,
+          "title": "Ujda Chaman",
+          "year": "2019"
+        },
+        {
+          "id": 1609777,
+          "title": "Boond",
+          "year": "2009"
+        }
+      ]
+    },
+    "fetchedAt": "2026-11-30T15:33:12.933Z"
+  },
   "adam palsson": {
     "value": {
       "tmdbId": 1137377,
@@ -2889,6 +2931,31 @@
     },
     "fetchedAt": "2026-11-01T05:00:40.530Z"
   },
+  "carlo zoratti": {
+    "value": {
+      "tmdbId": 1287508,
+      "wiki": null,
+      "bio": {
+        "text": "Carlo Zoratti è autore cinematografico e teatrale, con una formazione nell’interaction design. Ha tenuto corsi e workshop sul processo creativo presso diverse accademie e istituzioni italiane, tra cui l’Università IUAV di Venezia, IED Torino, NABA Milano e ABAUD.",
+        "lang": "it"
+      },
+      "photo": null,
+      "tmdbPhoto": "https://image.tmdb.org/t/p/w300/FGAn4GQE4RdryTNeTQDGsxmR6V.jpg",
+      "films": [
+        {
+          "id": 1726926,
+          "title": "Lorenzo - L’incredibile avventura di Jovanotti",
+          "year": "2026"
+        },
+        {
+          "id": 215646,
+          "title": "The Special Need",
+          "year": "2014"
+        }
+      ]
+    },
+    "fetchedAt": "2026-11-30T15:33:11.811Z"
+  },
   "carlos saldanha": {
     "value": {
       "tmdbId": 5714,
@@ -5248,6 +5315,23 @@
       ]
     },
     "fetchedAt": "2026-11-04T05:15:26.445Z"
+  },
+  "dario zonta": {
+    "value": {
+      "tmdbId": 1161275,
+      "wiki": null,
+      "bio": null,
+      "photo": null,
+      "tmdbPhoto": "https://image.tmdb.org/t/p/w300/2MzyPcH1gkAA4k2iR4bJuMBur53.jpg",
+      "films": [
+        {
+          "id": 1726926,
+          "title": "Lorenzo - L’incredibile avventura di Jovanotti",
+          "year": "2026"
+        }
+      ]
+    },
+    "fetchedAt": "2026-11-30T15:33:10.933Z"
   },
   "darren aronofsky": {
     "value": {
