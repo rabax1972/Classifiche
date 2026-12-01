@@ -5843,6 +5843,49 @@
     },
     "fetchedAt": "2026-10-18T09:33:09.696Z"
   },
+  "chiara ferragni front facing|": {
+    "value": {
+      "tmdbId": 1829270,
+      "title": "Chiara",
+      "overview": "L'influencer Chiara Ferragni parla per la prima volta del clamoroso scandalo che ha travolto la sua carriera e segnato la fine del suo matrimonio da copertina.",
+      "overviewLang": "it",
+      "tagline": "Ne hanno parlato tutti. Tranne lei.",
+      "originalTitle": null,
+      "genres": [
+        "Documentario"
+      ],
+      "runtime": 107,
+      "released": "2026-11-23",
+      "vote": 5.9,
+      "votes": 28,
+      "poster": "https://image.tmdb.org/t/p/w500/5IXa5EEvPgwwbkw3E84ZdkuGUWs.jpg",
+      "directors": [
+        {
+          "id": 3839006,
+          "name": "Leandro Manuel Emede"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Chiara Ferragni",
+          "character": "Self"
+        }
+      ],
+      "trailer": "Ku5yVAAonEU",
+      "watch": {
+        "link": "https://www.themoviedb.org/movie/1829270-chiara/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          }
+        ],
+        "rent": [],
+        "buy": []
+      }
+    },
+    "fetchedAt": "2026-12-01T22:43:33.737Z"
+  },
   "chicago|rob marshall 2002": {
     "value": {
       "tmdbId": 1574,
@@ -8068,6 +8111,78 @@
       "watch": null
     },
     "fetchedAt": "2026-11-25T14:28:00.223Z"
+  },
+  "drishyam the conclusion|abhishek pathak 2026": {
+    "value": {
+      "tmdbId": 1269325,
+      "title": "Drishyam: The Conclusion",
+      "overview": "Nuove prove rischiano di svelare il segreto che Vijay Salgaonkar nasconde da tempo. Per questo dovrà trovare nuovi modi per eludere la polizia e proteggere la sua famiglia.",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": "दृश्यम: आखिरी हिस्सा",
+      "genres": [
+        "Crime",
+        "Thriller"
+      ],
+      "runtime": 148,
+      "released": "2026-10-01",
+      "vote": 7.9,
+      "votes": 22,
+      "poster": "https://image.tmdb.org/t/p/w500/6IEboqn0dKnUbu1AlWPuXLzgEtu.jpg",
+      "directors": [
+        {
+          "id": 1323051,
+          "name": "Abhishek Pathak"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Ajay Devgan",
+          "character": "Vijay Salgaonkar"
+        },
+        {
+          "name": "Jaideep Ahlawat",
+          "character": "SP Rajveer Singh Tomar"
+        },
+        {
+          "name": "Tabu",
+          "character": "Meera Deshmukh"
+        },
+        {
+          "name": "శ్రియా శరణ్",
+          "character": "Nandini Salgaonkar"
+        },
+        {
+          "name": "Rajat Kapoor",
+          "character": "Mahesh Deshmukh"
+        },
+        {
+          "name": "ప్రకాష్ రాజ్",
+          "character": "Public Prosecutor Indrajith Shetty"
+        },
+        {
+          "name": "Ishita Dutta",
+          "character": "Anju Salgaonkar"
+        },
+        {
+          "name": "Mrunal Jadhav",
+          "character": "Anu Salgaonkar"
+        }
+      ],
+      "trailer": "MFQFxsDWbA8",
+      "watch": {
+        "link": "https://www.themoviedb.org/movie/1269325-drsym-akhiri-hissa/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          }
+        ],
+        "rent": [],
+        "buy": []
+      }
+    },
+    "fetchedAt": "2026-12-01T22:43:33.636Z"
   },
   "drive cuori in pista|sergej moya 2026": {
     "value": {
@@ -35264,6 +35379,127 @@
     },
     "fetchedAt": "2026-11-18T13:09:39.893Z"
   },
+  "the good liar|": {
+    "value": {
+      "tmdbId": 511322,
+      "title": "L'inganno perfetto",
+      "overview": "Il genio della truffa Roy Courtnay non riesce a credere alla propria fortuna quando incontra online la benestante vedova Betty McLeish. Mentre Betty gli apre le porte di casa e della sua vita, Roy rimane sorpreso scoprendosi affezionato alla donna: quella che sarebbe dovuta essere una truffa veloce e rapida si trasforma in un percorso da funambolo – il più infido della sua vita.",
+      "overviewLang": "it",
+      "tagline": "Mentire è un'arte",
+      "originalTitle": "The Good Liar",
+      "genres": [
+        "Crime"
+      ],
+      "runtime": 110,
+      "released": "2019-12-05",
+      "vote": 6.7,
+      "votes": 1330,
+      "poster": "https://image.tmdb.org/t/p/w500/kCGtAr9JX7X197Q7FX7SqMBfKef.jpg",
+      "directors": [
+        {
+          "id": 15557,
+          "name": "Bill Condon"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Helen Mirren",
+          "character": "Betty McLeish"
+        },
+        {
+          "name": "Ian McKellen",
+          "character": "Roy Courtnay"
+        },
+        {
+          "name": "Russell Tovey",
+          "character": "Steven"
+        },
+        {
+          "name": "Jim Carter",
+          "character": "Vincent"
+        },
+        {
+          "name": "Mark Lewis Jones",
+          "character": "Bryn"
+        },
+        {
+          "name": "Laurie Davidson",
+          "character": "Hans Taub (1948)"
+        },
+        {
+          "name": "Phil Dunster",
+          "character": "Roy Courtnay (1948)"
+        },
+        {
+          "name": "Lucian Msamati",
+          "character": "Beni"
+        }
+      ],
+      "trailer": "FFe7JrM-zlY",
+      "watch": {
+        "link": "https://www.themoviedb.org/movie/511322-the-good-liar/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          },
+          {
+            "name": "Sky Go",
+            "logo": "https://image.tmdb.org/t/p/w92/1Yvl9eP3pmktqChitnFhHJHcBtX.png"
+          },
+          {
+            "name": "Timvision",
+            "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+          },
+          {
+            "name": "Now TV",
+            "logo": "https://image.tmdb.org/t/p/w92/oFAnvlaEW2KT6J7XM0DXjlWqKu9.png"
+          },
+          {
+            "name": "HBO Max Amazon Channel",
+            "logo": "https://image.tmdb.org/t/p/w92/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
+          },
+          {
+            "name": "HBO Max",
+            "logo": "https://image.tmdb.org/t/p/w92/skypuy7SXuugIQeYg0IglmzoKaS.png"
+          }
+        ],
+        "rent": [
+          {
+            "name": "Apple TV Store",
+            "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+          },
+          {
+            "name": "Rakuten TV",
+            "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+          },
+          {
+            "name": "Amazon Video",
+            "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+          },
+          {
+            "name": "CHILI",
+            "logo": "https://image.tmdb.org/t/p/w92/xfDy4aGaOqbUqKPVQobjoJ9ZsSs.png"
+          }
+        ],
+        "buy": [
+          {
+            "name": "Apple TV Store",
+            "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+          },
+          {
+            "name": "Rakuten TV",
+            "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+          },
+          {
+            "name": "CHILI",
+            "logo": "https://image.tmdb.org/t/p/w92/xfDy4aGaOqbUqKPVQobjoJ9ZsSs.png"
+          }
+        ]
+      }
+    },
+    "fetchedAt": "2026-12-01T22:43:33.962Z"
+  },
   "the gospel of christmas|tyler perry 2026": {
     "value": {
       "tmdbId": 1559980,
@@ -35426,6 +35662,77 @@
       }
     },
     "fetchedAt": "2026-11-04T05:15:10.314Z"
+  },
+  "the hunchback soul of paris|": {
+    "value": {
+      "tmdbId": 1480665,
+      "title": "Quasimodo, l'anima di Parigi",
+      "overview": "Parigi, 1830. Mentre il colera minaccia di devastare la città, un gobbo braccato per esperimenti medici è intrappolato tra disordini politici e amore impossibile.",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": "Quasimodo, l'âme de Paris",
+      "genres": [
+        "Dramma"
+      ],
+      "runtime": 106,
+      "released": "2026-11-27",
+      "vote": 7.4,
+      "votes": 21,
+      "poster": "https://image.tmdb.org/t/p/w500/ba1Gyh9ZnkSCoLMAFfpMonnsYbN.jpg",
+      "directors": [
+        {
+          "id": 58324,
+          "name": "Jean-François Richet"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Vincent Cassel",
+          "character": "Quasimodo"
+        },
+        {
+          "name": "Karim Leklou",
+          "character": "Coco-Lacour"
+        },
+        {
+          "name": "Daphné Patakia",
+          "character": "Agnès / Esméralda"
+        },
+        {
+          "name": "Benjamin Voisin",
+          "character": "Doctor Gaspard de Tournier de Vaillac"
+        },
+        {
+          "name": "Noémie Lvovsky",
+          "character": "Camille Rewinds"
+        },
+        {
+          "name": "Sébastien Pouderoux",
+          "character": "D'Artagnan"
+        },
+        {
+          "name": "Eli Nachmani",
+          "character": "Gavroche"
+        },
+        {
+          "name": "Alexis Rosenstiehl",
+          "character": "Armel"
+        }
+      ],
+      "trailer": "Fbo4fQYuQxQ",
+      "watch": {
+        "link": "https://www.themoviedb.org/movie/1480665-quasimodo-l-ame-de-paris/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          }
+        ],
+        "rent": [],
+        "buy": []
+      }
+    },
+    "fetchedAt": "2026-12-01T22:43:33.738Z"
   },
   "the hurt locker|kathryn bigelow 2008": {
     "value": {
@@ -35964,6 +36271,79 @@
       "watch": null
     },
     "fetchedAt": "2026-10-17T09:30:33.541Z"
+  },
+  "the mosquito bowl|": {
+    "value": {
+      "tmdbId": 1458300,
+      "title": "The Mosquito Bowl",
+      "overview": "Dopo l’attacco a Pearl Harbor, quattro delle migliori stelle del football universitario statunitense mettono da parte la fama per arruolarsi nei Marines. Mentre si preparano alla brutale invasione di Okinawa, disputano una partita leggendaria che vede protagonisti alcuni dei più grandi giocatori della storia – una partita che, per molti, sarà l’ultima in assoluto…",
+      "overviewLang": "it",
+      "tagline": "Addestrati per la gloria, chiamati alla guerra.",
+      "originalTitle": null,
+      "genres": [
+        "Guerra",
+        "Storia",
+        "Dramma"
+      ],
+      "runtime": 128,
+      "released": "2026-10-29",
+      "vote": 7.2,
+      "votes": 21,
+      "poster": "https://image.tmdb.org/t/p/w500/uxYs0bNTF4XzM8LThJk2x3AJ0Iv.jpg",
+      "directors": [
+        {
+          "id": 36602,
+          "name": "Peter Berg"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Nicholas Galitzine",
+          "character": "John McLaughry"
+        },
+        {
+          "name": "Bill Skarsgård",
+          "character": "Bob Bauman"
+        },
+        {
+          "name": "Ray Nicholson",
+          "character": "Tony Butkovich"
+        },
+        {
+          "name": "Tom Francis",
+          "character": "Dave Schreiner"
+        },
+        {
+          "name": "Brent Comer",
+          "character": "George Murphy"
+        },
+        {
+          "name": "Dominic Bogart",
+          "character": "Wilkes"
+        },
+        {
+          "name": "Jack Ingram",
+          "character": "Wilson"
+        },
+        {
+          "name": "Ella Newton",
+          "character": "Jane"
+        }
+      ],
+      "trailer": "F6YDzPfjH4I",
+      "watch": {
+        "link": "https://www.themoviedb.org/movie/1458300-the-mosquito-bowl/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          }
+        ],
+        "rent": [],
+        "buy": []
+      }
+    },
+    "fetchedAt": "2026-12-01T22:43:33.739Z"
   },
   "the mosquito bowl|peter berg 2026": {
     "value": {
@@ -36988,6 +37368,104 @@
       }
     },
     "fetchedAt": "2026-10-18T09:33:08.613Z"
+  },
+  "tower heist|": {
+    "value": {
+      "tmdbId": 59108,
+      "title": "Tower Heist - Colpo ad alto livello",
+      "overview": "Josh Kovacs è il direttore del personale del Tower, un lussuoso grattacielo residenziale di New York di proprietà del magnate Arthur Shaw. Josh ha una forte ammirazione verso il capo, per il quale gestisce con rigore e professionalità tutti gli impegni, oltre a uno stuolo di dipendenti e di clienti. Finché un giorno, l'FBI irrompe e Josh scopre incredulo che l'amato capo è accusato di bancarotta fraudolenta e che ha truffato, tra gli altri, anche tutti i suoi dipendenti, investendo i loro fondi pensione e lasciandoli senza un soldo. La sua furiosa reazione costa il licenziamento a lui e al cognato in procinto di diventare padre, ma anche l'idea di lanciarsi in una folle impresa volta a espropriare i beni illegalmente accumulati dal magnate.",
+      "overviewLang": "it",
+      "tagline": "Uomini straordinari. Ladri straordinari.",
+      "originalTitle": "Tower Heist",
+      "genres": [
+        "Azione",
+        "Commedia"
+      ],
+      "runtime": 104,
+      "released": "2011-11-25",
+      "vote": 6.1,
+      "votes": 3335,
+      "poster": "https://image.tmdb.org/t/p/w500/fCCAR14eM8cS31PJniQJMP95eds.jpg",
+      "directors": [
+        {
+          "id": 11091,
+          "name": "Brett Ratner"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Ben Stiller",
+          "character": "Josh Kovacs"
+        },
+        {
+          "name": "Eddie Murphy",
+          "character": "Slide"
+        },
+        {
+          "name": "Casey Affleck",
+          "character": "Charlie Gibbs"
+        },
+        {
+          "name": "Alan Alda",
+          "character": "Arthur Shaw"
+        },
+        {
+          "name": "Matthew Broderick",
+          "character": "Mr. Fitzhugh"
+        },
+        {
+          "name": "Stephen McKinley Henderson",
+          "character": "Lester"
+        },
+        {
+          "name": "Judd Hirsch",
+          "character": "Mr. Simon"
+        },
+        {
+          "name": "Téa Leoni",
+          "character": "Special Agent Claire Denham"
+        }
+      ],
+      "trailer": "tDlEPdDhF_o",
+      "watch": {
+        "link": "https://www.themoviedb.org/movie/59108-tower-heist/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          }
+        ],
+        "rent": [
+          {
+            "name": "Apple TV Store",
+            "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+          },
+          {
+            "name": "Amazon Video",
+            "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+          },
+          {
+            "name": "CHILI",
+            "logo": "https://image.tmdb.org/t/p/w92/xfDy4aGaOqbUqKPVQobjoJ9ZsSs.png"
+          }
+        ],
+        "buy": [
+          {
+            "name": "Apple TV Store",
+            "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+          },
+          {
+            "name": "Amazon Video",
+            "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+          },
+          {
+            "name": "CHILI",
+            "logo": "https://image.tmdb.org/t/p/w92/xfDy4aGaOqbUqKPVQobjoJ9ZsSs.png"
+          }
+        ]
+      }
+    },
+    "fetchedAt": "2026-12-01T22:43:33.855Z"
   },
   "toy story 3 la grande fuga|lee unkrich 2010": {
     "value": {

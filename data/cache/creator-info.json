@@ -3353,6 +3353,31 @@
     },
     "fetchedAt": "2026-10-17T12:50:24.617Z"
   },
+  "harald rosenl w eeg": {
+    "value": {
+      "tmdbId": 79323,
+      "wiki": null,
+      "bio": {
+        "text": "Harald Rosenløw Eeg (born 18 August 1970) is a Norwegian novelist and script writer. He made his literary début in 1995 with the youth novel Glasskår, for which he was awarded the Tarjei Vesaas' debutantpris. Eeg also wrote the script for a film with the same name from 2002. He wrote the script for Hawaii, Oslo, directed by Erik Poppe and released in 2004,[4] and for the film Uro from 2006, directed by Stefan Faldbakken. The 2008 film Troubled Water, directed by Poppe, was based on a script by Eeg. The film won the audience prize for best narrative feature film at the 16th Hamptons International Film Festival in 2008. Eeg was awarded the Brage Prize in 2004 for the youth novel Yatzy.",
+        "lang": "en"
+      },
+      "photo": null,
+      "tmdbPhoto": "https://image.tmdb.org/t/p/w300/wDyi6HjV1kjoZDYF7f7rpTtkiP4.jpg",
+      "series": [
+        {
+          "id": 338930,
+          "title": "Always on Call",
+          "year": "2026"
+        },
+        {
+          "id": 242977,
+          "title": "La Palma",
+          "year": "2024"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-01T22:47:49.261Z"
+  },
   "hart hanson": {
     "value": {
       "tmdbId": 1212569,
@@ -3486,6 +3511,28 @@
       ]
     },
     "fetchedAt": "2026-10-31T05:00:38.314Z"
+  },
+  "jan trygve r yneland": {
+    "value": {
+      "tmdbId": 1748539,
+      "wiki": {
+        "lang": "en",
+        "title": "Jan Trygve Røyneland",
+        "url": "https://en.wikipedia.org/wiki/Jan_Trygve_R%C3%B8yneland",
+        "extract": "Jan Trygve Røyneland (born 4 June 1981) is a Norwegian television and film writer. His notable works include The Kings Choice, a film that depicted how Norway entered World War II. For this film, Røyneland was awarded the Amanda Prize for Best Original Screenplay."
+      },
+      "bio": null,
+      "photo": null,
+      "tmdbPhoto": null,
+      "series": [
+        {
+          "id": 338930,
+          "title": "Always on Call",
+          "year": "2026"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-01T22:47:50.332Z"
   },
   "jason rothenberg": {
     "value": {
@@ -4026,6 +4073,23 @@
       ]
     },
     "fetchedAt": "2026-11-12T12:51:14.475Z"
+  },
+  "john griffin": {
+    "value": {
+      "tmdbId": 2347147,
+      "wiki": null,
+      "bio": null,
+      "photo": null,
+      "tmdbPhoto": "https://image.tmdb.org/t/p/w300/lAIA3ECbx2ZtMUiOyqTbWNvKTdO.jpg",
+      "series": [
+        {
+          "id": 124364,
+          "title": "FROM",
+          "year": "2022"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-01T22:47:48.653Z"
   },
   "john schulian": {
     "value": {

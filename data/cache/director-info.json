@@ -2111,6 +2111,89 @@
     },
     "fetchedAt": "2026-10-30T08:47:27.306Z"
   },
+  "bill condon": {
+    "value": {
+      "tmdbId": 15557,
+      "wiki": {
+        "lang": "it",
+        "title": "Bill Condon",
+        "url": "https://it.wikipedia.org/wiki/Bill_Condon",
+        "extract": "William \"Bill\" Condon (New York, 22 ottobre 1955) è un regista e sceneggiatore statunitense."
+      },
+      "bio": null,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Bill_Condon_at_the_2025_Sundance_Film_Festival_%28cropped%29.jpg/500px-Bill_Condon_at_the_2025_Sundance_Film_Festival_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Bill_Condon_at_the_2025_Sundance_Film_Festival_(cropped).jpg",
+        "author": "Everwest",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "tmdbPhoto": null,
+      "films": [
+        {
+          "id": 643376,
+          "title": "Marley",
+          "year": null
+        },
+        {
+          "id": 1381142,
+          "title": "Untitled George Clinton Biopic",
+          "year": null
+        },
+        {
+          "id": 1679582,
+          "title": "The Road Home",
+          "year": null
+        },
+        {
+          "id": 1214684,
+          "title": "Il bacio della donna ragno",
+          "year": "2025"
+        },
+        {
+          "id": 511322,
+          "title": "L'inganno perfetto",
+          "year": "2019"
+        },
+        {
+          "id": 321612,
+          "title": "La bella e la bestia",
+          "year": "2017"
+        },
+        {
+          "id": 280996,
+          "title": "Mr. Holmes - Il mistero del caso irrisolto",
+          "year": "2015"
+        },
+        {
+          "id": 162903,
+          "title": "Il quinto potere",
+          "year": "2013"
+        },
+        {
+          "id": 50620,
+          "title": "The Twilight Saga: Breaking Dawn - Parte 2",
+          "year": "2012"
+        },
+        {
+          "id": 50619,
+          "title": "The Twilight Saga: Breaking Dawn - Parte 1",
+          "year": "2011"
+        },
+        {
+          "id": 1125,
+          "title": "Dreamgirls",
+          "year": "2006"
+        },
+        {
+          "id": 11184,
+          "title": "Kinsey - E ora parliamo di sesso...",
+          "year": "2004"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-01T22:43:37.902Z"
+  },
   "billy wilder": {
     "value": {
       "tmdbId": 3146,
@@ -2440,6 +2523,89 @@
       ]
     },
     "fetchedAt": "2026-10-17T09:36:04.819Z"
+  },
+  "brett ratner": {
+    "value": {
+      "tmdbId": 11091,
+      "wiki": {
+        "lang": "it",
+        "title": "Brett Ratner",
+        "url": "https://it.wikipedia.org/wiki/Brett_Ratner",
+        "extract": "Brett Ratner (Miami Beach, 28 marzo 1969) è un regista, produttore cinematografico e produttore televisivo statunitense, che lavora nel campo del cinema, delle serie televisive e dei videoclip musicali."
+      },
+      "bio": null,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Brett_Ratner_2012_Shankbone.JPG/500px-Brett_Ratner_2012_Shankbone.JPG?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Brett_Ratner_2012_Shankbone.JPG",
+        "author": "David Shankbone",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      },
+      "tmdbPhoto": null,
+      "films": [
+        {
+          "id": 1435466,
+          "title": "Blue Blood",
+          "year": null
+        },
+        {
+          "id": 1059776,
+          "title": "Rush Hour 4",
+          "year": null
+        },
+        {
+          "id": 1413097,
+          "title": "Melania",
+          "year": "2026"
+        },
+        {
+          "id": 1610755,
+          "title": "American Express Unstaged: Dead & Company",
+          "year": "2015"
+        },
+        {
+          "id": 184315,
+          "title": "Hercules - Il guerriero",
+          "year": "2014"
+        },
+        {
+          "id": 268345,
+          "title": "Mysteries of the Jules Rimet Trophy",
+          "year": "2014"
+        },
+        {
+          "id": 87818,
+          "title": "Comic Movie",
+          "year": "2013"
+        },
+        {
+          "id": 59108,
+          "title": "Tower Heist - Colpo ad alto livello",
+          "year": "2011"
+        },
+        {
+          "id": 284580,
+          "title": "Madonna: Celebration - The Video Collection",
+          "year": "2009"
+        },
+        {
+          "id": 12572,
+          "title": "New York, I Love You",
+          "year": "2008"
+        },
+        {
+          "id": 5174,
+          "title": "Rush Hour 3 - Missione Parigi",
+          "year": "2007"
+        },
+        {
+          "id": 36668,
+          "title": "X-Men - Conflitto finale",
+          "year": "2006"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-01T22:43:36.488Z"
   },
   "brian de palma": {
     "value": {
@@ -14103,6 +14269,39 @@
       ]
     },
     "fetchedAt": "2026-10-30T08:47:27.642Z"
+  },
+  "leandro manuel emede": {
+    "value": {
+      "tmdbId": 3839006,
+      "wiki": {
+        "lang": "it",
+        "title": "Leandro Manuel Emede",
+        "url": "https://it.wikipedia.org/wiki/Leandro_Manuel_Emede",
+        "extract": "Leandro Manuel Emede (San Isidro, 20 agosto 1980) è un regista e montatore argentino di videoclip e film documentari musicali."
+      },
+      "bio": null,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Leandro_Manuel_Emede_backstage.jpeg/500px-Leandro_Manuel_Emede_backstage.jpeg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Leandro_Manuel_Emede_backstage.jpeg",
+        "author": "Realguada",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "tmdbPhoto": null,
+      "films": [
+        {
+          "id": 1829270,
+          "title": "Chiara",
+          "year": "2026"
+        },
+        {
+          "id": 145541,
+          "title": "Laura Pausini - Live Inedito World Tour",
+          "year": "2012"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-01T22:43:35.226Z"
   },
   "lee chang dong": {
     "value": {

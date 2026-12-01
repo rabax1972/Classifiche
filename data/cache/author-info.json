@@ -793,6 +793,15 @@
     },
     "fetchedAt": "2026-10-29T04:59:24.841Z"
   },
+  "andy arnott": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/andy-arnott/897253197",
+      "died": null
+    },
+    "fetchedAt": "2026-12-01T22:43:32.947Z"
+  },
   "angela giussani": {
     "value": {
       "wiki": {
@@ -988,6 +997,26 @@
       "died": 1948
     },
     "fetchedAt": "2026-10-17T09:03:31.749Z"
+  },
+  "antonio damasio": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "António Damásio",
+        "url": "https://it.wikipedia.org/wiki/Ant%C3%B3nio_Dam%C3%A1sio",
+        "extract": "António Rosa Damásio (Lisbona, 25 febbraio 1944) è un neurologo, neuroscienziato, psicologo e saggista portoghese.\n\nHa compiuto importanti studi sulle basi neuronali della cognizione e del comportamento."
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Antonio_Damasio.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File:Antonio_Damasio.jpg",
+        "author": "Dan Lurie from New York",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "appleUrl": "https://books.apple.com/it/artist/antonio-damasio/722538733",
+      "died": null
+    },
+    "fetchedAt": "2026-12-01T22:43:32.947Z"
   },
   "antonio franchini": {
     "value": {
@@ -2897,6 +2926,15 @@
     },
     "fetchedAt": "2026-10-25T04:47:00.737Z"
   },
+  "erica cassano": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/erica-cassano/1792406729",
+      "died": null
+    },
+    "fetchedAt": "2026-12-01T22:43:32.947Z"
+  },
   "erich fromm": {
     "value": {
       "wiki": {
@@ -3576,6 +3614,26 @@
     },
     "fetchedAt": "2026-10-17T09:03:31.748Z"
   },
+  "gerard de villiers": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Gérard de Villiers",
+        "url": "https://it.wikipedia.org/wiki/G%C3%A9rard_de_Villiers",
+        "extract": "Gérard de Villiers (Parigi, 8 dicembre 1929 – Parigi, 31 ottobre 2013) è stato uno scrittore e giornalista francese. Ha venduto 150 milioni di copie delle sue opere."
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Gerard_de_Villiers_carte_journaliste_1970.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File:Gerard_de_Villiers_carte_journaliste_1970.png",
+        "author": "Unknown authorUnknown author",
+        "license": "Public domain",
+        "licenseUrl": null
+      },
+      "appleUrl": "https://books.apple.com/it/artist/g%C3%A9rard-de-villiers/373226403",
+      "died": 2013
+    },
+    "fetchedAt": "2026-12-01T22:43:32.947Z"
+  },
   "giampiero rigosi": {
     "value": {
       "wiki": {
@@ -3974,6 +4032,40 @@
       "died": 1975
     },
     "fetchedAt": "2026-10-17T09:03:31.749Z"
+  },
+  "hannah grace": {
+    "value": {
+      "wiki": {
+        "lang": "en",
+        "title": "Hannah Grace (author)",
+        "url": "https://en.wikipedia.org/wiki/Hannah_Grace_(author)",
+        "extract": "Hannah Grace (born 1992/1993) is an English romance novelist. She began her career with her bestselling Maple Hills series, starting with her debut novel Icebreaker (2022)."
+      },
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/hannah-grace/432421959",
+      "died": null
+    },
+    "fetchedAt": "2026-12-01T22:43:32.947Z"
+  },
+  "harlan coben": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Harlan Coben",
+        "url": "https://it.wikipedia.org/wiki/Harlan_Coben",
+        "extract": "Harlan Coben (Newark, 4 gennaio 1962) è uno scrittore statunitense di romanzi gialli e thriller.\n\nCon Deal Breaker (1995), primo romanzo della serie gialla incentrata sul procuratore sportivo Myron Bolitar, ha vinto l'Anthony Award, mentre con Fade Away (1996), terzo romanzo della serie, ha vinto il Premio Edgar e il Premio Shamus."
+      },
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/HarlanCoben.jpg/500px-HarlanCoben.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:HarlanCoben.jpg",
+        "author": "Mark Coggins from San Francisco",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      },
+      "appleUrl": "https://books.apple.com/it/artist/harlan-coben/2079141",
+      "died": null
+    },
+    "fetchedAt": "2026-12-01T22:43:32.947Z"
   },
   "harper lee": {
     "value": {
@@ -4465,6 +4557,15 @@
       "died": 1916
     },
     "fetchedAt": "2026-10-17T09:03:31.749Z"
+  },
+  "jackie ashenden": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": null,
+      "died": null
+    },
+    "fetchedAt": "2026-12-01T22:43:32.947Z"
   },
   "jacob tierney": {
     "value": {
@@ -5881,6 +5982,15 @@
     },
     "fetchedAt": "2026-10-17T09:03:31.748Z"
   },
+  "louise fuller": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": null,
+      "died": null
+    },
+    "fetchedAt": "2026-12-01T22:43:32.947Z"
+  },
   "louise penny": {
     "value": {
       "wiki": {
@@ -6059,6 +6169,15 @@
       "died": null
     },
     "fetchedAt": "2026-11-11T05:20:28.542Z"
+  },
+  "maame sika addison": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/maame-sika-addison/6837282447",
+      "died": null
+    },
+    "fetchedAt": "2026-12-01T22:43:32.947Z"
   },
   "madeline cash": {
     "value": {
@@ -6440,6 +6559,15 @@
       "died": null
     },
     "fetchedAt": "2026-11-25T14:27:58.256Z"
+  },
+  "massimo zampini": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/massimo-zampini/411460256",
+      "died": null
+    },
+    "fetchedAt": "2026-12-01T22:43:32.947Z"
   },
   "matt dinniman": {
     "value": {
@@ -6896,6 +7024,15 @@
     },
     "fetchedAt": "2026-10-17T09:03:31.748Z"
   },
+  "millie adams": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": null,
+      "died": null
+    },
+    "fetchedAt": "2026-12-01T22:43:32.947Z"
+  },
   "mokumokuren": {
     "value": {
       "wiki": null,
@@ -6952,6 +7089,26 @@
     },
     "fetchedAt": "2026-10-18T04:45:57.229Z"
   },
+  "nalini singh": {
+    "value": {
+      "wiki": {
+        "lang": "en",
+        "title": "Nalini Singh (author)",
+        "url": "https://en.wikipedia.org/wiki/Nalini_Singh_(author)",
+        "extract": "Nalini Singh (born 1977) is a New Zealand author of Indo-Fijian descent. She has authored numerous paranormal romance novels."
+      },
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Nalini%C2%B7Singh%E2%80%A2Frankfurt%C2%B72012%E2%80%A2Lisa%C2%B7Gardiner_01.jpg/500px-Nalini%C2%B7Singh%E2%80%A2Frankfurt%C2%B72012%E2%80%A2Lisa%C2%B7Gardiner_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Nalini%C2%B7Singh%E2%80%A2Frankfurt%C2%B72012%E2%80%A2Lisa%C2%B7Gardiner_01.jpg",
+        "author": "Lisa Gardiner / Manatū Taonga",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      },
+      "appleUrl": "https://books.apple.com/it/artist/nalini-singh/354576615",
+      "died": null
+    },
+    "fetchedAt": "2026-12-01T22:43:32.947Z"
+  },
   "naomi klein": {
     "value": {
       "wiki": {
@@ -6991,6 +7148,15 @@
       "died": 1991
     },
     "fetchedAt": "2026-10-17T09:03:31.748Z"
+  },
+  "natalie anderson": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": null,
+      "died": null
+    },
+    "fetchedAt": "2026-12-01T22:43:32.947Z"
   },
   "nathalie sarraute": {
     "value": {
@@ -7123,6 +7289,15 @@
       "died": 1895
     },
     "fetchedAt": "2026-11-21T09:30:32.459Z"
+  },
+  "olive seashore": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": null,
+      "died": null
+    },
+    "fetchedAt": "2026-12-01T22:43:32.947Z"
   },
   "oliver sacks": {
     "value": {

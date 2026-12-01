@@ -482,6 +482,89 @@
     },
     "fetchedAt": "2026-11-25T14:32:04.718Z"
   },
+  "always on call|stagione 1": {
+    "value": {
+      "tmdbId": 338930,
+      "title": "Always on Call",
+      "overview": "Una squadra di medici e infermieri motivati affronta problemi personali, pressioni politiche e un'assunzione ad alto rischio in un pronto soccorso di Oslo già allo stremo.",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": "Legevakta",
+      "genres": [
+        "Dramma"
+      ],
+      "episodeRuntime": 44,
+      "firstAired": "2026-11-26",
+      "lastAired": "2026-11-26",
+      "status": "Returning Series",
+      "seasons": 1,
+      "episodes": 7,
+      "seasonList": [
+        {
+          "n": 1,
+          "name": "Stagione 1",
+          "date": "2026-11-26",
+          "episodes": 7
+        }
+      ],
+      "nextEpisode": null,
+      "networks": [
+        "Netflix"
+      ],
+      "vote": 7.6,
+      "votes": 7,
+      "poster": "https://image.tmdb.org/t/p/w500/oFoT6GRACWN9X6fFvtCys0ViDUl.jpg",
+      "creators": [
+        {
+          "id": 79323,
+          "name": "Harald Rosenløw-Eeg"
+        },
+        {
+          "id": 1748539,
+          "name": "Jan Trygve Røyneland"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Sara Khorami",
+          "character": "Sofia"
+        },
+        {
+          "name": "Thorbjørn Harr",
+          "character": null
+        },
+        {
+          "name": "Jan Gunnar Røise",
+          "character": null
+        },
+        {
+          "name": "Silje Storstein",
+          "character": null
+        },
+        {
+          "name": "Oddgeir Thune",
+          "character": null
+        },
+        {
+          "name": "Ania Nova",
+          "character": "Olga"
+        }
+      ],
+      "trailer": "-dLL4uy_624",
+      "watch": {
+        "link": "https://www.themoviedb.org/tv/338930-legevakta/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          }
+        ],
+        "rent": [],
+        "buy": []
+      }
+    },
+    "fetchedAt": "2026-12-01T22:47:45.470Z"
+  },
   "american dad|matt weitzman": {
     "value": {
       "tmdbId": 1433,
@@ -6188,6 +6271,131 @@
       }
     },
     "fetchedAt": "2026-10-28T05:07:57.101Z"
+  },
+  "from|stagione 1": {
+    "value": {
+      "tmdbId": 124364,
+      "title": "FROM",
+      "overview": "In una città da incubo nel centro dell’America che intrappola tutti coloro che entrano, i residenti riluttanti combattono per rimanere in vita e cercano una via d’uscita. Ma sono afflitti dalle minacce della foresta circostante, comprese le terrificanti creature notturne.",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": null,
+      "genres": [
+        "Mistero",
+        "Dramma",
+        "Sci-Fi & Fantasy"
+      ],
+      "episodeRuntime": 49,
+      "firstAired": "2022-02-20",
+      "lastAired": "2026-06-28",
+      "status": "Returning Series",
+      "seasons": 4,
+      "episodes": 40,
+      "seasonList": [
+        {
+          "n": 1,
+          "name": "Stagione 1",
+          "date": "2022-02-20",
+          "episodes": 10
+        },
+        {
+          "n": 2,
+          "name": "Stagione 2",
+          "date": "2023-04-23",
+          "episodes": 10
+        },
+        {
+          "n": 3,
+          "name": "Stagione 3",
+          "date": "2024-09-22",
+          "episodes": 10
+        },
+        {
+          "n": 4,
+          "name": "Stagione 4",
+          "date": "2026-04-19",
+          "episodes": 10
+        }
+      ],
+      "nextEpisode": null,
+      "networks": [
+        "Epix",
+        "MGM+"
+      ],
+      "vote": 8.5,
+      "votes": 4472,
+      "poster": "https://image.tmdb.org/t/p/w500/oRTAA5VqHi2W2rfkiJ3fHiGfI9M.jpg",
+      "creators": [
+        {
+          "id": 2347147,
+          "name": "John Griffin"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Harold Perrineau",
+          "character": "Boyd Stevens"
+        },
+        {
+          "name": "Catalina Sandino Moreno",
+          "character": "Tabitha Matthews"
+        },
+        {
+          "name": "Eion Bailey",
+          "character": "Jim Matthews"
+        },
+        {
+          "name": "Ricky He",
+          "character": "Kenny Liu"
+        },
+        {
+          "name": "David Alpay",
+          "character": "Jade Herrera"
+        },
+        {
+          "name": "Chloe Van Landschoot",
+          "character": "Kristi Miller"
+        },
+        {
+          "name": "Shaun Majumder",
+          "character": "Father Khatri"
+        },
+        {
+          "name": "Hannah Cheramy",
+          "character": "Julie Matthews"
+        }
+      ],
+      "trailer": "pDHqAj4eJcM",
+      "watch": {
+        "link": "https://www.themoviedb.org/tv/124364-from/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          },
+          {
+            "name": "Paramount Plus",
+            "logo": "https://image.tmdb.org/t/p/w92/pkx3klJlwW5JdtaulvDx6hDNtch.png"
+          },
+          {
+            "name": "Paramount+ Amazon Channel",
+            "logo": "https://image.tmdb.org/t/p/w92/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png"
+          },
+          {
+            "name": "Paramount Plus Apple TV channel",
+            "logo": "https://image.tmdb.org/t/p/w92/xu4LyKTwasTbta1Z0qWtZG48yZ3.png"
+          }
+        ],
+        "rent": [],
+        "buy": [
+          {
+            "name": "Amazon Video",
+            "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+          }
+        ]
+      }
+    },
+    "fetchedAt": "2026-12-01T22:47:45.122Z"
   },
   "girlfriends|mara brock akil 2000": {
     "value": {
@@ -16123,6 +16331,76 @@
     },
     "fetchedAt": "2026-10-18T14:25:23.370Z"
   },
+  "salish s 12 games of christmas|stagione 1": {
+    "value": {
+      "tmdbId": 341600,
+      "title": "Dodici giochi di Natale con Salish",
+      "overview": "In questa epica serie competitiva, Salish Matter e i suoi amici si battono per una montagna di doni mentre cercano di impedire a un impostore di rubare tutti i regali.",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": "Salish's 12 Games of Christmas",
+      "genres": [
+        "Reality"
+      ],
+      "episodeRuntime": 36,
+      "firstAired": "2026-11-28",
+      "lastAired": "2026-11-28",
+      "status": "Returning Series",
+      "seasons": 1,
+      "episodes": 7,
+      "seasonList": [
+        {
+          "n": 1,
+          "name": "Stagione 1",
+          "date": "2026-11-28",
+          "episodes": 7
+        }
+      ],
+      "nextEpisode": {
+        "date": "2026-12-26",
+        "season": 1,
+        "episode": 5
+      },
+      "networks": [
+        "Netflix"
+      ],
+      "vote": 10,
+      "votes": 4,
+      "poster": "https://image.tmdb.org/t/p/w500/qDasTvECXJIDtfTG45s7caEKYGG.jpg",
+      "creators": [],
+      "cast": [
+        {
+          "name": "Salish Matter",
+          "character": "Herself"
+        },
+        {
+          "name": "Jordan Matter",
+          "character": "Himself"
+        },
+        {
+          "name": "Payton Myler",
+          "character": "Herself"
+        },
+        {
+          "name": "Elliana Walmsley",
+          "character": "Herself"
+        }
+      ],
+      "trailer": "ylYSnvZEH0Y",
+      "watch": {
+        "link": "https://www.themoviedb.org/tv/341600-salish-s-12-games-of-christmas/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          }
+        ],
+        "rent": [],
+        "buy": []
+      }
+    },
+    "fetchedAt": "2026-12-01T22:47:45.686Z"
+  },
   "seinfeld|jerry seinfeld": {
     "value": {
       "tmdbId": 1400,
@@ -20937,6 +21215,62 @@
       "watch": null
     },
     "fetchedAt": "2026-11-01T16:30:47.896Z"
+  },
+  "the trials of karen read|stagione 1": {
+    "value": {
+      "tmdbId": 340615,
+      "title": "Il caso Karen Read",
+      "overview": "Incidente, lite mortale o insabbiamento? Questa docuserie true crime analizza i processi per omicidio a carico di Karen Read che hanno dato origine a teorie complottistiche virali.",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": "The Trials of Karen Read",
+      "genres": [
+        "Crime",
+        "Documentario",
+        "Dramma"
+      ],
+      "episodeRuntime": 51,
+      "firstAired": "2026-11-23",
+      "lastAired": "2026-11-23",
+      "status": "Ended",
+      "seasons": 1,
+      "episodes": 3,
+      "seasonList": [
+        {
+          "n": 1,
+          "name": "Stagione 1",
+          "date": "2026-11-23",
+          "episodes": 3
+        }
+      ],
+      "nextEpisode": null,
+      "networks": [
+        "Netflix"
+      ],
+      "vote": 5.7,
+      "votes": 9,
+      "poster": "https://image.tmdb.org/t/p/w500/449rpusr7ZtAqSsLcYHXqiIJfw7.jpg",
+      "creators": [],
+      "cast": [
+        {
+          "name": "Karen Read",
+          "character": "Self"
+        }
+      ],
+      "trailer": "2Vvobptf3C8",
+      "watch": {
+        "link": "https://www.themoviedb.org/tv/340615-the-trials-of-karen-read/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          }
+        ],
+        "rent": [],
+        "buy": []
+      }
+    },
+    "fetchedAt": "2026-12-01T22:47:45.576Z"
   },
   "the vampire diaries|julie plec": {
     "value": {

@@ -97,6 +97,13 @@
     },
     "fetchedAt": "2026-10-12T07:25:09.733Z"
   },
+  "movie:chiara ferragni front facing": {
+    "value": {
+      "cover": "https://image.tmdb.org/t/p/w185/5IXa5EEvPgwwbkw3E84ZdkuGUWs.jpg",
+      "url": "https://www.themoviedb.org/movie/1829270"
+    },
+    "fetchedAt": "2026-12-01T22:42:25.511Z"
+  },
   "movie:clown in a cornfield": {
     "value": {
       "cover": "https://image.tmdb.org/t/p/w185/1jDjHEY63K89KkLtYhG4TpD0rYL.jpg",
@@ -468,6 +475,13 @@
     },
     "fetchedAt": "2026-11-18T13:08:48.499Z"
   },
+  "movie:the good liar": {
+    "value": {
+      "cover": "https://image.tmdb.org/t/p/w185/kCGtAr9JX7X197Q7FX7SqMBfKef.jpg",
+      "url": "https://www.themoviedb.org/movie/511322"
+    },
+    "fetchedAt": "2026-12-01T22:42:26.027Z"
+  },
   "movie:the guardian": {
     "value": {
       "cover": "https://image.tmdb.org/t/p/w185/aBfdEOe0IiZZAGiNboVtI2dWwRp.jpg",
@@ -482,6 +496,13 @@
     },
     "fetchedAt": "2026-10-12T07:25:07.405Z"
   },
+  "movie:the hunchback soul of paris": {
+    "value": {
+      "cover": "https://image.tmdb.org/t/p/w185/ba1Gyh9ZnkSCoLMAFfpMonnsYbN.jpg",
+      "url": "https://www.themoviedb.org/movie/1480665"
+    },
+    "fetchedAt": "2026-12-01T22:42:25.618Z"
+  },
   "movie:the last house": {
     "value": {
       "cover": "https://image.tmdb.org/t/p/w185/6JU7E8Vv2M11egkctWVOScxWR75.jpg",
@@ -495,6 +516,13 @@
       "url": "https://www.themoviedb.org/movie/602269"
     },
     "fetchedAt": "2026-10-12T07:25:07.818Z"
+  },
+  "movie:the mosquito bowl": {
+    "value": {
+      "cover": "https://image.tmdb.org/t/p/w185/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
+      "url": "https://www.themoviedb.org/movie/1458300"
+    },
+    "fetchedAt": "2026-12-01T22:42:25.767Z"
   },
   "movie:the secret woman": {
     "value": {
@@ -530,6 +558,13 @@
       "url": "https://www.themoviedb.org/movie/1487317"
     },
     "fetchedAt": "2026-11-04T05:13:52.427Z"
+  },
+  "movie:tower heist": {
+    "value": {
+      "cover": "https://image.tmdb.org/t/p/w185/fCCAR14eM8cS31PJniQJMP95eds.jpg",
+      "url": "https://www.themoviedb.org/movie/59108"
+    },
+    "fetchedAt": "2026-12-01T22:42:25.918Z"
   },
   "movie:turning point generation 9 11": {
     "value": {
@@ -621,6 +656,13 @@
       "url": "https://www.themoviedb.org/tv/292558"
     },
     "fetchedAt": "2026-10-12T07:25:12.970Z"
+  },
+  "tv:always on call": {
+    "value": {
+      "cover": "https://image.tmdb.org/t/p/w185/oFoT6GRACWN9X6fFvtCys0ViDUl.jpg",
+      "url": "https://www.themoviedb.org/tv/338930"
+    },
+    "fetchedAt": "2026-12-01T22:42:26.225Z"
   },
   "tv:anaesthesia": {
     "value": {
@@ -719,6 +761,13 @@
       "url": "https://www.themoviedb.org/tv/69557"
     },
     "fetchedAt": "2026-10-12T07:25:13.639Z"
+  },
+  "tv:from": {
+    "value": {
+      "cover": "https://image.tmdb.org/t/p/w185/oRTAA5VqHi2W2rfkiJ3fHiGfI9M.jpg",
+      "url": "https://www.themoviedb.org/tv/124364"
+    },
+    "fetchedAt": "2026-12-01T22:42:26.126Z"
   },
   "tv:gabby s dollhouse": {
     "value": {
@@ -881,6 +930,13 @@
     },
     "fetchedAt": "2026-10-12T07:25:12.523Z"
   },
+  "tv:salish s 12 games of christmas": {
+    "value": {
+      "cover": "https://image.tmdb.org/t/p/w185/qDasTvECXJIDtfTG45s7caEKYGG.jpg",
+      "url": "https://www.themoviedb.org/tv/341600"
+    },
+    "fetchedAt": "2026-12-01T22:42:26.445Z"
+  },
   "tv:seal team": {
     "value": {
       "cover": "https://image.tmdb.org/t/p/w185/6iSnec83UEMgLOXAtGYwaVNHLjR.jpg",
@@ -978,6 +1034,13 @@
       "url": "https://www.themoviedb.org/tv/28056"
     },
     "fetchedAt": "2026-11-01T16:30:37.425Z"
+  },
+  "tv:the trials of karen read": {
+    "value": {
+      "cover": "https://image.tmdb.org/t/p/w185/449rpusr7ZtAqSsLcYHXqiIJfw7.jpg",
+      "url": "https://www.themoviedb.org/tv/340615"
+    },
+    "fetchedAt": "2026-12-01T22:42:26.331Z"
   },
   "tv:tyson": {
     "value": {

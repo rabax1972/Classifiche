@@ -58,38 +58,38 @@
       "website": "https://www.radio24.ilsole24ore.com/programmi/24mattino",
       "latest": [
         {
-          "title": "La giornata in 24 minuti del 24 novembre",
-          "date": "2026-11-24",
+          "title": "La giornata in 24 minuti del 1° dicembre",
+          "date": "2026-12-01",
           "seconds": null,
-          "url": "https://podcast-radio24.ilsole24ore.com/radio24_audio/2026/261124-24mattino.mp3?awCollectionId=24mattino&awEpisodeId=261124-24mattino"
+          "url": "https://podcast-radio24.ilsole24ore.com/radio24_audio/2026/261201-24mattino.mp3?awCollectionId=24mattino&awEpisodeId=261201-24mattino"
         },
         {
-          "title": "La giornata in 24 minuti del 23 novembre",
-          "date": "2026-11-23",
+          "title": "La giornata in 24 minuti del 30 novembre",
+          "date": "2026-11-30",
           "seconds": null,
-          "url": "https://podcast-radio24.ilsole24ore.com/radio24_audio/2026/261123-24mattino.mp3?awCollectionId=24mattino&awEpisodeId=261123-24mattino"
+          "url": "https://podcast-radio24.ilsole24ore.com/radio24_audio/2026/261130-24mattino.mp3?awCollectionId=24mattino&awEpisodeId=261130-24mattino"
         },
         {
-          "title": "La giornata in 24 minuti del 20 novembre",
-          "date": "2026-11-20",
+          "title": "La giornata in 24 minuti del 27 novembre",
+          "date": "2026-11-27",
           "seconds": null,
-          "url": "https://podcast-radio24.ilsole24ore.com/radio24_audio/2026/261120-24mattino.mp3?awCollectionId=24mattino&awEpisodeId=261120-24mattino"
+          "url": "https://podcast-radio24.ilsole24ore.com/radio24_audio/2026/261127-24mattino.mp3?awCollectionId=24mattino&awEpisodeId=261127-24mattino"
         },
         {
-          "title": "La giornata in 24 minuti del 19 novembre",
-          "date": "2026-11-19",
+          "title": "La giornata in 24 minuti del 26 novembre",
+          "date": "2026-11-26",
           "seconds": null,
-          "url": "https://podcast-radio24.ilsole24ore.com/radio24_audio/2026/261119-24mattino.mp3?awCollectionId=24mattino&awEpisodeId=261119-24mattino"
+          "url": "https://podcast-radio24.ilsole24ore.com/radio24_audio/2026/261126-24mattino.mp3?awCollectionId=24mattino&awEpisodeId=261126-24mattino"
         },
         {
-          "title": "La giornata in 24 minuti del 18 novembre",
-          "date": "2026-11-18",
+          "title": "La giornata in 24 minuti del 25 novembre",
+          "date": "2026-11-25",
           "seconds": null,
-          "url": "https://podcast-radio24.ilsole24ore.com/radio24_audio/2026/261118-24mattino.mp3?awCollectionId=24mattino&awEpisodeId=261118-24mattino"
+          "url": "https://podcast-radio24.ilsole24ore.com/radio24_audio/2026/261125-24mattino.mp3?awCollectionId=24mattino&awEpisodeId=261125-24mattino"
         }
       ]
     },
-    "fetchedAt": "2026-11-24T15:02:07.766Z"
+    "fetchedAt": "2026-12-01T22:48:07.265Z"
   },
   "podcast:alessandro barbero podcast": {
     "value": {
@@ -288,7 +288,7 @@
         }
       ]
     },
-    "fetchedAt": "2026-11-24T15:01:55.190Z"
+    "fetchedAt": "2026-12-01T22:47:57.724Z"
   },
   "podcast:black box": {
     "value": {
@@ -618,7 +618,7 @@
         }
       ]
     },
-    "fetchedAt": "2026-11-24T15:01:58.136Z"
+    "fetchedAt": "2026-12-01T22:48:00.646Z"
   },
   "podcast:come le cipolle": {
     "value": {
@@ -759,52 +759,6 @@
       ]
     },
     "fetchedAt": "2026-11-30T15:37:28.963Z"
-  },
-  "podcast:crime scene podcast": {
-    "value": {
-      "appleUrl": "https://podcasts.apple.com/it/podcast/crime-scene-podcast/id1839917426",
-      "genres": [
-        "True crime"
-      ],
-      "episodes": 61,
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/09/15/66/091566b3-a67b-fb93-74ae-bab3ff18a5ee/mza_11987938713312787833.jpg/600x600bb.jpg",
-      "feedUrl": "https://www.spreaker.com/show/6737553/episodes/feed",
-      "description": "Crime Scene è il podcast che racconta storie vere di crimini, sparizioni e misteri irrisolti. Ogni episodio è un’indagine narrativa che ricostruisce i fatti, analizza i dettagli e dà voce alle domande che spesso restano senza risposta.",
-      "website": "https://www.spreaker.com/podcast/crime-scene-podcast--6737553",
-      "latest": [
-        {
-          "title": "61 La Storia di Gisella Orrù",
-          "date": "2026-11-23",
-          "seconds": 2149,
-          "url": "https://www.spreaker.com/episode/61-la-storia-di-gisella-orru--76534712"
-        },
-        {
-          "title": "60 La Storia di Luigi Criscuolo",
-          "date": "2026-11-16",
-          "seconds": 2192,
-          "url": "https://www.spreaker.com/episode/60-la-storia-di-luigi-criscuolo--76393643"
-        },
-        {
-          "title": "59 La Storia di Bianca Devins",
-          "date": "2026-11-09",
-          "seconds": 2222,
-          "url": "https://www.spreaker.com/episode/59-la-storia-di-bianca-devins--76250069"
-        },
-        {
-          "title": "58 La Storia del Purificatore di Anime",
-          "date": "2026-11-02",
-          "seconds": 1915,
-          "url": "https://www.spreaker.com/episode/58-la-storia-del-purificatore-di-anime--76088820"
-        },
-        {
-          "title": "57 La Storia di Barbara Cicioni",
-          "date": "2026-10-26",
-          "seconds": 2058,
-          "url": "https://www.spreaker.com/episode/57-la-storia-di-barbara-cicioni--75993202"
-        }
-      ]
-    },
-    "fetchedAt": "2026-11-24T15:02:10.040Z"
   },
   "podcast:de core": {
     "value": {
@@ -1368,52 +1322,6 @@
     },
     "fetchedAt": "2026-11-28T13:07:50.433Z"
   },
-  "podcast:dpen crimini": {
-    "value": {
-      "appleUrl": "https://podcasts.apple.com/it/podcast/dpen-crimini/id1507448801",
-      "genres": [
-        "True crime"
-      ],
-      "episodes": 333,
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b5/e8/c6/b5e8c67e-a488-9d26-4a0b-27640d3f583c/mza_4600444727411874338.jpg/600x600bb.jpg",
-      "feedUrl": "https://feeds.megaphone.fm/DPENPODCAST2708549029",
-      "description": "Racconteremo nel dettaglio alcuni dei crimini italiani più famosi e celebri la cui ricostruzione, anche a distanza di anni, non è ancora chiara. Cercheremo di fare chiarezza sulle ricostruzioni più agghiaccianti di omicidi che hanno sconvolto l'opinione pubblica italiana. In tutti questi crimini il colpevole non ha confessato e non esiste la certezza assoluta della colpevolezza degli indagati. Dpen Crimini vuole indagare le profondità più oscure dell'animo umano.",
-      "website": "https://dpenpodcast.wixsite.com/website",
-      "latest": [
-        {
-          "title": "Valentina Salamone- La ragazza che non si è uccisa (parte 3)",
-          "date": "2026-11-23",
-          "seconds": 3001,
-          "url": null
-        },
-        {
-          "title": "Valentina Salamone- La ragazza che non si è uccisa (parte 2)",
-          "date": "2026-11-16",
-          "seconds": 3076,
-          "url": null
-        },
-        {
-          "title": "Valentina Salamone — La ragazza che non si è uccisa (Parte 1)",
-          "date": "2026-11-09",
-          "seconds": 3197,
-          "url": null
-        },
-        {
-          "title": "Antonella Di Veroli: le ipotesi (parte 3)",
-          "date": "2026-11-02",
-          "seconds": 3732,
-          "url": null
-        },
-        {
-          "title": "Antonella Di Veroli: il mistero più oscuro della cronaca nera romana (parte 2)",
-          "date": "2026-10-26",
-          "seconds": 3477,
-          "url": null
-        }
-      ]
-    },
-    "fetchedAt": "2026-11-24T15:02:03.913Z"
-  },
   "podcast:elisa true crime": {
     "value": {
       "appleUrl": "https://podcasts.apple.com/it/podcast/elisa-true-crime/id1628126740",
@@ -1467,12 +1375,18 @@
         "Sessualità",
         "Salute e benessere"
       ],
-      "episodes": 83,
+      "episodes": 84,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/f1/01/2c/f1012c29-a08c-6f75-b9ef-a1ba13e5807b/mza_9681645653323218393.jpg/600x600bb.jpg",
       "feedUrl": "https://anchor.fm/s/8702e1a8/podcast/rss",
       "description": "Un podcast di Est Radio e Livio Ricciardi.\nFACCIAMOLO è incentrato sulla divulgazione e il trattamento di tematiche legate a psicologia e sessuologia. L'intenzione principale è quella di sfatare tabù, analizzare aspetti psico-sociali e farsi un paio di risate.",
       "website": "https://www.estclothing.eu/pages/podcast?fbclid=PAZXh0bgNhZW0CMTEAAadwVnEDyIvAU1d5OTvth1DJA89Xme79c1ZegfCHw5e1UK_9Mn9LBg0r9r7LDQ_aem_65e2nHoiKeWuc9_wUs1MqA",
       "latest": [
+        {
+          "title": "FACCIAMOLO SBAGLIATO - Anorg4smia",
+          "date": "2026-11-30",
+          "seconds": 1738,
+          "url": "https://podcasters.spotify.com/pod/show/estradiofacciamolo/episodes/FACCIAMOLO-SBAGLIATO---Anorg4smia-e3t8uct"
+        },
         {
           "title": "FACCIAMOLO SBAGLIATO - Erez1one",
           "date": "2026-11-23",
@@ -1496,16 +1410,10 @@
           "date": "2026-04-27",
           "seconds": 3187,
           "url": "https://podcasters.spotify.com/pod/show/estradiofacciamolo/episodes/Ep-63-FACCIAMOLO-con-Hachiko-e3ihdm7"
-        },
-        {
-          "title": "SDEP - Accettare la rottura",
-          "date": "2026-04-20",
-          "seconds": 1951,
-          "url": "https://podcasters.spotify.com/pod/show/estradiofacciamolo/episodes/SDEP---Accettare-la-rottura-e3i5sl7"
         }
       ]
     },
-    "fetchedAt": "2026-11-24T15:02:00.949Z"
+    "fetchedAt": "2026-12-01T22:48:09.639Z"
   },
   "podcast:fantacycling": {
     "value": {
@@ -1518,7 +1426,7 @@
       "website": null,
       "latest": []
     },
-    "fetchedAt": "2026-11-24T15:01:48.812Z"
+    "fetchedAt": "2026-12-01T22:47:51.556Z"
   },
   "podcast:flush it con turbopaolo": {
     "value": {
@@ -1536,7 +1444,7 @@
         {
           "title": "Quanti lavabi ci sono nella casa perfetta? | con Lorenzo Magni",
           "date": "2026-11-11",
-          "seconds": 1528,
+          "seconds": 1588,
           "url": null
         },
         {
@@ -1548,24 +1456,24 @@
         {
           "title": "Design: bello o funzionale? | con Breccia",
           "date": "2026-10-28",
-          "seconds": 1240,
+          "seconds": 1300,
           "url": null
         },
         {
           "title": "Hyrox, buone abitudini e allenamento: cosa funziona davvero | con Silvia Fascians",
           "date": "2026-10-21",
-          "seconds": 1461,
+          "seconds": 1521,
           "url": null
         },
         {
           "title": "Ci serve davvero tutta questa tecnologia? Con Otto Climan",
           "date": "2026-10-14",
-          "seconds": 1531,
+          "seconds": 1591,
           "url": null
         }
       ]
     },
-    "fetchedAt": "2026-11-24T15:01:51.891Z"
+    "fetchedAt": "2026-12-01T22:47:54.702Z"
   },
   "podcast:focus economia": {
     "value": {
@@ -2568,14 +2476,14 @@
         "True crime",
         "Storia"
       ],
-      "episodes": 55,
+      "episodes": 62,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/cd/c4/50/cdc45026-8185-00d0-bfb4-4b9404fa2525/mza_5174099905959982804.jpeg/600x600bb.jpg",
       "feedUrl": null,
       "description": null,
       "website": null,
       "latest": []
     },
-    "fetchedAt": "2026-11-24T15:01:46.131Z"
+    "fetchedAt": "2026-12-01T22:48:03.455Z"
   },
   "podcast:non aprite quella podcast": {
     "value": {
