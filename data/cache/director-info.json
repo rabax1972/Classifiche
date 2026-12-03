@@ -923,6 +923,69 @@
     },
     "fetchedAt": "2026-10-19T04:48:45.617Z"
   },
+  "andrew adamson": {
+    "value": {
+      "tmdbId": 5524,
+      "wiki": {
+        "lang": "it",
+        "title": "Andrew Adamson",
+        "url": "https://it.wikipedia.org/wiki/Andrew_Adamson",
+        "extract": "Andrew Adamson (Auckland, 1º dicembre 1966) è un regista, sceneggiatore e produttore cinematografico neozelandese.\n\nÈ diventato famoso con i film d'animazione Shrek e Shrek 2, ottenendo una candidatura al Premio Oscar per quest'ultimo. In seguito, prese il ruolo di regista, sceneggiatore e produttore nella realizzazione dei film di genere fantasy basati sui libri de Le cronache di Narnia di C. S. Lewis; il primo film, Il leone, la strega e l'armadio, uscì nel 2005, mentre Il Principe Caspian è uscito nel 2008."
+      },
+      "bio": null,
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Andrew_Adamson_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File:Andrew_Adamson_(cropped).jpg",
+        "author": "New Zealand Government, Office of the Governor-General",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "tmdbPhoto": null,
+      "films": [
+        {
+          "id": 783796,
+          "title": "Curious George",
+          "year": null
+        },
+        {
+          "id": 94352,
+          "title": "Cirque du Soleil: Mondi lontani",
+          "year": "2012"
+        },
+        {
+          "id": 121830,
+          "title": "Mr. Pip",
+          "year": "2012"
+        },
+        {
+          "id": 2454,
+          "title": "Le cronache di Narnia - Il principe Caspian",
+          "year": "2008"
+        },
+        {
+          "id": 411,
+          "title": "Le cronache di Narnia - Il leone, la strega e l'armadio",
+          "year": "2005"
+        },
+        {
+          "id": 809,
+          "title": "Shrek 2",
+          "year": "2004"
+        },
+        {
+          "id": 26840,
+          "title": "Shrek in the Swamp Karaoke Dance Party",
+          "year": "2001"
+        },
+        {
+          "id": 808,
+          "title": "Shrek",
+          "year": "2001"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-03T03:58:23.265Z"
+  },
   "andrew davis": {
     "value": {
       "tmdbId": 12989,
@@ -10800,6 +10863,38 @@
     },
     "fetchedAt": "2026-10-22T04:45:44.499Z"
   },
+  "jan lachauer": {
+    "value": {
+      "tmdbId": 1287065,
+      "wiki": {
+        "lang": "en",
+        "title": "Jan Lachauer",
+        "url": "https://en.wikipedia.org/wiki/Jan_Lachauer",
+        "extract": "Jan Lachauer (born 1983 in Munich) is a film maker and animator from Germany. Lachauer and fellow producer Max Lang were nominated for an Academy Award for Best Animated Short Film for the film Room on the Broom. He was nominated a second time in the same category in 2017 for the film Revolting Rhymes, alongside his co-director & co-writer Jakob Schuh."
+      },
+      "bio": null,
+      "photo": null,
+      "tmdbPhoto": null,
+      "films": [
+        {
+          "id": 947975,
+          "title": "C'est Magic ! - À la baguette !",
+          "year": "2022"
+        },
+        {
+          "id": 430162,
+          "title": "Versi perversi",
+          "year": "2017"
+        },
+        {
+          "id": 152581,
+          "title": "La strega Rossella",
+          "year": "2012"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-03T03:58:31.053Z"
+  },
   "januel mercado": {
     "value": {
       "tmdbId": 3012833,
@@ -12990,6 +13085,59 @@
     },
     "fetchedAt": "2026-10-21T04:49:12.853Z"
   },
+  "jordan firstman": {
+    "value": {
+      "tmdbId": 1760947,
+      "wiki": {
+        "lang": "it",
+        "title": "Jordan Firstman",
+        "url": "https://it.wikipedia.org/wiki/Jordan_Firstman",
+        "extract": "Jordan Firstman (New York, 8 luglio 1991) è un attore e sceneggiatore statunitense."
+      },
+      "bio": null,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Jordan_Firstman_at_the_2026_New_York_Film_Festival_02_%28cropped%29.jpg/500px-Jordan_Firstman_at_the_2026_New_York_Film_Festival_02_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Jordan_Firstman_at_the_2026_New_York_Film_Festival_02_(cropped).jpg",
+        "author": "Claire Fridkin",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "tmdbPhoto": null,
+      "films": [
+        {
+          "id": 1585239,
+          "title": "Club Kid",
+          "year": "2026"
+        },
+        {
+          "id": 479428,
+          "title": "Call Your Father",
+          "year": "2017"
+        },
+        {
+          "id": 442496,
+          "title": "Men Don't Whisper",
+          "year": "2017"
+        },
+        {
+          "id": 895148,
+          "title": "The Disgustings: Save the Date",
+          "year": "2015"
+        },
+        {
+          "id": 724299,
+          "title": "Sold",
+          "year": "2014"
+        },
+        {
+          "id": 304794,
+          "title": "The Disgustings",
+          "year": "2014"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-03T03:58:24.668Z"
+  },
   "jorge michel grau": {
     "value": {
       "tmdbId": 557880,
@@ -13941,6 +14089,64 @@
       ]
     },
     "fetchedAt": "2026-10-21T04:49:09.947Z"
+  },
+  "kirk jones": {
+    "value": {
+      "tmdbId": 64045,
+      "wiki": {
+        "lang": "it",
+        "title": "Kirk Jones",
+        "url": "https://it.wikipedia.org/wiki/Kirk_Jones",
+        "extract": "Kirk Jones (Bristol, 31 ottobre 1964) è un regista e sceneggiatore britannico.\n\nRegista di spot pubblicitari televisivi, esordisce nel 1998 con Svegliati Ned, che scrive e dirige e che gli frutta numerosi premi fra cui il Critic's Choice Award.\n\nDopo sette anni firma Nanny McPhee - Tata Matilda, film per ragazzi con Emma Thompson."
+      },
+      "bio": null,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Kirk_Jones_at_What_to_Expect_When_You%27re_Expecting_premiere%2C_New_York_2012.JPG/500px-Kirk_Jones_at_What_to_Expect_When_You%27re_Expecting_premiere%2C_New_York_2012.JPG?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Kirk_Jones_at_What_to_Expect_When_You%27re_Expecting_premiere,_New_York_2012.JPG",
+        "author": "What_to_Expect_When_Expecting_2012_Shankbone.JPG: David Shankbone derivative wo…",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      },
+      "tmdbPhoto": null,
+      "films": [
+        {
+          "id": 1657221,
+          "title": "Mr Benn",
+          "year": null
+        },
+        {
+          "id": 1317149,
+          "title": "I Swear - È più forte di me",
+          "year": "2025"
+        },
+        {
+          "id": 302688,
+          "title": "Il mio grosso grasso matrimonio greco 2",
+          "year": "2016"
+        },
+        {
+          "id": 76494,
+          "title": "Che cosa aspettarsi quando si aspetta",
+          "year": "2012"
+        },
+        {
+          "id": 26171,
+          "title": "Stanno tutti bene",
+          "year": "2009"
+        },
+        {
+          "id": 11283,
+          "title": "Nanny McPhee - Tata Matilda",
+          "year": "2005"
+        },
+        {
+          "id": 10162,
+          "title": "Svegliati Ned",
+          "year": "1998"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-03T03:58:27.555Z"
   },
   "kitao sakurai": {
     "value": {
@@ -15712,6 +15918,84 @@
     },
     "fetchedAt": "2026-10-21T04:49:06.438Z"
   },
+  "max lang": {
+    "value": {
+      "tmdbId": 1126053,
+      "wiki": {
+        "lang": "en",
+        "title": "Max Lang",
+        "url": "https://en.wikipedia.org/wiki/Max_Lang",
+        "extract": "Max Lang (born 1982) is a German-American film director and illustrator. He has been twice nominated Academy Awards in the category of Best Short Animated Film, for The Gruffalo in 2011, and for Room on the Broom in 2014.\n\nHe is also the director of the Nickelodeon animated television film Albert.\n\nLang illustrates books written by his wife, Suzanne Lang."
+      },
+      "bio": null,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Max_Lang_by_Gage_Skidmore.jpg/500px-Max_Lang_by_Gage_Skidmore.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Max_Lang_by_Gage_Skidmore.jpg",
+        "author": "Gage Skidmore",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "tmdbPhoto": null,
+      "films": [
+        {
+          "id": 1782614,
+          "title": "Gruffalo, de père en fils",
+          "year": "2026"
+        },
+        {
+          "id": 947977,
+          "title": "C'est Magic ! - Sucré, salé...",
+          "year": "2022"
+        },
+        {
+          "id": 947978,
+          "title": "C'est Magic ! - De père en fils",
+          "year": "2022"
+        },
+        {
+          "id": 947975,
+          "title": "C'est Magic ! - À la baguette !",
+          "year": "2022"
+        },
+        {
+          "id": 947979,
+          "title": "C'est Magic ! - Tout feu tout flamme",
+          "year": "2022"
+        },
+        {
+          "id": 655424,
+          "title": "La Chiocciolina e la Balena",
+          "year": "2020"
+        },
+        {
+          "id": 570701,
+          "title": "Zog",
+          "year": "2018"
+        },
+        {
+          "id": 429657,
+          "title": "Albert",
+          "year": "2016"
+        },
+        {
+          "id": 152581,
+          "title": "La strega Rossella",
+          "year": "2012"
+        },
+        {
+          "id": 270518,
+          "title": "The Oscar Nominated Short Films 2011: Animation",
+          "year": "2011"
+        },
+        {
+          "id": 28118,
+          "title": "Il Gruffalò",
+          "year": "2009"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-03T03:58:30.542Z"
+  },
   "max webster": {
     "value": {
       "tmdbId": 2851575,
@@ -17028,6 +17312,84 @@
     },
     "fetchedAt": "2026-10-17T09:35:10.459Z"
   },
+  "mysskin": {
+    "value": {
+      "tmdbId": 560039,
+      "wiki": {
+        "lang": "en",
+        "title": "Mysskin",
+        "url": "https://en.wikipedia.org/wiki/Mysskin",
+        "extract": "Shanmugha Raja, known professionally as Mysskin (), is an Indian filmmaker, actor and musician. He made his directorial debut in 2006 with Chithiram Pesuthadi. His subsequent films Anjathe (2008), Nandalala (2010) and Onaayum Aattukkuttiyum (2013) and Pisaasu (2014) received critical acclaim. He made his acting debut with Nandalala, where he portrayed a mentally disabled man."
+      },
+      "bio": null,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Mysskin%2C_Tamil_filmmaker.jpg/500px-Mysskin%2C_Tamil_filmmaker.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Mysskin,_Tamil_filmmaker.jpg",
+        "author": "எஸ்ஸார்",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "tmdbPhoto": null,
+      "films": [
+        {
+          "id": 800366,
+          "title": "பிசாசு 2",
+          "year": null
+        },
+        {
+          "id": 1213227,
+          "title": "Treno",
+          "year": "2026"
+        },
+        {
+          "id": 642889,
+          "title": "சைக்கோ",
+          "year": "2020"
+        },
+        {
+          "id": 410481,
+          "title": "Thupparivaalan",
+          "year": "2017"
+        },
+        {
+          "id": 311155,
+          "title": "பிசாசு",
+          "year": "2014"
+        },
+        {
+          "id": 224339,
+          "title": "ஓநாயும் ஆட்டுக்குட்டியும்",
+          "year": "2013"
+        },
+        {
+          "id": 69536,
+          "title": "முகமூடி",
+          "year": "2012"
+        },
+        {
+          "id": 70988,
+          "title": "யுத்தம் செய்",
+          "year": "2011"
+        },
+        {
+          "id": 111592,
+          "title": "நந்தலாலா",
+          "year": "2010"
+        },
+        {
+          "id": 53883,
+          "title": "அஞ்சாதே",
+          "year": "2008"
+        },
+        {
+          "id": 79667,
+          "title": "சித்திரம் பேசுதடீ",
+          "year": "2006"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-03T03:58:29.534Z"
+  },
   "nadav lapid": {
     "value": {
       "tmdbId": 1011135,
@@ -17153,6 +17515,89 @@
       ]
     },
     "fetchedAt": "2026-11-24T14:57:32.199Z"
+  },
+  "nanni moretti": {
+    "value": {
+      "tmdbId": 69488,
+      "wiki": {
+        "lang": "it",
+        "title": "Nanni Moretti",
+        "url": "https://it.wikipedia.org/wiki/Nanni_Moretti",
+        "extract": "Giovanni Moretti, detto Nanni (Brunico, 19 agosto 1953), è un attore, regista, sceneggiatore e produttore cinematografico italiano."
+      },
+      "bio": null,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Nanni_Moretti_-_primo_piano%2C_2019.jpg/500px-Nanni_Moretti_-_primo_piano%2C_2019.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Nanni_Moretti_-_primo_piano,_2019.jpg",
+        "author": "Francesco Lombardi",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "tmdbPhoto": null,
+      "films": [
+        {
+          "id": 1499546,
+          "title": "Succederà questa notte",
+          "year": "2026"
+        },
+        {
+          "id": 1601522,
+          "title": "Canestrooooo!",
+          "year": "2025"
+        },
+        {
+          "id": 925263,
+          "title": "Il sol dell'avvenire",
+          "year": "2023"
+        },
+        {
+          "id": 608980,
+          "title": "Tre Piani",
+          "year": "2021"
+        },
+        {
+          "id": 561318,
+          "title": "Santiago, Italia",
+          "year": "2018"
+        },
+        {
+          "id": 519161,
+          "title": "Piazza Mazzini",
+          "year": "2018"
+        },
+        {
+          "id": 519160,
+          "title": "Ischi allegri e clavicole sorridenti",
+          "year": "2017"
+        },
+        {
+          "id": 315872,
+          "title": "Mia madre",
+          "year": "2015"
+        },
+        {
+          "id": 1127738,
+          "title": "Scava dolcemente l'addome",
+          "year": "2013"
+        },
+        {
+          "id": 1127739,
+          "title": "Autobiografia dell'uomo mascherato",
+          "year": "2013"
+        },
+        {
+          "id": 61667,
+          "title": "Habemus Papam",
+          "year": "2011"
+        },
+        {
+          "id": 518918,
+          "title": "Filmquiz",
+          "year": "2008"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-03T03:58:33.497Z"
   },
   "nathan fielder": {
     "value": {
@@ -21396,6 +21841,89 @@
     },
     "fetchedAt": "2026-10-18T17:57:21.757Z"
   },
+  "roland joffe": {
+    "value": {
+      "tmdbId": 8965,
+      "wiki": {
+        "lang": "it",
+        "title": "Roland Joffé",
+        "url": "https://it.wikipedia.org/wiki/Roland_Joff%C3%A9",
+        "extract": "Roland Joffé (Londra, 17 novembre 1945) è un regista britannico.\n\nHa ottenuto due candidature agli Oscar per Urla del silenzio (1984) e Mission (1986). Con quest'ultimo film ha vinto la Palma d'oro al Festival di Cannes nel 1986."
+      },
+      "bio": null,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/RolandJoffe_OffPlusCamera.JPG/500px-RolandJoffe_OffPlusCamera.JPG?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:RolandJoffe_OffPlusCamera.JPG",
+        "author": "Franek Vetulani",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "tmdbPhoto": null,
+      "films": [
+        {
+          "id": 1367989,
+          "title": "L'Inverno",
+          "year": null
+        },
+        {
+          "id": 1822470,
+          "title": "The Legion Protocol",
+          "year": null
+        },
+        {
+          "id": 1287520,
+          "title": "Novembre 1963 - L’assassinio di J.F. Kennedy",
+          "year": "2026"
+        },
+        {
+          "id": 620919,
+          "title": "Desideri proibiti",
+          "year": "2019"
+        },
+        {
+          "id": 450766,
+          "title": "Condannato A Combattere",
+          "year": "2018"
+        },
+        {
+          "id": 79698,
+          "title": "The Lovers",
+          "year": "2015"
+        },
+        {
+          "id": 45054,
+          "title": "There Be Dragons - Un santo nella tempesta",
+          "year": "2011"
+        },
+        {
+          "id": 61294,
+          "title": "You and I",
+          "year": "2011"
+        },
+        {
+          "id": 14125,
+          "title": "Captivity",
+          "year": "2007"
+        },
+        {
+          "id": 7093,
+          "title": "Vatel",
+          "year": "2000"
+        },
+        {
+          "id": 49981,
+          "title": "Goodbye Lover",
+          "year": "1999"
+        },
+        {
+          "id": 10533,
+          "title": "La lettera scarlatta",
+          "year": "1995"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-03T03:58:28.574Z"
+  },
   "roman polanski": {
     "value": {
       "tmdbId": 3556,
@@ -24376,6 +24904,126 @@
     },
     "fetchedAt": "2026-10-30T08:47:27.137Z"
   },
+  "tommy wirkola": {
+    "value": {
+      "tmdbId": 76927,
+      "wiki": {
+        "lang": "it",
+        "title": "Tommy Wirkola",
+        "url": "https://it.wikipedia.org/wiki/Tommy_Wirkola",
+        "extract": "Tommy Wirkola (Alta, 6 dicembre 1979) è un regista e sceneggiatore norvegese."
+      },
+      "bio": null,
+      "photo": null,
+      "tmdbPhoto": "https://image.tmdb.org/t/p/w300/lhvD0FltdzJqrI5xr5IN90nyh6f.jpg",
+      "films": [
+        {
+          "id": 760795,
+          "title": "Deathrow-mance",
+          "year": null
+        },
+        {
+          "id": 1569961,
+          "title": "All Day & All Night",
+          "year": null
+        },
+        {
+          "id": 1078446,
+          "title": "Un'altra notte violenta e silenziosa",
+          "year": "2026"
+        },
+        {
+          "id": 1290417,
+          "title": "THRASH – Furia dall'oceano",
+          "year": "2026"
+        },
+        {
+          "id": 1064307,
+          "title": "Spermageddon",
+          "year": "2024"
+        },
+        {
+          "id": 899112,
+          "title": "Una notte violenta e silenziosa",
+          "year": "2022"
+        },
+        {
+          "id": 760747,
+          "title": "The Trip",
+          "year": "2021"
+        },
+        {
+          "id": 406990,
+          "title": "Seven Sisters",
+          "year": "2017"
+        },
+        {
+          "id": 241842,
+          "title": "Dead Snow 2: Red vs Dead",
+          "year": "2014"
+        },
+        {
+          "id": 60304,
+          "title": "Hansel & Gretel - Cacciatori di streghe",
+          "year": "2013"
+        },
+        {
+          "id": 50324,
+          "title": "Kurt Josef Wagle og legenden om Fjordheksa",
+          "year": "2010"
+        },
+        {
+          "id": 14451,
+          "title": "Dead Snow",
+          "year": "2009"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-03T03:58:21.194Z"
+  },
+  "tony gilroy": {
+    "value": {
+      "tmdbId": 19242,
+      "wiki": {
+        "lang": "it",
+        "title": "Tony Gilroy",
+        "url": "https://it.wikipedia.org/wiki/Tony_Gilroy",
+        "extract": "Anthony Joseph Gilroy, detto Tony (New York, 11 settembre 1956), è uno sceneggiatore, regista e produttore cinematografico statunitense."
+      },
+      "bio": null,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Tony_Gilroy_at_the_2026_New_York_Film_Festival-104.jpg/500px-Tony_Gilroy_at_the_2026_New_York_Film_Festival-104.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Tony_Gilroy_at_the_2026_New_York_Film_Festival-104.jpg",
+        "author": "Bryan Berlin",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "tmdbPhoto": null,
+      "films": [
+        {
+          "id": 1452168,
+          "title": "Behemoth! - Una vita. Da ricomporre.",
+          "year": "2026"
+        },
+        {
+          "id": 49040,
+          "title": "The Bourne Legacy",
+          "year": "2012"
+        },
+        {
+          "id": 16558,
+          "title": "Duplicity",
+          "year": "2009"
+        },
+        {
+          "id": 4566,
+          "title": "Michael Clayton",
+          "year": "2007"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-03T03:58:26.600Z"
+  },
   "tony kaye": {
     "value": {
       "tmdbId": 814,
@@ -24740,6 +25388,58 @@
       ]
     },
     "fetchedAt": "2026-10-17T09:37:06.008Z"
+  },
+  "vicky jenson": {
+    "value": {
+      "tmdbId": 12058,
+      "wiki": {
+        "lang": "it",
+        "title": "Vicky Jenson",
+        "url": "https://it.wikipedia.org/wiki/Vicky_Jenson",
+        "extract": "Victoria Jenson, detta Vicky (Los Angeles, 4 marzo 1960), è una regista statunitense.\n\nImpegnata nel mondo dell'animazione alla DreamWorks Animation e alla Disney, è nota per aver co-diretto Shrek, il primo film a vincere un Oscar al miglior film d'animazione."
+      },
+      "bio": null,
+      "photo": null,
+      "tmdbPhoto": "https://image.tmdb.org/t/p/w300/dDSlofPZbJxtYBO2f73XjNwcFVT.jpg",
+      "films": [
+        {
+          "id": 592983,
+          "title": "Spellbound - L'incantesimo",
+          "year": "2024"
+        },
+        {
+          "id": 25704,
+          "title": "Laureata... e adesso?",
+          "year": "2009"
+        },
+        {
+          "id": 118254,
+          "title": "Club Oscar",
+          "year": "2005"
+        },
+        {
+          "id": 10555,
+          "title": "Shark Tale",
+          "year": "2004"
+        },
+        {
+          "id": 654395,
+          "title": "Family Tree",
+          "year": "2003"
+        },
+        {
+          "id": 26840,
+          "title": "Shrek in the Swamp Karaoke Dance Party",
+          "year": "2001"
+        },
+        {
+          "id": 808,
+          "title": "Shrek",
+          "year": "2001"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-03T03:58:23.574Z"
   },
   "victor fleming": {
     "value": {
