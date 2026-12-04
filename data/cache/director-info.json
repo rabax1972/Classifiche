@@ -142,6 +142,89 @@
     },
     "fetchedAt": "2026-11-16T12:49:51.777Z"
   },
+  "adam shankman": {
+    "value": {
+      "tmdbId": 20739,
+      "wiki": {
+        "lang": "it",
+        "title": "Adam Shankman",
+        "url": "https://it.wikipedia.org/wiki/Adam_Shankman",
+        "extract": "Adam Michael Shankman (Los Angeles, 27 novembre 1964) è un regista, ballerino e coreografo statunitense."
+      },
+      "bio": null,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Adam-shankman.jpg/500px-Adam-shankman.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Adam-shankman.jpg",
+        "author": "Evaki1972",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "tmdbPhoto": null,
+      "films": [
+        {
+          "id": 1137888,
+          "title": "Missione: salvare il Natale",
+          "year": "2026"
+        },
+        {
+          "id": 1541560,
+          "title": "Stop! That! Train!",
+          "year": "2026"
+        },
+        {
+          "id": 338958,
+          "title": "Come per disincanto - E vissero infelici e scontenti",
+          "year": "2022"
+        },
+        {
+          "id": 487297,
+          "title": "What Men Want - Quello che gli uomini vogliono",
+          "year": "2019"
+        },
+        {
+          "id": 80585,
+          "title": "Rock of Ages",
+          "year": "2012"
+        },
+        {
+          "id": 26726,
+          "title": "Carrie Underwood: An All-Star Holiday Special",
+          "year": "2009"
+        },
+        {
+          "id": 659793,
+          "title": "Zac Efron's Pool Party",
+          "year": "2009"
+        },
+        {
+          "id": 10202,
+          "title": "Racconti incantati",
+          "year": "2008"
+        },
+        {
+          "id": 279699,
+          "title": "Prop 8: The Musical",
+          "year": "2008"
+        },
+        {
+          "id": 2976,
+          "title": "Hairspray - Grasso è bello",
+          "year": "2007"
+        },
+        {
+          "id": 9641,
+          "title": "Il ritorno della scatenata dozzina",
+          "year": "2005"
+        },
+        {
+          "id": 10022,
+          "title": "Missione tata",
+          "year": "2005"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-04T05:16:01.180Z"
+  },
   "adam wingard": {
     "value": {
       "tmdbId": 98631,
@@ -9463,6 +9546,68 @@
     },
     "fetchedAt": "2026-10-17T09:33:06.140Z"
   },
+  "gianni zanasi": {
+    "value": {
+      "tmdbId": 56842,
+      "wiki": {
+        "lang": "it",
+        "title": "Gianni Zanasi (regista)",
+        "url": "https://it.wikipedia.org/wiki/Gianni_Zanasi_(regista)",
+        "extract": "Gianni Zanasi (Vignola, 6 agosto 1965) è un regista, sceneggiatore e produttore cinematografico italiano."
+      },
+      "bio": null,
+      "photo": null,
+      "tmdbPhoto": "https://image.tmdb.org/t/p/w300/u8OoJpc1wYM2EsgOvE3OSnDIwdI.jpg",
+      "films": [
+        {
+          "id": 1329664,
+          "title": "È andata così",
+          "year": "2026"
+        },
+        {
+          "id": 852756,
+          "title": "War - La guerra desiderata",
+          "year": "2022"
+        },
+        {
+          "id": 519120,
+          "title": "Troppa grazia",
+          "year": "2018"
+        },
+        {
+          "id": 369245,
+          "title": "La felicità è un sistema complesso",
+          "year": "2015"
+        },
+        {
+          "id": 8951,
+          "title": "Non pensarci",
+          "year": "2008"
+        },
+        {
+          "id": 1029927,
+          "title": "La vita è breve ma la giornata è lunghissima",
+          "year": "2004"
+        },
+        {
+          "id": 1029942,
+          "title": "Fuori di me",
+          "year": "2000"
+        },
+        {
+          "id": 203762,
+          "title": "A domani",
+          "year": "1999"
+        },
+        {
+          "id": 388072,
+          "title": "Nella mischia",
+          "year": "1995"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-04T05:16:00.246Z"
+  },
   "giovanni veronesi": {
     "value": {
       "tmdbId": 85551,
@@ -10455,6 +10600,69 @@
       ]
     },
     "fetchedAt": "2026-10-18T17:57:09.396Z"
+  },
+  "jake schreier": {
+    "value": {
+      "tmdbId": 836732,
+      "wiki": {
+        "lang": "it",
+        "title": "Jake Schreier",
+        "url": "https://it.wikipedia.org/wiki/Jake_Schreier",
+        "extract": "Jacob Stacey Schreier, detto Jake (Berkeley, 29 settembre 1981), è un regista statunitense."
+      },
+      "bio": null,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Jake_Schreier_Deauville_2012.jpg/500px-Jake_Schreier_Deauville_2012.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Jake_Schreier_Deauville_2012.jpg",
+        "author": "Georges Biard",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "tmdbPhoto": null,
+      "films": [
+        {
+          "id": 1293690,
+          "title": "Untitled X-Men Film",
+          "year": "2028"
+        },
+        {
+          "id": 1770707,
+          "title": "Fear of Missing Out",
+          "year": "2026"
+        },
+        {
+          "id": 986056,
+          "title": "Thunderbolts*",
+          "year": "2025"
+        },
+        {
+          "id": 983690,
+          "title": "We Cry Together",
+          "year": "2022"
+        },
+        {
+          "id": 829448,
+          "title": "Chance the Rapper's Magnificent Coloring World",
+          "year": "2021"
+        },
+        {
+          "id": 286565,
+          "title": "Città di carta",
+          "year": "2015"
+        },
+        {
+          "id": 84329,
+          "title": "Robot & Frank",
+          "year": "2012"
+        },
+        {
+          "id": 213352,
+          "title": "Christopher Ford Sees a Film",
+          "year": "2005"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-04T05:16:03.616Z"
   },
   "james ashcroft": {
     "value": {
@@ -24571,6 +24779,36 @@
       ]
     },
     "fetchedAt": "2026-11-11T05:20:31.673Z"
+  },
+  "tiffany paulsen": {
+    "value": {
+      "tmdbId": 64731,
+      "wiki": null,
+      "bio": {
+        "text": "Tiffany Paulsen is a film actress, writer, director and producer.",
+        "lang": "en"
+      },
+      "photo": null,
+      "tmdbPhoto": "https://image.tmdb.org/t/p/w300/2WqoCcdlwNrFgc9oOg1zVv7eV2V.jpg",
+      "films": [
+        {
+          "id": 1588626,
+          "title": "In a Holidaze - Un Natale tutto da rifare",
+          "year": "2026"
+        },
+        {
+          "id": 1059073,
+          "title": "Winter Spring Summer or Fall",
+          "year": "2024"
+        },
+        {
+          "id": 1157826,
+          "title": "The Swan",
+          "year": "2017"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-04T05:16:02.162Z"
   },
   "tim burton": {
     "value": {

@@ -75,6 +75,15 @@
     },
     "fetchedAt": "2026-10-21T04:48:51.364Z"
   },
+  "adriano sconocchia": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": null,
+      "died": null
+    },
+    "fetchedAt": "2026-12-04T05:15:58.559Z"
+  },
   "agatha christie": {
     "value": {
       "wiki": {
@@ -739,6 +748,20 @@
     },
     "fetchedAt": "2026-10-17T09:03:31.749Z"
   },
+  "andrea frediani": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Andrea Frediani",
+        "url": "https://it.wikipedia.org/wiki/Andrea_Frediani",
+        "extract": "Andrea Frediani (Roma, 1963) è uno storico e scrittore italiano."
+      },
+      "photo": null,
+      "appleUrl": null,
+      "died": null
+    },
+    "fetchedAt": "2026-12-04T05:15:58.559Z"
+  },
   "andrea scanzi": {
     "value": {
       "wiki": {
@@ -1194,6 +1217,15 @@
       "died": 1860
     },
     "fetchedAt": "2026-10-20T04:53:34.429Z"
+  },
+  "arya j": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/arya-j/1872226546",
+      "died": null
+    },
+    "fetchedAt": "2026-12-04T05:15:58.559Z"
   },
   "aslak nore": {
     "value": {
@@ -6261,6 +6293,15 @@
     },
     "fetchedAt": "2026-10-17T09:03:31.748Z"
   },
+  "luigi barnaba frigoli": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": null,
+      "died": null
+    },
+    "fetchedAt": "2026-12-04T05:15:58.559Z"
+  },
   "luigi giussani": {
     "value": {
       "wiki": null,
@@ -6553,6 +6594,15 @@
       "died": 1987
     },
     "fetchedAt": "2026-10-17T09:03:31.748Z"
+  },
+  "maria luisa minarelli": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/maria-luisa-minarelli/1474142913",
+      "died": null
+    },
+    "fetchedAt": "2026-12-04T05:15:58.559Z"
   },
   "marie benedict": {
     "value": {
@@ -7062,6 +7112,26 @@
       "died": 2016
     },
     "fetchedAt": "2026-10-17T09:03:31.749Z"
+  },
+  "michela murgia": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Michela Murgia",
+        "url": "https://it.wikipedia.org/wiki/Michela_Murgia",
+        "extract": "Michela Murgia (Cabras, 3 giugno 1972 – Roma, 10 agosto 2023) è stata una scrittrice, drammaturga, conduttrice televisiva e opinionista italiana, autrice del romanzo Accabadora per il quale ha vinto i premi Campiello, Dessì e SuperMondello."
+      },
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Michela_Murgia.png/500px-Michela_Murgia.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Michela_Murgia.png",
+        "author": "Radio Radicale",
+        "license": "CC BY 2.5 it",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5/it/deed.en"
+      },
+      "appleUrl": "https://books.apple.com/it/artist/michela-murgia/380404287",
+      "died": 2023
+    },
+    "fetchedAt": "2026-12-04T05:15:58.559Z"
   },
   "michela proietti": {
     "value": {
@@ -8809,6 +8879,15 @@
     },
     "fetchedAt": "2026-11-06T05:08:51.800Z"
   },
+  "sawyer robbins": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": null,
+      "died": null
+    },
+    "fetchedAt": "2026-12-04T05:15:58.559Z"
+  },
   "scarlett st clair": {
     "value": {
       "wiki": null,
@@ -8817,6 +8896,15 @@
       "died": null
     },
     "fetchedAt": "2026-11-27T13:55:18.136Z"
+  },
+  "se ah jang": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/se-ah-jang/1517679093",
+      "died": null
+    },
+    "fetchedAt": "2026-12-04T05:15:58.559Z"
   },
   "sean black": {
     "value": {
@@ -9695,10 +9783,10 @@
     "value": {
       "wiki": null,
       "photo": null,
-      "appleUrl": null,
+      "appleUrl": "https://books.apple.com/it/artist/vito-mancuso/409021379",
       "died": null
     },
-    "fetchedAt": "2026-11-20T12:56:22.767Z"
+    "fetchedAt": "2026-12-04T05:15:55.566Z"
   },
   "vittorio vidotto": {
     "value": {
@@ -9813,6 +9901,26 @@
       "died": 1962
     },
     "fetchedAt": "2026-10-17T09:03:31.749Z"
+  },
+  "william gibson": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "William Gibson",
+        "url": "https://it.wikipedia.org/wiki/William_Gibson",
+        "extract": "William Ford Gibson (Conway, 17 marzo 1948) è uno scrittore e autore di fantascienza statunitense naturalizzato canadese, considerato l'esponente di spicco del filone cyberpunk."
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/71/William_Gibson_by_FredArmitage_crop.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File:William_Gibson_by_FredArmitage_crop.jpg",
+        "author": "Frederic Poirot",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "appleUrl": "https://books.apple.com/it/artist/william-gibson/6930761",
+      "died": null
+    },
+    "fetchedAt": "2026-12-04T05:15:58.559Z"
   },
   "william golding": {
     "value": {

@@ -16,6 +16,49 @@
     },
     "fetchedAt": "2026-10-17T12:49:25.398Z"
   },
+  "aaron sorkin": {
+    "value": {
+      "tmdbId": 13520,
+      "wiki": {
+        "lang": "it",
+        "title": "Aaron Sorkin",
+        "url": "https://it.wikipedia.org/wiki/Aaron_Sorkin",
+        "extract": "Aaron Benjamin Sorkin (New York, 9 giugno 1961) è uno sceneggiatore, drammaturgo, regista, attore e produttore televisivo statunitense.\n\nÈ noto principalmente per aver creato le serie televisive Sports Night e West Wing - Tutti gli uomini del Presidente tra la fine degli anni '90 e gli inizi degli anni 2000. Nel 2011 viene premiato con un Oscar alla miglior sceneggiatura non originale per il film The Social Network, di David Fincher. Ha inoltre sceneggiato altri film di successo come Codice d'onore (1992), Il presidente - Una storia d'amore (1995), La guerra di Charlie Wilson (2007), L'arte di vincere (2011) e Steve Jobs (2015). Nel 2017 esordisce come regista con il film Molly's Game, per il quale è anche sceneggiatore."
+      },
+      "bio": null,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/AaronSorkin-byPhilipRomano.jpg/500px-AaronSorkin-byPhilipRomano.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:AaronSorkin-byPhilipRomano.jpg",
+        "author": "PhilipRomano",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "tmdbPhoto": null,
+      "series": [
+        {
+          "id": 15621,
+          "title": "The Newsroom",
+          "year": "2012"
+        },
+        {
+          "id": 1691,
+          "title": "Studio 60 on the Sunset Strip",
+          "year": "2006"
+        },
+        {
+          "id": 688,
+          "title": "West Wing - Tutti gli uomini del Presidente",
+          "year": "1999"
+        },
+        {
+          "id": 2003,
+          "title": "Sports Night",
+          "year": "1998"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-04T05:20:06.272Z"
+  },
   "aaron spelling": {
     "value": {
       "tmdbId": 28715,
@@ -626,6 +669,38 @@
       ]
     },
     "fetchedAt": "2026-10-17T12:50:00.433Z"
+  },
+  "aron eli coleite": {
+    "value": {
+      "tmdbId": 1226128,
+      "wiki": {
+        "lang": "en",
+        "title": "Aron Eli Coleite",
+        "url": "https://en.wikipedia.org/wiki/Aron_Eli_Coleite",
+        "extract": "Aron Eli Coleite (sometimes credited Aron Coleite) is an American comic book writer, television writer and producer best known for his work on the Netflix series Daybreak, the NBC series Heroes and on the comic book series Ultimate X-Men."
+      },
+      "bio": null,
+      "photo": null,
+      "tmdbPhoto": "https://image.tmdb.org/t/p/w300/oqT9WUntbmm4lR2gu9dwPgIxGEF.jpg",
+      "series": [
+        {
+          "id": 138492,
+          "title": "The Spiderwick Chronicles",
+          "year": "2024"
+        },
+        {
+          "id": 86423,
+          "title": "Locke & Key",
+          "year": "2020"
+        },
+        {
+          "id": 83478,
+          "title": "Daybreak",
+          "year": "2019"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-04T05:20:09.171Z"
   },
   "axel stjarne": {
     "value": {
@@ -3416,6 +3491,54 @@
     },
     "fetchedAt": "2026-10-17T12:49:53.338Z"
   },
+  "heidi thomas": {
+    "value": {
+      "tmdbId": 158768,
+      "wiki": {
+        "lang": "en",
+        "title": "Heidi Thomas",
+        "url": "https://en.wikipedia.org/wiki/Heidi_Thomas",
+        "extract": "Heidi Louise Thomas McGann  (née Thomas; born 13 August 1962) is an English screenwriter and playwright. She is best known as the creator of Call The Midwife."
+      },
+      "bio": null,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Heidi_Thomas.png/500px-Heidi_Thomas.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Heidi_Thomas.png",
+        "author": "Digsa",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "tmdbPhoto": null,
+      "series": [
+        {
+          "id": 334919,
+          "title": "Call the Midwife: Sisters in Arms",
+          "year": "2026"
+        },
+        {
+          "id": 72340,
+          "title": "Piccole donne - BBC",
+          "year": "2017"
+        },
+        {
+          "id": 39793,
+          "title": "L'amore e la vita - Call the Midwife",
+          "year": "2012"
+        },
+        {
+          "id": 46609,
+          "title": "Upstairs Downstairs",
+          "year": "2010"
+        },
+        {
+          "id": 3875,
+          "title": "Lilies",
+          "year": "2007"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-04T05:20:07.304Z"
+  },
   "ian brennan": {
     "value": {
       "tmdbId": 59595,
@@ -5381,6 +5504,39 @@
       ]
     },
     "fetchedAt": "2026-10-17T12:49:48.598Z"
+  },
+  "meredith averill": {
+    "value": {
+      "tmdbId": 1181346,
+      "wiki": {
+        "lang": "en",
+        "title": "Meredith Averill",
+        "url": "https://en.wikipedia.org/wiki/Meredith_Averill",
+        "extract": "Meredith Averill is an American television writer and producer. Born in Pottsville, Pennsylvania, Averill graduated from New York University with a degree in screenwriting."
+      },
+      "bio": null,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Meredith_Averill_by_Gage_Skidmore.jpg/500px-Meredith_Averill_by_Gage_Skidmore.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Meredith_Averill_by_Gage_Skidmore.jpg",
+        "author": "Gage Skidmore",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "tmdbPhoto": null,
+      "series": [
+        {
+          "id": 86423,
+          "title": "Locke & Key",
+          "year": "2020"
+        },
+        {
+          "id": 51168,
+          "title": "Star-Crossed",
+          "year": "2014"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-04T05:20:08.314Z"
   },
   "michael berk": {
     "value": {

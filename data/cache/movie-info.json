@@ -8967,6 +8967,67 @@
     },
     "fetchedAt": "2026-10-25T04:47:01.298Z"
   },
+  "e andata cosi|gianni zanasi 2026": {
+    "value": {
+      "tmdbId": 1329664,
+      "title": "È andata così",
+      "overview": "Cecilia (Valentina Lodovini), determinata e appassionata, due figli a carico e tre relazioni fallite alle spalle. Per fronteggiare un’improvvisa situazione di crisi chiede aiuto agli uomini della sua vita: Christophe (Valerio Mastandrea), il suo primo grande amore e padre della sua figlia maggiore, regista teatrale che vive nel ricordo della sua sfolgorante carriera. Guido (Leonardo Lidi), padre del suo secondo figlio, ex manager promettente, che ha deciso di dare una svolta alla sua vita diventando un rider. E, infine, Tony (Michele Riondino), sedicente manager musicale, ma l’unico che l’ha sposata… per poi lasciarla per un’altra.",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": null,
+      "genres": [
+        "Commedia"
+      ],
+      "runtime": 120,
+      "released": "2026-11-26",
+      "vote": 4.3,
+      "votes": 7,
+      "poster": "https://image.tmdb.org/t/p/w500/IpSuXa9O1yWq38g0bzhEmlXUX6.jpg",
+      "directors": [
+        {
+          "id": 56842,
+          "name": "Gianni Zanasi"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Michele Riondino",
+          "character": "Tony"
+        },
+        {
+          "name": "Valerio Mastandrea",
+          "character": "Christophe"
+        },
+        {
+          "name": "Valentina Lodovini",
+          "character": "Cecilia"
+        },
+        {
+          "name": "Leonardo Lidi",
+          "character": "Guido"
+        },
+        {
+          "name": "Alma Giardina",
+          "character": "Elisa"
+        },
+        {
+          "name": "Pier Luigi Pasino",
+          "character": null
+        },
+        {
+          "name": "Michelangelo Dalisi",
+          "character": null
+        },
+        {
+          "name": "Andréa Furet",
+          "character": "Amanda"
+        }
+      ],
+      "trailer": "JdC-v6sZUos",
+      "watch": null
+    },
+    "fetchedAt": "2026-12-04T05:15:59.697Z"
+  },
   "e colpa mia|domingo gonzalez 2023": {
     "value": {
       "tmdbId": 1010581,
@@ -18650,6 +18711,79 @@
     },
     "fetchedAt": "2026-10-18T09:33:07.837Z"
   },
+  "in a holidaze un natale tutto da rifare|tiffany paulsen 2026": {
+    "value": {
+      "tmdbId": 1588626,
+      "title": "In a Holidaze - Un Natale tutto da rifare",
+      "overview": "Dopo aver commesso un errore romantico di proporzioni epiche, una ventenne sconclusionata si ritrova intrappolata in un loop temporale festivo ed è costretta a rivivere lo stesso Natale nella baita di famiglia finché non scopre cosa la rende davvero felice.",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": "In a Holidaze",
+      "genres": [
+        "Romance",
+        "Commedia",
+        "Fantasy"
+      ],
+      "runtime": 107,
+      "released": "2026-12-02",
+      "vote": 7,
+      "votes": 25,
+      "poster": "https://image.tmdb.org/t/p/w500/9RxHuUiCCpBll6fUgjK92hJlfyY.jpg",
+      "directors": [
+        {
+          "id": 64731,
+          "name": "Tiffany Paulsen"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Maddie Ziegler",
+          "character": "Mae"
+        },
+        {
+          "name": "Graham Phillips",
+          "character": "Andrew"
+        },
+        {
+          "name": "Rob Lowe",
+          "character": "Benny"
+        },
+        {
+          "name": "Elias Kacavas",
+          "character": "Theo"
+        },
+        {
+          "name": "Patton Oswalt",
+          "character": "Dan"
+        },
+        {
+          "name": "Jackie Sandler",
+          "character": "Elyse"
+        },
+        {
+          "name": "Gil Bellows",
+          "character": "Ricky"
+        },
+        {
+          "name": "Andrea Anders",
+          "character": "Rita"
+        }
+      ],
+      "trailer": "bud_Do1NJoo",
+      "watch": {
+        "link": "https://www.themoviedb.org/movie/1588626-in-a-holidaze/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          }
+        ],
+        "rent": [],
+        "buy": []
+      }
+    },
+    "fetchedAt": "2026-12-04T05:15:59.814Z"
+  },
   "in the heart of the sea|": {
     "value": {
       "tmdbId": 205775,
@@ -26712,6 +26846,84 @@
       "watch": null
     },
     "fetchedAt": "2026-10-18T09:33:07.977Z"
+  },
+  "missione salvare il natale|adam shankman 2026": {
+    "value": {
+      "tmdbId": 1137888,
+      "title": "Missione: salvare il Natale",
+      "overview": "Quando l'iconico sacco rosso di Babbo Natale viene rubato da un elfo disonesto e rancoroso, il Natale è a rischio. Con la serata più importante dell'anno alle porte, Babbo Natale assolda un ladro dalla sua \"lista dei cattivi\", che in poco tempo riunisce una squadra di disadattati del crimine con cui organizzerà, con l'aiuto di elfi e renne, uno dei colpi più inaspettati della loro vita.",
+      "overviewLang": "it",
+      "tagline": "Un incontro inaspettato",
+      "originalTitle": "The Man with the Bag",
+      "genres": [
+        "Famiglia",
+        "Commedia",
+        "Azione",
+        "Fantasy"
+      ],
+      "runtime": 114,
+      "released": "2026-12-02",
+      "vote": 6,
+      "votes": 81,
+      "poster": "https://image.tmdb.org/t/p/w500/q7nc1JaoQTVAalPHcjS0nYNkYKZ.jpg",
+      "directors": [
+        {
+          "id": 20739,
+          "name": "Adam Shankman"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Alan Ritchson",
+          "character": "Vance"
+        },
+        {
+          "name": "Arnold Schwarzenegger",
+          "character": "Kris / Santa"
+        },
+        {
+          "name": "Awkwafina",
+          "character": "Swizzle"
+        },
+        {
+          "name": "Michael Cyril Creighton",
+          "character": "Tinker"
+        },
+        {
+          "name": "Liza Koshy",
+          "character": "JJ"
+        },
+        {
+          "name": "Kyle Mooney",
+          "character": "Vinny"
+        },
+        {
+          "name": "Berkeley James",
+          "character": "Emma"
+        },
+        {
+          "name": "Jesmille Darbouze",
+          "character": "Penelope"
+        }
+      ],
+      "trailer": "jZX7Xs4v2eI",
+      "watch": {
+        "link": "https://www.themoviedb.org/movie/1137888-the-man-with-the-bag/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Amazon Prime Video",
+            "logo": "https://image.tmdb.org/t/p/w92/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+          },
+          {
+            "name": "Amazon Prime Video with Ads",
+            "logo": "https://image.tmdb.org/t/p/w92/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
+          }
+        ],
+        "rent": [],
+        "buy": []
+      }
+    },
+    "fetchedAt": "2026-12-04T05:15:59.717Z"
   },
   "momenti di gloria|hugh hudson 1981": {
     "value": {
@@ -37866,6 +38078,109 @@
       }
     },
     "fetchedAt": "2026-10-18T09:33:09.814Z"
+  },
+  "thunderbolts|jake schreier 2025": {
+    "value": {
+      "tmdbId": 986056,
+      "title": "Thunderbolts*",
+      "overview": "Anche quando hanno affrontato i peggiori pericoli dell'universo, gli Avengers sono sempre stati una forza di speranza, dei benefattori che potevano fare questo tutto il giorno. Ma una cosa è certa: i Thunderbolts non sono gli Avengers. Il prossimo film dell'MCU riunisce un team nuovo di zecca, non di supereroi dai colori primari, ma di disadattati e misantropi. C'è la Yelena Belova di Florence Pugh, un'assassina Vedova Nera con una vena sarcastica; il Bucky Barnes di Sebastian Stan, ex agente dormiente cyborg russo; l'anti-Cap in disgrazia di Wyatt Russell, John Walker; la nemica mutafase Ghost di Hannah John-Kamen; il soldato sovietico Red Guardian di David Harbour; la Taskmaster, che sa imitare a meraviglia. E il misterioso jolly di Lewis Pullman, “Bob”. Idealmente, non è l'equipaggio che scegliereste per salvare il mondo.",
+      "overviewLang": "it",
+      "tagline": "Poco super. Poco eroi. Molto determinati.",
+      "originalTitle": null,
+      "genres": [
+        "Azione",
+        "Fantascienza",
+        "Avventura"
+      ],
+      "runtime": 126,
+      "released": "2025-04-30",
+      "vote": 7.3,
+      "votes": 4388,
+      "poster": "https://image.tmdb.org/t/p/w500/2q16SeTsXCgigsl8uV85qDN4375.jpg",
+      "directors": [
+        {
+          "id": 836732,
+          "name": "Jake Schreier"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Florence Pugh",
+          "character": "Yelena Belova"
+        },
+        {
+          "name": "Sebastian Stan",
+          "character": "Bucky Barnes"
+        },
+        {
+          "name": "Julia Louis-Dreyfus",
+          "character": "Valentina Allegra de Fontaine"
+        },
+        {
+          "name": "Lewis Pullman",
+          "character": "Robert Reynolds"
+        },
+        {
+          "name": "David Harbour",
+          "character": "Alexei Shostakov"
+        },
+        {
+          "name": "Wyatt Russell",
+          "character": "John Walker"
+        },
+        {
+          "name": "Hannah John-Kamen",
+          "character": "Ava Starr"
+        },
+        {
+          "name": "Olga Kurylenko",
+          "character": "Antonia Dreykov"
+        }
+      ],
+      "trailer": "FKYyfmeJfUU",
+      "watch": {
+        "link": "https://www.themoviedb.org/movie/986056-thunderbolts/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Disney Plus",
+            "logo": "https://image.tmdb.org/t/p/w92/5eZ872CghnHFLB1j8grszbrx0dx.png"
+          },
+          {
+            "name": "Timvision",
+            "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+          }
+        ],
+        "rent": [
+          {
+            "name": "Apple TV Store",
+            "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+          },
+          {
+            "name": "Rakuten TV",
+            "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+          },
+          {
+            "name": "Amazon Video",
+            "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+          }
+        ],
+        "buy": [
+          {
+            "name": "Apple TV Store",
+            "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+          },
+          {
+            "name": "Rakuten TV",
+            "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+          },
+          {
+            "name": "Amazon Video",
+            "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+          }
+        ]
+      }
+    },
+    "fetchedAt": "2026-12-04T05:15:59.924Z"
   },
   "ti presento i fotter|john hamburg 2026": {
     "value": {
