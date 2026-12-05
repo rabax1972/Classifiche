@@ -86,6 +86,18 @@
     },
     "fetchedAt": "2026-11-20T12:55:35.091Z"
   },
+  "94|pinguini tattici nucleari": {
+    "value": {
+      "album": "Replay",
+      "released": "2026-12-03",
+      "genre": "Rock",
+      "durationMs": 251875,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/42/bd/e3/42bde34a-1943-b381-20aa-7e5258af8b74/196874852101.jpg/600x600bb.jpg",
+      "appleUrl": "https://music.apple.com/it/album/94/6829839283?i=6829839284",
+      "wiki": null
+    },
+    "fetchedAt": "2026-12-05T13:23:22.449Z"
+  },
   "a me mi piace|alfa": {
     "value": {
       "album": "Non so chi ha creato il mondo ma so che era innamorato (Deluxe)",
@@ -114,6 +126,23 @@
       "wiki": null
     },
     "fetchedAt": "2026-11-20T12:55:45.660Z"
+  },
+  "acqua santa|shiva": {
+    "value": {
+      "album": "Acqua Santa",
+      "released": "2026-12-04",
+      "genre": "Hip-Hop/Rap",
+      "durationMs": 199531,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/92/09/74/920974b9-f5ad-fe6a-60c3-b7c98df695fd/196875054818.jpg/600x600bb.jpg",
+      "appleUrl": "https://music.apple.com/it/album/acqua-santa/6841934820?i=6841934829",
+      "wiki": {
+        "lang": "it",
+        "title": "Acqua santa (Shiva)",
+        "url": "https://it.wikipedia.org/wiki/Acqua_santa_(Shiva)",
+        "extract": "Acqua santa è un singolo del rapper italiano Shiva, pubblicato il 4 dicembre 2026."
+      }
+    },
+    "fetchedAt": "2026-12-05T13:23:13.128Z"
   },
   "ain t in la|adela": {
     "value": {
@@ -660,6 +689,18 @@
     },
     "fetchedAt": "2026-11-20T12:55:56.615Z"
   },
+  "corvetto|pinguini tattici nucleari": {
+    "value": {
+      "album": "Replay",
+      "released": "2026-12-03",
+      "genre": "Pop",
+      "durationMs": 196475,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/42/bd/e3/42bde34a-1943-b381-20aa-7e5258af8b74/196874852101.jpg/600x600bb.jpg",
+      "appleUrl": "https://music.apple.com/it/album/corvetto/6829839283?i=6829839287",
+      "wiki": null
+    },
+    "fetchedAt": "2026-12-05T13:23:19.029Z"
+  },
   "cose molto piccole|cesare cremonini": {
     "value": {
       "album": "Amateur",
@@ -949,6 +990,18 @@
       "wiki": null
     },
     "fetchedAt": "2026-10-19T04:47:20.607Z"
+  },
+  "fallire pero insieme|pinguini tattici nucleari": {
+    "value": {
+      "album": "Replay",
+      "released": "2026-12-03",
+      "genre": "Pop",
+      "durationMs": 205312,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/42/bd/e3/42bde34a-1943-b381-20aa-7e5258af8b74/196874852101.jpg/600x600bb.jpg",
+      "appleUrl": "https://music.apple.com/it/album/fallire-per%C3%B2-insieme/6829839283?i=6829839285",
+      "wiki": null
+    },
+    "fetchedAt": "2026-12-05T13:23:28.126Z"
   },
   "ferite|capo plaza": {
     "value": {
@@ -2148,6 +2201,18 @@
     },
     "fetchedAt": "2026-10-17T07:39:01.893Z"
   },
+  "sintomi|madame": {
+    "value": {
+      "album": "SINTOMI",
+      "released": "2026-12-04",
+      "genre": "Hip-hop",
+      "durationMs": 170118,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e4/0d/e1/e40de170-442d-df14-fc0d-e29e6155c116/26UM1IM53154.rgb.jpg/600x600bb.jpg",
+      "appleUrl": "https://music.apple.com/it/album/sintomi/6840075311?i=6840075313",
+      "wiki": null
+    },
+    "fetchedAt": "2026-12-05T13:23:18.035Z"
+  },
   "sipario|22simba": {
     "value": {
       "album": "Miria",
@@ -2603,6 +2668,30 @@
       }
     },
     "fetchedAt": "2026-10-17T07:33:17.342Z"
+  },
+  "vivian|alex fontana": {
+    "value": {
+      "album": "Vivian",
+      "released": "2026-11-20",
+      "genre": "Pop",
+      "durationMs": 182143,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6e/a3/78/6ea37862-9947-8648-5c63-3b1c9fb5a1d5/1200220505357.jpg/600x600bb.jpg",
+      "appleUrl": "https://music.apple.com/it/album/vivian/6835700824?i=6835700827",
+      "wiki": null
+    },
+    "fetchedAt": "2026-12-05T13:23:25.131Z"
+  },
+  "vogue|don toliver": {
+    "value": {
+      "album": "NITROUS",
+      "released": "2026-12-04",
+      "genre": "Hip-Hop/Rap",
+      "durationMs": 187907,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/600x600bb.jpg",
+      "appleUrl": "https://music.apple.com/it/album/vogue-feat-fka-twigs-tame-impala/6842594048?i=6842594052",
+      "wiki": null
+    },
+    "fetchedAt": "2026-12-05T13:23:31.782Z"
   },
   "volevo essere un duro|lucio corsi": {
     "value": {

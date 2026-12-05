@@ -1972,6 +1972,20 @@
     },
     "fetchedAt": "2026-11-11T05:20:28.542Z"
   },
+  "charles spencer": {
+    "value": {
+      "wiki": {
+        "lang": "en",
+        "title": "Charles Spencer (journalist)",
+        "url": "https://en.wikipedia.org/wiki/Charles_Spencer_(journalist)",
+        "extract": "Charles Spencer (born 4 March 1955) is a British journalist. He was the chief drama critic of The Daily Telegraph from 1991 to 2014, having joined the paper in 1988. On 1 September 2014, it was announced that he had decided to take early retirement, and his final review for the paper appeared on the same day.\n\nHe was educated at Charterhouse and Balliol College, Oxford. He began his career in journalism at the Surrey Advertiser, and subsequently wrote for the London Evening Standard, The Stage and Television Today, before joining the Telegraph. He won \"Critic of the Year\" in the 1999 British Press Awards. He has written three crime novels: I Nearly Died (1994), Full Personal Service (1996) and Under the Influence (2000)."
+      },
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/charles-spencer/5381431",
+      "died": null
+    },
+    "fetchedAt": "2026-12-05T13:24:14.447Z"
+  },
   "charlie donlea": {
     "value": {
       "wiki": null,
@@ -4006,6 +4020,15 @@
     },
     "fetchedAt": "2026-10-17T09:03:31.747Z"
   },
+  "giuseppe legato": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": null,
+      "died": null
+    },
+    "fetchedAt": "2026-12-05T13:24:14.447Z"
+  },
   "giuseppe remuzzi": {
     "value": {
       "wiki": {
@@ -5147,6 +5170,15 @@
     },
     "fetchedAt": "2026-10-17T09:03:31.748Z"
   },
+  "jessica gregory": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/jessica-gregory/1716744951",
+      "died": null
+    },
+    "fetchedAt": "2026-12-05T13:24:14.447Z"
+  },
   "jessica l fox": {
     "value": {
       "wiki": null,
@@ -5647,6 +5679,15 @@
       "died": null
     },
     "fetchedAt": "2026-10-25T04:47:00.737Z"
+  },
+  "kawamura genki": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/kawamura-genki/1466912375",
+      "died": null
+    },
+    "fetchedAt": "2026-12-05T13:24:14.447Z"
   },
   "kazuo ishiguro": {
     "value": {
@@ -9228,6 +9269,15 @@
     },
     "fetchedAt": "2026-11-02T05:13:11.244Z"
   },
+  "stefano vitelli": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": null,
+      "died": null
+    },
+    "fetchedAt": "2026-12-05T13:24:14.447Z"
+  },
   "stendhal": {
     "value": {
       "wiki": {
@@ -9801,6 +9851,26 @@
       "died": 2024
     },
     "fetchedAt": "2026-10-29T04:59:24.841Z"
+  },
+  "viveca sten": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Viveca Sten",
+        "url": "https://it.wikipedia.org/wiki/Viveca_Sten",
+        "extract": "Viveca Sten (nata Bergstedt) (Stoccolma, 18 giugno 1959) è una scrittrice ed economista svedese."
+      },
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Viveca_Sten_i_Kungstr%C3%A4dg%C3%A5rden_2013.jpg/500px-Viveca_Sten_i_Kungstr%C3%A4dg%C3%A5rden_2013.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Viveca_Sten_i_Kungstr%C3%A4dg%C3%A5rden_2013.jpg",
+        "author": "Frankie Fouganthin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "appleUrl": "https://books.apple.com/it/artist/viveca-sten/468365995",
+      "died": null
+    },
+    "fetchedAt": "2026-12-05T13:24:14.447Z"
   },
   "vladimir nabokov": {
     "value": {

@@ -8831,6 +8831,112 @@
     },
     "fetchedAt": "2026-10-18T14:25:23.206Z"
   },
+  "killing eve|phoebe waller bridge 2018": {
+    "value": {
+      "tmdbId": 72750,
+      "title": "Killing Eve",
+      "overview": "Eve è un agente di sicurezza dell’MI5 insoddisfatta di un lavoro da scrivania. Villanelle è una killer di talento che vive nel lusso che il suo lavoro violento le consente. Le due donne, ossessionate l'una dall'altra, giocheranno al gatto e al topo…",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": null,
+      "genres": [
+        "Crime",
+        "Dramma"
+      ],
+      "episodeRuntime": 43,
+      "firstAired": "2018-04-08",
+      "lastAired": "2022-04-10",
+      "status": "Ended",
+      "seasons": 4,
+      "episodes": 32,
+      "seasonList": [
+        {
+          "n": 1,
+          "name": "Stagione 1",
+          "date": "2018-04-08",
+          "episodes": 8
+        },
+        {
+          "n": 2,
+          "name": "Stagione 2",
+          "date": "2019-04-07",
+          "episodes": 8
+        },
+        {
+          "n": 3,
+          "name": "Stagione 3",
+          "date": "2020-04-12",
+          "episodes": 8
+        },
+        {
+          "n": 4,
+          "name": "Stagione 4",
+          "date": "2022-02-27",
+          "episodes": 8
+        }
+      ],
+      "nextEpisode": null,
+      "networks": [
+        "BBC America"
+      ],
+      "vote": 7.9,
+      "votes": 1610,
+      "poster": "https://image.tmdb.org/t/p/w500/4wKhTVw8aGq5AZMa0Q1spERdi7n.jpg",
+      "creators": [
+        {
+          "id": 1023483,
+          "name": "Phoebe Waller-Bridge"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Sandra Oh",
+          "character": "Eve Polastri"
+        },
+        {
+          "name": "Jodie Comer",
+          "character": "Villanelle"
+        },
+        {
+          "name": "Fiona Shaw",
+          "character": "Carolyn Martens"
+        },
+        {
+          "name": "Kim Bodnia",
+          "character": "Konstantin Vasiliev"
+        },
+        {
+          "name": "Nina Sosanya",
+          "character": "Jess"
+        },
+        {
+          "name": "Harriet Walter",
+          "character": "Dasha Duzran"
+        },
+        {
+          "name": "Sean Delaney",
+          "character": "Kenny Stowton"
+        },
+        {
+          "name": "Gemma Whelan",
+          "character": "Geraldine"
+        }
+      ],
+      "trailer": "z0-wmUbcqlI",
+      "watch": {
+        "link": "https://www.themoviedb.org/tv/72750-killing-eve/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          }
+        ],
+        "rent": [],
+        "buy": []
+      }
+    },
+    "fetchedAt": "2026-12-05T13:28:15.390Z"
+  },
   "l amore e la vita call the midwife|heidi thomas 2012": {
     "value": {
       "tmdbId": 39793,

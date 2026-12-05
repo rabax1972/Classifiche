@@ -3762,6 +3762,69 @@
     },
     "fetchedAt": "2026-10-28T05:04:02.798Z"
   },
+  "cathy yan": {
+    "value": {
+      "tmdbId": 1936668,
+      "wiki": {
+        "lang": "it",
+        "title": "Cathy Yan",
+        "url": "https://it.wikipedia.org/wiki/Cathy_Yan",
+        "extract": "Cathy Y. Yan, nata Yan Yu Xi (閻羽茜S; Hong Kong, 25 gennaio 1983), è una sceneggiatrice, regista e produttrice cinematografica cinese naturalizzata statunitense."
+      },
+      "bio": null,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Cathy_Yan%2C_January_2020.jpg/500px-Cathy_Yan%2C_January_2020.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Cathy_Yan,_January_2020.jpg",
+        "author": "Lega Nerd",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      },
+      "tmdbPhoto": null,
+      "films": [
+        {
+          "id": 600852,
+          "title": "Sour Hearts",
+          "year": null
+        },
+        {
+          "id": 793921,
+          "title": "The Freshening",
+          "year": null
+        },
+        {
+          "id": 1379537,
+          "title": "The Gallerist",
+          "year": "2026"
+        },
+        {
+          "id": 495764,
+          "title": "Birds of Prey e la fantasmagorica rinascita di Harley Quinn",
+          "year": "2020"
+        },
+        {
+          "id": 491305,
+          "title": "Dead Pigs",
+          "year": "2018"
+        },
+        {
+          "id": 518879,
+          "title": "According to My Mother",
+          "year": "2016"
+        },
+        {
+          "id": 534318,
+          "title": "溯源",
+          "year": "2016"
+        },
+        {
+          "id": 567702,
+          "title": "Last Night",
+          "year": "2013"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-05T13:24:16.801Z"
+  },
   "cecil b demille": {
     "value": {
       "tmdbId": 8636,

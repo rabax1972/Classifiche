@@ -6358,6 +6358,49 @@
     },
     "fetchedAt": "2026-10-28T05:07:57.805Z"
   },
+  "phoebe waller bridge": {
+    "value": {
+      "tmdbId": 1023483,
+      "wiki": {
+        "lang": "it",
+        "title": "Phoebe Waller-Bridge",
+        "url": "https://it.wikipedia.org/wiki/Phoebe_Waller-Bridge",
+        "extract": "Phoebe Mary Waller-Bridge (Londra, 14 luglio 1985) è un'attrice, sceneggiatrice e drammaturga britannica.\n\nÈ nota soprattutto per aver scritto le serie tv Killing Eve e Fleabag, entrambe inserite dal Guardian fra le migliori del XXI secolo, rispettivamente al 30° e all'8º posto. La serie Fleabag, da lei diretta, prodotta, sceneggiata ed interpretata, si è aggiudicata tre Premi Emmy, due Golden Globe, uno Screen Actors Guild Award, due Critics' Choice Awards e un BAFTA Television Award.\n\nNel 2020 The Times la inserisce fra le 100 persone più influenti del mondo. Nel 2021 ha contribuito alla sceneggiatura del film di James Bond No Time to Die, mentre nel 2023 recita al fianco di Harrison Ford in Indiana Jones e il quadrante del destino."
+      },
+      "bio": null,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Nicola_Benedetti_Humza_Yousaf_Phoebe_Waller-Bridge_-_All_Festivals_Reception_%28Waller-Bridge_cropped%29_%28cropped%29.jpg/500px-Nicola_Benedetti_Humza_Yousaf_Phoebe_Waller-Bridge_-_All_Festivals_Reception_%28Waller-Bridge_cropped%29_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Nicola_Benedetti_Humza_Yousaf_Phoebe_Waller-Bridge_-_All_Festivals_Reception_(Waller-Bridge_cropped)_(cropped).jpg",
+        "author": "Scottish Government",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      },
+      "tmdbPhoto": null,
+      "series": [
+        {
+          "id": 254417,
+          "title": "Tomb Raider",
+          "year": null
+        },
+        {
+          "id": 72750,
+          "title": "Killing Eve",
+          "year": "2018"
+        },
+        {
+          "id": 67070,
+          "title": "Fleabag",
+          "year": "2016"
+        },
+        {
+          "id": 65251,
+          "title": "Crashing",
+          "year": "2016"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-05T13:28:17.245Z"
+  },
   "quinn shephard": {
     "value": {
       "tmdbId": 429728,

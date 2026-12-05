@@ -4996,6 +4996,67 @@
     },
     "fetchedAt": "2026-11-25T14:27:59.217Z"
   },
+  "butterfly jam|2026": {
+    "value": {
+      "tmdbId": 920647,
+      "title": "Butterfly Jam",
+      "overview": "16 years old Pyteh splits his time between the wrestling mat and his family’s struggling Circassian diner in Newark. A single impulsive decision by his hustling father changes the course of his life, shaping a tale of pride, legacy, and masculinity.",
+      "overviewLang": "en",
+      "tagline": null,
+      "originalTitle": null,
+      "genres": [
+        "Dramma"
+      ],
+      "runtime": 102,
+      "released": "2026-12-03",
+      "vote": 5,
+      "votes": 2,
+      "poster": "https://image.tmdb.org/t/p/w500/51ZAUOiqz5HCMT1vkhiBocrrWLg.jpg",
+      "directors": [
+        {
+          "id": 1705624,
+          "name": "Кантемир Балагов"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Talha Akdogan",
+          "character": "Pyteh"
+        },
+        {
+          "name": "Barry Keoghan",
+          "character": "Azik"
+        },
+        {
+          "name": "Riley Keough",
+          "character": "Zalya"
+        },
+        {
+          "name": "Harry Melling",
+          "character": "Marat"
+        },
+        {
+          "name": "Jaliyah Richards",
+          "character": "Alika"
+        },
+        {
+          "name": "Monica Bellucci",
+          "character": null
+        },
+        {
+          "name": "Zaramok Bachok",
+          "character": "Kantik"
+        },
+        {
+          "name": "Michael Kupisk",
+          "character": "Craig"
+        }
+      ],
+      "trailer": null,
+      "watch": null
+    },
+    "fetchedAt": "2026-12-05T13:24:15.193Z"
+  },
   "c era una volta il west|sergio leone 1968": {
     "value": {
       "tmdbId": 335,
@@ -36377,6 +36438,68 @@
       }
     },
     "fetchedAt": "2026-11-29T13:28:18.832Z"
+  },
+  "the gallerist|cathy yan 2026": {
+    "value": {
+      "tmdbId": 1379537,
+      "title": "The Gallerist",
+      "overview": "Desperate to save her career, an opportunistic gallerist passes off a corpse as art at Art Basel Miami, drawing the attention of influencers and police.",
+      "overviewLang": "en",
+      "tagline": null,
+      "originalTitle": null,
+      "genres": [
+        "Commedia",
+        "Dramma"
+      ],
+      "runtime": 94,
+      "released": "2026-12-04",
+      "vote": 6.6,
+      "votes": 26,
+      "poster": "https://image.tmdb.org/t/p/w500/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
+      "directors": [
+        {
+          "id": 1936668,
+          "name": "Cathy Yan"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Natalie Portman",
+          "character": "Polina Polinski"
+        },
+        {
+          "name": "Jenna Ortega",
+          "character": "Kiki Gorman"
+        },
+        {
+          "name": "Youssef Kerkour",
+          "character": "Piranha Doug"
+        },
+        {
+          "name": "Zach Galifianakis",
+          "character": "Dalton Hardberry"
+        },
+        {
+          "name": "Da'Vine Joy Randolph",
+          "character": "Stella Burgess"
+        },
+        {
+          "name": "Lucie Fleming",
+          "character": "Patron"
+        },
+        {
+          "name": "Ciaran Cresswell",
+          "character": "Art Person 3"
+        },
+        {
+          "name": "Lexie Baker",
+          "character": "Art Person 2"
+        }
+      ],
+      "trailer": "2ZW9QDB_PHA",
+      "watch": null
+    },
+    "fetchedAt": "2026-12-05T13:24:15.396Z"
   },
   "the good lawyer|": {
     "value": {

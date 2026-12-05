@@ -98,6 +98,14 @@
     },
     "fetchedAt": "2026-10-17T08:00:07.815Z"
   },
+  "alex fontana": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": "https://music.apple.com/it/author/alex-fontana/id392849563"
+    },
+    "fetchedAt": "2026-12-05T13:23:33.756Z"
+  },
   "alex warren": {
     "value": {
       "wiki": {
@@ -495,6 +503,25 @@
       "appleUrl": "https://music.apple.com/it/artist/darie-baby/1523767731"
     },
     "fetchedAt": "2026-10-31T04:55:15.391Z"
+  },
+  "don toliver": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Don Toliver",
+        "url": "https://it.wikipedia.org/wiki/Don_Toliver",
+        "extract": "Don Toliver, nato Caleb Zackery Toliver (Houston, 12 giugno 1994), è un rapper e cantautore statunitense.\n\nIl suo mixtape di debutto, Donny Womack (2018), è stato pubblicato il giorno prima dell'album Astroworld del collega rapper compaesano Travis Scott, con cui Toliver ha collaborato come ospite al brano Can't Say. La settimana successiva ha firmato un contratto con l'etichetta discografica di Scott, la Cactus Jack Records, in joint venture con la Atlantic Records."
+      },
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Don_Toliver_by_Sanchez_Productions.jpg/500px-Don_Toliver_by_Sanchez_Productions.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Don_Toliver_by_Sanchez_Productions.jpg",
+        "author": "Sanchez Productions",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "appleUrl": "https://music.apple.com/it/artist/don-toliver/1237012992"
+    },
+    "fetchedAt": "2026-12-05T13:23:36.713Z"
   },
   "dua lipa": {
     "value": {
