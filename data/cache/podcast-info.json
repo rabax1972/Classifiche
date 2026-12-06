@@ -12,6 +12,12 @@
       "website": "https://www.radio24.ilsole24ore.com/programmi/2024",
       "latest": [
         {
+          "title": "Crittografia a rischio - GenAI fra modelli chiusi o aperti",
+          "date": "2026-12-04",
+          "seconds": null,
+          "url": "https://podcast-radio24.ilsole24ore.com/radio24_audio/2026/261204-2024.mp3?awCollectionId=2024&awEpisodeId=261204-2024"
+        },
+        {
           "title": "Quantum Act – Dati e robot – ChipsIT",
           "date": "2026-11-27",
           "seconds": null,
@@ -34,16 +40,10 @@
           "date": "2026-11-06",
           "seconds": null,
           "url": "https://podcast-radio24.ilsole24ore.com/radio24_audio/2026/261106-2024.mp3?awCollectionId=2024&awEpisodeId=261106-2024"
-        },
-        {
-          "title": "Oled e notebook – Pixel tracking – Robot in fabbrica",
-          "date": "2026-10-30",
-          "seconds": null,
-          "url": "https://podcast-radio24.ilsole24ore.com/radio24_audio/2026/261030-2024.mp3?awCollectionId=2024&awEpisodeId=261030-2024"
         }
       ]
     },
-    "fetchedAt": "2026-11-29T13:32:31.146Z"
+    "fetchedAt": "2026-12-06T13:37:44.679Z"
   },
   "podcast:24 mattino": {
     "value": {
@@ -90,6 +90,54 @@
       ]
     },
     "fetchedAt": "2026-12-01T22:48:07.265Z"
+  },
+  "podcast:actually": {
+    "value": {
+      "appleUrl": "https://podcasts.apple.com/it/podcast/actually/id1516817035",
+      "genres": [
+        "Notizie di tecnologia",
+        "News",
+        "Tecnologia"
+      ],
+      "episodes": 582,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/e4/5b/1b/e45b1b1b-ba45-6122-4210-9d56c72b907b/mza_13101311386068929468.jpg/600x600bb.jpg",
+      "feedUrl": "https://feeds.megaphone.fm/ISM7167031904",
+      "description": "Il mondo non è mai stato così complesso, connesso e tecnologico. Actually è il podcast in cui Riccardo Haupt, CEO di Chora e Will, e Riccardo Bassetto, Head of Operations, parlano dei grandi cambiamenti che stanno stravolgendo il mondo, attraverso le voci e le storie di chi questo cambiamento lo sta vivendo da dentro.\nSeguici anche su Instagram @will_ita",
+      "website": "https://www.spreaker.com/show/actually",
+      "latest": [
+        {
+          "title": "I TREND che stanno cambiando la SILICON VALLEY",
+          "date": "2026-12-05",
+          "seconds": 1923,
+          "url": null
+        },
+        {
+          "title": "Da una drogheria di Torino a ICONA mondiale del CAFFÈ: la storia di LAVAZZA",
+          "date": "2026-12-04",
+          "seconds": 4498,
+          "url": null
+        },
+        {
+          "title": "Le 3 domande più IMPORTANTI quando SCALI un'azienda",
+          "date": "2026-12-02",
+          "seconds": 2303,
+          "url": null
+        },
+        {
+          "title": "Come cambia il PHARMA grazie alla robotica – con Sergio Marullo di Condojanni",
+          "date": "2026-11-30",
+          "seconds": 2387,
+          "url": null
+        },
+        {
+          "title": "Lo strano modo in cui l'AI è diventata un'ARMA hacker",
+          "date": "2026-11-28",
+          "seconds": 2765,
+          "url": null
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-06T13:37:52.829Z"
   },
   "podcast:alessandro barbero podcast": {
     "value": {
@@ -1000,45 +1048,45 @@
         "Cultura e società",
         "Governo"
       ],
-      "episodes": 23,
+      "episodes": 29,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/3e/79/3e/3e793e97-3293-f18c-8360-a8208c7f386d/mza_5516374211580419187.jpg/600x600bb.jpg",
       "feedUrl": "https://feeds.megaphone.fm/BCS5341846304",
       "description": "Che cosa succede quando il rapporto tra cittadini e potere comincia a incrinarsi? Come si difende la democrazia quando il confronto lascia spazio allo scontro e alla legge del più forte? E quanto conta ancora la nostra voce nelle decisioni di chi governa?\nDemocracy è il podcast di Chora Media in cui Andrea Malaguti parte dalle notizie e dalle storie dell'attualità per raccontare il rapporto tra noi cittadini e chi esercita il potere. Un patto sempre più fragile, in Italia e nel mondo, che riguarda i nostri diritti e le nostre libertà.\nIn ogni puntata Malaguti affronta un tema diverso, si rivolge a chi esercita il potere e pone domande sulle scelte che riguardano la vita di tutti noi. L'obiettivo è capire che cosa sta cambiando nelle nostre democrazie e come possiamo difenderle, senza rinunciare al confronto con chi non la pensa come noi.\nPerché la democrazia è un patto che abbiamo bisogno di difendere e ripensare, continuando a farci domande e ad ascoltarci. Anche quando non siamo d'accordo.\nDemocracy. Noi siamo politica è un podcast di Chora Media condotto da Andrea Malaguti\nCREDITS\nDEMOCRACY è un podcast di Chora News prodotto da Chora Media.\nÈ scritto da Andrea Malaguti.",
       "website": null,
       "latest": [
         {
-          "title": "Lo squalo: la vita di Gianni De Gennaro – parte 1",
-          "date": "2026-11-28",
-          "seconds": 2762,
+          "title": "Il senso del giornalismo e l’orrore di Haiti",
+          "date": "2026-12-04",
+          "seconds": 653,
           "url": null
         },
         {
-          "title": "Vox e i Popolari, l’Europa teme l’onda nera",
-          "date": "2026-11-27",
-          "seconds": 782,
+          "title": "Perché dei 12 milioni di caregiver non importa a nessuno",
+          "date": "2026-12-03",
+          "seconds": 682,
           "url": null
         },
         {
-          "title": "Tassare i miliardari, sfida vitale per il “campo largo”",
-          "date": "2026-11-26",
-          "seconds": 686,
+          "title": "Israele, la guerra di religione",
+          "date": "2026-12-02",
+          "seconds": 734,
           "url": null
         },
         {
-          "title": "La violenza sulle donne: “Ora lo racconto a Giulia”",
-          "date": "2026-11-25",
-          "seconds": 687,
+          "title": "L’omicidio di Garlasco, 19 anni dopo",
+          "date": "2026-12-01",
+          "seconds": 707,
           "url": null
         },
         {
-          "title": "Noi, Kiev, la Libia e la mondializzazione del conflitto",
-          "date": "2026-11-24",
-          "seconds": 662,
+          "title": "Lo Squalo: la vita di Gianni De Gennaro – parte 2",
+          "date": "2026-12-01",
+          "seconds": 3161,
           "url": null
         }
       ]
     },
-    "fetchedAt": "2026-11-29T13:32:36.054Z"
+    "fetchedAt": "2026-12-06T13:37:41.027Z"
   },
   "podcast:dentro il caso": {
     "value": {
@@ -1093,12 +1141,18 @@
         "True crime",
         "Storia"
       ],
-      "episodes": 56,
+      "episodes": 57,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/2f/cd/2a/2fcd2a18-63bb-c96c-6808-cd7efc606572/mza_378064537378505191.jpg/600x600bb.jpg",
       "feedUrl": "https://feeds.megaphone.fm/MNTHA1677259258",
       "description": "Un podcast di giornalismo investigativo (o true crime, se preferite) che non si limita a raccontare una storia, ma compie un'analisi di ciò che è successo. Scomponendo e ricomponendo i pezzi, le verità, le possibilità, le psicologie, per cercare una risposta a ciò che accadde, per entrare dentro il mistero.\nForse hai paura di diventare una vittima. Forse hai paura di diventare un assassino. Quello che troverai qui sono tutte le risposte possibili al perché alcuni lo divennero.\nSenza dimenticare questo: che non avremo mai tutte le risposte.\n\"Dentro il mistero\" esce ogni due settimane, di sabato, per la precisione alle 7 di mattina.\nFabio Sanvitale è un giornalista investigativo, criminologo, scrittore di true crime e docente.\nPer contatti: dentroilmistero@hotmail.com YouTube\nLinkedinInstagramFacebook\nSubstack“Dentro il Mistero” ha finalità informative, giornalistiche, di intrattenimento e viene realizzato nell'esercizio del diritto di cronaca e critica tutelato dall'art. 21 della Costituzione.",
       "website": "https://www.spreaker.com/podcast/dentro-il-mistero--6661956",
       "latest": [
+        {
+          "title": "Monica Busetto. Un clamoroso errore giudiziario.",
+          "date": "2026-12-05",
+          "seconds": 2696,
+          "url": null
+        },
         {
           "title": "Gli hotel del crimine.",
           "date": "2026-11-28",
@@ -1122,16 +1176,10 @@
           "date": "2026-11-07",
           "seconds": 2091,
           "url": null
-        },
-        {
-          "title": "Che fine hanno fatto le case dei delitti? Ep. 3",
-          "date": "2026-10-31",
-          "seconds": 1853,
-          "url": null
         }
       ]
     },
-    "fetchedAt": "2026-11-29T13:32:38.765Z"
+    "fetchedAt": "2026-12-06T13:37:49.909Z"
   },
   "podcast:di nuovo barbero": {
     "value": {
@@ -1480,14 +1528,14 @@
       "genres": [
         "Narrativa"
       ],
-      "episodes": 57,
+      "episodes": 58,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/38/c9/7d/38c97d3b-b8b4-cce2-a022-d1de082d9958/mza_15644050176641938132.jpeg/600x600bb.jpg",
       "feedUrl": null,
       "description": null,
       "website": null,
       "latest": []
     },
-    "fetchedAt": "2026-11-29T13:32:26.877Z"
+    "fetchedAt": "2026-12-06T13:37:37.886Z"
   },
   "podcast:fuori dal buio": {
     "value": {
@@ -1727,6 +1775,52 @@
     },
     "fetchedAt": "2026-12-05T13:28:52.931Z"
   },
+  "podcast:golden boy": {
+    "value": {
+      "appleUrl": "https://podcasts.apple.com/it/podcast/maradona-una-storia-politica-chora-storie/id1795670148",
+      "genres": [
+        "Cultura e società"
+      ],
+      "episodes": 56,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/08/d2/3b/08d23be8-8692-d01a-8f79-b4dd970b1d7d/mza_9215679152161370528.png/600x600bb.jpg",
+      "feedUrl": "https://feeds.megaphone.fm/BCS5917680046",
+      "description": "Questo non è un podcast che parla di calcio. Per capire perché Diego Armando Maradona divida così tanto tra chi lo considera una divinità e chi un fuorilegge, perché sia considerato il più forte di tutti i tempi pur avendo vinto meno di altri, parlare di calcio non basta.\nDall’Argentina del peronismo e delle dittature militari a Napoli, dalla Cuba di Fidel Castro al resto del Sud America, la sua storia attraversa lotta di classe, colonialismo, criminalità e persino religione.\nUn intreccio continuo di calcio e politica, di storia personale e storia collettiva, di ribellione e di potere. E dietro il mito, un uomo con tutte le sue contraddizioni.\n\"Maradona, una storia politica\" è una serie podcast di Chora News, prodotta da Chora Media, raccontata e scritta da Lorenzo Baravalle in collaborazione con Fabrizio Gabrielli ed Emanuele Monterotti.\nCREDITS\nMaradona, una storia politica è una serie podcast di Chora News, prodotta da Chora Media.\nRaccontata e scritta da Lorenzo Baravalle in collaborazione con Fabrizio Gabrielli ed Emanuele Monterotti.",
+      "website": null,
+      "latest": [
+        {
+          "title": "Ep.2: L’aquilone cosmico | Maradona, una storia politica",
+          "date": "2026-12-02",
+          "seconds": 3232,
+          "url": null
+        },
+        {
+          "title": "Ascolta in anteprima su App MyTIM",
+          "date": "2026-11-26",
+          "seconds": 11,
+          "url": null
+        },
+        {
+          "title": "Ep.1: Siamo gente di calcio, non di politica | Maradona, una storia politica",
+          "date": "2026-11-25",
+          "seconds": 3118,
+          "url": null
+        },
+        {
+          "title": "Maradona, una storia politica | TRAILER - Da mercoledì 25 novembre",
+          "date": "2026-11-23",
+          "seconds": 76,
+          "url": null
+        },
+        {
+          "title": "Ep.6: Un nuovo inizio | Golden Boy",
+          "date": "2026-11-13",
+          "seconds": 1245,
+          "url": null
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-06T13:38:13.951Z"
+  },
   "podcast:gurulandia": {
     "value": {
       "appleUrl": "https://podcasts.apple.com/it/podcast/gurulandia/id1658343376",
@@ -1735,12 +1829,18 @@
         "Economia",
         "Marketing"
       ],
-      "episodes": 142,
+      "episodes": 143,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/dc/4a/6a/dc4a6aab-660b-f7d2-7531-3c8a8f80b220/mza_5413545339081014451.jpeg/600x600bb.jpg",
       "feedUrl": "https://feeds.megaphone.fm/MCA5782672802",
       "description": "Intervistiamo il Guru di ogni settore 🎪🤹",
       "website": "https://gurulandia.buzzsprout.com",
       "latest": [
+        {
+          "title": "\"C'ERA UNA VOLTA LA SERIE A\" - Con Radja Nainggolan e Leonardo Pavoletti",
+          "date": "2026-12-02",
+          "seconds": 4634,
+          "url": null
+        },
         {
           "title": "“DAL CARCERE AL FUTURO NAZIONALE” - Con Gianni Alemanno",
           "date": "2026-11-24",
@@ -1764,16 +1864,10 @@
           "date": "2026-10-27",
           "seconds": 4690,
           "url": null
-        },
-        {
-          "title": "GREEN THEORY VS FITACTIVE: LO SCONTRO DEL FITNESS ITALIANO",
-          "date": "2026-07-31",
-          "seconds": 5477,
-          "url": null
         }
       ]
     },
-    "fetchedAt": "2026-11-29T13:32:44.852Z"
+    "fetchedAt": "2026-12-06T13:37:58.810Z"
   },
   "podcast:il mondo": {
     "value": {
@@ -2006,6 +2100,52 @@
       ]
     },
     "fetchedAt": "2026-12-04T05:21:33.966Z"
+  },
+  "podcast:la caduta": {
+    "value": {
+      "appleUrl": "https://podcasts.apple.com/it/podcast/la-caduta-la-misteriosa-morte-di-david-rossi/id6817022205",
+      "genres": [
+        "True crime"
+      ],
+      "episodes": 11,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/6a/96/b7/6a96b753-d688-f090-8508-3dbad767b547/mza_1619958796947525759.jpg/600x600bb.jpg",
+      "feedUrl": "https://feeds.megaphone.fm/AMCS1492165770",
+      "description": "Il 6 marzo 2013, a Siena, un corpo cade al suolo dopo un volo di quindici metri. È quello di David Rossi, responsabile della comunicazione di Banca Monte dei Paschi di Siena. È precipitato dal terzo piano della sede della banca. Fin dalle prime ore si fa strada l'ipotesi del suicidio. Le indagini verranno poi archiviate, ma sulla sua morte resteranno molti interrogativi. A tredici anni di distanza, quegli interrogativi sono ancora aperti. In questo podcast ripercorreremo la vicenda attraverso atti, documenti e le voci dei familiari di David Rossi. Da quella sera di marzo fino a oggi, per cercare di capire che cosa sia successo quella sera del 6 marzo del 2013.",
+      "website": null,
+      "latest": [
+        {
+          "title": "Ep. 9 - Due nomi",
+          "date": "2026-11-03",
+          "seconds": 1684,
+          "url": null
+        },
+        {
+          "title": "Le novità sul caso David Rossi",
+          "date": "2026-11-02",
+          "seconds": 161,
+          "url": null
+        },
+        {
+          "title": "Ep. 8 - Ombre nel vicolo",
+          "date": "2026-10-20",
+          "seconds": 2091,
+          "url": null
+        },
+        {
+          "title": "Ep. 7 - Se tu potessi vederli ora",
+          "date": "2026-10-07",
+          "seconds": 2946,
+          "url": null
+        },
+        {
+          "title": "Ep. 6 - Gli orologi non cadono da soli",
+          "date": "2026-10-06",
+          "seconds": 2436,
+          "url": null
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-06T13:38:08.451Z"
   },
   "podcast:la zanzara": {
     "value": {
@@ -2724,12 +2864,18 @@
       "genres": [
         "True crime"
       ],
-      "episodes": 52,
+      "episodes": 53,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/1b/3c/e6/1b3ce69e-426e-1d50-a179-58ced31c0bec/mza_12287945269406338971.jpg/600x600bb.jpg",
       "feedUrl": "https://anchor.fm/s/10209254c/podcast/rss",
       "description": "Partners in True Crime è il podcast in cui Elisa racconta a Edoardo i casi e le storie più sconvolgenti, mentre lui reagisce e commenta senza filtri.\nUn viaggio tra misteri e colpi di scena * particolarmente scioccanti * attraverso le dinamiche di una coppia che condivide la passione per il True crime.\nDue venerdì al mese un nuovo episodio",
       "website": "https://www.youtube.com/@partnersintruecrime",
       "latest": [
+        {
+          "title": "SCOMPARSI NEL NULLA: | EP. 41",
+          "date": "2026-12-04",
+          "seconds": 2909,
+          "url": "https://podcasters.spotify.com/pod/show/partnersintruecrime/episodes/SCOMPARSI-NEL-NULLA--EP--41-e3tdpn3"
+        },
         {
           "title": "L'AMORE È CIECO | EP. 40",
           "date": "2026-11-20",
@@ -2753,16 +2899,10 @@
           "date": "2026-10-09",
           "seconds": 3454,
           "url": "https://podcasters.spotify.com/pod/show/partnersintruecrime/episodes/LA-MAESTRA-CHE-HA-SCONVOLTO-LAMERICA--EP--37-e3q34q1"
-        },
-        {
-          "title": "LA VERA STORIA DEI BAMBINI CON GLI OCCHI GRANDI | EP.36",
-          "date": "2026-09-25",
-          "seconds": 3101,
-          "url": "https://podcasters.spotify.com/pod/show/partnersintruecrime/episodes/LA-VERA-STORIA-DEI-BAMBINI-CON-GLI-OCCHI-GRANDI--EP-36-e3pavuc"
         }
       ]
     },
-    "fetchedAt": "2026-11-29T13:32:41.876Z"
+    "fetchedAt": "2026-12-06T13:38:04.983Z"
   },
   "podcast:passa dal bsmt": {
     "value": {
@@ -2819,12 +2959,18 @@
         "News",
         "Politica"
       ],
-      "episodes": 334,
+      "episodes": 335,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/c5/19/a2/c519a21e-782f-808b-758a-f98e16c3b829/mza_7256711836556823119.jpg/600x600bb.jpg",
       "feedUrl": "https://www.spreaker.com/show/4672101/episodes/feed",
       "description": "\"Andrà molto peggio, prima di andare meglio\"\nUn post di Phastidio ma parlato anziché scritto\nDiventa un supporter di questo podcast: https://www.spreaker.com/podcast/phastidio-podcast--4672101/support.",
       "website": "https://phastidio.net",
       "latest": [
+        {
+          "title": "La settimana phastidiosa - 5 dicembre 2026",
+          "date": "2026-12-05",
+          "seconds": 5047,
+          "url": "https://www.spreaker.com/episode/la-settimana-phastidiosa-5-dicembre-2026--76850124"
+        },
         {
           "title": "La settimana phastidiosa - 28 novembre 2026",
           "date": "2026-11-28",
@@ -2848,16 +2994,56 @@
           "date": "2026-11-07",
           "seconds": 5054,
           "url": "https://www.spreaker.com/episode/la-settimana-phastidiosa-7-novembre-2026--76207371"
-        },
-        {
-          "title": "La settimana phastidiosa - 31 ottobre 2026",
-          "date": "2026-10-31",
-          "seconds": 5122,
-          "url": "https://www.spreaker.com/episode/la-settimana-phastidiosa-31-ottobre-2026--76084356"
         }
       ]
     },
-    "fetchedAt": "2026-11-29T13:32:32.851Z"
+    "fetchedAt": "2026-12-06T13:37:46.883Z"
+  },
+  "podcast:pianeta b12": {
+    "value": {
+      "appleUrl": "https://podcasts.apple.com/it/podcast/pianeta-b12/id6814188572",
+      "genres": [
+        "Cultura e società"
+      ],
+      "episodes": 222,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/64/65/1a/64651a98-a1ea-5c0f-0c94-6015800a07cf/mza_16935587137288833016.jpg/600x600bb.jpg",
+      "feedUrl": "https://feeds.megaphone.fm/CSRL4666548793",
+      "description": "Il progetto Pianeta B12 nasce per trattare la sostenibilità a 360 gradi, coinvolgendo ospiti da diversi ambiti di attività. Ogni settimana viaggeremo insieme ad ospiti d'eccezione per esplorare temi caldi e attuali: ⬦ Etica e diritti umani/animali ⬦ Alimentazione e salute ⬦ Sostenibilità ambientale ⬦ Cultura e stile di vita Non solo dibattiti accesi e riflessioni profonde, ma anche momenti di leggerezza e divertimento.",
+      "website": "https://pianetab12.com",
+      "latest": [
+        {
+          "title": "Ep.128 – Legalizzare la PRO$TITUZIONE: Pro o Contro? Con Donatella Romito e la senatrice Maiorino | Pianeta B12",
+          "date": "2026-12-02",
+          "seconds": 6512,
+          "url": null
+        },
+        {
+          "title": "Se l'IA ci ruberà il lavoro, come ci guadagneremo da vivere? Con Raffaele Gaito | Pianeta B12",
+          "date": "2026-11-30",
+          "seconds": 3804,
+          "url": null
+        },
+        {
+          "title": "Ep.127 – Quando la giustizia condanna un' innocente: la storia incredibile di Monica Busetto con Edoardo Montolli e Max Andreetta | Pianeta B12",
+          "date": "2026-11-25",
+          "seconds": 4802,
+          "url": null
+        },
+        {
+          "title": "Candida: tutto quello che devi sapere per riconoscerla e curarla con la ginecologa Marina Cortese | Pianeta B12",
+          "date": "2026-11-23",
+          "seconds": 2869,
+          "url": null
+        },
+        {
+          "title": "Ep.126 – Siamo il risultato di un esperimento extraterrestre? Tra Bibbia e Storia con Mauro Biglino | Pianeta B12",
+          "date": "2026-11-18",
+          "seconds": 5487,
+          "url": null
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-06T13:37:55.902Z"
   },
   "podcast:pop porno": {
     "value": {
@@ -2903,7 +3089,7 @@
         }
       ]
     },
-    "fetchedAt": "2026-11-29T13:32:24.350Z"
+    "fetchedAt": "2026-12-06T13:37:35.180Z"
   },
   "podcast:poretcast di giacomo poretti": {
     "value": {
@@ -3232,6 +3418,52 @@
     },
     "fetchedAt": "2026-12-04T05:21:36.962Z"
   },
+  "podcast:start": {
+    "value": {
+      "appleUrl": "https://podcasts.apple.com/it/podcast/start/id1502634775",
+      "genres": [
+        "News"
+      ],
+      "episodes": 2074,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/24/e9/65/24e96531-cc6b-fc9e-d18c-8275a3b36ca0/mza_13674273107718844477.jpg/600x600bb.jpg",
+      "feedUrl": "https://feeds.megaphone.fm/ISOS3411468806",
+      "description": "Start è il podcast del Sole 24 Ore che ogni mattina ti racconta tre notizie che possono esserti utili nella tua giornata. Su tutte le piattaforme gratuite e sul sito ilsole24ore.com.",
+      "website": "https://podcast.ilsole24ore.com/serie/start-ADRW1cD",
+      "latest": [
+        {
+          "title": "Tre modi di vedere il mondo",
+          "date": "2026-12-05",
+          "seconds": 1346,
+          "url": "https://podcast.ilsole24ore.com/serie/start-ADRW1cD/tre-modi-vedere-mondo-AJcGgabC"
+        },
+        {
+          "title": "Come conservare il bonus prima casa, quanto costa alle aziende non assumere persone con disabilità e i nuovi spazi per l’allattamento nei musei",
+          "date": "2026-12-04",
+          "seconds": 610,
+          "url": "https://podcast.ilsole24ore.com/serie/start-ADRW1cD/come-conservare-bonus-prima-casa-quanto-costa-aziende-non-assumere-persone-disabilita-e-nuovi-spazi-l-allattamento-musei-AJcy3cbC"
+        },
+        {
+          "title": "I migliori ospedali italiani, le novità sui bonifici istantanei e come risparmiare su panettone e pandoro",
+          "date": "2026-12-03",
+          "seconds": 697,
+          "url": "https://podcast.ilsole24ore.com/serie/start-ADRW1cD/i-migliori-ospedali-italiani-novita-bonifici-istantanei-e-come-risparmiare-panettone-e-pandoro-AJJKS2ZC"
+        },
+        {
+          "title": "La tolleranza sull’alcoltest, come risparmiare sulle vacanze sulla neve e il legame tra solitudine e invecchiamento",
+          "date": "2026-12-02",
+          "seconds": 574,
+          "url": "https://podcast.ilsole24ore.com/serie/start-ADRW1cD/la-tolleranza-sull-alcoltest-come-risparmiare-vacanze-neve-e-legame-solitudine-e-invecchiamento-AJdN0yYC"
+        },
+        {
+          "title": "Come risparmiare sulla bolletta della luce, le nuove regole sul lavoro digitale e le sanzioni Tari anche senza bollettino",
+          "date": "2026-12-01",
+          "seconds": 565,
+          "url": "https://podcast.ilsole24ore.com/serie/start-ADRW1cD/come-risparmiare-bolletta-luce-nuove-regole-lavoro-digitale-e-sanzioni-tari-anche-senza-bollettino-AJB7XgXC"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-06T13:38:11.007Z"
+  },
   "podcast:storie di brand": {
     "value": {
       "appleUrl": "https://podcasts.apple.com/it/podcast/storie-di-brand/id1483404084",
@@ -3532,6 +3764,52 @@
       ]
     },
     "fetchedAt": "2026-12-05T13:28:37.763Z"
+  },
+  "podcast:tg la7": {
+    "value": {
+      "appleUrl": "https://podcasts.apple.com/it/podcast/tg-la7/id1511917213",
+      "genres": [
+        "News"
+      ],
+      "episodes": 2030,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/1a/43/72/1a4372cd-27c5-414b-9d1d-f69ee3a8b66f/mza_3184441380376287764.jpeg/600x600bb.jpg",
+      "feedUrl": "https://feeds.megaphone.fm/RCS6570791877",
+      "description": "Le edizioni integrali del TGLA7 diretto da Enrico Mentana",
+      "website": "https://www.la7.it/tgla7",
+      "latest": [
+        {
+          "title": "Edizione ore 7:30 del 6/12/2026 edizione delle 7:30",
+          "date": "2026-12-06",
+          "seconds": 806,
+          "url": null
+        },
+        {
+          "title": "Edizione ore 20:00 del 5/12/2026 edizione delle 20:00",
+          "date": "2026-12-05",
+          "seconds": 1879,
+          "url": null
+        },
+        {
+          "title": "Edizione ore 13:30 del 5/12/2026 edizione delle 13:30",
+          "date": "2026-12-05",
+          "seconds": 1919,
+          "url": null
+        },
+        {
+          "title": "Edizione ore 7:30 del 5/12/2026 edizione delle 7:30",
+          "date": "2026-12-05",
+          "seconds": 842,
+          "url": null
+        },
+        {
+          "title": "Edizione ore 20:00 del 4/12/2026 edizione delle 20:00",
+          "date": "2026-12-04",
+          "seconds": 1842,
+          "url": null
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-06T13:38:02.006Z"
   },
   "podcast:the bull": {
     "value": {

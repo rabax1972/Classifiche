@@ -66,6 +66,20 @@
     },
     "fetchedAt": "2026-11-11T05:20:28.542Z"
   },
+  "aa vv": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "AA.VV.",
+        "url": "https://it.wikipedia.org/wiki/AA.VV.",
+        "extract": "AA.VV. è l'abbreviazione, o sigla, contrazione di Autori Vari, utilizzata sia in letteratura, per citare nelle bibliografie o nelle note a un testo una pubblicazione opera di più di tre autori, sia in ambito musicale per le compilation, ovvero album di brani realizzati da vari autori o interpretati da vari artisti (solitamente un brano a testa), e in tal senso ha il suo corrispondente nell'inglese VV.AA. (Various Authors o Artists).\n\nL'uso di AA.VV. viene ormai deprecato, in quanto privo di utilità nell'ordinamento per autore delle bibliografie, dove provoca infatti inutili elenchi di titoli attribuiti a un inesistente autore \"AA.VV.\"."
+      },
+      "photo": null,
+      "appleUrl": null,
+      "died": null
+    },
+    "fetchedAt": "2026-12-06T13:32:37.991Z"
+  },
   "abigail blackman": {
     "value": {
       "wiki": null,
@@ -531,6 +545,20 @@
       "died": null
     },
     "fetchedAt": "2026-10-17T09:03:31.748Z"
+  },
+  "alice basso": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Alice Basso",
+        "url": "https://it.wikipedia.org/wiki/Alice_Basso",
+        "extract": "Alice Basso (Milano, 1º novembre 1979) è una scrittrice italiana."
+      },
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/alice-basso/979632423",
+      "died": null
+    },
+    "fetchedAt": "2026-12-06T13:32:37.991Z"
   },
   "alice sebold": {
     "value": {
@@ -1218,6 +1246,15 @@
     },
     "fetchedAt": "2026-10-20T04:53:34.429Z"
   },
+  "arturo del burgo": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/arturo-del-burgo/1713893817",
+      "died": null
+    },
+    "fetchedAt": "2026-12-06T13:32:37.991Z"
+  },
   "arya j": {
     "value": {
       "wiki": null,
@@ -1570,6 +1607,15 @@
       "died": null
     },
     "fetchedAt": "2026-11-26T13:59:02.302Z"
+  },
+  "brittney sahin": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/brittney-sahin/1027318277",
+      "died": null
+    },
+    "fetchedAt": "2026-12-06T13:32:37.991Z"
   },
   "bruno morchio": {
     "value": {
@@ -3190,6 +3236,26 @@
     },
     "fetchedAt": "2026-11-16T12:49:50.099Z"
   },
+  "eshkol nevo": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Eshkol Nevo",
+        "url": "https://it.wikipedia.org/wiki/Eshkol_Nevo",
+        "extract": "Eshkol Nevo (Gerusalemme, 28 febbraio 1971) è uno scrittore israeliano, nipote di Levi Eshkol che fu il terzo primo ministro di Israele."
+      },
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Eshkol_Nevo_3.jpg/500px-Eshkol_Nevo_3.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Eshkol_Nevo_3.jpg",
+        "author": "Heinrich-Böll-Stiftung (photo: Stephan Röhl)",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "appleUrl": "https://books.apple.com/it/artist/eshkol-nevo/298167087",
+      "died": null
+    },
+    "fetchedAt": "2026-12-06T13:32:37.991Z"
+  },
   "eugene ionesco": {
     "value": {
       "wiki": {
@@ -3407,6 +3473,20 @@
       "died": null
     },
     "fetchedAt": "2026-12-03T03:58:18.622Z"
+  },
+  "florence knapp": {
+    "value": {
+      "wiki": {
+        "lang": "en",
+        "title": "Florence Knapp (author)",
+        "url": "https://en.wikipedia.org/wiki/Florence_Knapp_(author)",
+        "extract": "Florence Knapp (born March 1977) is an English author and blogger. Her debut novel The Names (2025) won a British Book Award among other accolades."
+      },
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/florence-knapp/1712043665",
+      "died": null
+    },
+    "fetchedAt": "2026-12-06T13:32:37.991Z"
   },
   "francesca bugamelli": {
     "value": {
@@ -4246,6 +4326,20 @@
     },
     "fetchedAt": "2026-10-17T09:03:31.749Z"
   },
+  "hannah beckerman": {
+    "value": {
+      "wiki": {
+        "lang": "en",
+        "title": "Hannah Beckerman",
+        "url": "https://en.wikipedia.org/wiki/Hannah_Beckerman",
+        "extract": "Hannah Beckerman is an English author and journalist.  She studied at King's College London and Westfield College. She has worked with The Observer, The Guardian, the FT Weekend Magazine and The Sunday Express and has worked for twelve years in television including BBC's The Big Read. Beckerman lives in London with her husband and daughter.\n\nShe wrote five novels:\n\nThe Dead Wife's Handbook (Penguin, Feb 13, 2014)\n\nIf Only I Could Tell You (Orion, Feb 21, 2019)\n\nThe Impossible Truths of Love\n\nThe forgetting\n\nThree Mothers (Lake Union Publishing, 2025)"
+      },
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/hannah-beckerman/701196830",
+      "died": null
+    },
+    "fetchedAt": "2026-12-06T13:32:37.991Z"
+  },
   "hannah grace": {
     "value": {
       "wiki": {
@@ -5002,6 +5096,26 @@
       "died": null
     },
     "fetchedAt": "2026-11-11T05:20:28.542Z"
+  },
+  "javier castillo": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Javier Castillo",
+        "url": "https://it.wikipedia.org/wiki/Javier_Castillo",
+        "extract": "Javier Castillo (Mijas, 23 agosto 1987) è uno scrittore spagnolo."
+      },
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Goyas_2023_-_Javier_Castillo.jpg/500px-Goyas_2023_-_Javier_Castillo.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Goyas_2023_-_Javier_Castillo.jpg",
+        "author": "Pedro J Pacheco",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "appleUrl": "https://books.apple.com/it/artist/javier-castillo/1186121323",
+      "died": null
+    },
+    "fetchedAt": "2026-12-06T13:32:37.991Z"
   },
   "jean genet": {
     "value": {
@@ -6119,6 +6233,15 @@
     },
     "fetchedAt": "2026-10-29T04:59:24.841Z"
   },
+  "lonely planet": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": null,
+      "died": null
+    },
+    "fetchedAt": "2026-12-06T13:32:37.991Z"
+  },
   "lorenzo marone": {
     "value": {
       "wiki": {
@@ -6453,6 +6576,15 @@
     },
     "fetchedAt": "2026-11-15T12:01:33.429Z"
   },
+  "maggie allswell": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/maggie-allswell/1895184426",
+      "died": null
+    },
+    "fetchedAt": "2026-12-06T13:32:37.991Z"
+  },
   "malcolm lowry": {
     "value": {
       "wiki": {
@@ -6664,6 +6796,15 @@
       "died": null
     },
     "fetchedAt": "2026-11-28T13:03:24.460Z"
+  },
+  "marika borghi": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/marika-borghi/1805169580",
+      "died": null
+    },
+    "fetchedAt": "2026-12-06T13:32:37.991Z"
   },
   "marina astrologo": {
     "value": {
@@ -7359,6 +7500,15 @@
       "died": null
     },
     "fetchedAt": "2026-11-05T05:13:21.410Z"
+  },
+  "monica murphy": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/monica-murphy/495227556",
+      "died": null
+    },
+    "fetchedAt": "2026-12-06T13:32:37.991Z"
   },
   "morena d f": {
     "value": {

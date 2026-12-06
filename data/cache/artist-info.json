@@ -173,6 +173,25 @@
     },
     "fetchedAt": "2026-10-17T07:59:25.189Z"
   },
+  "andy williams": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Andy Williams",
+        "url": "https://it.wikipedia.org/wiki/Andy_Williams",
+        "extract": "Howard Andrew Williams, detto Andy (Wall Lake, 3 dicembre 1927 – Branson, 25 settembre 2012), è stato un cantante, attore e showman statunitense."
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Andy_Williams_1967_cropped.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File:Andy_Williams_1967_cropped.jpg",
+        "author": "Sheldon Saltman, Public Relations",
+        "license": "Public domain",
+        "licenseUrl": null
+      },
+      "appleUrl": "https://music.apple.com/it/artist/andy-williams/466691"
+    },
+    "fetchedAt": "2026-12-06T13:31:34.966Z"
+  },
   "angelina mango": {
     "value": {
       "wiki": {
@@ -928,6 +947,25 @@
     },
     "fetchedAt": "2026-10-17T07:57:07.289Z"
   },
+  "jose feliciano": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "José Feliciano",
+        "url": "https://it.wikipedia.org/wiki/Jos%C3%A9_Feliciano",
+        "extract": "José Montserrate Feliciano García (Lares, 10 settembre 1945) è un cantautore, chitarrista e compositore portoricano.\n\nÈ ritenuto uno dei più noti cantanti e chitarristi latinoamericani al mondo ed è riconosciuto come il primo artista di lingua spagnola ad aver riscosso successo commerciale e di critica nel resto del mondo.\n\nNella sua lunga carriera musicale, ha vinto 7 Grammy Awards ed ha venduto oltre 3 milioni di copie certificate nei soli Stati Uniti.\n\nGrande successo hanno ottenuto le sue cover di Light My Fire, Suzie Q e California Dreamin, oltreché la sua hit natalizia Feliz Navidad. Divenne famoso in Italia grazie alla sua partecipazione al Festival di Sanremo 1971 con il brano Che sarà."
+      },
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Jose_Feliciano_1998.jpg/500px-Jose_Feliciano_1998.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Jose_Feliciano_1998.jpg",
+        "author": "Kingkongphoto & www.celebrity-photos.com from Laurel Maryland, USA",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "appleUrl": "https://music.apple.com/it/artist/jos%C3%A9-feliciano/249044"
+    },
+    "fetchedAt": "2026-12-06T13:31:38.136Z"
+  },
   "joshua": {
     "value": {
       "wiki": {
@@ -1358,6 +1396,25 @@
       "appleUrl": "https://music.apple.com/it/artist/max-pezzali/18239123"
     },
     "fetchedAt": "2026-10-17T07:59:18.032Z"
+  },
+  "michael buble": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Michael Bublé",
+        "url": "https://it.wikipedia.org/wiki/Michael_Bubl%C3%A9",
+        "extract": "Michael Steven Bublé (Burnaby, 9 settembre 1975) è un cantante, attore e produttore discografico canadese con cittadinanza italiana.\n\nCrooner di notevole successo, nella sua carriera ha venduto 75 milioni di dischi, vincendo 4 Grammy Awards e numerosi Juno Awards."
+      },
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Michael_Bubl%C3%A9_%2853695559289%29_%28cropped%29.jpg/500px-Michael_Bubl%C3%A9_%2853695559289%29_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Michael_Bubl%C3%A9_(53695559289)_(cropped).jpg",
+        "author": "Gage Skidmore from Surprise, AZ, United States of America",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "appleUrl": "https://music.apple.com/it/artist/michael-bubl%C3%A9/799597"
+    },
+    "fetchedAt": "2026-12-06T13:31:32.236Z"
   },
   "michael jackson": {
     "value": {

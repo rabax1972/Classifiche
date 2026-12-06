@@ -11908,6 +11908,43 @@
     },
     "fetchedAt": "2026-11-26T13:59:04.020Z"
   },
+  "jithu madhavan": {
+    "value": {
+      "tmdbId": 3550698,
+      "wiki": {
+        "lang": "en",
+        "title": "Jithu Madhavan",
+        "url": "https://en.wikipedia.org/wiki/Jithu_Madhavan",
+        "extract": "Jithu Madhavan is an Indian film director who works in Malayalam film industry. He is known for his debut horror comedy Romancham (2023), the action comedy Aavesham (2024) and the Tamil dark comedy film Scene (2026). He is the writer of the films Painkili and Balan: The Boy."
+      },
+      "bio": null,
+      "photo": null,
+      "tmdbPhoto": "https://image.tmdb.org/t/p/w300/hw3v8VDPlMBdVDweSKH5IcLgdGP.jpg",
+      "films": [
+        {
+          "id": 1821521,
+          "title": "Untitled Naslen - Jithu Madhavan Film",
+          "year": null
+        },
+        {
+          "id": 1402181,
+          "title": "சீன்",
+          "year": "2026"
+        },
+        {
+          "id": 1084812,
+          "title": "ആവേശം",
+          "year": "2024"
+        },
+        {
+          "id": 976121,
+          "title": "രോമാഞ്ചം",
+          "year": "2023"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-06T13:32:39.058Z"
+  },
   "joe hahn": {
     "value": {
       "tmdbId": 1070444,

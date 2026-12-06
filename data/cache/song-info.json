@@ -1003,6 +1003,23 @@
     },
     "fetchedAt": "2026-12-05T13:23:28.126Z"
   },
+  "feliz navidad|jose feliciano": {
+    "value": {
+      "album": "Feliz Navidad",
+      "released": "1970-11-01",
+      "genre": "Natale",
+      "durationMs": 181795,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/cf/a7/f8/cfa7f807-e9a6-758d-97e0-f1cd843b5a20/mzi.vcbwvmqu.jpg/600x600bb.jpg",
+      "appleUrl": "https://music.apple.com/it/album/feliz-navidad/255615877?i=255615879",
+      "wiki": {
+        "lang": "it",
+        "title": "Feliz Navidad (singolo José Feliciano)",
+        "url": "https://it.wikipedia.org/wiki/Feliz_Navidad_(singolo_Jos%C3%A9_Feliciano)",
+        "extract": "Feliz Navidad è una canzone pop-natalizia, scritta e cantata da José Feliciano nel 1970.\n\nSecondo la Sociedad Americana de Compositores, Autores y Editores, la canzone occupa il 15º posto tra le canzoni natalizie più popolari al mondo.  Nel 2010 è stata inserita nella lista Grammy Hall of Fame, ovvero la selezione delle canzoni più significative e importanti nella storia americana"
+      }
+    },
+    "fetchedAt": "2026-12-06T13:31:30.118Z"
+  },
   "ferite|capo plaza": {
     "value": {
       "album": "FERITE",
@@ -1276,6 +1293,35 @@
       }
     },
     "fetchedAt": "2026-10-17T07:36:18.319Z"
+  },
+  "it s beginning to look a lot like christmas|michael buble": {
+    "value": {
+      "album": "Christmas",
+      "released": "2011-10-14",
+      "genre": "Natale",
+      "durationMs": 207200,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/37/2d/6e/372d6e16-7a32-91f0-1a03-0f2d9dbe389e/093624942788.jpg/600x600bb.jpg",
+      "appleUrl": "https://music.apple.com/it/album/its-beginning-to-look-a-lot-like-christmas/669854820?i=669854831",
+      "wiki": null
+    },
+    "fetchedAt": "2026-12-06T13:31:24.733Z"
+  },
+  "it s the most wonderful time of the year|andy williams": {
+    "value": {
+      "album": "The Andy Williams Christmas Album",
+      "released": "1963-10-14",
+      "genre": "Natale: classici",
+      "durationMs": 152570,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d9/84/16/d98416a4-d960-4602-8f2c-4f03165d434d/mzi.hohpjzfa.jpg/600x600bb.jpg",
+      "appleUrl": "https://music.apple.com/it/album/its-the-most-wonderful-time-of-the-year/171434474?i=171434594",
+      "wiki": {
+        "lang": "it",
+        "title": "It's the Most Wonderful Time of the Year",
+        "url": "https://it.wikipedia.org/wiki/It's_the_Most_Wonderful_Time_of_the_Year",
+        "extract": "It's the Most Wonderful Time of the Year, conosciuta anche come The Most Wonderful Time of the Year, è una canzone natalizia scritta da Edward Pola e George Wyle ed incisa originariamente nel 1962 da Andy Williams, che la incluse nel suo album The Andy Williams Christmas Album dell'anno seguente. Il singolo uscì su etichetta Columbia Records. e fu ripubblicato nel 1968.\n\nIn seguito, il brano è diventato uno \"standard\" natalizio ed è stato inciso e/o eseguito da numerosi altri interpreti."
+      }
+    },
+    "fetchedAt": "2026-12-06T13:31:26.909Z"
   },
   "kopi luwak|ty1": {
     "value": {
