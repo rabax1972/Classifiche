@@ -24114,6 +24114,97 @@
     },
     "fetchedAt": "2026-10-30T08:47:26.616Z"
   },
+  "la storia infinita|wolfgang petersen 1984": {
+    "value": {
+      "tmdbId": 34584,
+      "title": "La storia infinita",
+      "overview": "Il piccolo Bastian che ha da poco perso la mamma, si rifugia nella soffitta della scuola a leggere un vecchio libro che si rivela magico; così Bastian “entra” nella storia e combatte contro il Nulla per difendere il mondo di Fantasia con l'aiuto di un drago volante e di un fanciullo guerriero. Suggestiva superproduzione tedesca, girata però in inglese, che all'epoca ottenne un grande successo grazie alla fiabesca vicenda del romanzo di Michael Ende (debitamente semplificata) e alla colonna sonora di Giorgio Moroder. Appassionante e non stucchevole.",
+      "overviewLang": "it",
+      "tagline": "Scopri la magia di una terra oltre i confini dell'immaginazione.",
+      "originalTitle": "Die unendliche Geschichte",
+      "genres": [
+        "Avventura",
+        "Fantasy",
+        "Famiglia"
+      ],
+      "runtime": 102,
+      "released": "1984-12-06",
+      "vote": 7.2,
+      "votes": 4594,
+      "poster": "https://image.tmdb.org/t/p/w500/m5plr6ylu6sXPPRQ5hlQC8JkYWx.jpg",
+      "directors": [
+        {
+          "id": 5231,
+          "name": "Wolfgang Petersen"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Noah Hathaway",
+          "character": "Atreyu"
+        },
+        {
+          "name": "Barret Oliver",
+          "character": "Bastian"
+        },
+        {
+          "name": "Tami Stronach",
+          "character": "The Childlike Empress"
+        },
+        {
+          "name": "Alan Oppenheimer",
+          "character": "Rockbiter / Falkor / G'mork / Narrator (voice)"
+        },
+        {
+          "name": "Sydney Bromley",
+          "character": "Engywook"
+        },
+        {
+          "name": "Patricia Hayes",
+          "character": "Urgl"
+        },
+        {
+          "name": "Moses Gunn",
+          "character": "Cairon - Empress' Servant"
+        },
+        {
+          "name": "Frank Lenart",
+          "character": "Teeny Weeny / Night Hob  (voice)"
+        }
+      ],
+      "trailer": "9gTb0-oLkVk",
+      "watch": {
+        "link": "https://www.themoviedb.org/movie/34584-die-unendliche-geschichte/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Lionsgate+ Amazon Channel",
+            "logo": "https://image.tmdb.org/t/p/w92/1356slxu4QrHOMrEVDKHJXRo5sW.png"
+          }
+        ],
+        "rent": [
+          {
+            "name": "Apple TV Store",
+            "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+          },
+          {
+            "name": "Amazon Video",
+            "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+          }
+        ],
+        "buy": [
+          {
+            "name": "Apple TV Store",
+            "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+          },
+          {
+            "name": "Amazon Video",
+            "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+          }
+        ]
+      }
+    },
+    "fetchedAt": "2026-12-07T15:24:16.291Z"
+  },
   "la strega rossella|max lang": {
     "value": {
       "tmdbId": 152581,

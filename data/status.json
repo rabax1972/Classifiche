@@ -3,15 +3,15 @@
     "source": "apple-music",
     "category": "canzoni",
     "ok": true,
-    "lastAttempt": "2026-12-06T13:30:43.799Z",
-    "lastSuccess": "2026-12-06T13:30:43.799Z",
+    "lastAttempt": "2026-12-07T15:22:06.943Z",
+    "lastSuccess": "2026-12-07T15:22:06.943Z",
     "entries": 50
   },
   {
     "source": "lastfm",
     "category": "canzoni",
     "ok": false,
-    "lastAttempt": "2026-12-06T13:30:43.799Z",
+    "lastAttempt": "2026-12-07T15:22:06.943Z",
     "lastSuccess": "2026-11-30T15:30:23.076Z",
     "error": "HTTP 403 da https://ws.audioscrobbler.com/2.0/?method=geo.gettoptracks&country=italy&limit=50&format=json&api_key=***"
   },
@@ -27,8 +27,8 @@
     "source": "tmdb-now-playing",
     "category": "cinema",
     "ok": true,
-    "lastAttempt": "2026-12-06T13:30:43.799Z",
-    "lastSuccess": "2026-12-06T13:30:43.799Z",
+    "lastAttempt": "2026-12-07T15:22:06.943Z",
+    "lastSuccess": "2026-12-07T15:22:06.943Z",
     "entries": 50
   },
   {
@@ -43,40 +43,40 @@
     "source": "tmdb-streaming",
     "category": "film",
     "ok": true,
-    "lastAttempt": "2026-12-06T13:30:43.799Z",
-    "lastSuccess": "2026-12-06T13:30:43.799Z",
+    "lastAttempt": "2026-12-07T15:22:06.943Z",
+    "lastSuccess": "2026-12-07T15:22:06.943Z",
     "entries": 50
   },
   {
     "source": "tmdb-trending",
     "category": "film",
     "ok": true,
-    "lastAttempt": "2026-12-06T13:30:43.799Z",
-    "lastSuccess": "2026-12-06T13:30:43.799Z",
+    "lastAttempt": "2026-12-07T15:22:06.943Z",
+    "lastSuccess": "2026-12-07T15:22:06.943Z",
     "entries": 50
   },
   {
     "source": "apple-books",
     "category": "libri",
     "ok": true,
-    "lastAttempt": "2026-12-06T13:30:43.799Z",
-    "lastSuccess": "2026-12-06T13:30:43.799Z",
+    "lastAttempt": "2026-12-07T15:22:06.943Z",
+    "lastSuccess": "2026-12-07T15:22:06.943Z",
     "entries": 50
   },
   {
     "source": "apple-podcasts",
     "category": "podcast",
     "ok": true,
-    "lastAttempt": "2026-12-06T13:30:43.799Z",
-    "lastSuccess": "2026-12-06T13:30:43.799Z",
+    "lastAttempt": "2026-12-07T15:22:06.943Z",
+    "lastSuccess": "2026-12-07T15:22:06.943Z",
     "entries": 50
   },
   {
     "source": "spotify-podcasts",
     "category": "podcast",
     "ok": true,
-    "lastAttempt": "2026-12-06T13:30:43.799Z",
-    "lastSuccess": "2026-12-06T13:30:43.799Z",
+    "lastAttempt": "2026-12-07T15:22:06.943Z",
+    "lastSuccess": "2026-12-07T15:22:06.943Z",
     "entries": 50
   },
   {
@@ -91,16 +91,16 @@
     "source": "tmdb-streaming",
     "category": "serie-tv",
     "ok": true,
-    "lastAttempt": "2026-12-06T13:30:43.799Z",
-    "lastSuccess": "2026-12-06T13:30:43.799Z",
+    "lastAttempt": "2026-12-07T15:22:06.943Z",
+    "lastSuccess": "2026-12-07T15:22:06.943Z",
     "entries": 50
   },
   {
     "source": "tmdb-trending",
     "category": "serie-tv",
     "ok": true,
-    "lastAttempt": "2026-12-06T13:30:43.799Z",
-    "lastSuccess": "2026-12-06T13:30:43.799Z",
+    "lastAttempt": "2026-12-07T15:22:06.943Z",
+    "lastSuccess": "2026-12-07T15:22:06.943Z",
     "entries": 50
   }
 ]

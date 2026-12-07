@@ -830,6 +830,26 @@
     },
     "fetchedAt": "2026-11-04T05:15:08.084Z"
   },
+  "andrej longo": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Andrej Longo",
+        "url": "https://it.wikipedia.org/wiki/Andrej_Longo",
+        "extract": "Andrej Longo (Ischia, 1959) è uno scrittore italiano."
+      },
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Andrej_Longo_Premio_Chiara_2008.jpg/500px-Andrej_Longo_Premio_Chiara_2008.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Andrej_Longo_Premio_Chiara_2008.jpg",
+        "author": "Associazione Amici di Piero Chiara",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      },
+      "appleUrl": null,
+      "died": null
+    },
+    "fetchedAt": "2026-12-07T15:24:15.667Z"
+  },
   "andrew child": {
     "value": {
       "wiki": {
@@ -2354,6 +2374,20 @@
     },
     "fetchedAt": "2026-10-18T04:45:57.229Z"
   },
+  "cristina rava": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Cristina Rava",
+        "url": "https://it.wikipedia.org/wiki/Cristina_Rava",
+        "extract": "Cristina Rava (Albenga, 1958) è una scrittrice italiana."
+      },
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/cristina-rava/555298510",
+      "died": null
+    },
+    "fetchedAt": "2026-12-07T15:24:15.667Z"
+  },
   "cristina tomasi": {
     "value": {
       "wiki": null,
@@ -3138,6 +3172,26 @@
     },
     "fetchedAt": "2026-10-25T04:47:00.737Z"
   },
+  "epitteto": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Epitteto",
+        "url": "https://it.wikipedia.org/wiki/Epitteto",
+        "extract": "Epittèto (in greco antico Ἐπίκτητος?, Epíktētos lett. \"colui che è stato acquistato\"; in latino Epictētus; Ierapoli, 50 – Nicopoli d'Epiro, 130) è stato un filosofo greco, esponente dello stoicismo di epoca romana."
+      },
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Epictetus_from_L._Annaei_Senecae_philosophi_Opera%2C_1605%2C_title_page_detail.png/500px-Epictetus_from_L._Annaei_Senecae_philosophi_Opera%2C_1605%2C_title_page_detail.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Epictetus_from_L._Annaei_Senecae_philosophi_Opera,_1605,_title_page_detail.png",
+        "author": "Theodoor Galle",
+        "license": "Public domain",
+        "licenseUrl": null
+      },
+      "appleUrl": "https://books.apple.com/it/artist/epitteto/670994506",
+      "died": 138
+    },
+    "fetchedAt": "2026-12-07T15:24:15.667Z"
+  },
   "erica cassano": {
     "value": {
       "wiki": null,
@@ -3329,6 +3383,26 @@
       "died": null
     },
     "fetchedAt": "2026-11-29T13:28:18.214Z"
+  },
+  "fabio stassi": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Fabio Stassi",
+        "url": "https://it.wikipedia.org/wiki/Fabio_Stassi",
+        "extract": "Fabio Stassi (Roma, 2 maggio 1962) è uno scrittore e paroliere italiano di etnia arbëresh."
+      },
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Fabio_Stassi.jpg/500px-Fabio_Stassi.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Fabio_Stassi.jpg",
+        "author": "Tomia~itwiki",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "appleUrl": null,
+      "died": null
+    },
+    "fetchedAt": "2026-12-07T15:24:15.667Z"
   },
   "fabio volo": {
     "value": {
@@ -3774,6 +3848,20 @@
       "died": null
     },
     "fetchedAt": "2026-10-24T04:44:07.102Z"
+  },
+  "gaetano savatteri": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Gaetano Savatteri",
+        "url": "https://it.wikipedia.org/wiki/Gaetano_Savatteri",
+        "extract": "Gaetano Savatteri (Milano, 7 giugno 1964) è un giornalista e scrittore italiano."
+      },
+      "photo": null,
+      "appleUrl": null,
+      "died": null
+    },
+    "fetchedAt": "2026-12-07T15:24:15.667Z"
   },
   "gavino zucca": {
     "value": {
@@ -5899,6 +5987,15 @@
     },
     "fetchedAt": "2026-11-11T05:20:28.542Z"
   },
+  "klaus brenner": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/klaus-brenner/1830496548",
+      "died": null
+    },
+    "fetchedAt": "2026-12-07T15:24:15.667Z"
+  },
   "l f koraline": {
     "value": {
       "wiki": null,
@@ -7483,6 +7580,15 @@
     },
     "fetchedAt": "2026-12-01T22:43:32.947Z"
   },
+  "mirco gasparotto": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/mirco-gasparotto/484016379",
+      "died": null
+    },
+    "fetchedAt": "2026-12-07T15:24:15.667Z"
+  },
   "mokumokuren": {
     "value": {
       "wiki": null,
@@ -8692,6 +8798,20 @@
     },
     "fetchedAt": "2026-10-26T04:49:46.161Z"
   },
+  "roberto alajmo": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Roberto Alajmo",
+        "url": "https://it.wikipedia.org/wiki/Roberto_Alajmo",
+        "extract": "Roberto Alajmo (Palermo, 20 dicembre 1959) è uno scrittore, giornalista e drammaturgo italiano."
+      },
+      "photo": null,
+      "appleUrl": null,
+      "died": null
+    },
+    "fetchedAt": "2026-12-07T15:24:15.667Z"
+  },
   "roberto burioni": {
     "value": {
       "wiki": {
@@ -9194,6 +9314,15 @@
       "died": 65
     },
     "fetchedAt": "2026-10-31T04:56:24.181Z"
+  },
+  "serena cappellozza": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": null,
+      "died": null
+    },
+    "fetchedAt": "2026-12-07T15:24:15.667Z"
   },
   "serena dandini": {
     "value": {
@@ -10221,6 +10350,20 @@
       "died": 2006
     },
     "fetchedAt": "2026-10-17T09:03:31.749Z"
+  },
+  "yael van der wouden": {
+    "value": {
+      "wiki": {
+        "lang": "en",
+        "title": "Yael van der Wouden",
+        "url": "https://en.wikipedia.org/wiki/Yael_van_der_Wouden",
+        "extract": "Yael van der Wouden (born 1987) is a Dutch writer. Her first novel, The Safekeep, was shortlisted for the 2024 Booker Prize, and won the 2025 Women's Prize for Fiction."
+      },
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/yael-van-der-wouden/1703169675",
+      "died": null
+    },
+    "fetchedAt": "2026-12-07T15:24:15.667Z"
   },
   "yann martel": {
     "value": {

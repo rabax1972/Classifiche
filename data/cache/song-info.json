@@ -1536,6 +1536,18 @@
     },
     "fetchedAt": "2026-10-17T07:37:13.425Z"
   },
+  "let it snow let it snow let it snow|dean martin": {
+    "value": {
+      "album": "Dino's Christmas",
+      "released": "1959-11-16",
+      "genre": "Natale: classici",
+      "durationMs": 115760,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/87/ee/3a/87ee3ae8-dc96-e287-6f1e-2332d4ae4c1d/13UAEIM07388.rgb.jpg/600x600bb.jpg",
+      "appleUrl": "https://music.apple.com/it/album/let-it-snow-let-it-snow-let-it-snow/1440830105?i=1440830243",
+      "wiki": null
+    },
+    "fetchedAt": "2026-12-07T15:23:14.049Z"
+  },
   "livia|gazzelle": {
     "value": {
       "album": "Livia",
@@ -2126,6 +2138,23 @@
     },
     "fetchedAt": "2026-10-17T07:29:18.012Z"
   },
+  "rockin around the christmas tree|brenda lee": {
+    "value": {
+      "album": "A Rockin’ Christmas With Brenda Lee - EP",
+      "released": "1995-01-01",
+      "genre": "Natale",
+      "durationMs": 123453,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d3/f6/68/d3f66832-665c-a0e7-3a70-fa8183658d85/23UM1IM17952.rgb.jpg/600x600bb.jpg",
+      "appleUrl": "https://music.apple.com/it/album/rockin-around-the-christmas-tree/1711704410?i=1711704411",
+      "wiki": {
+        "lang": "it",
+        "title": "Rockin' Around the Christmas Tree",
+        "url": "https://it.wikipedia.org/wiki/Rockin'_Around_the_Christmas_Tree",
+        "extract": "Rockin' Around the Christmas Tree è una celebre canzone rock-natalizia del 1958, scritta da Johnny Marks, interpretata da Brenda Lee e pubblicata sul singolo Rockin' Around the Christmas Tree/Papa Noël"
+      }
+    },
+    "fetchedAt": "2026-12-07T15:23:17.132Z"
+  },
   "romantica|ultimo": {
     "value": {
       "album": "ROMANTICA",
@@ -2159,6 +2188,23 @@
       }
     },
     "fetchedAt": "2026-10-17T07:37:29.683Z"
+  },
+  "santa tell me|ariana grande": {
+    "value": {
+      "album": "Santa Tell Me",
+      "released": "2013-12-13",
+      "genre": "Natale",
+      "durationMs": 204093,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/60/c8/2b/60c82b22-cd58-cdcd-5b51-6fad7a8b7055/14UMGIM55455.rgb.jpg/600x600bb.jpg",
+      "appleUrl": "https://music.apple.com/it/album/santa-tell-me/1444319981?i=1444319982",
+      "wiki": {
+        "lang": "it",
+        "title": "Santa Tell Me",
+        "url": "https://it.wikipedia.org/wiki/Santa_Tell_Me",
+        "extract": "Santa Tell Me è un singolo della cantante statunitense Ariana Grande, pubblicato il 24 novembre 2014 come quinto estratto dalla riedizione giapponese del primo EP Christmas Kisses e incluso nel secondo EP Christmas & Chill."
+      }
+    },
+    "fetchedAt": "2026-12-07T15:23:23.027Z"
   },
   "satellite con gemitaiz venerus promessa iako izi|mace": {
     "value": {
@@ -2270,6 +2316,23 @@
       "wiki": null
     },
     "fetchedAt": "2026-10-17T07:33:14.564Z"
+  },
+  "snowman|sia": {
+    "value": {
+      "album": "Everyday Is Christmas (Deluxe)",
+      "released": "2017-11-09",
+      "genre": "Natale",
+      "durationMs": 165900,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/85/c3/21/85c32113-1c4c-571c-7602-88f568d8081c/075679861016.jpg/600x600bb.jpg",
+      "appleUrl": "https://music.apple.com/it/album/snowman/1440098012?i=1440098017",
+      "wiki": {
+        "lang": "it",
+        "title": "Snowman (Sia)",
+        "url": "https://it.wikipedia.org/wiki/Snowman_(Sia)",
+        "extract": "Snowman è un singolo promozionale della cantante australiana Sia, pubblicato il 9 novembre 2017 e incluso nell'album natalizio Everyday Is Christmas."
+      }
+    },
+    "fetchedAt": "2026-12-07T15:23:25.696Z"
   },
   "sogno americano|artie 5ive": {
     "value": {
@@ -2649,6 +2712,23 @@
       "wiki": null
     },
     "fetchedAt": "2026-10-17T07:33:11.792Z"
+  },
+  "underneath the tree|kelly clarkson": {
+    "value": {
+      "album": "Wrapped In Red (Deluxe Version)",
+      "released": "2013-10-25",
+      "genre": "Natale",
+      "durationMs": 229638,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d8/e3/a5/d8e3a5f3-9296-07cc-9714-26069c01fd44/886448741190.jpg/600x600bb.jpg",
+      "appleUrl": "https://music.apple.com/it/album/underneath-the-tree/1537216364?i=1537216368",
+      "wiki": {
+        "lang": "it",
+        "title": "Underneath the Tree",
+        "url": "https://it.wikipedia.org/wiki/Underneath_the_Tree",
+        "extract": "Underneath the Tree è un singolo della cantante statunitense Kelly Clarkson, pubblicato nel 2013 ed estratto dal suo album natalizio Wrapped in Red.\n\nConsiderata dalla critica musicale una delle migliori canzoni natalizie del XXI secolo, il brano ha ottenuto successo commerciale nelle classifiche di vendita internazionali negli anni successivi alla sua pubblicazione, apparendo tra le prime dieci posizioni nelle classifiche di Australia, Canada, Germania, Regno Unito e Stati Uniti."
+      }
+    },
+    "fetchedAt": "2026-12-07T15:23:19.778Z"
   },
   "vdlc|sfera ebbasta": {
     "value": {

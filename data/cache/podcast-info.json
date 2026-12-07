@@ -1323,6 +1323,52 @@
     },
     "fetchedAt": "2026-12-05T13:29:43.871Z"
   },
+  "podcast:dpen crimini": {
+    "value": {
+      "appleUrl": "https://podcasts.apple.com/it/podcast/dpen-crimini/id1507448801",
+      "genres": [
+        "True crime"
+      ],
+      "episodes": 335,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b5/e8/c6/b5e8c67e-a488-9d26-4a0b-27640d3f583c/mza_4600444727411874338.jpg/600x600bb.jpg",
+      "feedUrl": "https://feeds.megaphone.fm/DPENPODCAST2708549029",
+      "description": "Racconteremo nel dettaglio alcuni dei crimini italiani più famosi e celebri la cui ricostruzione, anche a distanza di anni, non è ancora chiara. Cercheremo di fare chiarezza sulle ricostruzioni più agghiaccianti di omicidi che hanno sconvolto l'opinione pubblica italiana. In tutti questi crimini il colpevole non ha confessato e non esiste la certezza assoluta della colpevolezza degli indagati. Dpen Crimini vuole indagare le profondità più oscure dell'animo umano.",
+      "website": "https://dpenpodcast.wixsite.com/website",
+      "latest": [
+        {
+          "title": "Il Delitto di Via Levanna: l'Omicidio di Cristiano Aprile (parte 2)",
+          "date": "2026-12-06",
+          "seconds": 3495,
+          "url": null
+        },
+        {
+          "title": "Il Delitto di Via Levanna: l'omicidio di Cristiano Aprile (parte 1)",
+          "date": "2026-11-30",
+          "seconds": 3308,
+          "url": null
+        },
+        {
+          "title": "Valentina Salamone- La ragazza che non si è uccisa (parte 3)",
+          "date": "2026-11-23",
+          "seconds": 3001,
+          "url": null
+        },
+        {
+          "title": "Valentina Salamone- La ragazza che non si è uccisa (parte 2)",
+          "date": "2026-11-16",
+          "seconds": 3076,
+          "url": null
+        },
+        {
+          "title": "Valentina Salamone — La ragazza che non si è uccisa (Parte 1)",
+          "date": "2026-11-09",
+          "seconds": 3197,
+          "url": null
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-07T15:28:26.021Z"
+  },
   "podcast:elisa true crime": {
     "value": {
       "appleUrl": "https://podcasts.apple.com/it/podcast/elisa-true-crime/id1628126740",
@@ -2007,6 +2053,52 @@
       ]
     },
     "fetchedAt": "2026-12-03T04:02:58.739Z"
+  },
+  "podcast:illumina show": {
+    "value": {
+      "appleUrl": "https://podcasts.apple.com/it/podcast/illumina-show/id1809772659",
+      "genres": [
+        "Umorismo"
+      ],
+      "episodes": 58,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ff/a5/f2/ffa5f214-b71d-66ad-eefd-2da603519066/mza_3151973963532053214.jpg/600x600bb.jpg",
+      "feedUrl": "https://anchor.fm/s/b17245c8/podcast/rss",
+      "description": "Valdostani non troppo seri",
+      "website": "https://podcasters.spotify.com/pod/show/illumina-show",
+      "latest": [
+        {
+          "title": "LIVE! Confessioni ai MATRIMONI: la perpetua scoppiata, suore, invitati pericolosi, mentire ai preti",
+          "date": "2026-11-30",
+          "seconds": 5730,
+          "url": "https://podcasters.spotify.com/pod/show/illumina-show/episodes/LIVE--Confessioni-ai-MATRIMONI-la-perpetua-scoppiata--suore--invitati-pericolosi--mentire-ai-preti-e3t63jd"
+        },
+        {
+          "title": "LIVE! Le confessioni degli AVVOCATI: anziani performanti, vendette tra vicini e sciami d’api",
+          "date": "2026-11-16",
+          "seconds": 5005,
+          "url": "https://podcasters.spotify.com/pod/show/illumina-show/episodes/LIVE--Le-confessioni-degli-AVVOCATI-anziani-performanti--vendette-tra-vicini-e-sciami-dapi-e3sckv9"
+        },
+        {
+          "title": "LIVE! Le confessioni delle OSTETRICHE: domande dei papà, nomi assurdi e scene da sala parto",
+          "date": "2026-11-02",
+          "seconds": 5584,
+          "url": "https://podcasters.spotify.com/pod/show/illumina-show/episodes/LIVE--Le-confessioni-delle-OSTETRICHE-domande-dei-pap--nomi-assurdi-e-scene-da-sala-parto-e3rfk3e"
+        },
+        {
+          "title": "LIVE! Cagare nel bosco, Papa Ratzinger, i nostri algoritmi e Stephen Hawking",
+          "date": "2026-10-19",
+          "seconds": 4009,
+          "url": "https://podcasters.spotify.com/pod/show/illumina-show/episodes/LIVE--Cagare-nel-bosco--Papa-Ratzinger--i-nostri-algoritmi-e-Stephen-Hawking-e3qldh0"
+        },
+        {
+          "title": "Temptation, news estive, pavoni remigrati e live di Illumina",
+          "date": "2026-09-22",
+          "seconds": 3991,
+          "url": "https://podcasters.spotify.com/pod/show/illumina-show/episodes/Temptation--news-estive--pavoni-remigrati-e-live-di-Illumina-e3p6okf"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-07T15:28:23.005Z"
   },
   "podcast:indagini": {
     "value": {
@@ -3810,6 +3902,53 @@
       ]
     },
     "fetchedAt": "2026-12-06T13:38:02.006Z"
+  },
+  "podcast:the bsmt by gianluca gazzoli": {
+    "value": {
+      "appleUrl": "https://podcasts.apple.com/it/podcast/the-bsmt-by-gianluca-gazzoli/id1649904820",
+      "genres": [
+        "Cultura e società",
+        "Musica"
+      ],
+      "episodes": 760,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/80/2b/e8/802be832-1862-6a38-1b4f-3b819ab53dfa/mza_394471813939632872.jpg/600x600bb.jpg",
+      "feedUrl": "https://feeds.megaphone.fm/BSMT6291075949",
+      "description": "BSMT è un progetto nato per raccontare storie di ispirazione, punti di vista originali e conversazioni che lasciano il segno. Diversi format, un’unica visione: creare connessioni vere, attraverso le parole e i luoghi.\nPassa Dal BSMT è il cuore di tutto: una chiacchierata tra amici, nel Basement di Gianluca Gazzoli. Un luogo creativo dove si incontrano personaggi incredibili, legati da un solo filo conduttore: qualcosa di speciale da condividere. Attualità, sport, musica, spettacolo, scienza, imprenditoria… ogni episodio è un frammento di mondo raccontato a occhi negli occhi. Due nuove puntate ogni settimana, il lunedì e il giovedì.\nParliamone al BSMT prevede due ospiti che, accomunati da un tema filo conduttore dell’intera puntata, si siedono al tavolo insieme a Gianluca Gazzoli. Al centro, l’argomento di discussione dà vita a un dialogo autentico e stimolante arricchito da esperienze, racconti e visioni differenti.\nBSMT On The Map è la sua naturale evoluzione: usciamo dal Basement e andiamo noi a incontrare le persone nei luoghi che le hanno ispirate, formate, definite. Un nuovo modo di ascoltare e guardare le storie, a partire da chi le ha vissute davvero.",
+      "website": "https://podcasters.spotify.com/pod/show/gianluca-gazzoli",
+      "latest": [
+        {
+          "title": "VALENTINO ROSSI E GIORGIO TERRUZZI | Storie eterne in pista e fuori 🏁 | Parliamone al BSMT S01E01",
+          "date": "2026-12-07",
+          "seconds": 8647,
+          "url": null
+        },
+        {
+          "title": "Herbert Ballerina | L'AMICIZIA CON STEFANO DE MARTINO | Passa dal BSMT S06E21 Highlights",
+          "date": "2026-12-05",
+          "seconds": 146,
+          "url": "https://open.spotify.com/episode/60m47vJZQHWq6uywtzze49?si=-HjBH2ctRG26sbiN0fy13A&utm_source=copy-link"
+        },
+        {
+          "title": "Herbert Ballerina | IL MESSAGGIO DI CHECCO ZALONE | Passa dal BSMT S06E21 Highlights",
+          "date": "2026-12-04",
+          "seconds": 179,
+          "url": "https://open.spotify.com/episode/60m47vJZQHWq6uywtzze49?si=-HjBH2ctRG26sbiN0fy13A&utm_source=copy-link"
+        },
+        {
+          "title": "HERBERT BALLERINA | Voleva fare l'usciere, ora lo guardano milioni di persone | Passa dal BSMT S06E21",
+          "date": "2026-12-03",
+          "seconds": 5372,
+          "url": null
+        },
+        {
+          "title": "Ghemon | IL SIGNIFICATO DELL'AMORE | Passa dal BSMT S06E20 Highlights",
+          "date": "2026-12-02",
+          "seconds": 178,
+          "url": "https://open.spotify.com/episode/7dYrWfrmJILZDIvOESMsDV?si=XXr0avroTSmb0ps7mEQtSQ&utm_source=copy-link"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-07T15:28:19.964Z"
   },
   "podcast:the bull": {
     "value": {
