@@ -5354,6 +5354,44 @@
     },
     "fetchedAt": "2026-10-28T05:08:02.963Z"
   },
+  "matt duffer": {
+    "value": {
+      "tmdbId": 1179419,
+      "wiki": {
+        "lang": "it",
+        "title": "Matt e Ross Duffer",
+        "url": "https://it.wikipedia.org/wiki/Matt_e_Ross_Duffer",
+        "extract": "Matt Duffer (Durham, 15 febbraio 1984) e\n\nRoss Duffer (Durham, 15 febbraio 1984), più comunemente noti come Duffer Brothers, sono due registi, sceneggiatori e produttori televisivi statunitensi, noti per aver ideato la serie di fantascienza Netflix Stranger Things."
+      },
+      "bio": null,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Matt_%26_Ross_Duffer_%2836214184705%29.jpg/500px-Matt_%26_Ross_Duffer_%2836214184705%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Matt_%26_Ross_Duffer_(36214184705).jpg",
+        "author": "Gage Skidmore from Peoria, AZ, United States of America",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "tmdbPhoto": null,
+      "series": [
+        {
+          "id": 341243,
+          "title": "Other Worlds: Un'avventura di Stranger Things",
+          "year": null
+        },
+        {
+          "id": 342640,
+          "title": "Stranger Things: VHS Special Edition",
+          "year": "2026"
+        },
+        {
+          "id": 66732,
+          "title": "Stranger Things",
+          "year": "2016"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-08T15:36:42.421Z"
+  },
   "matt groening": {
     "value": {
       "tmdbId": 5741,
@@ -6922,6 +6960,44 @@
       ]
     },
     "fetchedAt": "2026-10-17T12:49:33.253Z"
+  },
+  "ross duffer": {
+    "value": {
+      "tmdbId": 1179422,
+      "wiki": {
+        "lang": "it",
+        "title": "Matt e Ross Duffer",
+        "url": "https://it.wikipedia.org/wiki/Matt_e_Ross_Duffer",
+        "extract": "Matt Duffer (Durham, 15 febbraio 1984) e\n\nRoss Duffer (Durham, 15 febbraio 1984), più comunemente noti come Duffer Brothers, sono due registi, sceneggiatori e produttori televisivi statunitensi, noti per aver ideato la serie di fantascienza Netflix Stranger Things."
+      },
+      "bio": null,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Matt_%26_Ross_Duffer_%2836214184705%29.jpg/500px-Matt_%26_Ross_Duffer_%2836214184705%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Matt_%26_Ross_Duffer_(36214184705).jpg",
+        "author": "Gage Skidmore from Peoria, AZ, United States of America",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "tmdbPhoto": null,
+      "series": [
+        {
+          "id": 341243,
+          "title": "Other Worlds: Un'avventura di Stranger Things",
+          "year": null
+        },
+        {
+          "id": 342640,
+          "title": "Stranger Things: VHS Special Edition",
+          "year": "2026"
+        },
+        {
+          "id": 66732,
+          "title": "Stranger Things",
+          "year": "2016"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-08T15:36:41.727Z"
   },
   "ryan murphy": {
     "value": {

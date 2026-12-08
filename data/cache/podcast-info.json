@@ -807,52 +807,51 @@
     },
     "fetchedAt": "2026-12-05T13:29:47.487Z"
   },
-  "podcast:crime e comedy": {
+  "podcast:crime scene podcast": {
     "value": {
-      "appleUrl": "https://podcasts.apple.com/it/podcast/crime-comedy/id1542508909",
+      "appleUrl": "https://podcasts.apple.com/it/podcast/crime-scene-podcast/id1839917426",
       "genres": [
-        "True crime",
-        "Umorismo"
+        "True crime"
       ],
-      "episodes": 373,
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/10/0c/f4/100cf4e5-a0a3-ac67-c024-e085a4f287dc/mza_7498123032788726818.jpg/600x600bb.jpg",
-      "feedUrl": "https://feeds.megaphone.fm/crimeandcomedy",
-      "description": "Due comici, appassionati di Crime e Serial Killer, hanno deciso di parlarne seriamente... o quasi: Marco Champier e Clara Campi parlano dei casi di True Crime più sorprendenti, dei Serial Killer più efferati e di altre cose divertenti.\nOgni domenica mattina una nuova puntata del Podcast, così potete cominciare la giornata di slancio e fare colazione con i baiocchi mentre ascoltate parlare di morti ammazzati.\nPatreon: https://www.patreon.com/crimeandcomedy\nSpotify: https://spoti.fi/3aNw5GE\nTwitch: https://www.twitch.tv/crimeandcomedy\nApple Podcast: https://apple.co/3dZxD2g\nAmazon Music: https://amzn.to/3nxSVHb\nGoogle Podcast: https://bit.ly/3eznngc\nTelegram: https://t.me/crimeandcomedy\nSito: https://www.crimeandcomedy.it\n—\nQuesto podcast fa parte dell'universo di VOIS. Per scoprire di più, segui @vois.fm su Instagram o visita il sito https://vois.fm/\n—\n📩 Per Collaborazioni o Sponsorship: sales@vois.fm",
-      "website": "https://crimeandcomedy.it",
+      "episodes": 62,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/09/15/66/091566b3-a67b-fb93-74ae-bab3ff18a5ee/mza_11987938713312787833.jpg/600x600bb.jpg",
+      "feedUrl": "https://www.spreaker.com/show/6737553/episodes/feed",
+      "description": "Crime Scene è il podcast che racconta storie vere di crimini, sparizioni e misteri irrisolti. Ogni episodio è un’indagine narrativa che ricostruisce i fatti, analizza i dettagli e dà voce alle domande che spesso restano senza risposta.",
+      "website": "https://www.spreaker.com/podcast/crime-scene-podcast--6737553",
       "latest": [
         {
-          "title": "Franklin Delano Floyd - La Ragazza nella Foto - 232",
-          "date": "2026-11-29",
-          "seconds": 10504,
-          "url": null
+          "title": "62 La Storia del Delitto di Vercelli",
+          "date": "2026-12-07",
+          "seconds": 2158,
+          "url": "https://www.spreaker.com/episode/62-la-storia-del-delitto-di-vercelli--76857325"
         },
         {
-          "title": "Kimberly Kessler - Una, Nessuna, Diciotto! - 231",
-          "date": "2026-11-22",
-          "seconds": 7200,
-          "url": null
+          "title": "61 La Storia di Gisella Orrù",
+          "date": "2026-11-23",
+          "seconds": 2149,
+          "url": "https://www.spreaker.com/episode/61-la-storia-di-gisella-orru--76534712"
         },
         {
-          "title": "Travis Lewis - Omicidi in Casa Snowden - 230",
-          "date": "2026-11-15",
-          "seconds": 6282,
-          "url": null
+          "title": "60 La Storia di Luigi Criscuolo",
+          "date": "2026-11-16",
+          "seconds": 2192,
+          "url": "https://www.spreaker.com/episode/60-la-storia-di-luigi-criscuolo--76393643"
         },
         {
-          "title": "Thor Christiansen - Il Killer delle Autostoppiste - 229",
-          "date": "2026-11-08",
-          "seconds": 5625,
-          "url": null
+          "title": "59 La Storia di Bianca Devins",
+          "date": "2026-11-09",
+          "seconds": 2222,
+          "url": "https://www.spreaker.com/episode/59-la-storia-di-bianca-devins--76250069"
         },
         {
-          "title": "John Hinkley Jr. - Lo Stalker di Jodie Foster - 228",
-          "date": "2026-11-01",
-          "seconds": 8069,
-          "url": null
+          "title": "58 La Storia del Purificatore di Anime",
+          "date": "2026-11-02",
+          "seconds": 1915,
+          "url": "https://www.spreaker.com/episode/58-la-storia-del-purificatore-di-anime--76088820"
         }
       ]
     },
-    "fetchedAt": "2026-11-30T15:37:28.963Z"
+    "fetchedAt": "2026-12-08T15:36:53.403Z"
   },
   "podcast:de core": {
     "value": {
@@ -2332,6 +2331,55 @@
     },
     "fetchedAt": "2026-12-04T05:21:01.123Z"
   },
+  "podcast:love bombing": {
+    "value": {
+      "appleUrl": "https://podcasts.apple.com/it/podcast/love-bombing-storie-di-manipolazione/id1546146233",
+      "genres": [
+        "Relazioni interpersonali",
+        "Cultura e società",
+        "Istruzione",
+        "Automiglioramento"
+      ],
+      "episodes": 42,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c3/b4/af/c3b4af1e-8991-4d8b-3618-aac65be5cf3e/mza_16714692478449253342.jpg/600x600bb.jpg",
+      "feedUrl": "https://feeds.megaphone.fm/love-bombing",
+      "description": "Love Bombing, letteralmente bombardamento d’amore. È una tecnica utilizzata da tutti i manipolatori mentali per irretire le loro vittime. E, che vi piaccia o no, nessuno ne è immune. Narcisisti patologici, adoratori di Satana, sette religiose, nuovi guru, esperti di marketing piramidale, istruttori che si nascondono dietro al suggestivo velo della new age, sembrano appartenere a mondi lontanissimi, ma tutti mettono in atto gli stessi meccanismi strategici per prendere all’amo nuovi adepti. A causa del Love Bombing, le vittime si fanno lentamente trascinare in un nuovo mondo, fatto di comprensione, energia, entusiasmo ed espansione. Alcuni si convincono di potere tutto, anche, per esempio, guarire da soli. Plagiati ﬁno al punto di restare senza niente. Salute, aﬀetti e soldi.\nRoberta Lippi analizzerà, anche con l’aiuto di chi ha a che fare con questi meccanismi psicologici ogni giorno, i segnali che servono a riconoscere le situazioni a rischio, raccogliendo le storie di persone che hanno vissuto sulla propria pelle cosa significhi entrare e uscire da una bruttissima storia, che lì per lì, sembrava una delle più belle avventure della vita.",
+      "website": null,
+      "latest": [
+        {
+          "title": "Ep. 42 | La bambina rapita",
+          "date": "2026-12-08",
+          "seconds": 4684,
+          "url": null
+        },
+        {
+          "title": "Ep. 40 | La ragazza alla pari",
+          "date": "2026-11-10",
+          "seconds": 4627,
+          "url": null
+        },
+        {
+          "title": "Ep. 39 | Il traditore seriale",
+          "date": "2026-10-13",
+          "seconds": 4118,
+          "url": null
+        },
+        {
+          "title": "Ep. 38 | Il call center",
+          "date": "2026-09-17",
+          "seconds": 3653,
+          "url": null
+        },
+        {
+          "title": "Ep. 37 | Il villaggio turistico",
+          "date": "2026-08-11",
+          "seconds": 3969,
+          "url": null
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-08T15:36:50.299Z"
+  },
   "podcast:ma perche": {
     "value": {
       "appleUrl": "https://podcasts.apple.com/it/podcast/ma-perch%C3%A9/id1666594164",
@@ -2476,45 +2524,45 @@
       "genres": [
         "Cultura e società"
       ],
-      "episodes": 939,
+      "episodes": 946,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/60/df/86/60df8673-646c-3f2a-f8b7-9760f600dde9/mza_14624240689900897619.jpg/600x600bb.jpg",
       "feedUrl": "https://www.omnycontent.com/d/playlist/60311b15-274a-4e3f-8ba9-ac3000834f37/79898bd7-e2b3-461d-ac48-b08c00647ce3/b231fed3-1e9e-4280-b585-b08c00647d45/podcast.rss",
       "description": "Miti da sfatare è una guida pratica per smontare le moltissime convinzioni che hanno influenzato le nostre vite sin da bambini e che, in molti casi, continuano ancora a condizionare. Il nostro obiettivo è quello di sfidare le nostre e le vostre certezze, offrendo un approccio basato su fonti autorevoli, ricerche approfondite e esperimenti concreti, al fine di promuovere una comprensione più accurata e informata della realtà. In ogni puntata analizzeremo un mito diverso: le sue origini storiche, quelle culturali, ma soprattutto la sua (spesso) totale infondatezza scientifica. Una possibile fonte per soddisfare la vostra sete di curiosità quotidiana o, se non altro, degli ottimi spunti di conversazione per ravvivare quelle cene piene di silenzi imbarazzanti che tutti odiamo.",
       "website": "https://video.repubblica.it/rss/miti-da-sfatare.rss",
       "latest": [
         {
-          "title": "Scusate il francesismo | 878",
-          "date": "2026-11-29",
-          "seconds": 463,
-          "url": "https://video.onepodcast.it/audioseries/miti-da-sfatare/scusate-il-francesismo-%7C-878/4890/4893"
+          "title": "Un freddo del trentadue | 885",
+          "date": "2026-12-07",
+          "seconds": 473,
+          "url": "https://video.onepodcast.it/audioseries/miti-da-sfatare/un-freddo-del-trentadue-%7C-885/4947/4950"
         },
         {
-          "title": "La casa di brezel | 876",
-          "date": "2026-11-26",
-          "seconds": 451,
-          "url": "https://video.onepodcast.it/audioseries/miti-da-sfatare/la-casa-di-brezel-%7C-876/4858/4861"
+          "title": "Dittatore estero preferito | 884",
+          "date": "2026-12-06",
+          "seconds": 554,
+          "url": "https://video.onepodcast.it/audioseries/miti-da-sfatare/dittatore-estero-preferito-%7C-884/4946/4949"
         },
         {
-          "title": "Il dindarolo della parolaccia | 875",
-          "date": "2026-11-25",
-          "seconds": 459,
-          "url": "https://video.onepodcast.it/audioseries/miti-da-sfatare/il-dindarolo-della-parolaccia-%7C-875/4857/4860"
+          "title": "Nirvana e Spongebob con Sabwayroll | 883",
+          "date": "2026-12-04",
+          "seconds": 496,
+          "url": "https://video.onepodcast.it/audioseries/miti-da-sfatare/nirvana-e-spongebob-con-sabwayroll-%7C-883/4926/4929"
         },
         {
-          "title": "Cani che mangiano erba | 874",
-          "date": "2026-11-24",
-          "seconds": 482,
-          "url": "https://video.onepodcast.it/audioseries/miti-da-sfatare/cani-che-mangiano-erba-%7C-874/4856/4859"
+          "title": "Il vero Squid game | 882",
+          "date": "2026-12-03",
+          "seconds": 462,
+          "url": "https://video.onepodcast.it/audioseries/miti-da-sfatare/il-vero-squid-game-%7C-882/4925/4928"
         },
         {
-          "title": "I cileni ripieni di zucchero | 873",
-          "date": "2026-11-23",
-          "seconds": 545,
-          "url": "https://video.onepodcast.it/audioseries/miti-da-sfatare/i-cileni-ripieni-di-zucchero-%7C-873/4855/4858"
+          "title": "L’uomo che faceva ridere tutti | 881",
+          "date": "2026-12-02",
+          "seconds": 560,
+          "url": "https://video.onepodcast.it/audioseries/miti-da-sfatare/l-uomo-che-faceva-ridere-tutti-%7C-881/4893/4896"
         }
       ]
     },
-    "fetchedAt": "2026-11-30T15:37:25.933Z"
+    "fetchedAt": "2026-12-08T15:36:56.348Z"
   },
   "podcast:nessun luogo e lontano": {
     "value": {
@@ -3510,6 +3558,19 @@
     },
     "fetchedAt": "2026-12-04T05:21:36.962Z"
   },
+  "podcast:spiegato da will": {
+    "value": {
+      "appleUrl": null,
+      "genres": [],
+      "episodes": null,
+      "cover": null,
+      "feedUrl": null,
+      "description": null,
+      "website": null,
+      "latest": []
+    },
+    "fetchedAt": "2026-12-08T15:36:47.360Z"
+  },
   "podcast:start": {
     "value": {
       "appleUrl": "https://podcasts.apple.com/it/podcast/start/id1502634775",
@@ -4137,19 +4198,6 @@
       ]
     },
     "fetchedAt": "2026-12-03T04:02:53.399Z"
-  },
-  "podcast:two humans in the loop": {
-    "value": {
-      "appleUrl": null,
-      "genres": [],
-      "episodes": null,
-      "cover": null,
-      "feedUrl": null,
-      "description": null,
-      "website": null,
-      "latest": []
-    },
-    "fetchedAt": "2026-11-30T15:37:22.919Z"
   },
   "podcast:un avvertimento prima di iniziare": {
     "value": {

@@ -3892,6 +3892,32 @@
     "value": null,
     "fetchedAt": "2026-10-18T17:53:25.841Z"
   },
+  "tt33175825": {
+    "value": {
+      "adult": false,
+      "backdrop_path": "/yPJyXYfDrlD7bEjAtTAQ8nqmRIf.jpg",
+      "genre_ids": [
+        16,
+        28,
+        12,
+        18
+      ],
+      "id": 1333100,
+      "title": "Attack on Titan: THE LAST ATTACK",
+      "original_language": "ja",
+      "original_title": "劇場版「進撃の巨人」完結編 THE LAST ATTACK",
+      "overview": "L'umanità ha sempre vissuto in silenzio, protetta da mura innalzate per difendersi dalla minaccia dei giganti, enormi creature mostruose. Il secolo di pace viene però distrutto da un attacco in città da parte di un gigante, che lascia il giovane Eren Yeager senza una madre e in cerca di vendetta.",
+      "popularity": 6.7613,
+      "poster_path": "/gzs2XMWatrPjVJputJUugbKA4Z.jpg",
+      "release_date": "2024-03-20",
+      "softcore": false,
+      "video": false,
+      "vote_average": 8.719,
+      "vote_count": 288,
+      "media_type": "movie"
+    },
+    "fetchedAt": "2026-12-08T15:31:34.649Z"
+  },
   "tt3322312": {
     "value": null,
     "fetchedAt": "2026-10-18T17:53:43.173Z"

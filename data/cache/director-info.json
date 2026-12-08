@@ -12779,6 +12779,89 @@
     },
     "fetchedAt": "2026-10-30T08:47:27.253Z"
   },
+  "john mctiernan": {
+    "value": {
+      "tmdbId": 1090,
+      "wiki": {
+        "lang": "it",
+        "title": "John McTiernan",
+        "url": "https://it.wikipedia.org/wiki/John_McTiernan",
+        "extract": "John Campbell McTiernan Jr. (Albany, 8 gennaio 1951) è un regista e produttore cinematografico statunitense."
+      },
+      "bio": null,
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/b2/John_McTiernan_Deauville_2014_3.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File:John_McTiernan_Deauville_2014_3.jpg",
+        "author": "Georges Biard",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "tmdbPhoto": null,
+      "films": [
+        {
+          "id": 1728376,
+          "title": "The Political Prosecutions of Karl Rove",
+          "year": "2008"
+        },
+        {
+          "id": 10782,
+          "title": "Basic",
+          "year": "2003"
+        },
+        {
+          "id": 11535,
+          "title": "Rollerball",
+          "year": "2002"
+        },
+        {
+          "id": 1911,
+          "title": "Il 13° guerriero",
+          "year": "1999"
+        },
+        {
+          "id": 913,
+          "title": "Gioco a due",
+          "year": "1999"
+        },
+        {
+          "id": 1572,
+          "title": "Die Hard - Duri a morire",
+          "year": "1995"
+        },
+        {
+          "id": 9593,
+          "title": "Last Action Hero - L'ultimo grande eroe",
+          "year": "1993"
+        },
+        {
+          "id": 9096,
+          "title": "Mato Grosso",
+          "year": "1992"
+        },
+        {
+          "id": 1669,
+          "title": "Caccia a Ottobre Rosso",
+          "year": "1990"
+        },
+        {
+          "id": 562,
+          "title": "Trappola di cristallo",
+          "year": "1988"
+        },
+        {
+          "id": 106,
+          "title": "Predator",
+          "year": "1987"
+        },
+        {
+          "id": 26725,
+          "title": "Nomads",
+          "year": "1986"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-08T15:32:34.683Z"
+  },
   "john schlesinger": {
     "value": {
       "tmdbId": 19304,

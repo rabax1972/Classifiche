@@ -39653,6 +39653,108 @@
     },
     "fetchedAt": "2026-10-18T09:33:09.502Z"
   },
+  "trappola di cristallo|john mctiernan 1988": {
+    "value": {
+      "tmdbId": 562,
+      "title": "Trappola di cristallo",
+      "overview": "Durante la tradizionale festa di natale, un gruppo di terroristi prende in ostaggio i dipendenti di una multinazionale giapponese all'interno di un modernissimo grattacielo. John McClane, poliziotto, però sfugge ai terroristi e grazie all'aiuto dei nascondigli naturali del grattacielo conduce una battaglia solitaria per portare in salvo gli ostaggi, tra i quali si trova anche la moglie.",
+      "overviewLang": "it",
+      "tagline": "40 piani di pura avventura!",
+      "originalTitle": "Die Hard",
+      "genres": [
+        "Azione",
+        "Thriller"
+      ],
+      "runtime": 131,
+      "released": "1988-09-29",
+      "vote": 7.8,
+      "votes": 12959,
+      "poster": "https://image.tmdb.org/t/p/w500/xnl0dQUHLPvJl6ezNIs9S88E22H.jpg",
+      "directors": [
+        {
+          "id": 1090,
+          "name": "John McTiernan"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Bruce Willis",
+          "character": "John McClane"
+        },
+        {
+          "name": "Alan Rickman",
+          "character": "Hans Gruber"
+        },
+        {
+          "name": "Александр Годунов",
+          "character": "Karl"
+        },
+        {
+          "name": "Bonnie Bedelia",
+          "character": "Holly Gennaro McClane"
+        },
+        {
+          "name": "Reginald VelJohnson",
+          "character": "Al Powell"
+        },
+        {
+          "name": "Paul Gleason",
+          "character": "Dwayne Robinson"
+        },
+        {
+          "name": "De'voreaux White",
+          "character": "Argyle"
+        },
+        {
+          "name": "William Atherton",
+          "character": "Richard Thornburg"
+        }
+      ],
+      "trailer": "QEZSjt0wLn8",
+      "watch": {
+        "link": "https://www.themoviedb.org/movie/562-die-hard/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Disney Plus",
+            "logo": "https://image.tmdb.org/t/p/w92/5eZ872CghnHFLB1j8grszbrx0dx.png"
+          },
+          {
+            "name": "Timvision",
+            "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+          }
+        ],
+        "rent": [
+          {
+            "name": "Apple TV Store",
+            "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+          },
+          {
+            "name": "Timvision",
+            "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+          },
+          {
+            "name": "Rakuten TV",
+            "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+          }
+        ],
+        "buy": [
+          {
+            "name": "Apple TV Store",
+            "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+          },
+          {
+            "name": "Timvision",
+            "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+          },
+          {
+            "name": "Rakuten TV",
+            "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+          }
+        ]
+      }
+    },
+    "fetchedAt": "2026-12-08T15:32:33.660Z"
+  },
   "tre passi|francesco scandroglio 2026": {
     "value": {
       "tmdbId": 1790279,

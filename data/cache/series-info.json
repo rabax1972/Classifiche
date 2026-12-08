@@ -16806,6 +16806,152 @@
     },
     "fetchedAt": "2026-12-01T22:47:45.686Z"
   },
+  "scrubs medici ai primi ferri|bill lawrence 2001": {
+    "value": {
+      "tmdbId": 4556,
+      "title": "Scrubs - Medici ai primi ferri",
+      "overview": "John Dorian, conosciuto come JD, è un vero mattacchione. Lui, così come i suoi migliori amici Turk ed Elliot, sta cercando di diventare un bravo dottore, questo grazie anche ai preziosi consigli del Dr. Cox e del Dr. Kelso, i quali spesso si prendono gioco di lui per il suo carattere particolarmente sensibile. Alle sue giornate strampalate si aggiungono l'infermiera Carla, innamorata di Turk, e l'inserviente, il quale non gli dà mai un attimo di pace.",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": "Scrubs",
+      "genres": [
+        "Commedia"
+      ],
+      "episodeRuntime": 24,
+      "firstAired": "2001-10-02",
+      "lastAired": "2010-03-17",
+      "status": "Canceled",
+      "seasons": 9,
+      "episodes": 181,
+      "seasonList": [
+        {
+          "n": 1,
+          "name": "Stagione 1",
+          "date": "2001-10-02",
+          "episodes": 24
+        },
+        {
+          "n": 2,
+          "name": "Stagione 2",
+          "date": "2002-09-26",
+          "episodes": 22
+        },
+        {
+          "n": 3,
+          "name": "Stagione 3",
+          "date": "2003-10-02",
+          "episodes": 22
+        },
+        {
+          "n": 4,
+          "name": "Stagione 4",
+          "date": "2004-08-31",
+          "episodes": 25
+        },
+        {
+          "n": 5,
+          "name": "Stagione 5",
+          "date": "2006-01-03",
+          "episodes": 24
+        },
+        {
+          "n": 6,
+          "name": "Stagione 6",
+          "date": "2006-11-30",
+          "episodes": 22
+        },
+        {
+          "n": 7,
+          "name": "Stagione 7",
+          "date": "2007-10-25",
+          "episodes": 11
+        },
+        {
+          "n": 8,
+          "name": "Stagione 8",
+          "date": "2009-01-06",
+          "episodes": 18
+        },
+        {
+          "n": 9,
+          "name": "Stagione 9 - Med School",
+          "date": "2009-12-01",
+          "episodes": 13
+        },
+        {
+          "n": 0,
+          "name": "Speciali",
+          "date": "2003-04-24",
+          "episodes": 77
+        }
+      ],
+      "nextEpisode": null,
+      "networks": [
+        "ABC",
+        "NBC"
+      ],
+      "vote": 8.2,
+      "votes": 339,
+      "poster": "https://image.tmdb.org/t/p/w500/TTMDjYRpq5ZBbBLDNVPscvqel3.jpg",
+      "creators": [
+        {
+          "id": 1216859,
+          "name": "Bill Lawrence"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Zach Braff",
+          "character": "John 'J.D.' Dorian"
+        },
+        {
+          "name": "Donald Faison",
+          "character": "Christopher Turk"
+        },
+        {
+          "name": "John C. McGinley",
+          "character": "Perry Cox"
+        },
+        {
+          "name": "Sarah Chalke",
+          "character": "Elliot Reid"
+        },
+        {
+          "name": "Judy Reyes",
+          "character": "Carla Espinosa"
+        },
+        {
+          "name": "Ken Jenkins",
+          "character": "Bob Kelso"
+        },
+        {
+          "name": "Neil Flynn",
+          "character": "Janitor"
+        },
+        {
+          "name": "Eliza Coupe",
+          "character": "Denise Mahoney"
+        }
+      ],
+      "trailer": null,
+      "watch": {
+        "link": "https://www.themoviedb.org/tv/4556-scrubs/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Disney Plus",
+            "logo": "https://image.tmdb.org/t/p/w92/5eZ872CghnHFLB1j8grszbrx0dx.png"
+          },
+          {
+            "name": "Timvision",
+            "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+          }
+        ],
+        "rent": [],
+        "buy": []
+      }
+    },
+    "fetchedAt": "2026-12-08T15:36:41.077Z"
+  },
   "seinfeld|jerry seinfeld": {
     "value": {
       "tmdbId": 1400,
@@ -18643,6 +18789,123 @@
       }
     },
     "fetchedAt": "2026-10-18T14:25:23.941Z"
+  },
+  "stranger things|ross duffer": {
+    "value": {
+      "tmdbId": 66732,
+      "title": "Stranger Things",
+      "overview": "La scomparsa di un ragazzino in una cittadina porta alla luce un mistero in cui si mescolano esperimenti segreti, spaventose forze soprannaturali e una strana bambina.",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": null,
+      "genres": [
+        "Action & Adventure",
+        "Mistero",
+        "Sci-Fi & Fantasy"
+      ],
+      "episodeRuntime": 129,
+      "firstAired": "2016-07-15",
+      "lastAired": "2025-12-31",
+      "status": "Ended",
+      "seasons": 5,
+      "episodes": 42,
+      "seasonList": [
+        {
+          "n": 1,
+          "name": "Stagione 1",
+          "date": "2016-07-15",
+          "episodes": 8
+        },
+        {
+          "n": 2,
+          "name": "Stagione 2",
+          "date": "2017-10-27",
+          "episodes": 9
+        },
+        {
+          "n": 3,
+          "name": "Stagione 3",
+          "date": "2019-07-04",
+          "episodes": 8
+        },
+        {
+          "n": 4,
+          "name": "Stagione 4",
+          "date": "2022-05-27",
+          "episodes": 9
+        },
+        {
+          "n": 5,
+          "name": "Stagione 5",
+          "date": "2025-11-26",
+          "episodes": 8
+        }
+      ],
+      "nextEpisode": null,
+      "networks": [
+        "Netflix"
+      ],
+      "vote": 8.5,
+      "votes": 22225,
+      "poster": "https://image.tmdb.org/t/p/w500/uOOtwVbSr4QDjAGIifLDwpb2Pdl.jpg",
+      "creators": [
+        {
+          "id": 1179422,
+          "name": "Ross Duffer"
+        },
+        {
+          "id": 1179419,
+          "name": "Matt Duffer"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Winona Ryder",
+          "character": "Joyce Byers"
+        },
+        {
+          "name": "David Harbour",
+          "character": "Jim Hopper"
+        },
+        {
+          "name": "Millie Bobby Brown",
+          "character": "Eleven / Jane Hopper"
+        },
+        {
+          "name": "Finn Wolfhard",
+          "character": "Mike Wheeler"
+        },
+        {
+          "name": "Gaten Matarazzo",
+          "character": "Dustin Henderson"
+        },
+        {
+          "name": "Caleb McLaughlin",
+          "character": "Lucas Sinclair"
+        },
+        {
+          "name": "Noah Schnapp",
+          "character": "Will Byers"
+        },
+        {
+          "name": "Sadie Sink",
+          "character": "Max Mayfield"
+        }
+      ],
+      "trailer": "05EcLX-L1qA",
+      "watch": {
+        "link": "https://www.themoviedb.org/tv/66732-stranger-things/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          }
+        ],
+        "rent": [],
+        "buy": []
+      }
+    },
+    "fetchedAt": "2026-12-08T15:36:40.878Z"
   },
   "succession|jesse armstrong 2018": {
     "value": {
