@@ -1152,6 +1152,20 @@
     },
     "fetchedAt": "2026-11-09T05:19:22.880Z"
   },
+  "antonio fusco": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Antonio Fusco (scrittore)",
+        "url": "https://it.wikipedia.org/wiki/Antonio_Fusco_(scrittore)",
+        "extract": "Antonio Fusco (Napoli, 20 luglio 1964) è uno scrittore italiano."
+      },
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/antonio-fusco/305406936",
+      "died": null
+    },
+    "fetchedAt": "2026-12-09T17:57:48.882Z"
+  },
   "antonio lanzetta": {
     "value": {
       "wiki": {
@@ -1665,6 +1679,15 @@
       "died": null
     },
     "fetchedAt": "2026-11-26T13:59:02.302Z"
+  },
+  "brigitte knightley": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/brigitte-knightley/1735553657",
+      "died": null
+    },
+    "fetchedAt": "2026-12-09T17:57:48.882Z"
   },
   "brittney sahin": {
     "value": {
@@ -2535,6 +2558,15 @@
     },
     "fetchedAt": "2026-11-12T12:47:02.884Z"
   },
+  "daniel lumera": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": null,
+      "died": null
+    },
+    "fetchedAt": "2026-12-09T17:57:48.882Z"
+  },
   "daniel silva": {
     "value": {
       "wiki": {
@@ -2563,6 +2595,15 @@
       "died": null
     },
     "fetchedAt": "2026-11-12T12:47:02.884Z"
+  },
+  "daniele capuano": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/daniele-capuano/1514949612",
+      "died": null
+    },
+    "fetchedAt": "2026-12-09T17:57:48.882Z"
   },
   "danielle steel": {
     "value": {
@@ -3048,6 +3089,15 @@
       "died": null
     },
     "fetchedAt": "2026-10-27T04:47:39.585Z"
+  },
+  "elizabeth o roark": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/elizabeth-oroark/1125578638",
+      "died": null
+    },
+    "fetchedAt": "2026-12-09T17:57:48.882Z"
   },
   "elizabeth strout": {
     "value": {
@@ -3757,6 +3807,15 @@
     },
     "fetchedAt": "2026-10-21T04:48:51.364Z"
   },
+  "franco berrino": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": null,
+      "died": null
+    },
+    "fetchedAt": "2026-12-09T17:57:48.882Z"
+  },
   "francois mauriac": {
     "value": {
       "wiki": {
@@ -3934,6 +3993,26 @@
       "died": null
     },
     "fetchedAt": "2026-12-07T15:24:15.667Z"
+  },
+  "galit atlas": {
+    "value": {
+      "wiki": {
+        "lang": "en",
+        "title": "Galit Atlas",
+        "url": "https://en.wikipedia.org/wiki/Galit_Atlas",
+        "extract": "Galit Atlas (born September 12, 1971) is a relational psychoanalyst who has written about the place of intimacy and desire in contemporary theory and practice."
+      },
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Galit_Atlas.jpg/500px-Galit_Atlas.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Galit_Atlas.jpg",
+        "author": "Woil Serna",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      },
+      "appleUrl": "https://books.apple.com/it/artist/galit-atlas/1053054027",
+      "died": null
+    },
+    "fetchedAt": "2026-12-09T17:57:48.882Z"
   },
   "gavino zucca": {
     "value": {
@@ -6211,6 +6290,15 @@
     },
     "fetchedAt": "2026-11-06T05:08:51.800Z"
   },
+  "letizia cherubino": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/letizia-cherubino/1174074968",
+      "died": null
+    },
+    "fetchedAt": "2026-12-09T17:57:48.882Z"
+  },
   "lev nikolaevic tolstoj": {
     "value": {
       "wiki": {
@@ -6349,6 +6437,15 @@
       "died": null
     },
     "fetchedAt": "2026-10-21T04:48:51.364Z"
+  },
+  "lisa graf": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/lisa-graf/1085166483",
+      "died": null
+    },
+    "fetchedAt": "2026-12-09T17:57:48.882Z"
   },
   "lisa jewell": {
     "value": {
@@ -7671,6 +7768,15 @@
       "died": null
     },
     "fetchedAt": "2026-12-01T22:43:32.947Z"
+  },
+  "miranda james": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/miranda-james/423677022",
+      "died": null
+    },
+    "fetchedAt": "2026-12-09T17:57:48.882Z"
   },
   "mirco gasparotto": {
     "value": {
@@ -10061,6 +10167,35 @@
       "died": null
     },
     "fetchedAt": "2026-10-30T04:59:45.764Z"
+  },
+  "triona walsh": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/tr%C3%ADona-walsh/1667034991",
+      "died": null
+    },
+    "fetchedAt": "2026-12-09T17:57:48.882Z"
+  },
+  "tsutomu nihei": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Tsutomu Nihei",
+        "url": "https://it.wikipedia.org/wiki/Tsutomu_Nihei",
+        "extract": "Tsutomu Nihei (弐瓶 勉?, Nihei Tsutomu; Fukushima, 26 febbraio 1971) è un fumettista giapponese."
+      },
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Tsutomu_Nihei_-_Lucca_Comics_%26_Games_2015.JPG/500px-Tsutomu_Nihei_-_Lucca_Comics_%26_Games_2015.JPG?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Tsutomu_Nihei_-_Lucca_Comics_%26_Games_2015.JPG",
+        "author": "Niccolò Caranti",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "appleUrl": "https://books.apple.com/it/artist/tsutomu-nihei/722248657",
+      "died": null
+    },
+    "fetchedAt": "2026-12-09T17:57:48.882Z"
   },
   "umberto eco": {
     "value": {

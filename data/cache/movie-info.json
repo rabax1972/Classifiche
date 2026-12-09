@@ -3494,6 +3494,73 @@
     },
     "fetchedAt": "2026-10-18T09:33:09.333Z"
   },
+  "avengers doomsday|joe russo": {
+    "value": {
+      "tmdbId": 1003596,
+      "title": "Avengers: Doomsday",
+      "overview": "Gli universi collidono e la Saga del Multiverso dà inizio al suo capitolo finale in Avengers: Doomsday dei Marvel Studios. Amati eroi di tre universi distinti saranno messi su una rotta di collisione mortale e dovranno affrontare una minaccia esistenziale diversa da qualsiasi cosa abbiano mai incontrato. Questo epico film getterà le basi per il futuro del Marvel Cinematic Universe.",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": null,
+      "genres": [
+        "Fantascienza",
+        "Azione",
+        "Avventura"
+      ],
+      "runtime": 151,
+      "released": "2026-12-16",
+      "vote": null,
+      "votes": 0,
+      "poster": "https://image.tmdb.org/t/p/w500/6uOkzW0gF1ANWz2flhwXfTUQuLY.jpg",
+      "directors": [
+        {
+          "id": 19272,
+          "name": "Joe Russo"
+        },
+        {
+          "id": 19271,
+          "name": "Anthony Russo"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Robert Downey Jr.",
+          "character": "Victor von Doom  / Doctor Doom"
+        },
+        {
+          "name": "Chris Evans",
+          "character": "Steve Rogers"
+        },
+        {
+          "name": "Chris Hemsworth",
+          "character": "Thor"
+        },
+        {
+          "name": "Pedro Pascal",
+          "character": "Reed Richards / Mister Fantastic"
+        },
+        {
+          "name": "Paul Rudd",
+          "character": "Scott Lang / Ant-Man"
+        },
+        {
+          "name": "Anthony Mackie",
+          "character": "Sam Wilson / Captain America"
+        },
+        {
+          "name": "Florence Pugh",
+          "character": "Yelena Belova"
+        },
+        {
+          "name": "Vanessa Kirby",
+          "character": "Sue Storm / Invisible Woman"
+        }
+      ],
+      "trailer": "tdhPMRtwRik",
+      "watch": null
+    },
+    "fetchedAt": "2026-12-09T17:57:49.611Z"
+  },
   "avengers endgame|anthony russo": {
     "value": {
       "tmdbId": 299534,
@@ -7036,6 +7103,121 @@
     },
     "fetchedAt": "2026-11-11T05:20:29.572Z"
   },
+  "constantine|": {
+    "value": {
+      "tmdbId": 561,
+      "title": "Constantine",
+      "overview": "John Constantine è un insolente detective del soprannaturale che è stato letteralmente all'inferno e poi tornato sulla terra. Quando Constantine inizia a collaborare con la poliziotta Angela Dodson per risolvere il misterioso suicidio della sorella gemella, le indagini li portano in un mondo di demoni ed angeli che esiste dietro la facciata della Los Angeles contemporanea. Coinvolti in una catastrofica serie di eventi soprannaturali, i due si legano l'un l'altra nella ricerca della pace ad ogni costo.",
+      "overviewLang": "it",
+      "tagline": "La sfida tra Inferno e Paradiso si decide sulla Terra",
+      "originalTitle": null,
+      "genres": [
+        "Fantasy",
+        "Azione",
+        "Horror"
+      ],
+      "runtime": 121,
+      "released": "2005-02-25",
+      "vote": 7.2,
+      "votes": 8811,
+      "poster": "https://image.tmdb.org/t/p/w500/5HKF84aecm3WSrtxWGpDOWrbCXK.jpg",
+      "directors": [
+        {
+          "id": 10943,
+          "name": "Francis Lawrence"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Keanu Reeves",
+          "character": "John Constantine"
+        },
+        {
+          "name": "Rachel Weisz",
+          "character": "Angela Dodson / Isabel Dodson"
+        },
+        {
+          "name": "Shia LaBeouf",
+          "character": "Chas Kramer"
+        },
+        {
+          "name": "Djimon Hounsou",
+          "character": "Midnite"
+        },
+        {
+          "name": "Max Baker",
+          "character": "Beeman"
+        },
+        {
+          "name": "Pruitt Taylor Vince",
+          "character": "Father Hennessy"
+        },
+        {
+          "name": "Gavin Rossdale",
+          "character": "Balthazar"
+        },
+        {
+          "name": "Tilda Swinton",
+          "character": "Gabriel"
+        }
+      ],
+      "trailer": "QpsQKvVPK5U",
+      "watch": {
+        "link": "https://www.themoviedb.org/movie/561-constantine/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          }
+        ],
+        "rent": [
+          {
+            "name": "Apple TV Store",
+            "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+          },
+          {
+            "name": "Timvision",
+            "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+          },
+          {
+            "name": "Rakuten TV",
+            "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+          },
+          {
+            "name": "Amazon Video",
+            "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+          },
+          {
+            "name": "CHILI",
+            "logo": "https://image.tmdb.org/t/p/w92/xfDy4aGaOqbUqKPVQobjoJ9ZsSs.png"
+          }
+        ],
+        "buy": [
+          {
+            "name": "Apple TV Store",
+            "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+          },
+          {
+            "name": "Timvision",
+            "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+          },
+          {
+            "name": "Rakuten TV",
+            "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+          },
+          {
+            "name": "Amazon Video",
+            "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+          },
+          {
+            "name": "CHILI",
+            "logo": "https://image.tmdb.org/t/p/w92/xfDy4aGaOqbUqKPVQobjoJ9ZsSs.png"
+          }
+        ]
+      }
+    },
+    "fetchedAt": "2026-12-09T17:57:50.455Z"
+  },
   "contra el huracan|jorge michel grau 2026": {
     "value": {
       "tmdbId": 1780005,
@@ -8980,6 +9162,68 @@
     },
     "fetchedAt": "2026-10-18T17:56:53.188Z"
   },
+  "dune parte tre|denis villeneuve 2026": {
+    "value": {
+      "tmdbId": 1170608,
+      "title": "Dune - Parte tre",
+      "overview": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità. Sposato con la principessa Irulan ma innamorato di Chani, Paul non riesce ad avere figli a causa di un complotto delle Bene Gesserit. Intanto queste, insieme alla Gilda Spaziale e ai Tleilaxu, tramano per eliminarlo.",
+      "overviewLang": "it",
+      "tagline": "L'epica conclusione.",
+      "originalTitle": "Dune: Part Three",
+      "genres": [
+        "Fantascienza",
+        "Avventura"
+      ],
+      "runtime": 150,
+      "released": "2026-12-16",
+      "vote": null,
+      "votes": 0,
+      "poster": "https://image.tmdb.org/t/p/w500/7TuK5ltI7fdjHz5XsbkbnzFcU7Z.jpg",
+      "directors": [
+        {
+          "id": 137427,
+          "name": "Denis Villeneuve"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Timothée Chalamet",
+          "character": "Paul Atreides"
+        },
+        {
+          "name": "Zendaya",
+          "character": "Chani"
+        },
+        {
+          "name": "Jason Momoa",
+          "character": "Hayt"
+        },
+        {
+          "name": "Florence Pugh",
+          "character": "Princess Irulan"
+        },
+        {
+          "name": "Rebecca Ferguson",
+          "character": "Lady Jessica"
+        },
+        {
+          "name": "Isaach de Bankolé",
+          "character": "Farok"
+        },
+        {
+          "name": "Charlotte Rampling",
+          "character": "Reverend Mother Mohiam"
+        },
+        {
+          "name": "Anya Taylor-Joy",
+          "character": "Alia Atreides"
+        }
+      ],
+      "trailer": "hqO8w77vMpE",
+      "watch": null
+    },
+    "fetchedAt": "2026-12-09T17:57:49.712Z"
+  },
   "dune|denis villeneuve 2021": {
     "value": {
       "tmdbId": 438631,
@@ -9576,6 +9820,68 @@
       }
     },
     "fetchedAt": "2026-10-30T08:47:26.372Z"
+  },
+  "exit 8|2026": {
+    "value": {
+      "tmdbId": 1408208,
+      "title": "Exit 8",
+      "overview": "Un uomo intrappolato in un infinito corridoio sterile della metropolitana si mette alla ricerca dell'uscita 8. Le regole della sua ricerca sono semplici: non trascurare nulla che sia fuori dall'ordinario. Se scopri un'anomalia, torna immediatamente indietro. Se non la trovi, prosegui. Poi esci dall'uscita 8. Ma anche una sola svista lo riporterà al punto di partenza. Riuscirà mai a raggiungere il suo obiettivo e a fuggire da questo corridoio infinito?",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": "８番出口",
+      "genres": [
+        "Horror",
+        "Mistero"
+      ],
+      "runtime": 95,
+      "released": "2026-04-23",
+      "vote": 7,
+      "votes": 960,
+      "poster": "https://image.tmdb.org/t/p/w500/7IkfaPA5v3PmACvfebQkpubHOy1.jpg",
+      "directors": [
+        {
+          "id": 237364,
+          "name": "川村元気"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Kazunari Ninomiya",
+          "character": "Lost Man"
+        },
+        {
+          "name": "河内大和",
+          "character": "Walking Man"
+        },
+        {
+          "name": "浅沼成",
+          "character": "The Boy"
+        },
+        {
+          "name": "花瀬琴音",
+          "character": "High School Student"
+        },
+        {
+          "name": "小松菜奈",
+          "character": "Lost Man's Partner"
+        },
+        {
+          "name": "大塚ヒロタ",
+          "character": "Screaming Man on Train"
+        },
+        {
+          "name": "中島多羅",
+          "character": "Mother on Train"
+        },
+        {
+          "name": "曽田怜央",
+          "character": "Child"
+        }
+      ],
+      "trailer": "Jy1HIBaKivc",
+      "watch": null
+    },
+    "fetchedAt": "2026-12-09T17:57:49.828Z"
   },
   "f1 il film|joseph kosinski 2025": {
     "value": {
@@ -15946,6 +16252,69 @@
     },
     "fetchedAt": "2026-10-18T09:33:10.136Z"
   },
+  "il corsetto|louis clichy 2026": {
+    "value": {
+      "tmdbId": 947493,
+      "title": "Il corsetto",
+      "overview": "11-year-old Christophe tries to live up to his rigid and distant father on the family farm in rural France. But the young boy starts to lean over and collapse without warning — on the tractor, at school, at dinner... A doctor finds the solution: Christophe must wear an iron corset to keep himself upright. Forced to reinvent his life away from the farm, Christophe discovers a new passion for music, meets a new friend, and follows her into his first mischief.",
+      "overviewLang": "en",
+      "tagline": null,
+      "originalTitle": "Le Corset",
+      "genres": [
+        "Animazione",
+        "Dramma",
+        "Famiglia"
+      ],
+      "runtime": 90,
+      "released": "2026-12-10",
+      "vote": 8.2,
+      "votes": 66,
+      "poster": "https://image.tmdb.org/t/p/w500/lPZw3Wi90kehMvcCzSFLgaS7PU2.jpg",
+      "directors": [
+        {
+          "id": 1397397,
+          "name": "Louis Clichy"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Gary Clichy",
+          "character": "Christophe (voice)"
+        },
+        {
+          "name": "Rod Paradot",
+          "character": "JB (voice)"
+        },
+        {
+          "name": "Dimitri Colas",
+          "character": "Jean (voice)"
+        },
+        {
+          "name": "Aurélie Vassort",
+          "character": "Catherine (voice)"
+        },
+        {
+          "name": "Brune Moulin",
+          "character": "Clara (voice)"
+        },
+        {
+          "name": "Alexandre Astier",
+          "character": "Michel (voice)"
+        },
+        {
+          "name": "Jean-Pascal Zadi",
+          "character": "The Priest (voice)"
+        },
+        {
+          "name": "Antoine Philippe",
+          "character": "Alcide (voice)"
+        }
+      ],
+      "trailer": "RwqnXCS-SPE",
+      "watch": null
+    },
+    "fetchedAt": "2026-12-09T17:57:50.144Z"
+  },
   "il diavolo veste prada 2|david frankel 2026": {
     "value": {
       "tmdbId": 1314481,
@@ -18918,6 +19287,79 @@
       }
     },
     "fetchedAt": "2026-12-04T05:15:59.814Z"
+  },
+  "in a holidaze|": {
+    "value": {
+      "tmdbId": 1588626,
+      "title": "In a Holidaze - Un Natale tutto da rifare",
+      "overview": "Dopo aver commesso un errore romantico di proporzioni epiche, una ventenne sconclusionata si ritrova intrappolata in un loop temporale festivo ed è costretta a rivivere lo stesso Natale nella baita di famiglia finché non scopre cosa la rende davvero felice.",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": "In a Holidaze",
+      "genres": [
+        "Romance",
+        "Commedia",
+        "Fantasy"
+      ],
+      "runtime": 107,
+      "released": "2026-12-02",
+      "vote": 7,
+      "votes": 25,
+      "poster": "https://image.tmdb.org/t/p/w500/9RxHuUiCCpBll6fUgjK92hJlfyY.jpg",
+      "directors": [
+        {
+          "id": 64731,
+          "name": "Tiffany Paulsen"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Maddie Ziegler",
+          "character": "Mae"
+        },
+        {
+          "name": "Graham Phillips",
+          "character": "Andrew"
+        },
+        {
+          "name": "Rob Lowe",
+          "character": "Benny"
+        },
+        {
+          "name": "Elias Kacavas",
+          "character": "Theo"
+        },
+        {
+          "name": "Patton Oswalt",
+          "character": "Dan"
+        },
+        {
+          "name": "Jackie Sandler",
+          "character": "Elyse"
+        },
+        {
+          "name": "Gil Bellows",
+          "character": "Ricky"
+        },
+        {
+          "name": "Andrea Anders",
+          "character": "Rita"
+        }
+      ],
+      "trailer": "bud_Do1NJoo",
+      "watch": {
+        "link": "https://www.themoviedb.org/movie/1588626-in-a-holidaze/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          }
+        ],
+        "rent": [],
+        "buy": []
+      }
+    },
+    "fetchedAt": "2026-12-09T17:57:50.145Z"
   },
   "in the heart of the sea|": {
     "value": {
@@ -30539,6 +30981,74 @@
     },
     "fetchedAt": "2026-10-18T17:56:50.256Z"
   },
+  "puella magi madoka magica the movie il risveglio di walpurgis|": {
+    "value": {
+      "tmdbId": 822653,
+      "title": "Puella Magi Madoka Magica the Movie - Il risveglio di Walpurgis",
+      "overview": "Ultimamente, una certa voce ha iniziato a circolare — sussurrata piano tra le ragazze di Mitakihara. Il “Telefono Lucertola” esaudisce i desideri — in cambio si deve combattere le maledizioni che affliggono questo mondo. Nel frattempo, una serie di anomalie aveva iniziato a manifestarsi: una “ragazza senza Soul Gem” stava dando la caccia ai Wraith. Homura osservava la scena con serena compostezza; regnando come un Demone di questo mondo, deteneva il dominio assoluto su ogni cosa. — O almeno, così avrebbe dovuto essere…",
+      "overviewLang": "it",
+      "tagline": "Il mondo non potrà perdonarla.",
+      "originalTitle": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉",
+      "genres": [
+        "Animazione",
+        "Dramma",
+        "Mistero",
+        "Fantasy"
+      ],
+      "runtime": 120,
+      "released": "2026-12-10",
+      "vote": 7.8,
+      "votes": 8,
+      "poster": "https://image.tmdb.org/t/p/w500/fvlFTJlLT6kGbl5bGSbNYRA2iYu.jpg",
+      "directors": [
+        {
+          "id": 1252958,
+          "name": "宮本幸裕"
+        },
+        {
+          "id": 555094,
+          "name": "新房昭之"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Aoi Yuuki",
+          "character": "Madoka Kaname (voice)"
+        },
+        {
+          "name": "Chiwa Saitō",
+          "character": "Homura Akemi (voice)"
+        },
+        {
+          "name": "Eri Kitamura",
+          "character": "Sayaka Miki (voice)"
+        },
+        {
+          "name": "Ai Nonaka",
+          "character": "Kyoko Sakura (voice)"
+        },
+        {
+          "name": "Kaori Mizuhashi",
+          "character": "Mami Tomoe (voice)"
+        },
+        {
+          "name": "Kana Asumi",
+          "character": "Nagisa Momoe (voice)"
+        },
+        {
+          "name": "加藤英美里",
+          "character": "Kyubey (voice)"
+        },
+        {
+          "name": "Shion Wakayama",
+          "character": "Shichōka (voice)"
+        }
+      ],
+      "trailer": "2ne-Z_5938M",
+      "watch": null
+    },
+    "fetchedAt": "2026-12-09T17:57:49.947Z"
+  },
   "pulp fiction|quentin tarantino 1994": {
     "value": {
       "tmdbId": 680,
@@ -36428,6 +36938,67 @@
       }
     },
     "fetchedAt": "2026-10-18T09:33:09.337Z"
+  },
+  "the child|": {
+    "value": {
+      "tmdbId": 133183,
+      "title": "The Child",
+      "overview": "Simon Sachs, a terminally ill ten year old boy, claims to have been a serial killer in his previous life and apparently he can prove it. He leads a lawyer, Robert Stern, to the locations of the bodies, who were killed long before Simon was born. Stern takes on the most compelling and mysterious case of his life.",
+      "overviewLang": "en",
+      "tagline": null,
+      "originalTitle": null,
+      "genres": [
+        "Thriller"
+      ],
+      "runtime": 100,
+      "released": "2012-09-18",
+      "vote": 4.6,
+      "votes": 24,
+      "poster": "https://image.tmdb.org/t/p/w500/pFY8zdfVRcINYfzrqI1YagKRZIP.jpg",
+      "directors": [
+        {
+          "id": 1096775,
+          "name": "Zsolt Bács"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Eric Roberts",
+          "character": "Robert Stern"
+        },
+        {
+          "name": "Ben Becker",
+          "character": "Andy Borchert"
+        },
+        {
+          "name": "Christian Traeumer",
+          "character": "Simon Sachs"
+        },
+        {
+          "name": "Sunny Mabrey",
+          "character": "Carina Freitag"
+        },
+        {
+          "name": "Peter Greene",
+          "character": "Martin Engler"
+        },
+        {
+          "name": "Yvonne Schäfer",
+          "character": "Sophie Stern"
+        },
+        {
+          "name": "Clemens Schick",
+          "character": "Detective Brandmann"
+        },
+        {
+          "name": "Reiner Schöne",
+          "character": "Frederik Losensky"
+        }
+      ],
+      "trailer": "RhvGKXJCPos",
+      "watch": null
+    },
+    "fetchedAt": "2026-12-09T17:57:50.347Z"
   },
   "the christmas switch|": {
     "value": {

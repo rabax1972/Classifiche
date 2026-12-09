@@ -6397,6 +6397,264 @@
     },
     "fetchedAt": "2026-12-01T22:47:45.122Z"
   },
+  "from|stagione 2": {
+    "value": {
+      "tmdbId": 124364,
+      "title": "FROM",
+      "overview": "In una città da incubo nel centro dell’America che intrappola tutti coloro che entrano, i residenti riluttanti combattono per rimanere in vita e cercano una via d’uscita. Ma sono afflitti dalle minacce della foresta circostante, comprese le terrificanti creature notturne.",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": null,
+      "genres": [
+        "Mistero",
+        "Dramma",
+        "Sci-Fi & Fantasy"
+      ],
+      "episodeRuntime": 49,
+      "firstAired": "2022-02-20",
+      "lastAired": "2026-06-28",
+      "status": "Returning Series",
+      "seasons": 4,
+      "episodes": 40,
+      "seasonList": [
+        {
+          "n": 1,
+          "name": "Stagione 1",
+          "date": "2022-02-20",
+          "episodes": 10
+        },
+        {
+          "n": 2,
+          "name": "Stagione 2",
+          "date": "2023-04-23",
+          "episodes": 10
+        },
+        {
+          "n": 3,
+          "name": "Stagione 3",
+          "date": "2024-09-22",
+          "episodes": 10
+        },
+        {
+          "n": 4,
+          "name": "Stagione 4",
+          "date": "2026-04-19",
+          "episodes": 10
+        }
+      ],
+      "nextEpisode": null,
+      "networks": [
+        "Epix",
+        "MGM+"
+      ],
+      "vote": 8.5,
+      "votes": 4495,
+      "poster": "https://image.tmdb.org/t/p/w500/oRTAA5VqHi2W2rfkiJ3fHiGfI9M.jpg",
+      "creators": [
+        {
+          "id": 2347147,
+          "name": "John Griffin"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Harold Perrineau",
+          "character": "Boyd Stevens"
+        },
+        {
+          "name": "Catalina Sandino Moreno",
+          "character": "Tabitha Matthews"
+        },
+        {
+          "name": "Eion Bailey",
+          "character": "Jim Matthews"
+        },
+        {
+          "name": "Ricky He",
+          "character": "Kenny Liu"
+        },
+        {
+          "name": "David Alpay",
+          "character": "Jade Herrera"
+        },
+        {
+          "name": "Chloe Van Landschoot",
+          "character": "Kristi Miller"
+        },
+        {
+          "name": "Shaun Majumder",
+          "character": "Father Khatri"
+        },
+        {
+          "name": "Hannah Cheramy",
+          "character": "Julie Matthews"
+        }
+      ],
+      "trailer": "pDHqAj4eJcM",
+      "watch": {
+        "link": "https://www.themoviedb.org/tv/124364-from/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          },
+          {
+            "name": "Paramount Plus",
+            "logo": "https://image.tmdb.org/t/p/w92/pkx3klJlwW5JdtaulvDx6hDNtch.png"
+          },
+          {
+            "name": "Timvision",
+            "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+          },
+          {
+            "name": "Paramount+ Amazon Channel",
+            "logo": "https://image.tmdb.org/t/p/w92/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png"
+          },
+          {
+            "name": "Paramount Plus Apple TV channel",
+            "logo": "https://image.tmdb.org/t/p/w92/xu4LyKTwasTbta1Z0qWtZG48yZ3.png"
+          }
+        ],
+        "rent": [],
+        "buy": [
+          {
+            "name": "Amazon Video",
+            "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+          }
+        ]
+      }
+    },
+    "fetchedAt": "2026-12-09T18:02:05.129Z"
+  },
+  "from|stagione 3": {
+    "value": {
+      "tmdbId": 124364,
+      "title": "FROM",
+      "overview": "In una città da incubo nel centro dell’America che intrappola tutti coloro che entrano, i residenti riluttanti combattono per rimanere in vita e cercano una via d’uscita. Ma sono afflitti dalle minacce della foresta circostante, comprese le terrificanti creature notturne.",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": null,
+      "genres": [
+        "Mistero",
+        "Dramma",
+        "Sci-Fi & Fantasy"
+      ],
+      "episodeRuntime": 49,
+      "firstAired": "2022-02-20",
+      "lastAired": "2026-06-28",
+      "status": "Returning Series",
+      "seasons": 4,
+      "episodes": 40,
+      "seasonList": [
+        {
+          "n": 1,
+          "name": "Stagione 1",
+          "date": "2022-02-20",
+          "episodes": 10
+        },
+        {
+          "n": 2,
+          "name": "Stagione 2",
+          "date": "2023-04-23",
+          "episodes": 10
+        },
+        {
+          "n": 3,
+          "name": "Stagione 3",
+          "date": "2024-09-22",
+          "episodes": 10
+        },
+        {
+          "n": 4,
+          "name": "Stagione 4",
+          "date": "2026-04-19",
+          "episodes": 10
+        }
+      ],
+      "nextEpisode": null,
+      "networks": [
+        "Epix",
+        "MGM+"
+      ],
+      "vote": 8.5,
+      "votes": 4495,
+      "poster": "https://image.tmdb.org/t/p/w500/oRTAA5VqHi2W2rfkiJ3fHiGfI9M.jpg",
+      "creators": [
+        {
+          "id": 2347147,
+          "name": "John Griffin"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Harold Perrineau",
+          "character": "Boyd Stevens"
+        },
+        {
+          "name": "Catalina Sandino Moreno",
+          "character": "Tabitha Matthews"
+        },
+        {
+          "name": "Eion Bailey",
+          "character": "Jim Matthews"
+        },
+        {
+          "name": "Ricky He",
+          "character": "Kenny Liu"
+        },
+        {
+          "name": "David Alpay",
+          "character": "Jade Herrera"
+        },
+        {
+          "name": "Chloe Van Landschoot",
+          "character": "Kristi Miller"
+        },
+        {
+          "name": "Shaun Majumder",
+          "character": "Father Khatri"
+        },
+        {
+          "name": "Hannah Cheramy",
+          "character": "Julie Matthews"
+        }
+      ],
+      "trailer": "pDHqAj4eJcM",
+      "watch": {
+        "link": "https://www.themoviedb.org/tv/124364-from/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          },
+          {
+            "name": "Paramount Plus",
+            "logo": "https://image.tmdb.org/t/p/w92/pkx3klJlwW5JdtaulvDx6hDNtch.png"
+          },
+          {
+            "name": "Timvision",
+            "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+          },
+          {
+            "name": "Paramount+ Amazon Channel",
+            "logo": "https://image.tmdb.org/t/p/w92/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png"
+          },
+          {
+            "name": "Paramount Plus Apple TV channel",
+            "logo": "https://image.tmdb.org/t/p/w92/xu4LyKTwasTbta1Z0qWtZG48yZ3.png"
+          }
+        ],
+        "rent": [],
+        "buy": [
+          {
+            "name": "Amazon Video",
+            "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+          }
+        ]
+      }
+    },
+    "fetchedAt": "2026-12-09T18:02:05.244Z"
+  },
   "girlfriends|mara brock akil 2000": {
     "value": {
       "tmdbId": 2398,
@@ -15922,6 +16180,93 @@
     },
     "fetchedAt": "2026-11-18T13:13:39.412Z"
   },
+  "pride and prejudice|miniserie": {
+    "value": {
+      "tmdbId": 288672,
+      "title": "Orgoglio e pregiudizio",
+      "overview": "Una prima impressione affrettata diventa qualcosa di più profondo tra Elizabeth Bennet e il signor Darcy in questo adattamento fedele ma originale del classico della letteratura.\n\nL'arrivo in campagna di alcuni giovani benestanti scompiglia la routine delle cinque sorelle Bennett, chiamate a trovare un buon partito.",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": "Pride and Prejudice",
+      "genres": [
+        "Dramma"
+      ],
+      "episodeRuntime": 55,
+      "firstAired": "2026-12-03",
+      "lastAired": "2026-12-03",
+      "status": "Ended",
+      "seasons": 1,
+      "episodes": 6,
+      "seasonList": [
+        {
+          "n": 1,
+          "name": "Miniserie",
+          "date": "2026-12-03",
+          "episodes": 6
+        }
+      ],
+      "nextEpisode": null,
+      "networks": [
+        "Netflix"
+      ],
+      "vote": 5.5,
+      "votes": 33,
+      "poster": "https://image.tmdb.org/t/p/w500/3yaY1g2tXRjt3ytXBxjiHO00BPg.jpg",
+      "creators": [
+        {
+          "id": 3557876,
+          "name": "Dolly Alderton"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Emma Corrin",
+          "character": "Elizabeth Bennet"
+        },
+        {
+          "name": "Jack Lowden",
+          "character": "Mr Darcy"
+        },
+        {
+          "name": "Rufus Sewell",
+          "character": "Mr Bennet"
+        },
+        {
+          "name": "Olivia Colman",
+          "character": "Mrs Bennet"
+        },
+        {
+          "name": "Freya Mavor",
+          "character": "Jane Bennet"
+        },
+        {
+          "name": "Daryl McCormack",
+          "character": "Mr Bingley"
+        },
+        {
+          "name": "Louis Partridge",
+          "character": "Mr Wickham"
+        },
+        {
+          "name": "Rhea Norwood",
+          "character": "Lydia Bennet"
+        }
+      ],
+      "trailer": "MqOb0EVlnHg",
+      "watch": {
+        "link": "https://www.themoviedb.org/tv/288672-pride-and-prejudice/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          }
+        ],
+        "rent": [],
+        "buy": []
+      }
+    },
+    "fetchedAt": "2026-12-09T18:02:04.926Z"
+  },
   "prison break|paul t scheuring 2005": {
     "value": {
       "tmdbId": 2288,
@@ -16574,6 +16919,251 @@
       "watch": null
     },
     "fetchedAt": "2026-10-21T04:53:25.152Z"
+  },
+  "real time with bill maher|2003": {
+    "value": {
+      "tmdbId": 4419,
+      "title": "Real Time with Bill Maher",
+      "overview": "Each week Bill Maher surrounds himself with a panel of guests which include politicians, actors, comedians, musicians and the like to discuss what's going on in the world.",
+      "overviewLang": "en",
+      "tagline": null,
+      "originalTitle": null,
+      "genres": [
+        "Commedia",
+        "Talk"
+      ],
+      "episodeRuntime": null,
+      "firstAired": "2003-02-21",
+      "lastAired": "2026-11-20",
+      "status": "Returning Series",
+      "seasons": 25,
+      "episodes": 750,
+      "seasonList": [
+        {
+          "n": 1,
+          "name": "Stagione 1",
+          "date": "2003-02-21",
+          "episodes": 20
+        },
+        {
+          "n": 2,
+          "name": "Stagione 2",
+          "date": "2004-01-16",
+          "episodes": 23
+        },
+        {
+          "n": 3,
+          "name": "Stagione 3",
+          "date": "2005-02-18",
+          "episodes": 23
+        },
+        {
+          "n": 4,
+          "name": "Stagione 4",
+          "date": "2006-02-17",
+          "episodes": 24
+        },
+        {
+          "n": 5,
+          "name": "Stagione 5",
+          "date": "2007-02-16",
+          "episodes": 24
+        },
+        {
+          "n": 6,
+          "name": "Stagione 6",
+          "date": "2008-01-11",
+          "episodes": 27
+        },
+        {
+          "n": 7,
+          "name": "Stagione 7",
+          "date": "2009-02-20",
+          "episodes": 31
+        },
+        {
+          "n": 8,
+          "name": "Stagione 8",
+          "date": "2010-02-19",
+          "episodes": 25
+        },
+        {
+          "n": 9,
+          "name": "Stagione 9",
+          "date": "2011-01-14",
+          "episodes": 35
+        },
+        {
+          "n": 10,
+          "name": "Stagione 10",
+          "date": "2012-01-13",
+          "episodes": 35
+        },
+        {
+          "n": 11,
+          "name": "Stagione 11",
+          "date": "2013-01-18",
+          "episodes": 35
+        },
+        {
+          "n": 12,
+          "name": "Stagione 12",
+          "date": "2014-01-17",
+          "episodes": 35
+        },
+        {
+          "n": 13,
+          "name": "Stagione 13",
+          "date": "2015-01-09",
+          "episodes": 35
+        },
+        {
+          "n": 14,
+          "name": "Stagione 14",
+          "date": "2016-01-15",
+          "episodes": 38
+        },
+        {
+          "n": 15,
+          "name": "Stagione 15",
+          "date": "2017-01-20",
+          "episodes": 35
+        },
+        {
+          "n": 16,
+          "name": "Stagione 16",
+          "date": "2018-01-19",
+          "episodes": 35
+        },
+        {
+          "n": 17,
+          "name": "Stagione 17",
+          "date": "2019-01-18",
+          "episodes": 35
+        },
+        {
+          "n": 18,
+          "name": "Stagione 18",
+          "date": "2020-01-17",
+          "episodes": 35
+        },
+        {
+          "n": 19,
+          "name": "Stagione 19",
+          "date": "2021-01-15",
+          "episodes": 35
+        },
+        {
+          "n": 20,
+          "name": "Stagione 20",
+          "date": "2022-01-21",
+          "episodes": 35
+        },
+        {
+          "n": 21,
+          "name": "Stagione 21",
+          "date": "2023-01-20",
+          "episodes": 24
+        },
+        {
+          "n": 22,
+          "name": "Stagione 22",
+          "date": "2024-01-19",
+          "episodes": 36
+        },
+        {
+          "n": 23,
+          "name": "Stagione 23",
+          "date": "2025-01-17",
+          "episodes": 35
+        },
+        {
+          "n": 24,
+          "name": "Stagione 24",
+          "date": "2026-01-23",
+          "episodes": 35
+        },
+        {
+          "n": 25,
+          "name": "Stagione 25",
+          "date": "2027-01-15",
+          "episodes": 2
+        },
+        {
+          "n": 0,
+          "name": "Speciali",
+          "date": "2020-01-17",
+          "episodes": 244
+        }
+      ],
+      "nextEpisode": {
+        "date": "2027-01-15",
+        "season": 25,
+        "episode": 1
+      },
+      "networks": [
+        "HBO"
+      ],
+      "vote": 6,
+      "votes": 254,
+      "poster": "https://image.tmdb.org/t/p/w500/pbpoLLp4kvnYVfnEGiEhagpJuVZ.jpg",
+      "creators": [],
+      "cast": [
+        {
+          "name": "Bill Maher",
+          "character": "Self - Host"
+        },
+        {
+          "name": "Monica Crowley",
+          "character": "Self"
+        },
+        {
+          "name": "Earthquake",
+          "character": "Self"
+        },
+        {
+          "name": "Eddie Griffin",
+          "character": "Self"
+        },
+        {
+          "name": "Gloria Steinem",
+          "character": "Self"
+        },
+        {
+          "name": "Clive Barker",
+          "character": "Self"
+        },
+        {
+          "name": "Jon Corzine",
+          "character": "Self"
+        },
+        {
+          "name": "Pat Buchanan",
+          "character": "Self"
+        }
+      ],
+      "trailer": null,
+      "watch": {
+        "link": "https://www.themoviedb.org/tv/4419-real-time-with-bill-maher/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Timvision",
+            "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+          },
+          {
+            "name": "HBO Max Amazon Channel",
+            "logo": "https://image.tmdb.org/t/p/w92/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
+          },
+          {
+            "name": "HBO Max",
+            "logo": "https://image.tmdb.org/t/p/w92/skypuy7SXuugIQeYg0IglmzoKaS.png"
+          }
+        ],
+        "rent": [],
+        "buy": []
+      }
+    },
+    "fetchedAt": "2026-12-09T18:02:04.720Z"
   },
   "rick and morty|dan harmon": {
     "value": {
@@ -20875,6 +21465,43 @@
     },
     "fetchedAt": "2026-11-24T15:01:36.533Z"
   },
+  "the good boss|miniserie": {
+    "value": {
+      "tmdbId": 341824,
+      "title": "The Good Boss Glitch",
+      "overview": "Betrayed by his adopted kids, left for dead—Benjamin, with a debt of gratitude, crushed the chip battle, and made every traitor pay.",
+      "overviewLang": "en",
+      "tagline": null,
+      "originalTitle": null,
+      "genres": [
+        "Dramma"
+      ],
+      "episodeRuntime": null,
+      "firstAired": null,
+      "lastAired": "2025-04-18",
+      "status": "Returning Series",
+      "seasons": 1,
+      "episodes": 1,
+      "seasonList": [
+        {
+          "n": 1,
+          "name": "Stagione 1",
+          "date": null,
+          "episodes": 1
+        }
+      ],
+      "nextEpisode": null,
+      "networks": [],
+      "vote": null,
+      "votes": 0,
+      "poster": "https://image.tmdb.org/t/p/w500/f4F4RH7Ahybq6Otk19nolXqUXAG.jpg",
+      "creators": [],
+      "cast": [],
+      "trailer": null,
+      "watch": null
+    },
+    "fetchedAt": "2026-12-09T18:02:05.128Z"
+  },
   "the last kingdom|stephen butchard 2015": {
     "value": {
       "tmdbId": 63333,
@@ -22394,6 +23021,183 @@
     },
     "fetchedAt": "2026-11-20T13:00:26.062Z"
   },
+  "toos the van der valk kidnapping|miniserie": {
+    "value": {
+      "tmdbId": 302837,
+      "title": "Toos - Il rapimento Van der Valk",
+      "overview": "1982. Quando la matriarca di un impero alberghiero olandese è rapita a scopo di estorsione, la sua famiglia avvia un'operazione disperata per liberarla. Da una storia vera.",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": "Toos: De van der valk ontvoering",
+      "genres": [
+        "Dramma",
+        "Crime"
+      ],
+      "episodeRuntime": 43,
+      "firstAired": "2026-11-26",
+      "lastAired": "2026-11-26",
+      "status": "Ended",
+      "seasons": 1,
+      "episodes": 6,
+      "seasonList": [
+        {
+          "n": 1,
+          "name": "Stagione 1",
+          "date": "2026-11-26",
+          "episodes": 6
+        }
+      ],
+      "nextEpisode": null,
+      "networks": [
+        "Netflix"
+      ],
+      "vote": 7.6,
+      "votes": 9,
+      "poster": "https://image.tmdb.org/t/p/w500/e9HNxwST3UJky33pmaqXeFgssd5.jpg",
+      "creators": [
+        {
+          "id": 2617607,
+          "name": "Inti Calfat"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Lies Visschedijk",
+          "character": "Toos van der Valk"
+        },
+        {
+          "name": "Frank Lammers",
+          "character": "Gerrit Van der Valk"
+        },
+        {
+          "name": "Gijs Blom",
+          "character": "Joep van de Nieuwenhuijzen"
+        },
+        {
+          "name": "Victor Löw",
+          "character": "Arie van der Valk"
+        },
+        {
+          "name": "Ronald Kalter",
+          "character": "Ad van der Valk"
+        },
+        {
+          "name": "Mo Braun",
+          "character": "Marc van der Valk"
+        },
+        {
+          "name": "Walt Klink",
+          "character": "Vincent van der Valk"
+        },
+        {
+          "name": "Richelle Plantinga",
+          "character": "Carlita van der Valk"
+        }
+      ],
+      "trailer": "CcNG1AY-yqY",
+      "watch": {
+        "link": "https://www.themoviedb.org/tv/302837-toos-de-van-der-valk-ontvoering/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          }
+        ],
+        "rent": [],
+        "buy": []
+      }
+    },
+    "fetchedAt": "2026-12-09T18:02:05.242Z"
+  },
+  "trinity|stagione 1": {
+    "value": {
+      "tmdbId": 294607,
+      "title": "Trinity",
+      "overview": "Un rapporto agli inizi con il segretario alla Difesa porta un'eroica ufficiale di marina a scoprire una scia di segreti che rischia di collegare l'uomo a una minaccia globale.",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": null,
+      "genres": [
+        "War & Politics",
+        "Dramma",
+        "Crime"
+      ],
+      "episodeRuntime": 37,
+      "firstAired": "2026-12-01",
+      "lastAired": "2026-12-01",
+      "status": "Returning Series",
+      "seasons": 1,
+      "episodes": 7,
+      "seasonList": [
+        {
+          "n": 1,
+          "name": "Stagione 1",
+          "date": "2026-12-01",
+          "episodes": 7
+        }
+      ],
+      "nextEpisode": null,
+      "networks": [
+        "Netflix"
+      ],
+      "vote": 6.1,
+      "votes": 62,
+      "poster": "https://image.tmdb.org/t/p/w500/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
+      "creators": [
+        {
+          "id": 30076,
+          "name": "Jed Mercurio"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Gugu Mbatha-Raw",
+          "character": "Commander Katherine Decker"
+        },
+        {
+          "name": "Richard Madden",
+          "character": "Secretary of Defense Webb Preston"
+        },
+        {
+          "name": "J. D. Pardo",
+          "character": "Tom Reyes"
+        },
+        {
+          "name": "Marcia Gay Harden",
+          "character": "Margaret Vandenburg"
+        },
+        {
+          "name": "Robert Wisdom",
+          "character": "Admiral Griff Tatum"
+        },
+        {
+          "name": "Kirk Acevedo",
+          "character": "Captain Jock Campbell"
+        },
+        {
+          "name": "Mark O'Brien",
+          "character": "Dr. Brian York"
+        },
+        {
+          "name": "Brian Markinson",
+          "character": "Aaron Feldman"
+        }
+      ],
+      "trailer": "HFaqO9n6VXY",
+      "watch": {
+        "link": "https://www.themoviedb.org/tv/294607-trinity/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          }
+        ],
+        "rent": [],
+        "buy": []
+      }
+    },
+    "fetchedAt": "2026-12-09T18:02:04.822Z"
+  },
   "true detective|nic pizzolatto": {
     "value": {
       "tmdbId": 46648,
@@ -23546,6 +24350,135 @@
       }
     },
     "fetchedAt": "2026-10-22T04:49:41.153Z"
+  },
+  "will trent|stagione 1": {
+    "value": {
+      "tmdbId": 208569,
+      "title": "Will Trent",
+      "overview": "L'agente speciale Will Trent, del Georgia Bureau of Investigation (GBI), è stato abbandonato alla nascita e ha vissuto un'infanzia difficile nel sovraccarico sistema di affidamento di Atlanta. Ma ora, determinato a usare il suo punto di vista unico per assicurarsi che nessuno venga abbandonato come lui, Will Trent ha la più alta percentuale di casi risolti del GBI.",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": null,
+      "genres": [
+        "Crime",
+        "Dramma",
+        "Commedia"
+      ],
+      "episodeRuntime": 43,
+      "firstAired": "2023-01-03",
+      "lastAired": "2026-05-05",
+      "status": "Returning Series",
+      "seasons": 5,
+      "episodes": 59,
+      "seasonList": [
+        {
+          "n": 1,
+          "name": "Stagione 1",
+          "date": "2023-01-03",
+          "episodes": 13
+        },
+        {
+          "n": 2,
+          "name": "Stagione 2",
+          "date": "2024-02-20",
+          "episodes": 10
+        },
+        {
+          "n": 3,
+          "name": "Stagione 3",
+          "date": "2025-01-07",
+          "episodes": 18
+        },
+        {
+          "n": 4,
+          "name": "Stagione 4",
+          "date": "2026-01-06",
+          "episodes": 18
+        },
+        {
+          "n": 5,
+          "name": "Stagione 5",
+          "date": "2027-01-05",
+          "episodes": 1
+        }
+      ],
+      "nextEpisode": {
+        "date": "2027-01-05",
+        "season": 5,
+        "episode": 1
+      },
+      "networks": [
+        "ABC"
+      ],
+      "vote": 7.3,
+      "votes": 226,
+      "poster": "https://image.tmdb.org/t/p/w500/qG5O46gUxxYGImld03tl2zLhvrg.jpg",
+      "creators": [
+        {
+          "id": 1254582,
+          "name": "Daniel T. Thomsen"
+        },
+        {
+          "id": 1236256,
+          "name": "Liz Heldens"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Ramón Rodríguez",
+          "character": "Will Trent"
+        },
+        {
+          "name": "Erika Christensen",
+          "character": "Angie Polaski"
+        },
+        {
+          "name": "Iantha Richardson",
+          "character": "Faith Mitchell"
+        },
+        {
+          "name": "Jake McLaughlin",
+          "character": "Michael Ormewood"
+        },
+        {
+          "name": "Sonja Sohn",
+          "character": "Amanda Wagner"
+        },
+        {
+          "name": "Gina Rodriguez",
+          "character": "Marion Alba"
+        },
+        {
+          "name": "Kevin Daniels",
+          "character": "Franklin Wilks"
+        },
+        {
+          "name": "Jennifer Morrison",
+          "character": "Abigail Bentley"
+        }
+      ],
+      "trailer": "Iy9PoT19ujk",
+      "watch": {
+        "link": "https://www.themoviedb.org/tv/208569-will-trent/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          },
+          {
+            "name": "Disney Plus",
+            "logo": "https://image.tmdb.org/t/p/w92/5eZ872CghnHFLB1j8grszbrx0dx.png"
+          },
+          {
+            "name": "Timvision",
+            "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+          }
+        ],
+        "rent": [],
+        "buy": []
+      }
+    },
+    "fetchedAt": "2026-12-09T18:02:05.244Z"
   },
   "wwe nxt|paul levesque": {
     "value": {

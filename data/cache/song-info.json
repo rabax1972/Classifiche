@@ -1323,6 +1323,23 @@
     },
     "fetchedAt": "2026-12-06T13:31:26.909Z"
   },
+  "jingle bell rock|bobby helms": {
+    "value": {
+      "album": "The Greatest Hits of Christmas",
+      "released": "1967-12-01",
+      "genre": "Natale",
+      "durationMs": 124867,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/8b/1f/90/mzi.atpexrez.jpg/600x600bb.jpg",
+      "appleUrl": "https://music.apple.com/it/album/jingle-bell-rock/260842879?i=260843463",
+      "wiki": {
+        "lang": "it",
+        "title": "Jingle Bell Rock",
+        "url": "https://it.wikipedia.org/wiki/Jingle_Bell_Rock",
+        "extract": "Jingle Bell Rock è un noto brano natalizio, inciso e pubblicato originariamente nel 1957 dal cantante statunitense Bobby Helms. Gli autori della canzone sono Joe Beal e Jim Boothe.\n\nIl brano ha raggiunto una grande notorietà divenendo un classico natalizio del tardo Novecento, venendo riproposto in occasione della festività del Natale sia nella sua versione originale, più volte rientrata nelle classifiche di vendita dei singoli nel corso degli anni, sia grazie a numerose cover incise da altri artisti.\n\nLa versione originale è stata inoltre riproposta in innumerevoli raccolte di canzoni natalizie da parte della casa discografica. È stata inoltre inserita, nella versione di Helms, nella colonna sonora del noto film Mamma, ho riperso l'aereo - Mi sono smarrito a New York, avente come protagonista Macaulay Culkin."
+      }
+    },
+    "fetchedAt": "2026-12-09T17:56:44.988Z"
+  },
   "kopi luwak|ty1": {
     "value": {
       "album": "JUNKIE MUSIK",
@@ -1622,6 +1639,23 @@
       "wiki": null
     },
     "fetchedAt": "2026-10-17T07:39:18.377Z"
+  },
+  "merry christmas|ed sheeran": {
+    "value": {
+      "album": "Merry Christmas",
+      "released": "2021-12-03",
+      "genre": "Natale",
+      "durationMs": 208547,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f4/22/23/f42223bc-9636-239d-83ba-95313f0c3f8a/190296347870.jpg/600x600bb.jpg",
+      "appleUrl": "https://music.apple.com/it/album/merry-christmas/1597450880?i=1597450885",
+      "wiki": {
+        "lang": "it",
+        "title": "Merry Christmas (Ed Sheeran e Elton John)",
+        "url": "https://it.wikipedia.org/wiki/Merry_Christmas_(Ed_Sheeran_e_Elton_John)",
+        "extract": "Merry Christmas è un singolo dei cantautori britannici Ed Sheeran e Elton John, pubblicato il 3 dicembre 2021 come unico estratto dalle riedizioni rispettivamente del settimo album in studio di Sheeran = e del trentaquattresimo album in studio di John The Lockdown Sessions."
+      }
+    },
+    "fetchedAt": "2026-12-09T17:56:47.795Z"
   },
   "moonlight|sfera ebbasta": {
     "value": {

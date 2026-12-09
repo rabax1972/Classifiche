@@ -1959,6 +1959,28 @@
     },
     "fetchedAt": "2026-11-11T05:24:41.915Z"
   },
+  "daniel t thomsen": {
+    "value": {
+      "tmdbId": 1254582,
+      "wiki": {
+        "lang": "en",
+        "title": "Daniel T. Thomsen",
+        "url": "https://en.wikipedia.org/wiki/Daniel_T._Thomsen",
+        "extract": "Daniel T. Thomsen is an American television writer and producer.\n\nHe is known for his work on the FOX science-fiction series Terminator: The Sarah Connor Chronicles, the HBO series Westworld, and is currently the co-showrunner of the ABC drama series Will Trent."
+      },
+      "bio": null,
+      "photo": null,
+      "tmdbPhoto": null,
+      "series": [
+        {
+          "id": 208569,
+          "title": "Will Trent",
+          "year": "2023"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-09T18:02:08.691Z"
+  },
   "daron nefcy": {
     "value": {
       "tmdbId": 1416299,
@@ -2538,6 +2560,39 @@
       ]
     },
     "fetchedAt": "2026-10-17T12:49:22.114Z"
+  },
+  "dolly alderton": {
+    "value": {
+      "tmdbId": 3557876,
+      "wiki": {
+        "lang": "en",
+        "title": "Dolly Alderton",
+        "url": "https://en.wikipedia.org/wiki/Dolly_Alderton",
+        "extract": "Dolly Alderton (born 31 August 1988) is a British author and screenwriter. She is also a columnist for The Sunday Times. Her memoir Everything I Know About Love won a 2018 National Book Award for autobiography and was shortlisted for the 2019 Non-Fiction Narrative Book of the Year in the British Book Awards, and adapted into a BBC/Peacock eponymous television drama series. She also wrote the 2026 TV adaption of Pride and Prejudice."
+      },
+      "bio": null,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Dolly_Alderton_STS_1_cred_Alexandra_Cameron_2025.jpg/500px-Dolly_Alderton_STS_1_cred_Alexandra_Cameron_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Dolly_Alderton_STS_1_cred_Alexandra_Cameron_2025.jpg",
+        "author": "Alex Cameron [3] and The Sunday Times Style [4] per the caption in [5].",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "tmdbPhoto": null,
+      "series": [
+        {
+          "id": 288672,
+          "title": "Orgoglio e pregiudizio",
+          "year": "2026"
+        },
+        {
+          "id": 202432,
+          "title": "Everything I Know About Love",
+          "year": "2022"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-09T18:02:06.939Z"
   },
   "don mcgill": {
     "value": {
@@ -3607,6 +3662,28 @@
     },
     "fetchedAt": "2026-10-17T12:50:22.700Z"
   },
+  "inti calfat": {
+    "value": {
+      "tmdbId": 2617607,
+      "wiki": {
+        "lang": "en",
+        "title": "Inti Calfat",
+        "url": "https://en.wikipedia.org/wiki/Inti_Calfat",
+        "extract": "Inti Calfat (born 1981) is a Belgian director and screenwriter. He is a co-creator of the Netflix series Toos: The Van der Valk Kidnapping (2026).\n\nCalfat started out directing television programmes and music videos. His video for Zornik's \"The Enemy\" won the 2011 MIA audience award for best music video and the award for best music video at the European Independent Film Festival. With Dirk Verheye he forms the directing duo Norman Bates. Together they directed the Flemish series Over Water, for which they were nominated for an Ensor, and the first season of Into the Night, the first Belgian Netflix original. Later work includes L'Opéra, Safe Harbor and Toos."
+      },
+      "bio": null,
+      "photo": null,
+      "tmdbPhoto": null,
+      "series": [
+        {
+          "id": 302837,
+          "title": "Toos - Il rapimento Van der Valk",
+          "year": "2026"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-09T18:02:07.749Z"
+  },
   "issa lopez": {
     "value": {
       "tmdbId": 964037,
@@ -3712,6 +3789,84 @@
       ]
     },
     "fetchedAt": "2026-10-17T12:49:45.285Z"
+  },
+  "jed mercurio": {
+    "value": {
+      "tmdbId": 30076,
+      "wiki": {
+        "lang": "it",
+        "title": "Jed Mercurio",
+        "url": "https://it.wikipedia.org/wiki/Jed_Mercurio",
+        "extract": "Jed Mercurio (Birmingham, 1966) è uno scrittore inglese.\n\nNato nello Staffordshire, dopo gli studi universitari di medicina, ha prestato servizio presso la RAF. Mentre esercitava in ospedale l'attività di medico internista, durata tre anni, ha cominciato a scrivere per il mondo della televisione.\n\nDopo il dramma televisivo Cardiac Arrest, scritto per conto della BBC sotto lo pseudonimo di John MacUre, ha scritto il suo primo romanzo, Bodies, indicato dal quotidiano The Guardian come uno degli esordi più promettenti del 2002 e dal quale è stata tratta una serie televisiva di grande successo di critica e di pubblico, premiata con il Royal Television Society Award for Best Drama Serie nel 2005.\n\nSposato con Elaine Cameron, Mercurio vive nei pressi di Londra con la famiglia."
+      },
+      "bio": null,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/NMD_2019_Bodyguard_3_%2840850170273%29_%28cropped%29.jpg/500px-NMD_2019_Bodyguard_3_%2840850170273%29_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:NMD_2019_Bodyguard_3_(40850170273)_(cropped).jpg",
+        "author": "Thor Brødreskift / Nordiske Mediedager",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "tmdbPhoto": null,
+      "series": [
+        {
+          "id": 256427,
+          "title": "Nurse Lucy Letby Biopic",
+          "year": null
+        },
+        {
+          "id": 294607,
+          "title": "Trinity",
+          "year": "2026"
+        },
+        {
+          "id": 241098,
+          "title": "Breathtaking",
+          "year": "2024"
+        },
+        {
+          "id": 80307,
+          "title": "Bodyguard",
+          "year": "2018"
+        },
+        {
+          "id": 62107,
+          "title": "Critical",
+          "year": "2015"
+        },
+        {
+          "id": 43982,
+          "title": "Line of Duty",
+          "year": "2012"
+        },
+        {
+          "id": 32573,
+          "title": "Strike Back - Senza regole",
+          "year": "2010"
+        },
+        {
+          "id": 2371,
+          "title": "Bodies",
+          "year": "2004"
+        },
+        {
+          "id": 6304,
+          "title": "The Grimleys",
+          "year": "1999"
+        },
+        {
+          "id": 13388,
+          "title": "Invasion: Earth",
+          "year": "1998"
+        },
+        {
+          "id": 13692,
+          "title": "Cardiac Arrest",
+          "year": "1994"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-09T18:02:05.947Z"
   },
   "jeff davis": {
     "value": {
@@ -4981,6 +5136,64 @@
       ]
     },
     "fetchedAt": "2026-10-21T04:53:42.696Z"
+  },
+  "liz heldens": {
+    "value": {
+      "tmdbId": 1236256,
+      "wiki": {
+        "lang": "en",
+        "title": "Liz Heldens",
+        "url": "https://en.wikipedia.org/wiki/Liz_Heldens",
+        "extract": "Elizabeth Heldens is a  television writer and producer. She is the creator of Deception, a drama on NBC which premiered on January 7, 2013.  She has worked on the NBC drama series Friday Night Lights. She was nominated for a Writers Guild of America Award for Best New Series at the February 2007 ceremony for her work on the first season of Friday Night Lights. She was nominated for the WGA Award for Best Dramatic Series the following year at the February 2008 ceremony for her work on the second season of Friday Night Lights. Heldens was nominated for Best Dramatic Series a second time at the February 2009 ceremony for her work on the third season of Friday Night Lights. She was nominated for the WGA Award for Best Drama Series for the third consecutive year at the February 2010 ceremony for her work on the fourth season. Her production company is Selfish Mermaid."
+      },
+      "bio": null,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Liz_Heldens.jpg/500px-Liz_Heldens.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Liz_Heldens.jpg",
+        "author": "Liz Heldens",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "tmdbPhoto": null,
+      "series": [
+        {
+          "id": 320582,
+          "title": "She's Fine",
+          "year": "2027"
+        },
+        {
+          "id": 208569,
+          "title": "Will Trent",
+          "year": "2023"
+        },
+        {
+          "id": 127161,
+          "title": "The Big Leap",
+          "year": "2021"
+        },
+        {
+          "id": 77459,
+          "title": "The Passage",
+          "year": "2019"
+        },
+        {
+          "id": 46993,
+          "title": "Camp",
+          "year": "2013"
+        },
+        {
+          "id": 44194,
+          "title": "Deception",
+          "year": "2013"
+        },
+        {
+          "id": 18395,
+          "title": "Mercy",
+          "year": "2009"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-09T18:02:09.799Z"
   },
   "lloyd morrisett": {
     "value": {

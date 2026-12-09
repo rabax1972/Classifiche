@@ -58,38 +58,38 @@
       "website": "https://www.radio24.ilsole24ore.com/programmi/24mattino",
       "latest": [
         {
-          "title": "La giornata in 24 minuti del 1° dicembre",
-          "date": "2026-12-01",
+          "title": "La giornata in 24 minuti del 9 dicembre",
+          "date": "2026-12-09",
           "seconds": null,
-          "url": "https://podcast-radio24.ilsole24ore.com/radio24_audio/2026/261201-24mattino.mp3?awCollectionId=24mattino&awEpisodeId=261201-24mattino"
+          "url": "https://podcast-radio24.ilsole24ore.com/radio24_audio/2026/261209-24mattino.mp3?awCollectionId=24mattino&awEpisodeId=261209-24mattino"
         },
         {
-          "title": "La giornata in 24 minuti del 30 novembre",
-          "date": "2026-11-30",
+          "title": "La giornata in 24 minuti del 7 dicembre",
+          "date": "2026-12-07",
           "seconds": null,
-          "url": "https://podcast-radio24.ilsole24ore.com/radio24_audio/2026/261130-24mattino.mp3?awCollectionId=24mattino&awEpisodeId=261130-24mattino"
+          "url": "https://podcast-radio24.ilsole24ore.com/radio24_audio/2026/261207-24mattino.mp3?awCollectionId=24mattino&awEpisodeId=261207-24mattino"
         },
         {
-          "title": "La giornata in 24 minuti del 27 novembre",
-          "date": "2026-11-27",
+          "title": "La giornata in 24 minuti del 4 dicembre",
+          "date": "2026-12-04",
           "seconds": null,
-          "url": "https://podcast-radio24.ilsole24ore.com/radio24_audio/2026/261127-24mattino.mp3?awCollectionId=24mattino&awEpisodeId=261127-24mattino"
+          "url": "https://podcast-radio24.ilsole24ore.com/radio24_audio/2026/261204-24mattino.mp3?awCollectionId=24mattino&awEpisodeId=261204-24mattino"
         },
         {
-          "title": "La giornata in 24 minuti del 26 novembre",
-          "date": "2026-11-26",
+          "title": "La giornata in 24 minuti del 3 dicembre",
+          "date": "2026-12-03",
           "seconds": null,
-          "url": "https://podcast-radio24.ilsole24ore.com/radio24_audio/2026/261126-24mattino.mp3?awCollectionId=24mattino&awEpisodeId=261126-24mattino"
+          "url": "https://podcast-radio24.ilsole24ore.com/radio24_audio/2026/261203-24mattino.mp3?awCollectionId=24mattino&awEpisodeId=261203-24mattino"
         },
         {
-          "title": "La giornata in 24 minuti del 25 novembre",
-          "date": "2026-11-25",
+          "title": "La giornata in 24 minuti del 2 dicembre",
+          "date": "2026-12-02",
           "seconds": null,
-          "url": "https://podcast-radio24.ilsole24ore.com/radio24_audio/2026/261125-24mattino.mp3?awCollectionId=24mattino&awEpisodeId=261125-24mattino"
+          "url": "https://podcast-radio24.ilsole24ore.com/radio24_audio/2026/261202-24mattino.mp3?awCollectionId=24mattino&awEpisodeId=261202-24mattino"
         }
       ]
     },
-    "fetchedAt": "2026-12-01T22:48:07.265Z"
+    "fetchedAt": "2026-12-09T18:02:25.163Z"
   },
   "podcast:actually": {
     "value": {
@@ -291,52 +291,6 @@
       "latest": []
     },
     "fetchedAt": "2026-12-05T13:29:01.735Z"
-  },
-  "podcast:b2b lounge": {
-    "value": {
-      "appleUrl": "https://podcasts.apple.com/it/podcast/the-leopard-b2b-lounge/id1132755801",
-      "genres": [
-        "Economia"
-      ],
-      "episodes": 6,
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/dc/33/f6/dc33f66c-6d3f-201f-6704-33b741236677/mza_4860556006095143196.jpg/600x600bb.jpg",
-      "feedUrl": "https://feeds.soundcloud.com/users/soundcloud:users:232755915/sounds.rss",
-      "description": "The Leopard B2B Lounge is an expert-to-expert conversation about the complexities of business-to-business marketing.\nLeopard is an enablement specialty unity of Ogilvy focused on helping B2B companies translate the complexities of the B2B world into content and conversations that sell.",
-      "website": "http://www.leopard.com",
-      "latest": [
-        {
-          "title": "AI, 5G, Mixed Reality, Blockchain and Quantum computing: what marketers need to know today",
-          "date": "2018-07-12",
-          "seconds": 1575,
-          "url": "https://soundcloud.com/leopardb2blounge/ai-5g-mixed-reality-blockchain-and-quantum-what-marketers-need-to-know-today"
-        },
-        {
-          "title": "5 lessons for B2B marketers for 2018",
-          "date": "2017-08-21",
-          "seconds": 1893,
-          "url": "https://soundcloud.com/leopardb2blounge/5-big-trends-in-b2b-marketing"
-        },
-        {
-          "title": "A history of women in advertising",
-          "date": "2017-06-09",
-          "seconds": 1122,
-          "url": "https://soundcloud.com/leopardb2blounge/a-history-of-women-in-advertising"
-        },
-        {
-          "title": "How to choose an advertising agency",
-          "date": "2017-03-21",
-          "seconds": 2193,
-          "url": "https://soundcloud.com/leopardb2blounge/how-to-choose-an-advertising-agency"
-        },
-        {
-          "title": "Understanding artificial intelligence or: How I learned to stop worrying and love the bots",
-          "date": "2017-01-03",
-          "seconds": 1634,
-          "url": "https://soundcloud.com/leopardb2blounge/understanding-artificial-intelligence-or-how-i-learned-to-stop-worrying-and-love-the-bots"
-        }
-      ]
-    },
-    "fetchedAt": "2026-12-01T22:47:57.724Z"
   },
   "podcast:black box": {
     "value": {
@@ -665,54 +619,6 @@
       ]
     },
     "fetchedAt": "2026-12-05T13:29:34.759Z"
-  },
-  "podcast:cibo per la mente": {
-    "value": {
-      "appleUrl": "https://podcasts.apple.com/it/podcast/cibo-per-la-mente-stare-bene-nella-societ%C3%A0-di-oggi/id1816921790",
-      "genres": [
-        "Salute mentale",
-        "Salute e benessere",
-        "Alimentazione"
-      ],
-      "episodes": 13,
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/1b/95/72/1b957278-9a6e-b8c4-bc39-3585064aa092/mza_6495784525056465629.jpeg/600x600bb.jpg",
-      "feedUrl": "https://feeds.megaphone.fm/ciboperlamente",
-      "description": "In questo video-podcast proveremo a fare una cosa semplice ma rivoluzionaria: mettere in discussione la versione di benessere che ci viene proposta ogni giorno da social, marketing e media.\nParleremo di cervello, movimento, emozioni, relazioni, cibo, lavoro, e di tutti quei pezzi che compongono il nostro equilibrio interiore.\nPuntata dopo puntata, insieme alle esperte di Serenis Milena Frontini (biologa nutrizionista) e Agnese Cannistraci (psicoterapeuta), e a tanti ospiti, ci chiederemo: e se stare bene non fosse una questione di performance, ma di ascolto?\nPer ricostruire una visione del benessere più realistica, più umana, e soprattutto più nostra.\nUna puntata in uscita ogni due settimane.\nScritto e prodotto da Factanza Media.\nCondotto da Olimpia Peroni.\nPer gli ascoltatori di questo podcast Milk e Serenis offrono una convenzione speciale per accedere a una prima visita con uno psicoterapeuta e un nutrizionista.",
-      "website": null,
-      "latest": [
-        {
-          "title": "S2 Ep. 6 - Sonno e rigenerazione (con Simona Cortopassi)",
-          "date": "2026-10-01",
-          "seconds": 3271,
-          "url": null
-        },
-        {
-          "title": "S2 Ep.5 - Lunga vita all'amicizia (con Paolo Borzacchiello)",
-          "date": "2026-09-18",
-          "seconds": 2470,
-          "url": null
-        },
-        {
-          "title": "S2 Ep.4 - Il tempo del lavoro (con Giorgia Fumo)",
-          "date": "2026-09-04",
-          "seconds": 3874,
-          "url": null
-        },
-        {
-          "title": "S3 Ep. 3 - La ricetta del futuro (con Mattia Pieri)",
-          "date": "2026-07-01",
-          "seconds": 2202,
-          "url": null
-        },
-        {
-          "title": "S2 Ep. 2 - Hackerare il benessere (con Nicola Triglione)",
-          "date": "2026-06-17",
-          "seconds": 2737,
-          "url": null
-        }
-      ]
-    },
-    "fetchedAt": "2026-12-01T22:48:00.646Z"
   },
   "podcast:come le cipolle": {
     "value": {
@@ -1414,53 +1320,6 @@
     },
     "fetchedAt": "2026-12-04T05:20:18.914Z"
   },
-  "podcast:est radio": {
-    "value": {
-      "appleUrl": "https://podcasts.apple.com/it/podcast/facciamolo-est-radio/id1617830413",
-      "genres": [
-        "Sessualità",
-        "Salute e benessere"
-      ],
-      "episodes": 84,
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/f1/01/2c/f1012c29-a08c-6f75-b9ef-a1ba13e5807b/mza_9681645653323218393.jpg/600x600bb.jpg",
-      "feedUrl": "https://anchor.fm/s/8702e1a8/podcast/rss",
-      "description": "Un podcast di Est Radio e Livio Ricciardi.\nFACCIAMOLO è incentrato sulla divulgazione e il trattamento di tematiche legate a psicologia e sessuologia. L'intenzione principale è quella di sfatare tabù, analizzare aspetti psico-sociali e farsi un paio di risate.",
-      "website": "https://www.estclothing.eu/pages/podcast?fbclid=PAZXh0bgNhZW0CMTEAAadwVnEDyIvAU1d5OTvth1DJA89Xme79c1ZegfCHw5e1UK_9Mn9LBg0r9r7LDQ_aem_65e2nHoiKeWuc9_wUs1MqA",
-      "latest": [
-        {
-          "title": "FACCIAMOLO SBAGLIATO - Anorg4smia",
-          "date": "2026-11-30",
-          "seconds": 1738,
-          "url": "https://podcasters.spotify.com/pod/show/estradiofacciamolo/episodes/FACCIAMOLO-SBAGLIATO---Anorg4smia-e3t8uct"
-        },
-        {
-          "title": "FACCIAMOLO SBAGLIATO - Erez1one",
-          "date": "2026-11-23",
-          "seconds": 1823,
-          "url": "https://podcasters.spotify.com/pod/show/estradiofacciamolo/episodes/FACCIAMOLO-SBAGLIATO---Erez1one-e3sqnkv"
-        },
-        {
-          "title": "FACCIAMOLO // Ep. 65 PSICHEDELICI con Tommaso Barba",
-          "date": "2026-06-08",
-          "seconds": 3306,
-          "url": "https://podcasters.spotify.com/pod/show/estradiofacciamolo/episodes/FACCIAMOLO--Ep--65-PSICHEDELICI-con-Tommaso-Barba-e3kdtb9"
-        },
-        {
-          "title": "Ep. 64 DIFFERENZE DI GENERE con Prof. Del Giudice",
-          "date": "2026-05-25",
-          "seconds": 5360,
-          "url": "https://podcasters.spotify.com/pod/show/estradiofacciamolo/episodes/Ep--64-DIFFERENZE-DI-GENERE-con-Prof--Del-Giudice-e3js3mk"
-        },
-        {
-          "title": "Ep.63 FACCIAMOLO con Hachiko",
-          "date": "2026-04-27",
-          "seconds": 3187,
-          "url": "https://podcasters.spotify.com/pod/show/estradiofacciamolo/episodes/Ep-63-FACCIAMOLO-con-Hachiko-e3ihdm7"
-        }
-      ]
-    },
-    "fetchedAt": "2026-12-01T22:48:09.639Z"
-  },
   "podcast:fantacycling": {
     "value": {
       "appleUrl": null,
@@ -1472,54 +1331,7 @@
       "website": null,
       "latest": []
     },
-    "fetchedAt": "2026-12-01T22:47:51.556Z"
-  },
-  "podcast:flush it con turbopaolo": {
-    "value": {
-      "appleUrl": "https://podcasts.apple.com/it/podcast/flush-it-con-turbopaolo/id6819215801",
-      "genres": [
-        "Umorismo: interviste",
-        "Umorismo"
-      ],
-      "episodes": 7,
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/be/7e/6a/be7e6a14-e6f2-a6fa-cf70-73ee906cbdf0/mza_5143835871051845733.jpeg/600x600bb.jpg",
-      "feedUrl": "https://feeds.megaphone.fm/MNTHA1532214562",
-      "description": "Tutti i giorni qualcuno ci spiega come vivere meglio. Consigli non richiesti, trend fastidiosi, formule magiche, gadget inutili.\nMa ci serve davvero tutto questo? Forse è il momento di tirare lo sciacquone. Vi presentiamo Flush it, il nuovo video podcast prodotto da Vois in collaborazione con Geberit, in cui Turbopaolo e i suoi ospiti decidono cosa merita di restare a galla e cosa invece va giù per il tubo.\nOgni puntata è un bivio continuo: scelte drastiche, quiz, qualche approfondimento e tanta ironia, il tutto nel Geberit Experience Center, la location più adatta per parlare di sciacquoni.\nDal 7 Ottobre ore 12:30 è disponibile il primo episodio, su YouTube, Spotify e su tutte le piattaforme podcast.",
-      "website": "https://www.geberit.it/landingpages/per-un-bagno-migliore/?gad_source=1&gad_campaignid=24116718921&gbraid=0AAAAAqtOs84ESuZ5xogklN8xeHddrPLRM&gclid=CjwKCAjwrP3VBhBbEiwAnaqpQzXFxIP2CafoKKrLugh-SkdXzW6wt6WfcGpo3U4Z98s9P_Ok1w6X1xoCWLAQAvD_BwE#section-migliore-per-te",
-      "latest": [
-        {
-          "title": "Quanti lavabi ci sono nella casa perfetta? | con Lorenzo Magni",
-          "date": "2026-11-11",
-          "seconds": 1588,
-          "url": null
-        },
-        {
-          "title": "Pesi, cardio e sonno: quali abitudini ti fanno vivere più a lungo? | con Giacomo Spazzini",
-          "date": "2026-11-04",
-          "seconds": 1087,
-          "url": null
-        },
-        {
-          "title": "Design: bello o funzionale? | con Breccia",
-          "date": "2026-10-28",
-          "seconds": 1300,
-          "url": null
-        },
-        {
-          "title": "Hyrox, buone abitudini e allenamento: cosa funziona davvero | con Silvia Fascians",
-          "date": "2026-10-21",
-          "seconds": 1521,
-          "url": null
-        },
-        {
-          "title": "Ci serve davvero tutta questa tecnologia? Con Otto Climan",
-          "date": "2026-10-14",
-          "seconds": 1591,
-          "url": null
-        }
-      ]
-    },
-    "fetchedAt": "2026-12-01T22:47:54.702Z"
+    "fetchedAt": "2026-12-09T18:02:20.809Z"
   },
   "podcast:focus economia": {
     "value": {
@@ -2617,14 +2429,14 @@
         "True crime",
         "Storia"
       ],
-      "episodes": 62,
+      "episodes": 70,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/cd/c4/50/cdc45026-8185-00d0-bfb4-4b9404fa2525/mza_5174099905959982804.jpeg/600x600bb.jpg",
       "feedUrl": null,
       "description": null,
       "website": null,
       "latest": []
     },
-    "fetchedAt": "2026-12-01T22:48:03.455Z"
+    "fetchedAt": "2026-12-09T18:02:17.916Z"
   },
   "podcast:non aprite quella podcast": {
     "value": {

@@ -1,4 +1,8 @@
 {
+  "movie:1003494": {
+    "value": "Yvo Muller, Lauriane Escaffre",
+    "fetchedAt": "2026-12-09T17:56:27.225Z"
+  },
   "movie:1003596": {
     "value": "Joe Russo, Anthony Russo",
     "fetchedAt": "2026-10-12T07:24:52.552Z"
@@ -847,6 +851,10 @@
     "value": "Lauren Bond",
     "fetchedAt": "2026-11-17T13:29:32.945Z"
   },
+  "movie:1378760": {
+    "value": "Garrett Warren",
+    "fetchedAt": "2026-12-09T17:56:28.609Z"
+  },
   "movie:1379537": {
     "value": "Cathy Yan",
     "fetchedAt": "2026-12-04T05:14:57.408Z"
@@ -971,6 +979,10 @@
     "value": "Cristian Mungiu",
     "fetchedAt": "2026-11-18T13:08:40.712Z"
   },
+  "movie:1401586": {
+    "value": "Jeff Fowler",
+    "fetchedAt": "2026-12-09T17:56:28.508Z"
+  },
   "movie:1401832": {
     "value": "Giovanni Tortorici",
     "fetchedAt": "2026-10-12T07:24:32.541Z"
@@ -998,6 +1010,10 @@
   "movie:1408207": {
     "value": "Alejandro Monteverde",
     "fetchedAt": "2026-12-03T03:57:01.113Z"
+  },
+  "movie:1408208": {
+    "value": "川村元気",
+    "fetchedAt": "2026-12-09T17:56:26.888Z"
   },
   "movie:1409853": {
     "value": "David Lipper",
@@ -1114,6 +1130,10 @@
   "movie:1440769": {
     "value": "Timo Tjahjanto",
     "fetchedAt": "2026-10-16T04:44:16.173Z"
+  },
+  "movie:1442761": {
+    "value": "Jeremy Saulnier",
+    "fetchedAt": "2026-12-09T17:56:28.709Z"
   },
   "movie:1447420": {
     "value": "Patricia Ortega",
@@ -1714,6 +1734,10 @@
   "movie:1620668": {
     "value": "Srikanth Kandragula",
     "fetchedAt": "2026-11-21T12:40:14.830Z"
+  },
+  "movie:1620872": {
+    "value": "Marco Santi",
+    "fetchedAt": "2026-12-09T17:56:27.372Z"
   },
   "movie:1620918": {
     "value": "Judd Apatow",
@@ -3111,6 +3135,10 @@
     "value": "Andrew Adamson, Vicky Jenson",
     "fetchedAt": "2026-12-03T03:56:58.701Z"
   },
+  "movie:822653": {
+    "value": "宮本幸裕, 新房昭之",
+    "fetchedAt": "2026-12-09T17:56:26.981Z"
+  },
   "movie:826": {
     "value": "David Lean",
     "fetchedAt": "2026-11-29T13:27:57.926Z"
@@ -3270,6 +3298,10 @@
   "movie:947": {
     "value": "David Lean",
     "fetchedAt": "2026-10-18T17:55:09.419Z"
+  },
+  "movie:947493": {
+    "value": "Louis Clichy",
+    "fetchedAt": "2026-12-09T17:56:27.125Z"
   },
   "movie:947520": {
     "value": "Marcel Barelli",
@@ -3890,6 +3922,10 @@
   "tv:250307": {
     "value": "R. Scott Gemmill",
     "fetchedAt": "2026-12-01T22:42:11.666Z"
+  },
+  "tv:250670": {
+    "value": null,
+    "fetchedAt": "2026-12-09T17:56:29.125Z"
   },
   "tv:250923": {
     "value": "Erin Foster",
@@ -4531,6 +4567,10 @@
     "value": "최지오",
     "fetchedAt": "2026-11-25T14:27:36.658Z"
   },
+  "tv:310818": {
+    "value": null,
+    "fetchedAt": "2026-12-09T17:56:29.323Z"
+  },
   "tv:31132": {
     "value": "J.G. Quintel",
     "fetchedAt": "2026-10-15T04:42:53.424Z"
@@ -4654,6 +4694,10 @@
   "tv:319436": {
     "value": null,
     "fetchedAt": "2026-11-18T13:08:43.449Z"
+  },
+  "tv:319800": {
+    "value": "R. Scott Gemmill, Laura Eichhorn",
+    "fetchedAt": "2026-12-09T17:56:29.627Z"
   },
   "tv:31991": {
     "value": "Paul Levesque, Vince McMahon",
@@ -4891,6 +4935,10 @@
     "value": "Sarah Solemani, Viviane Andereggen",
     "fetchedAt": "2026-10-12T07:24:59.976Z"
   },
+  "tv:336108": {
+    "value": "Kaique Alves, KondZilla",
+    "fetchedAt": "2026-12-09T17:56:29.223Z"
+  },
   "tv:336240": {
     "value": "Amanda Högberg, Axel Stjärne",
     "fetchedAt": "2026-10-31T04:54:26.782Z"
@@ -4906,6 +4954,10 @@
   "tv:336418": {
     "value": null,
     "fetchedAt": "2026-10-13T04:34:39.961Z"
+  },
+  "tv:336605": {
+    "value": null,
+    "fetchedAt": "2026-12-09T17:56:29.532Z"
   },
   "tv:336787": {
     "value": null,
@@ -4926,6 +4978,10 @@
   "tv:337800": {
     "value": null,
     "fetchedAt": "2026-10-23T04:45:50.532Z"
+  },
+  "tv:338215": {
+    "value": null,
+    "fetchedAt": "2026-12-09T17:56:29.423Z"
   },
   "tv:338562": {
     "value": null,

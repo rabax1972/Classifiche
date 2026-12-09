@@ -15479,6 +15479,69 @@
     },
     "fetchedAt": "2026-10-17T09:32:14.932Z"
   },
+  "louis clichy": {
+    "value": {
+      "tmdbId": 1397397,
+      "wiki": {
+        "lang": "it",
+        "title": "Louis Clichy",
+        "url": "https://it.wikipedia.org/wiki/Louis_Clichy",
+        "extract": "Louis Clichy (Chartres, 1977) è un regista, animatore, sceneggiatore, produttore cinematografico e doppiatore francese, noto principalmente per aver diretto Asterix e il Regno degli dei e Asterix e il segreto della pozione magica ."
+      },
+      "bio": null,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Louis_Clichy_2015.jpg/500px-Louis_Clichy_2015.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Louis_Clichy_2015.jpg",
+        "author": "Louisclichy",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "tmdbPhoto": null,
+      "films": [
+        {
+          "id": 1218031,
+          "title": "Mon été à la cité",
+          "year": null
+        },
+        {
+          "id": 1797123,
+          "title": "Mange",
+          "year": null
+        },
+        {
+          "id": 947493,
+          "title": "Il corsetto",
+          "year": "2026"
+        },
+        {
+          "id": 933929,
+          "title": "Tumbleweed",
+          "year": "2020"
+        },
+        {
+          "id": 527729,
+          "title": "Asterix e il segreto della pozione magica",
+          "year": "2018"
+        },
+        {
+          "id": 170522,
+          "title": "Asterix e il regno degli Dei",
+          "year": "2014"
+        },
+        {
+          "id": 430881,
+          "title": "À quoi ça sert l’amour ?",
+          "year": "2003"
+        },
+        {
+          "id": 651745,
+          "title": "Juranessic",
+          "year": "2002"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-09T17:57:51.849Z"
+  },
   "luc besson": {
     "value": {
       "tmdbId": 59,
@@ -27101,5 +27164,37 @@
       ]
     },
     "fetchedAt": "2026-10-17T09:30:45.752Z"
+  },
+  "zsolt bacs": {
+    "value": {
+      "tmdbId": 1096775,
+      "wiki": null,
+      "bio": null,
+      "photo": null,
+      "tmdbPhoto": null,
+      "films": [
+        {
+          "id": 1633612,
+          "title": "The Dancer Of Berlin",
+          "year": null
+        },
+        {
+          "id": 133183,
+          "title": "The Child",
+          "year": "2012"
+        },
+        {
+          "id": 480663,
+          "title": "Esperanza",
+          "year": "2008"
+        },
+        {
+          "id": 363623,
+          "title": "Braindogs",
+          "year": "2002"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-09T17:57:52.281Z"
   }
 }

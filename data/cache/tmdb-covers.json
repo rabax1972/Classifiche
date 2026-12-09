@@ -118,6 +118,13 @@
     },
     "fetchedAt": "2026-11-04T05:13:52.829Z"
   },
+  "movie:constantine": {
+    "value": {
+      "cover": "https://image.tmdb.org/t/p/w185/5HKF84aecm3WSrtxWGpDOWrbCXK.jpg",
+      "url": "https://www.themoviedb.org/movie/561"
+    },
+    "fetchedAt": "2026-12-09T17:56:42.406Z"
+  },
   "movie:cortina express": {
     "value": {
       "cover": "https://image.tmdb.org/t/p/w185/hd7KoRwNoL0dFAJtPzxd7ESx1aW.jpg",
@@ -328,6 +335,13 @@
     },
     "fetchedAt": "2026-10-21T04:46:31.188Z"
   },
+  "movie:in a holidaze": {
+    "value": {
+      "cover": "https://image.tmdb.org/t/p/w185/9RxHuUiCCpBll6fUgjK92hJlfyY.jpg",
+      "url": "https://www.themoviedb.org/movie/1588626"
+    },
+    "fetchedAt": "2026-12-09T17:56:42.153Z"
+  },
   "movie:in the heart of the sea": {
     "value": {
       "cover": "https://image.tmdb.org/t/p/w185/wAN0GViqoyT1616y1fBq0hNB2HR.jpg",
@@ -460,6 +474,13 @@
       "url": "https://www.themoviedb.org/movie/866398"
     },
     "fetchedAt": "2026-10-12T07:25:04.592Z"
+  },
+  "movie:the child": {
+    "value": {
+      "cover": "https://image.tmdb.org/t/p/w185/pFY8zdfVRcINYfzrqI1YagKRZIP.jpg",
+      "url": "https://www.themoviedb.org/movie/133183"
+    },
+    "fetchedAt": "2026-12-09T17:56:42.312Z"
   },
   "movie:the christmas switch": {
     "value": {
@@ -916,6 +937,13 @@
     },
     "fetchedAt": "2026-11-18T13:08:49.399Z"
   },
+  "tv:pride and prejudice": {
+    "value": {
+      "cover": "https://image.tmdb.org/t/p/w185/3yaY1g2tXRjt3ytXBxjiHO00BPg.jpg",
+      "url": "https://www.themoviedb.org/tv/288672"
+    },
+    "fetchedAt": "2026-12-09T17:56:42.668Z"
+  },
   "tv:real men": {
     "value": {
       "cover": null,
@@ -1007,6 +1035,13 @@
     },
     "fetchedAt": "2026-10-12T07:25:12.831Z"
   },
+  "tv:the good boss": {
+    "value": {
+      "cover": "https://image.tmdb.org/t/p/w185/f4F4RH7Ahybq6Otk19nolXqUXAG.jpg",
+      "url": "https://www.themoviedb.org/tv/341824"
+    },
+    "fetchedAt": "2026-12-09T17:56:42.808Z"
+  },
   "tv:the law of beasts": {
     "value": {
       "cover": "https://image.tmdb.org/t/p/w185/gYtYtadU4AdIduG9klh9i64OzaA.jpg",
@@ -1042,12 +1077,33 @@
     },
     "fetchedAt": "2026-12-01T22:42:26.331Z"
   },
+  "tv:toos the van der valk kidnapping": {
+    "value": {
+      "cover": "https://image.tmdb.org/t/p/w185/e9HNxwST3UJky33pmaqXeFgssd5.jpg",
+      "url": "https://www.themoviedb.org/tv/302837"
+    },
+    "fetchedAt": "2026-12-09T17:56:42.909Z"
+  },
+  "tv:trinity": {
+    "value": {
+      "cover": "https://image.tmdb.org/t/p/w185/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
+      "url": "https://www.themoviedb.org/tv/294607"
+    },
+    "fetchedAt": "2026-12-09T17:56:42.561Z"
+  },
   "tv:tyson": {
     "value": {
       "cover": "https://image.tmdb.org/t/p/w185/mdtpJEWW1j5Ns7bIcbw1UeIdvhp.jpg",
       "url": "https://www.themoviedb.org/tv/335536"
     },
     "fetchedAt": "2026-10-21T04:46:32.281Z"
+  },
+  "tv:will trent": {
+    "value": {
+      "cover": "https://image.tmdb.org/t/p/w185/qG5O46gUxxYGImld03tl2zLhvrg.jpg",
+      "url": "https://www.themoviedb.org/tv/208569"
+    },
+    "fetchedAt": "2026-12-09T17:56:43.013Z"
   },
   "tv:wrath": {
     "value": {

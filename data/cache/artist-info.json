@@ -399,6 +399,25 @@
     },
     "fetchedAt": "2026-10-17T07:57:13.136Z"
   },
+  "bobby helms": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Bobby Helms",
+        "url": "https://it.wikipedia.org/wiki/Bobby_Helms",
+        "extract": "Bobby Helms, all'anagrafe Robert Lee Helms, (Bloomington, 15 agosto 1933 – Martinsville, 19 giugno 1997), è stato un cantante statunitense, noto principalmente per essere stato il primo ad aver inciso il celebre brano natalizio Jingle Bell Rock."
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/37/Bobby_Helms.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File:Bobby_Helms.png",
+        "author": "Little Darlin'",
+        "license": "Public domain",
+        "licenseUrl": null
+      },
+      "appleUrl": "https://music.apple.com/it/artist/bobby-helms/1579400"
+    },
+    "fetchedAt": "2026-12-09T17:56:50.580Z"
+  },
   "brenda lee": {
     "value": {
       "wiki": {
@@ -637,6 +656,25 @@
     },
     "fetchedAt": "2026-10-17T07:57:25.892Z"
   },
+  "ed sheeran": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Ed Sheeran",
+        "url": "https://it.wikipedia.org/wiki/Ed_Sheeran",
+        "extract": "Edward Christopher Sheeran, detto Ed (Halifax, 17 febbraio 1991), è un cantautore britannico.\n\nIl suo stile musicale non ha mai subito particolari deviazioni artistiche, basato prevalentemente sulla musica pop con elementi folk, soul e contemporary R&B, oltre a forti influenze derivanti dalla musica tradizionale irlandese. Ha ottenuto grande successo e popolarità in America del Nord, Oceania ed Europa, soprattutto nel Regno Unito, suo paese natale, dove ha infranto svariati record di vendite."
+      },
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Queen_Elizabeth_II_Platinum_Jubilee_2022_-_Platinum_Pageant_%2852124436078%29_%28cropped%29_%28cropped%29.jpg/500px-Queen_Elizabeth_II_Platinum_Jubilee_2022_-_Platinum_Pageant_%2852124436078%29_%28cropped%29_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Queen_Elizabeth_II_Platinum_Jubilee_2022_-_Platinum_Pageant_(52124436078)_(cropped)_(cropped).jpg",
+        "author": "Number 10",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      },
+      "appleUrl": "https://music.apple.com/it/artist/ed-sheeran/183313439"
+    },
+    "fetchedAt": "2026-12-09T17:56:53.603Z"
+  },
   "elisa": {
     "value": {
       "wiki": {
@@ -674,6 +712,25 @@
       "appleUrl": "https://music.apple.com/it/artist/elodie/200951847"
     },
     "fetchedAt": "2026-10-17T08:00:10.864Z"
+  },
+  "elton john": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Elton John",
+        "url": "https://it.wikipedia.org/wiki/Elton_John",
+        "extract": "Sir Elton Hercules John, nato Reginald Kenneth Dwight (Pinner, 25 marzo 1947), è un cantante, compositore e pianista britannico.\n\nÈ uno dei maggiori artisti del pop contemporaneo; con la sua intensa attività musicale ha infatti contribuito notevolmente alla diffusione del piano rock e negli anni settanta è stato tra i principali esponenti del movimento. Nel corso della sua carriera ha venduto oltre 300 milioni di dischi ed è tra i primi cinque artisti mondiali con le maggiori vendite. Inoltre, insieme all'autore Bernie Taupin, forma una delle coppie di compositori più famose e prolifiche della musica contemporanea, attiva pressoché ininterrottamente dal 1967."
+      },
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/EltonDocBFILFF101024_%284_of_17%29_%28cropped%29.jpg/500px-EltonDocBFILFF101024_%284_of_17%29_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:EltonDocBFILFF101024_(4_of_17)_(cropped).jpg",
+        "author": "Raph_PH",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      },
+      "appleUrl": "https://music.apple.com/it/artist/elton-john/54657"
+    },
+    "fetchedAt": "2026-12-09T17:56:56.702Z"
   },
   "elvis crespo": {
     "value": {
