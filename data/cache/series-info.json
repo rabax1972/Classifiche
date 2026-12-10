@@ -4993,6 +4993,117 @@
     },
     "fetchedAt": "2026-10-19T04:48:50.516Z"
   },
+  "detective conan|1996": {
+    "value": {
+      "tmdbId": 30983,
+      "title": "Detective Conan",
+      "overview": "Il giovane investigatore Shinichi Kudo viene avvelenato da una pericolosa organizzazione criminale, ma il farmaco invece di ucciderlo lo fa tornare bambino. Assunta l'identità di Conan Edogawa, inizia ad investigare sui suoi assalitori.",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": "名探偵コナン",
+      "genres": [
+        "Animazione",
+        "Crime",
+        "Mistero",
+        "Commedia"
+      ],
+      "episodeRuntime": 25,
+      "firstAired": "1996-01-08",
+      "lastAired": "2026-12-05",
+      "status": "Returning Series",
+      "seasons": 1,
+      "episodes": 1225,
+      "seasonList": [
+        {
+          "n": 1,
+          "name": "Stagione 1",
+          "date": "1996-01-08",
+          "episodes": 1225
+        },
+        {
+          "n": 0,
+          "name": "Speciali",
+          "date": "2000-01-01",
+          "episodes": 35
+        }
+      ],
+      "nextEpisode": {
+        "date": "2026-12-12",
+        "season": 1,
+        "episode": 1223
+      },
+      "networks": [
+        "YTV"
+      ],
+      "vote": 8,
+      "votes": 805,
+      "poster": "https://image.tmdb.org/t/p/w500/gW14n6xxONXrya8CIDhRe5Ada7U.jpg",
+      "creators": [],
+      "cast": [
+        {
+          "name": "Minami Takayama",
+          "character": "Conan Edogawa (voice)"
+        },
+        {
+          "name": "Kappei Yamaguchi",
+          "character": "Shinichi Kudo (voice)"
+        },
+        {
+          "name": "Wakana Yamazaki",
+          "character": "Ran Mouri (voice)"
+        },
+        {
+          "name": "Akemi Okamura",
+          "character": "Ran Mouri (voice)"
+        },
+        {
+          "name": "Akira Kamiya",
+          "character": "Kogoro Mouri (voice)"
+        },
+        {
+          "name": "Rikiya Koyama",
+          "character": "Kogoro Mouri (voice)"
+        },
+        {
+          "name": "Megumi Hayashibara",
+          "character": "Ai Haibara (voice)"
+        },
+        {
+          "name": "Ken'ichi Ogata",
+          "character": "Hiroshi Agasa (voice)"
+        }
+      ],
+      "trailer": "1xl1fQJbl1Y",
+      "watch": {
+        "link": "https://www.themoviedb.org/tv/30983-ming-tan-zhen-konan/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Amazon Prime Video",
+            "logo": "https://image.tmdb.org/t/p/w92/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+          },
+          {
+            "name": "Crunchyroll",
+            "logo": "https://image.tmdb.org/t/p/w92/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+          },
+          {
+            "name": "Anime Generation Amazon Channel",
+            "logo": "https://image.tmdb.org/t/p/w92/yBiIEHJqOfsGdgz4mlxHln6GNup.png"
+          },
+          {
+            "name": "Crunchyroll Amazon Channel",
+            "logo": "https://image.tmdb.org/t/p/w92/qHLLmKo7udRgiSnIASVTwP2IxfJ.png"
+          },
+          {
+            "name": "Amazon Prime Video with Ads",
+            "logo": "https://image.tmdb.org/t/p/w92/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
+          }
+        ],
+        "rent": [],
+        "buy": []
+      }
+    },
+    "fetchedAt": "2026-12-10T19:43:58.036Z"
+  },
   "detective monk|andy breckman 2002": {
     "value": {
       "tmdbId": 1695,
@@ -6107,6 +6218,180 @@
       }
     },
     "fetchedAt": "2026-10-18T14:25:24.582Z"
+  },
+  "frasier|david angell": {
+    "value": {
+      "tmdbId": 3452,
+      "title": "Frasier",
+      "overview": "Dopo molti anni trascorsi al bar \"Cheers\", Frasier torna a casa a Seattle per lavorare come psichiatra radiofonico dopo che suo padre poliziotto è stato colpito all'anca in servizio.",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": null,
+      "genres": [
+        "Commedia",
+        "Famiglia"
+      ],
+      "episodeRuntime": 24,
+      "firstAired": "1993-09-16",
+      "lastAired": "2004-05-13",
+      "status": "Ended",
+      "seasons": 11,
+      "episodes": 264,
+      "seasonList": [
+        {
+          "n": 1,
+          "name": "Stagione 1",
+          "date": "1993-09-16",
+          "episodes": 24
+        },
+        {
+          "n": 2,
+          "name": "Stagione 2",
+          "date": "1994-09-20",
+          "episodes": 24
+        },
+        {
+          "n": 3,
+          "name": "Stagione 3",
+          "date": "1995-09-19",
+          "episodes": 24
+        },
+        {
+          "n": 4,
+          "name": "Stagione 4",
+          "date": "1996-09-17",
+          "episodes": 24
+        },
+        {
+          "n": 5,
+          "name": "Stagione 5",
+          "date": "1997-09-23",
+          "episodes": 24
+        },
+        {
+          "n": 6,
+          "name": "Stagione 6",
+          "date": "1998-09-24",
+          "episodes": 24
+        },
+        {
+          "n": 7,
+          "name": "Stagione 7",
+          "date": "1999-09-23",
+          "episodes": 24
+        },
+        {
+          "n": 8,
+          "name": "Stagione 8",
+          "date": "2000-10-24",
+          "episodes": 24
+        },
+        {
+          "n": 9,
+          "name": "Stagione 9",
+          "date": "2001-09-25",
+          "episodes": 24
+        },
+        {
+          "n": 10,
+          "name": "Stagione 10",
+          "date": "2002-09-24",
+          "episodes": 24
+        },
+        {
+          "n": 11,
+          "name": "Stagione 11",
+          "date": "2003-09-23",
+          "episodes": 24
+        },
+        {
+          "n": 0,
+          "name": "Speciali",
+          "date": "2001-11-13",
+          "episodes": 23
+        }
+      ],
+      "nextEpisode": null,
+      "networks": [
+        "NBC"
+      ],
+      "vote": 7.7,
+      "votes": 979,
+      "poster": "https://image.tmdb.org/t/p/w500/gYAb6GCVEFsU9hzMCG5rxaxoIv3.jpg",
+      "creators": [
+        {
+          "id": 1213757,
+          "name": "David Angell"
+        },
+        {
+          "id": 1213753,
+          "name": "Peter Casey"
+        },
+        {
+          "id": 1212926,
+          "name": "David Clark Lee"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Kelsey Grammer",
+          "character": "Frasier Crane"
+        },
+        {
+          "name": "Jane Leeves",
+          "character": "Daphne Moon"
+        },
+        {
+          "name": "David Hyde Pierce",
+          "character": "Niles Crane"
+        },
+        {
+          "name": "Peri Gilpin",
+          "character": "Roz Doyle"
+        },
+        {
+          "name": "John Mahoney",
+          "character": "Martin Crane"
+        },
+        {
+          "name": "Sherry Lansing",
+          "character": "Angela (voice)"
+        },
+        {
+          "name": "Cyd Charisse",
+          "character": "Polly (voice)"
+        },
+        {
+          "name": "John LaMotta",
+          "character": "Duke"
+        }
+      ],
+      "trailer": "d6rIzxICCio",
+      "watch": {
+        "link": "https://www.themoviedb.org/tv/3452-frasier/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Paramount Plus",
+            "logo": "https://image.tmdb.org/t/p/w92/pkx3klJlwW5JdtaulvDx6hDNtch.png"
+          },
+          {
+            "name": "Timvision",
+            "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+          },
+          {
+            "name": "Paramount+ Amazon Channel",
+            "logo": "https://image.tmdb.org/t/p/w92/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png"
+          },
+          {
+            "name": "Paramount Plus Apple TV channel",
+            "logo": "https://image.tmdb.org/t/p/w92/xu4LyKTwasTbta1Z0qWtZG48yZ3.png"
+          }
+        ],
+        "rent": [],
+        "buy": []
+      }
+    },
+    "fetchedAt": "2026-12-10T19:43:58.313Z"
   },
   "friends|marta kauffman": {
     "value": {

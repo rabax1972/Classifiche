@@ -2039,6 +2039,15 @@
     },
     "fetchedAt": "2026-11-02T05:13:11.244Z"
   },
+  "celeste bolton": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/celeste-bolton/1774220847",
+      "died": null
+    },
+    "fetchedAt": "2026-12-10T19:43:47.087Z"
+  },
   "cesare pavese": {
     "value": {
       "wiki": {
@@ -3201,6 +3210,15 @@
       "died": 1848
     },
     "fetchedAt": "2026-10-17T09:03:31.748Z"
+  },
+  "emily rath": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/emily-rath/308887807",
+      "died": null
+    },
+    "fetchedAt": "2026-12-10T19:43:47.087Z"
   },
   "emily rose": {
     "value": {
@@ -4422,6 +4440,15 @@
     },
     "fetchedAt": "2026-10-17T09:03:31.747Z"
   },
+  "grace callaway": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/grace-callaway/497879676",
+      "died": null
+    },
+    "fetchedAt": "2026-12-10T19:43:47.087Z"
+  },
   "grace slick": {
     "value": {
       "wiki": null,
@@ -4450,6 +4477,15 @@
       "died": 1991
     },
     "fetchedAt": "2026-11-17T13:30:55.455Z"
+  },
+  "greer rivers": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": null,
+      "died": null
+    },
+    "fetchedAt": "2026-12-10T19:43:47.087Z"
   },
   "guido maria brera": {
     "value": {
@@ -4960,6 +4996,15 @@
       "died": null
     },
     "fetchedAt": "2026-11-16T12:49:50.098Z"
+  },
+  "j b": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/j-b/1472915234",
+      "died": null
+    },
+    "fetchedAt": "2026-12-10T19:43:47.087Z"
   },
   "j d salinger": {
     "value": {
@@ -6042,6 +6087,15 @@
     },
     "fetchedAt": "2026-12-05T13:24:14.447Z"
   },
+  "kayleigh king": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": null,
+      "died": null
+    },
+    "fetchedAt": "2026-12-10T19:43:47.087Z"
+  },
   "kazuo ishiguro": {
     "value": {
       "wiki": {
@@ -6994,6 +7048,15 @@
     },
     "fetchedAt": "2026-10-27T04:47:39.585Z"
   },
+  "maren moore": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/maren-moore/1605759524",
+      "died": null
+    },
+    "fetchedAt": "2026-12-10T19:43:47.087Z"
+  },
   "margaret mitchell": {
     "value": {
       "wiki": {
@@ -7322,6 +7385,20 @@
       "died": null
     },
     "fetchedAt": "2026-11-08T05:03:51.076Z"
+  },
+  "matthew costello": {
+    "value": {
+      "wiki": {
+        "lang": "en",
+        "title": "Matthew Costello",
+        "url": "https://en.wikipedia.org/wiki/Matthew_Costello",
+        "extract": "Matthew John Costello (born 1948) is an Irish-American writer specializing in the genres of horror, gothic, and science fiction. His articles have appeared in publications including the Los Angeles Times and Sports Illustrated. He has scripted Trilobyte's bestselling CD-ROM interactive dramas The 7th Guest and its sequel The 11th Hour, as well as many other video games."
+      },
+      "photo": null,
+      "appleUrl": null,
+      "died": null
+    },
+    "fetchedAt": "2026-12-10T19:43:47.087Z"
   },
   "matthew gregory lewis": {
     "value": {
@@ -7940,6 +8017,15 @@
       "died": 1999
     },
     "fetchedAt": "2026-10-17T09:03:31.749Z"
+  },
+  "neil richards": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": null,
+      "died": null
+    },
+    "fetchedAt": "2026-12-10T19:43:47.087Z"
   },
   "nemy lane": {
     "value": {
@@ -10268,6 +10354,26 @@
       "died": null
     },
     "fetchedAt": "2026-10-29T04:59:24.841Z"
+  },
+  "vasco brondi": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Vasco Brondi",
+        "url": "https://it.wikipedia.org/wiki/Vasco_Brondi",
+        "extract": "Vasco Brondi (Verona, 1º febbraio 1984) è un cantautore e scrittore italiano."
+      },
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Vasco_brondi.jpg/500px-Vasco_brondi.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Vasco_brondi.jpg",
+        "author": "Erica Donolato (User:TuscanyTunes)",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "appleUrl": "https://books.apple.com/it/artist/vasco-brondi/1104359658",
+      "died": null
+    },
+    "fetchedAt": "2026-12-10T19:43:47.087Z"
   },
   "vera buck": {
     "value": {

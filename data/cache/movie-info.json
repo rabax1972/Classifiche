@@ -21647,6 +21647,132 @@
     },
     "fetchedAt": "2026-10-18T09:33:08.485Z"
   },
+  "l amore non va in vacanza|nancy meyers 2006": {
+    "value": {
+      "tmdbId": 1581,
+      "title": "L'amore non va in vacanza",
+      "overview": "Amanda vive a Los Angeles dove è il capo di una società che realizza trailer cinematografici. La sua vita professionale va a gonfie vele mentre la sfera privata è un disastro per via della sua tendenza a voler avere ad ogni costo il controllo sulle sue emozioni. Dall'altra parte dell'Oceano c'è Iris, una giornalista inglese di cronaca rosa che si innamora sempre delle persone sbagliate finendo per essere vittima dell'amore a causa della sua natura romantica. L'ennesima delusione sentimentale spingerà le due donne, così diverse fra loro, a sentire la necessità di un cambiamento netto. Grazie a un annuncio online decidono di scambiarsi l'abitazione per le vacanze, e a 6000 miglia di distanza da casa riusciranno finalmente a riappropriarsi della propria vita.",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": "The Holiday",
+      "genres": [
+        "Commedia",
+        "Romance"
+      ],
+      "runtime": 138,
+      "released": "2007-02-09",
+      "vote": 7.1,
+      "votes": 5912,
+      "poster": "https://image.tmdb.org/t/p/w500/h9z1cFsEGYPZg6vmx0cCkVgzwT4.jpg",
+      "directors": [
+        {
+          "id": 17698,
+          "name": "Nancy Meyers"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Cameron Diaz",
+          "character": "Amanda"
+        },
+        {
+          "name": "Kate Winslet",
+          "character": "Iris"
+        },
+        {
+          "name": "Jude Law",
+          "character": "Graham"
+        },
+        {
+          "name": "Jack Black",
+          "character": "Miles"
+        },
+        {
+          "name": "Eli Wallach",
+          "character": "Arthur"
+        },
+        {
+          "name": "Edward Burns",
+          "character": "Ethan"
+        },
+        {
+          "name": "Rufus Sewell",
+          "character": "Jasper"
+        },
+        {
+          "name": "Miffy Englefield",
+          "character": "Sophie"
+        }
+      ],
+      "trailer": "VZklt-7FDrQ",
+      "watch": {
+        "link": "https://www.themoviedb.org/movie/1581-the-holiday/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          },
+          {
+            "name": "Amazon Prime Video",
+            "logo": "https://image.tmdb.org/t/p/w92/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+          },
+          {
+            "name": "Sky Go",
+            "logo": "https://image.tmdb.org/t/p/w92/1Yvl9eP3pmktqChitnFhHJHcBtX.png"
+          },
+          {
+            "name": "Timvision",
+            "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+          },
+          {
+            "name": "Now TV",
+            "logo": "https://image.tmdb.org/t/p/w92/oFAnvlaEW2KT6J7XM0DXjlWqKu9.png"
+          },
+          {
+            "name": "Amazon Prime Video with Ads",
+            "logo": "https://image.tmdb.org/t/p/w92/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
+          }
+        ],
+        "rent": [
+          {
+            "name": "Apple TV Store",
+            "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+          },
+          {
+            "name": "Rakuten TV",
+            "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+          },
+          {
+            "name": "Amazon Video",
+            "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+          },
+          {
+            "name": "CHILI",
+            "logo": "https://image.tmdb.org/t/p/w92/xfDy4aGaOqbUqKPVQobjoJ9ZsSs.png"
+          }
+        ],
+        "buy": [
+          {
+            "name": "Apple TV Store",
+            "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+          },
+          {
+            "name": "Rakuten TV",
+            "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+          },
+          {
+            "name": "Amazon Video",
+            "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+          },
+          {
+            "name": "CHILI",
+            "logo": "https://image.tmdb.org/t/p/w92/xfDy4aGaOqbUqKPVQobjoJ9ZsSs.png"
+          }
+        ]
+      }
+    },
+    "fetchedAt": "2026-12-10T19:43:47.722Z"
+  },
   "l appartamento|billy wilder 1960": {
     "value": {
       "tmdbId": 284,

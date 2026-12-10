@@ -292,6 +292,52 @@
     },
     "fetchedAt": "2026-12-05T13:29:01.735Z"
   },
+  "podcast:bazar atomico": {
+    "value": {
+      "appleUrl": "https://podcasts.apple.com/it/podcast/bazar-atomico/id1540120931",
+      "genres": [
+        "Cultura e società"
+      ],
+      "episodes": 320,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/7a/70/55/7a705582-d7c2-98c0-2402-7e5593a499cb/mza_5407313341553441524.jpg/600x600bb.jpg",
+      "feedUrl": "https://anchor.fm/s/dde6124c/podcast/rss",
+      "description": "Esperimenti mistici, imprenditoria eroica, neuroscienze, body & mind hacking, arte, natura selvaggia, supercibi, survivalism, magia, geopolitica e altre deflagrazioni. Interviste condotte da Davide Francesco Sada.\n•\n🎟️ Abbonati al BAZAR CLUB: https://members.spotify.com/to/bazar-atomico\nContatti: info@bazaratomico.com Instagram: @ilbazaratomico",
+      "website": "https://ilbazaratomico.com/",
+      "latest": [
+        {
+          "title": "NOAH TUFFANELLI | Parlare con i morti | Bazar Atomico Ep. 255",
+          "date": "2026-12-06",
+          "seconds": 7193,
+          "url": "https://podcasters.spotify.com/pod/show/il-bazar-atomico/episodes/NOAH-TUFFANELLI--Parlare-con-i-morti--Bazar-Atomico-Ep--255-e3tinah"
+        },
+        {
+          "title": "STEFANO MASSINI | Come raccontare una storia che tutti ascoltano | Bazar Atomico Ep. 254",
+          "date": "2026-11-29",
+          "seconds": 6397,
+          "url": "https://podcasters.spotify.com/pod/show/il-bazar-atomico/episodes/STEFANO-MASSINI--Come-raccontare-una-storia-che-tutti-ascoltano--Bazar-Atomico-Ep--254-e3t4ght"
+        },
+        {
+          "title": "FABIANA SPAGNUOLO: liberarsi dai genitori per trovare la propria strada | Bazar Atomico Ep. 253",
+          "date": "2026-11-22",
+          "seconds": 6531,
+          "url": "https://podcasters.spotify.com/pod/show/il-bazar-atomico/episodes/FABIANA-SPAGNUOLO-liberarsi-dai-genitori-per-trovare-la-propria-strada--Bazar-Atomico-Ep--253-e3som9b"
+        },
+        {
+          "title": "GIANLUCA MARLETTA: chi governa davvero il mondo? Poteri occulti e intelligenze non umane | Bazar Atomico Ep. 252",
+          "date": "2026-11-15",
+          "seconds": 6413,
+          "url": "https://podcasters.spotify.com/pod/show/il-bazar-atomico/episodes/GIANLUCA-MARLETTA-chi-governa-davvero-il-mondo--Poteri-occulti-e-intelligenze-non-umane--Bazar-Atomico-Ep--252-e3s955s"
+        },
+        {
+          "title": "FEDERICA CLEMENTE: La vagina ti parla! Sesso, traumi e piacere | Bazar Atomico Ep. 251 | ADV",
+          "date": "2026-11-08",
+          "seconds": 6028,
+          "url": "https://podcasters.spotify.com/pod/show/il-bazar-atomico/episodes/FEDERICA-CLEMENTE-La-vagina-ti-parla--Sesso--traumi-e-piacere--Bazar-Atomico-Ep--251--ADV-e3rsp4g"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-10T19:44:11.249Z"
+  },
   "podcast:black box": {
     "value": {
       "appleUrl": "https://podcasts.apple.com/it/podcast/black-box-la-scatola-nera-della-finanza/id1648334875",
@@ -626,12 +672,18 @@
       "genres": [
         "Istruzione"
       ],
-      "episodes": 6,
+      "episodes": 7,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/84/4a/c9/844ac9ef-5322-5963-1b5c-3fd7fdbece86/mza_17197939684205953792.jpg/600x600bb.jpg",
       "feedUrl": "https://feeds.megaphone.fm/SIS6074934384",
       "description": "Le relazioni, i sentimenti, le fragilità e i desideri non si rivelano mai tutti\ninsieme.\nCome una cipolla, si scoprono strato dopo strato. In ogni episodio, la\npsicoterapeuta e scrittrice Stefania Andreoli parte da storie vere e domande universali per esplorare ciò che ci muove davvero: l'amore, la famiglia, la crescita, il dolore, il cambiamento.\nUn video podcast che aiuta a guardarsi\ndentro con sincerità, senza giudizio e senza scorciatoie.\nCon la partecipazione della giornalista di SkyTG24 Federica De Lillis.",
       "website": null,
       "latest": [
+        {
+          "title": "Ep. 6 - Il peso dei caregiver",
+          "date": "2026-12-07",
+          "seconds": 1850,
+          "url": null
+        },
         {
           "title": "Ep. 5 - Disturbi del comportamento alimentare",
           "date": "2026-11-30",
@@ -655,16 +707,10 @@
           "date": "2026-11-09",
           "seconds": 1760,
           "url": null
-        },
-        {
-          "title": "Ep.1 - Violenza psicologica",
-          "date": "2026-11-02",
-          "seconds": 2061,
-          "url": null
         }
       ]
     },
-    "fetchedAt": "2026-12-03T04:02:41.278Z"
+    "fetchedAt": "2026-12-10T19:44:05.782Z"
   },
   "podcast:cose molto umane di gianpiero kesten": {
     "value": {
@@ -853,6 +899,52 @@
       ]
     },
     "fetchedAt": "2026-12-05T13:29:25.759Z"
+  },
+  "podcast:deejay adventures": {
+    "value": {
+      "appleUrl": "https://podcasts.apple.com/it/podcast/deejay-adventures/id1626082149",
+      "genres": [
+        "Cultura e società"
+      ],
+      "episodes": 78,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/66/e7/34/66e734e5-f31c-e8dc-3c47-43005032b8c0/mza_3447104808594210835.jpg/600x600bb.jpg",
+      "feedUrl": "https://www.omnycontent.com/d/playlist/60311b15-274a-4e3f-8ba9-ac3000834f37/1c4241fc-691d-4819-b5b3-aea000d3b091/85f73d48-104b-401e-9ea7-aea000d3b0a9/podcast.rss",
+      "description": "Nuovo titolo, stessi guai: in Deejay Adventures, Francesco Lancia torna come master di un gruppo di celebrit&agrave; alle prese con il gioco di ruolo. Benedetta Parodi, Max Angioni, Alessandra Patitucci, Rocco Tanica e Matteo Curti vestono ancora una volta i panni dei loro storici eroi fantasy, risucchiati questa volta addirittura all&rsquo;Inferno! Un'esilarante e mozzafiato avventura tra mostri, incantesimi e colpi di scena. Torna la leggendaria &ldquo;Compagnia della Carriola&rdquo;: dove passano loro, non cresce pi&ugrave; l'erba. Pensavate si fossero ritirati? Vi sbagliavate di grosso!",
+      "website": "https://www.deejay.it/podcast/dungeons-and-deejay/",
+      "latest": [
+        {
+          "title": "S5E4 - Un parto col diavolo PT. 2",
+          "date": "2026-12-10",
+          "seconds": 1619,
+          "url": "https://www.deejay.it/podcast/deejay_adventures/stagione-5-di-deejay_adventures/s5e4-un-parto-col-diavolo-pt-2/"
+        },
+        {
+          "title": "S5E4 - Un parto col diavolo PT. 1",
+          "date": "2026-12-10",
+          "seconds": 1343,
+          "url": "https://www.deejay.it/podcast/deejay_adventures/stagione-5-di-deejay_adventures/s5e4-un-parto-col-diavolo-pt-1/"
+        },
+        {
+          "title": "S5E3 - Al mio segnale, scatenatevi inferno! PT. 2",
+          "date": "2026-12-03",
+          "seconds": 2054,
+          "url": "https://www.deejay.it/podcast/deejay_adventures/stagione-5-di-deejay_adventures/s5e3-al-mio-segnale-scatenatevi-inferno-pt-2/"
+        },
+        {
+          "title": "S5E3 - Al mio segnale, scatenatevi inferno! PT. 1",
+          "date": "2026-12-03",
+          "seconds": 1410,
+          "url": "https://www.deejay.it/podcast/deejay_adventures/stagione-5-di-deejay_adventures/s5e3-al-mio-segnale-scatenatevi-inferno-pt-1/"
+        },
+        {
+          "title": "S5E2 - L'anima de li mortal guerrieri PT. 2",
+          "date": "2026-11-26",
+          "seconds": 2198,
+          "url": "https://www.deejay.it/podcast/deejay_adventures/stagione-5-di-deejay_adventures/s5e2-lanima-de-li-mortal-guerrieri-pt-2/"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-10T19:44:24.226Z"
   },
   "podcast:deejay chiama italia": {
     "value": {
@@ -1401,12 +1493,18 @@
         "Automiglioramento",
         "Istruzione"
       ],
-      "episodes": 37,
+      "episodes": 38,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/a6/c5/ed/a6c5edd4-045e-3ee2-2e66-cdb5b37e765e/mza_17752716226410775507.jpg/600x600bb.jpg",
       "feedUrl": "https://feeds.megaphone.fm/AMCS8077634226",
       "description": "Torna Fuori dal Buio.\nPer questa seconda stagione Luca Casadei, ideatore del format, affida la conduzione alla psicoterapeuta Daniela Uslenghi. Al suo fianco ci saranno Giulia Boverio, già presente nella scorsa stagione, e Sarah Borruso.\nSarà un viaggio attraverso le dipendenze e i disturbi che condizionano e segnano le vite di tanti. Conosceremo le storie di trenta persone comuni: non solo di chi ha attraversato un buio, ma anche di chi ha accompagnato da vicino il percorso di una persona cara.\nUna nuova puntata ogni mercoledì.",
       "website": null,
       "latest": [
+        {
+          "title": "Patrick, eroina",
+          "date": "2026-12-08",
+          "seconds": 5091,
+          "url": null
+        },
         {
           "title": "Camilla, madre di un ragazzo con ADHD",
           "date": "2026-12-01",
@@ -1430,16 +1528,10 @@
           "date": "2026-11-10",
           "seconds": 3506,
           "url": null
-        },
-        {
-          "title": "Lia, accumulo seriale",
-          "date": "2026-11-03",
-          "seconds": 4164,
-          "url": null
         }
       ]
     },
-    "fetchedAt": "2026-12-03T04:02:49.402Z"
+    "fetchedAt": "2026-12-10T19:44:08.413Z"
   },
   "podcast:geopop": {
     "value": {
@@ -1544,45 +1636,45 @@
         "Notizie del giorno",
         "News"
       ],
-      "episodes": 3096,
+      "episodes": 3112,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f1/4f/d1/f14fd1cf-7b5c-0bb7-683d-325c83bb089e/mza_17540730169954302156.jpg/600x600bb.jpg",
       "feedUrl": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
       "description": "The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight. Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment. Get in touch: globalpodcast@bbc.co.uk",
       "website": "http://www.bbc.co.uk/programmes/p02nq0gn",
       "latest": [
         {
-          "title": "US concerned Ukraine war threat is growing",
-          "date": "2026-12-02",
-          "seconds": 1691,
-          "url": "http://www.bbc.co.uk/programmes/p0pr215s"
+          "title": "2027 is predicted to be hottest year on record",
+          "date": "2026-12-10",
+          "seconds": 1603,
+          "url": "http://www.bbc.co.uk/programmes/p0psjx8c"
         },
         {
-          "title": "British screen legend Michael Caine dies aged 93",
-          "date": "2026-12-02",
-          "seconds": 1688,
-          "url": "http://www.bbc.co.uk/programmes/p0pqyvr1"
+          "title": "Nvidia cuts Jensen Huang's salary to $1",
+          "date": "2026-12-10",
+          "seconds": 1706,
+          "url": "http://www.bbc.co.uk/programmes/p0psfdyc"
         },
         {
-          "title": "North Korea leader on historic visit to China",
-          "date": "2026-12-01",
-          "seconds": 1940,
-          "url": "http://www.bbc.co.uk/programmes/p0pqvp84"
+          "title": "An impromptu public holiday takes place in Iran",
+          "date": "2026-12-09",
+          "seconds": 1627,
+          "url": "http://www.bbc.co.uk/programmes/p0psbqfn"
         },
         {
-          "title": "US judge halts firing squad execution of army killer",
-          "date": "2026-12-01",
-          "seconds": 1564,
-          "url": "http://www.bbc.co.uk/programmes/p0pqqm0q"
+          "title": "Chinese executive accused of smuggling Nvidia chips to China",
+          "date": "2026-12-09",
+          "seconds": 1710,
+          "url": "http://www.bbc.co.uk/programmes/p0ps76x2"
         },
         {
-          "title": "Ex-Philippine President Duterte pleads not guilty at ICC",
-          "date": "2026-11-30",
-          "seconds": 1596,
-          "url": "http://www.bbc.co.uk/programmes/p0pqnv8k"
+          "title": "Germany gets first far-right state premier since WW2",
+          "date": "2026-12-08",
+          "seconds": 1550,
+          "url": "http://www.bbc.co.uk/programmes/p0ps52pp"
         }
       ]
     },
-    "fetchedAt": "2026-12-03T04:02:54.988Z"
+    "fetchedAt": "2026-12-10T19:44:14.522Z"
   },
   "podcast:globally": {
     "value": {
@@ -1818,52 +1910,6 @@
       ]
     },
     "fetchedAt": "2026-12-05T13:28:40.703Z"
-  },
-  "podcast:il volo del mattino": {
-    "value": {
-      "appleUrl": "https://podcasts.apple.com/it/podcast/il-volo-del-mattino/id716679011",
-      "genres": [
-        "News"
-      ],
-      "episodes": 2000,
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e5/5a/b5/e55ab529-17bf-df46-4cd9-a0b65f4b350b/mza_10603482787777641780.jpg/600x600bb.jpg",
-      "feedUrl": "https://www.omnycontent.com/d/playlist/60311b15-274a-4e3f-8ba9-ac3000834f37/01821ba4-b896-495c-bd4f-ae3d00a7c45d/5e153015-3c8c-423b-8593-ae3d00a7c474/podcast.rss",
-      "description": "Fabio Volo ti aspetta in diretta da lunedì a venerdì alle 9. Solo su Radio Deejay.",
-      "website": "https://www.deejay.it/programmi/il-volo-del-mattino/",
-      "latest": [
-        {
-          "title": "Puntata del 02/12/2026",
-          "date": "2026-12-02",
-          "seconds": 2701,
-          "url": "https://www.deejay.it/programmi/il-volo-del-mattino/puntate/il-volo-del-mattino-del-02-12-2026/"
-        },
-        {
-          "title": "Arianna di SSCH per un aiuto ai bambini di Gaza",
-          "date": "2026-12-02",
-          "seconds": 235,
-          "url": "https://www.deejay.it/programmi/il-volo-del-mattino/highlights/arianna-di-ssch-per-un-aiuto-ai-bambini-di-gaza/"
-        },
-        {
-          "title": "Lettura sul modo giusto di dire le cose",
-          "date": "2026-12-02",
-          "seconds": 115,
-          "url": "https://www.deejay.it/programmi/il-volo-del-mattino/highlights/lettura-sul-modo-giusto-di-dire-le-cose/"
-        },
-        {
-          "title": "Lettura sulla differenza tra le persone felici e quelle infelici",
-          "date": "2026-12-01",
-          "seconds": 256,
-          "url": "https://www.deejay.it/programmi/il-volo-del-mattino/highlights/lettura-sulla-differenza-tra-le-persone-felici-e-quelle-infelici/"
-        },
-        {
-          "title": "Puntata del 01/12/2026",
-          "date": "2026-12-01",
-          "seconds": 2747,
-          "url": "https://www.deejay.it/programmi/il-volo-del-mattino/puntate/il-volo-del-mattino-del-01-12-2026/"
-        }
-      ]
-    },
-    "fetchedAt": "2026-12-03T04:02:58.739Z"
   },
   "podcast:illumina show": {
     "value": {
@@ -2244,12 +2290,18 @@
       "genres": [
         "Cultura e società"
       ],
-      "episodes": 56,
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/d3/b7/9f/d3b79f39-4a8a-4277-18f0-acd117880970/mza_4000787423905227816.jpg/600x600bb.jpg",
+      "episodes": 57,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/08/d2/3b/08d23be8-8692-d01a-8f79-b4dd970b1d7d/mza_9215679152161370528.png/600x600bb.jpg",
       "feedUrl": "https://feeds.megaphone.fm/BCS5917680046",
       "description": "Questo non è un podcast che parla di calcio. Per capire perché Diego Armando Maradona divida così tanto tra chi lo considera una divinità e chi un fuorilegge, perché sia considerato il più forte di tutti i tempi pur avendo vinto meno di altri, parlare di calcio non basta.\nDall’Argentina del peronismo e delle dittature militari a Napoli, dalla Cuba di Fidel Castro al resto del Sud America, la sua storia attraversa lotta di classe, colonialismo, criminalità e persino religione.\nUn intreccio continuo di calcio e politica, di storia personale e storia collettiva, di ribellione e di potere. E dietro il mito, un uomo con tutte le sue contraddizioni.\n\"Maradona, una storia politica\" è una serie podcast di Chora News, prodotta da Chora Media, raccontata e scritta da Lorenzo Baravalle in collaborazione con Fabrizio Gabrielli ed Emanuele Monterotti.\nCREDITS\nMaradona, una storia politica è una serie podcast di Chora News, prodotta da Chora Media.\nRaccontata e scritta da Lorenzo Baravalle in collaborazione con Fabrizio Gabrielli ed Emanuele Monterotti.",
       "website": null,
       "latest": [
+        {
+          "title": "Ep.3: Mi hanno tagliato le gambe | Maradona, una storia politica",
+          "date": "2026-12-09",
+          "seconds": 3068,
+          "url": null
+        },
         {
           "title": "Ep.2: L’aquilone cosmico | Maradona, una storia politica",
           "date": "2026-12-02",
@@ -2273,16 +2325,10 @@
           "date": "2026-11-23",
           "seconds": 76,
           "url": null
-        },
-        {
-          "title": "Ep.6: Un nuovo inizio | Golden Boy",
-          "date": "2026-11-13",
-          "seconds": 1245,
-          "url": null
         }
       ]
     },
-    "fetchedAt": "2026-12-03T04:02:46.151Z"
+    "fetchedAt": "2026-12-10T19:44:21.168Z"
   },
   "podcast:market mover": {
     "value": {
@@ -3183,6 +3229,53 @@
     },
     "fetchedAt": "2026-12-05T13:28:31.739Z"
   },
+  "podcast:rasoiate": {
+    "value": {
+      "appleUrl": "https://podcasts.apple.com/it/podcast/rasoiate/id1671462668",
+      "genres": [
+        "Calcio",
+        "Sport"
+      ],
+      "episodes": 560,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/8d/f1/83/8df1834a-f845-032b-1a12-dee574a06e1b/mza_945315104232934654.jpg/600x600bb.jpg",
+      "feedUrl": "https://feeds.megaphone.fm/CDSP9544509877",
+      "description": "Il primo daily podcast di Cronache di spogliatoio. Analisi con dati, statistiche, approfondimenti e qualche graffiante opinione personale della giornata sportiva precedente. Una piccola dose quotidiana di informazioni che soddisferà tutte le tue esigenze.",
+      "website": "https://www.capital.it/podcast/rasoiate/",
+      "latest": [
+        {
+          "title": "Ep. 945 – La solita dormita dell'audace Inter. Il Como è anche formica. Le mani avanti di Amorim",
+          "date": "2026-12-10",
+          "seconds": 622,
+          "url": null
+        },
+        {
+          "title": "Ep. 944 – Allegri, Hojlund e suo cugino. Roma invischiata. Il tracollo del Bayern",
+          "date": "2026-12-09",
+          "seconds": 658,
+          "url": null
+        },
+        {
+          "title": "Ep. 943 – L'Immacolata di Pellegrino-Adorante. Quel che resta di Max. Italia-Brasile 3-2, di nuovo",
+          "date": "2026-12-08",
+          "seconds": 586,
+          "url": null
+        },
+        {
+          "title": "Ep. 942 – La prevalenza del 4-4. Sono Primi Questi Romani. Max out of time",
+          "date": "2026-12-07",
+          "seconds": 736,
+          "url": null
+        },
+        {
+          "title": "Ep. 941 – Brodino bianconero. La Roma povera ma bella. La Lazio e il cavallo di Troia",
+          "date": "2026-12-04",
+          "seconds": 607,
+          "url": null
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-10T19:44:27.140Z"
+  },
   "podcast:rilassati con chiara asmr": {
     "value": {
       "appleUrl": "https://podcasts.apple.com/it/podcast/rilassati-con-chiara-asmr/id1719306022",
@@ -3538,53 +3631,6 @@
       ]
     },
     "fetchedAt": "2026-12-04T05:20:39.811Z"
-  },
-  "podcast:streetsmart": {
-    "value": {
-      "appleUrl": "https://podcasts.apple.com/it/podcast/streetsmart-gainesville/id1872445745",
-      "genres": [
-        "Notizie: approfondimenti",
-        "News"
-      ],
-      "episodes": 48,
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f4/7e/53/f47e53ea-6b77-f3d5-cb56-c88bd6399a70/mza_12922421107374324208.jpg/600x600bb.jpg",
-      "feedUrl": "https://feeds.transistor.fm/street-smart-gainesville",
-      "description": "A weekly, local news podcast for Gainesville, FL and Alachua County, covering business, government, education and events. StreetSmart is produced by Mainstreet Daily News, the source for local news that matters to you.",
-      "website": "https://podcast.mainstreetdailynews.com",
-      "latest": [
-        {
-          "title": "Bonus—30 years of Gainesville's poinsettia sale",
-          "date": "2026-11-30",
-          "seconds": 975,
-          "url": "https://share.transistor.fm/s/e81dfa11"
-        },
-        {
-          "title": "Ironwood Golf Course tees a bid",
-          "date": "2026-11-23",
-          "seconds": 906,
-          "url": "https://share.transistor.fm/s/7974c356"
-        },
-        {
-          "title": "Bonus—Switching from school board to county commission with Tina Certain",
-          "date": "2026-11-16",
-          "seconds": 1408,
-          "url": "https://share.transistor.fm/s/2b084107"
-        },
-        {
-          "title": "Bonus—Transparency, taking office with Nathan Crabbe",
-          "date": "2026-11-09",
-          "seconds": 1184,
-          "url": "https://share.transistor.fm/s/2114caf3"
-        },
-        {
-          "title": "Enrollment drop, reading gap in Alachua County schools",
-          "date": "2026-11-02",
-          "seconds": 747,
-          "url": "https://share.transistor.fm/s/c63b7389"
-        }
-      ]
-    },
-    "fetchedAt": "2026-12-03T04:02:43.211Z"
   },
   "podcast:supernova": {
     "value": {
@@ -3978,38 +4024,51 @@
       "website": "https://www.radio24.ilsole24ore.com/programmi/tutti-convocati",
       "latest": [
         {
-          "title": "L'Inter del turnover",
-          "date": "2026-12-02",
+          "title": "Inter, il danno e la beffa",
+          "date": "2026-12-10",
           "seconds": null,
-          "url": "https://podcast-radio24.ilsole24ore.com/radio24_audio/2026/261202-tutti-convocati.mp3?awCollectionId=tutti-convocati&awEpisodeId=261202-tutti-convocati"
+          "url": "https://podcast-radio24.ilsole24ore.com/radio24_audio/2026/261210-tutti-convocati.mp3?awCollectionId=tutti-convocati&awEpisodeId=261210-tutti-convocati"
         },
         {
-          "title": "Basta un regalo",
-          "date": "2026-12-01",
+          "title": "Allegri, na jurnata 'e sole",
+          "date": "2026-12-09",
           "seconds": null,
-          "url": "https://podcast-radio24.ilsole24ore.com/radio24_audio/2026/261201-tutti-convocati.mp3?awCollectionId=tutti-convocati&awEpisodeId=261201-tutti-convocati"
+          "url": "https://podcast-radio24.ilsole24ore.com/radio24_audio/2026/261209-tutti-convocati.mp3?awCollectionId=tutti-convocati&awEpisodeId=261209-tutti-convocati"
         },
         {
-          "title": "La Nostra Coppa Davis",
-          "date": "2026-11-30",
+          "title": "Allegri, ore contate?",
+          "date": "2026-12-08",
           "seconds": null,
-          "url": "https://podcast-radio24.ilsole24ore.com/radio24_audio/2026/261130-tutti-convocati.mp3?awCollectionId=tutti-convocati&awEpisodeId=261130-tutti-convocati"
+          "url": "https://podcast-radio24.ilsole24ore.com/radio24_audio/2026/261208-tutti-convocati.mp3?awCollectionId=tutti-convocati&awEpisodeId=261208-tutti-convocati"
         },
         {
-          "title": "La lotta in vetta continua!",
-          "date": "2026-11-29",
+          "title": "Mai dire Milan",
+          "date": "2026-12-07",
           "seconds": null,
-          "url": "https://podcast-radio24.ilsole24ore.com/radio24_audio/2026/261129-tutti-convocati.mp3?awCollectionId=tutti-convocati&awEpisodeId=261129-tutti-convocati"
+          "url": "https://podcast-radio24.ilsole24ore.com/radio24_audio/2026/261207-tutti-convocati.mp3?awCollectionId=tutti-convocati&awEpisodeId=261207-tutti-convocati"
         },
         {
-          "title": "Marquez, addio alla MotoGP",
-          "date": "2026-11-27",
+          "title": "Frena anche la Lazio!",
+          "date": "2026-12-06",
           "seconds": null,
-          "url": "https://podcast-radio24.ilsole24ore.com/radio24_audio/2026/261127-tutti-convocati.mp3?awCollectionId=tutti-convocati&awEpisodeId=261127-tutti-convocati"
+          "url": "https://podcast-radio24.ilsole24ore.com/radio24_audio/2026/261206-tutti-convocati.mp3?awCollectionId=tutti-convocati&awEpisodeId=261206-tutti-convocati"
         }
       ]
     },
-    "fetchedAt": "2026-12-03T04:02:53.399Z"
+    "fetchedAt": "2026-12-10T19:44:20.821Z"
+  },
+  "podcast:two humans in the loop": {
+    "value": {
+      "appleUrl": null,
+      "genres": [],
+      "episodes": null,
+      "cover": null,
+      "feedUrl": null,
+      "description": null,
+      "website": null,
+      "latest": []
+    },
+    "fetchedAt": "2026-12-10T19:44:30.122Z"
   },
   "podcast:un avvertimento prima di iniziare": {
     "value": {

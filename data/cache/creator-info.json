@@ -2097,6 +2097,43 @@
     },
     "fetchedAt": "2026-10-31T05:00:56.542Z"
   },
+  "david angell": {
+    "value": {
+      "tmdbId": 1213757,
+      "wiki": {
+        "lang": "it",
+        "title": "David Angell",
+        "url": "https://it.wikipedia.org/wiki/David_Angell",
+        "extract": "David Lawrence Angell (West Barrington, 10 aprile 1946 – New York, 11 settembre 2001) è stato un produttore televisivo statunitense.\n\nHa vinto molti Emmy Award in quanto ideatore e produttore, assieme a Peter Casey e David Lee, della sit-com Frasier.\n\nMorì, assieme alla moglie Lynn, nello schianto del volo American Airlines 11 contro la Torre Nord del World Trade Center durante gli attentati dell'11 settembre 2001."
+      },
+      "bio": null,
+      "photo": null,
+      "tmdbPhoto": null,
+      "series": [
+        {
+          "id": 9080,
+          "title": "Encore! Encore!",
+          "year": "1998"
+        },
+        {
+          "id": 3452,
+          "title": "Frasier",
+          "year": "1993"
+        },
+        {
+          "id": 2506,
+          "title": "Wings",
+          "year": "1990"
+        },
+        {
+          "id": 4521,
+          "title": "Due come noi",
+          "year": "1987"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-10T19:43:59.133Z"
+  },
   "david benioff": {
     "value": {
       "tmdbId": 9813,
@@ -6532,6 +6569,33 @@
       ]
     },
     "fetchedAt": "2026-10-17T12:50:20.605Z"
+  },
+  "peter casey": {
+    "value": {
+      "tmdbId": 1213753,
+      "wiki": {
+        "lang": "en",
+        "title": "Peter Casey (screenwriter)",
+        "url": "https://en.wikipedia.org/wiki/Peter_Casey_(screenwriter)",
+        "extract": "Peter Casey (born 1950) is an American television producer and screenwriter. Alongside his working partner David Lee, he wrote episodes of The Jeffersons. Besides writing, he and Lee wrote and produced Cheers, and co-created, wrote, and produced Wings and Frasier alongside David Angell under Grub Street Productions. He has won seven Emmys."
+      },
+      "bio": null,
+      "photo": null,
+      "tmdbPhoto": "https://image.tmdb.org/t/p/w300/c4Xy8jLSRJJXBBbzLcKhWOyh1yH.jpg",
+      "series": [
+        {
+          "id": 3452,
+          "title": "Frasier",
+          "year": "1993"
+        },
+        {
+          "id": 2506,
+          "title": "Wings",
+          "year": "1990"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-10T19:43:59.789Z"
   },
   "peter m lenkov": {
     "value": {

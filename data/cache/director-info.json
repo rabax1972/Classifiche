@@ -17970,6 +17970,69 @@
     },
     "fetchedAt": "2026-11-24T14:57:32.199Z"
   },
+  "nancy meyers": {
+    "value": {
+      "tmdbId": 17698,
+      "wiki": {
+        "lang": "it",
+        "title": "Nancy Meyers",
+        "url": "https://it.wikipedia.org/wiki/Nancy_Meyers",
+        "extract": "Nancy Jane Meyers (Filadelfia, 8 dicembre 1949) è una regista, produttrice cinematografica e sceneggiatrice statunitense."
+      },
+      "bio": null,
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Nancy_Meyers_headshot.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File:Nancy_Meyers_headshot.jpg",
+        "author": "Peggy Sirota",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "tmdbPhoto": null,
+      "films": [
+        {
+          "id": 1601898,
+          "title": "Paris Paramount",
+          "year": "2027"
+        },
+        {
+          "id": 746358,
+          "title": "Father of the Bride Part 3 (ish)",
+          "year": "2020"
+        },
+        {
+          "id": 257211,
+          "title": "Lo stagista inaspettato",
+          "year": "2015"
+        },
+        {
+          "id": 22897,
+          "title": "È complicato",
+          "year": "2009"
+        },
+        {
+          "id": 1581,
+          "title": "L'amore non va in vacanza",
+          "year": "2006"
+        },
+        {
+          "id": 6964,
+          "title": "Tutto può succedere - Something's Gotta Give",
+          "year": "2003"
+        },
+        {
+          "id": 3981,
+          "title": "What Women Want - Quello che le donne vogliono",
+          "year": "2000"
+        },
+        {
+          "id": 9820,
+          "title": "Genitori in trappola",
+          "year": "1998"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-10T19:43:48.339Z"
+  },
   "nanni moretti": {
     "value": {
       "tmdbId": 69488,
