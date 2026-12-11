@@ -1457,6 +1457,26 @@
     },
     "fetchedAt": "2026-10-19T04:48:44.152Z"
   },
+  "beatrice masini": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Beatrice Masini",
+        "url": "https://it.wikipedia.org/wiki/Beatrice_Masini",
+        "extract": "Beatrice Masini (Milano, 1º aprile 1962) è una scrittrice, giornalista e traduttrice italiana."
+      },
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Beatrice_Masini.jpg/500px-Beatrice_Masini.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Beatrice_Masini.jpg",
+        "author": "Amici di Piero Chiara",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "appleUrl": null,
+      "died": null
+    },
+    "fetchedAt": "2026-12-11T20:56:17.671Z"
+  },
   "becka mack": {
     "value": {
       "wiki": null,
@@ -1740,6 +1760,15 @@
       "died": null
     },
     "fetchedAt": "2026-11-16T12:49:50.099Z"
+  },
+  "c r jane": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/c-r-jane/1420878199",
+      "died": null
+    },
+    "fetchedAt": "2026-12-11T20:56:17.671Z"
   },
   "c s lewis": {
     "value": {
@@ -6125,6 +6154,15 @@
     },
     "fetchedAt": "2026-11-24T14:57:30.697Z"
   },
+  "kelsie tate": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/kelsie-tate/6830558698",
+      "died": null
+    },
+    "fetchedAt": "2026-12-11T20:56:17.671Z"
+  },
   "ken courtenay": {
     "value": {
       "wiki": null,
@@ -7929,6 +7967,15 @@
     },
     "fetchedAt": "2026-10-18T04:45:57.229Z"
   },
+  "naike ror": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/naike-ror/1608801142",
+      "died": null
+    },
+    "fetchedAt": "2026-12-11T20:56:17.671Z"
+  },
   "nalini singh": {
     "value": {
       "wiki": {
@@ -8044,6 +8091,26 @@
       "died": null
     },
     "fetchedAt": "2026-11-14T08:01:31.146Z"
+  },
+  "niccolo ammaniti": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Niccolò Ammaniti",
+        "url": "https://it.wikipedia.org/wiki/Niccol%C3%B2_Ammaniti",
+        "extract": "Niccolò Ammaniti (Roma, 25 settembre 1966) è uno scrittore, regista e sceneggiatore italiano, vincitore del premio Strega nel 2007 per Come Dio comanda."
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Finale_Premio_Chiara_2012_-_Ammaniti.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File:Finale_Premio_Chiara_2012_-_Ammaniti.jpg",
+        "author": "Associazione Amici di Piero Chiara from Italia",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      },
+      "appleUrl": "https://books.apple.com/it/artist/niccol%C3%B2-ammaniti/32298667",
+      "died": null
+    },
+    "fetchedAt": "2026-12-11T20:56:17.671Z"
   },
   "niccolo machiavelli": {
     "value": {
@@ -8220,6 +8287,26 @@
     },
     "fetchedAt": "2026-10-17T09:03:31.749Z"
   },
+  "oscar farinetti": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Oscar Farinetti",
+        "url": "https://it.wikipedia.org/wiki/Oscar_Farinetti",
+        "extract": "Natale Oscar Maria Farinetti, detto Oscar (Alba, 24 settembre 1954), è uno scrittore, dirigente d'azienda e imprenditore italiano, fondatore della catena Eataly ed ex proprietario della catena di grande distribuzione Unieuro."
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Oscar_Farinetti_2013.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File:Oscar_Farinetti_2013.jpg",
+        "author": "International Journalism Festival",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "appleUrl": null,
+      "died": null
+    },
+    "fetchedAt": "2026-12-11T20:56:17.671Z"
+  },
   "oscar wilde": {
     "value": {
       "wiki": {
@@ -8351,6 +8438,15 @@
       "died": null
     },
     "fetchedAt": "2026-10-29T04:59:24.841Z"
+  },
+  "paolo zanineli": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/paolo-zanineli/1240230653",
+      "died": null
+    },
+    "fetchedAt": "2026-12-11T20:56:17.671Z"
   },
   "papa francesco": {
     "value": {
@@ -8521,6 +8617,15 @@
       "died": 2018
     },
     "fetchedAt": "2026-11-20T12:56:22.767Z"
+  },
+  "piercarlo grimaldi": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": null,
+      "died": null
+    },
+    "fetchedAt": "2026-12-11T20:56:17.671Z"
   },
   "piergiorgio pulixi": {
     "value": {
@@ -8852,6 +8957,15 @@
       "died": null
     },
     "fetchedAt": "2026-10-27T04:47:39.585Z"
+  },
+  "rebecca quasi": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/rebecca-quasi/1163384456",
+      "died": null
+    },
+    "fetchedAt": "2026-12-11T20:56:17.671Z"
   },
   "rebecca yarros": {
     "value": {
@@ -10235,6 +10349,15 @@
       "died": null
     },
     "fetchedAt": "2026-10-31T04:56:24.181Z"
+  },
+  "tomaso nigris": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/tomaso-nigris/1134605960",
+      "died": null
+    },
+    "fetchedAt": "2026-12-11T20:56:17.671Z"
   },
   "tommaso ebhardt": {
     "value": {

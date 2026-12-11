@@ -6557,6 +6557,135 @@
     },
     "fetchedAt": "2026-10-28T05:07:57.101Z"
   },
+  "from|john griffin 2022": {
+    "value": {
+      "tmdbId": 124364,
+      "title": "FROM",
+      "overview": "In una città da incubo nel centro dell’America che intrappola tutti coloro che entrano, i residenti riluttanti combattono per rimanere in vita e cercano una via d’uscita. Ma sono afflitti dalle minacce della foresta circostante, comprese le terrificanti creature notturne.",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": null,
+      "genres": [
+        "Mistero",
+        "Dramma",
+        "Sci-Fi & Fantasy"
+      ],
+      "episodeRuntime": 49,
+      "firstAired": "2022-02-20",
+      "lastAired": "2026-06-28",
+      "status": "Returning Series",
+      "seasons": 4,
+      "episodes": 40,
+      "seasonList": [
+        {
+          "n": 1,
+          "name": "Stagione 1",
+          "date": "2022-02-20",
+          "episodes": 10
+        },
+        {
+          "n": 2,
+          "name": "Stagione 2",
+          "date": "2023-04-23",
+          "episodes": 10
+        },
+        {
+          "n": 3,
+          "name": "Stagione 3",
+          "date": "2024-09-22",
+          "episodes": 10
+        },
+        {
+          "n": 4,
+          "name": "Stagione 4",
+          "date": "2026-04-19",
+          "episodes": 10
+        }
+      ],
+      "nextEpisode": null,
+      "networks": [
+        "Epix",
+        "MGM+"
+      ],
+      "vote": 8.5,
+      "votes": 4522,
+      "poster": "https://image.tmdb.org/t/p/w500/oRTAA5VqHi2W2rfkiJ3fHiGfI9M.jpg",
+      "creators": [
+        {
+          "id": 2347147,
+          "name": "John Griffin"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Harold Perrineau",
+          "character": "Boyd Stevens"
+        },
+        {
+          "name": "Catalina Sandino Moreno",
+          "character": "Tabitha Matthews"
+        },
+        {
+          "name": "Eion Bailey",
+          "character": "Jim Matthews"
+        },
+        {
+          "name": "Ricky He",
+          "character": "Kenny Liu"
+        },
+        {
+          "name": "David Alpay",
+          "character": "Jade Herrera"
+        },
+        {
+          "name": "Chloe Van Landschoot",
+          "character": "Kristi Miller"
+        },
+        {
+          "name": "Shaun Majumder",
+          "character": "Father Khatri"
+        },
+        {
+          "name": "Hannah Cheramy",
+          "character": "Julie Matthews"
+        }
+      ],
+      "trailer": "pDHqAj4eJcM",
+      "watch": {
+        "link": "https://www.themoviedb.org/tv/124364-from/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          },
+          {
+            "name": "Paramount Plus",
+            "logo": "https://image.tmdb.org/t/p/w92/pkx3klJlwW5JdtaulvDx6hDNtch.png"
+          },
+          {
+            "name": "Timvision",
+            "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+          },
+          {
+            "name": "Paramount+ Amazon Channel",
+            "logo": "https://image.tmdb.org/t/p/w92/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png"
+          },
+          {
+            "name": "Paramount Plus Apple TV channel",
+            "logo": "https://image.tmdb.org/t/p/w92/xu4LyKTwasTbta1Z0qWtZG48yZ3.png"
+          }
+        ],
+        "rent": [],
+        "buy": [
+          {
+            "name": "Amazon Video",
+            "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+          }
+        ]
+      }
+    },
+    "fetchedAt": "2026-12-11T20:56:27.681Z"
+  },
   "from|stagione 1": {
     "value": {
       "tmdbId": 124364,
@@ -12611,6 +12740,122 @@
       }
     },
     "fetchedAt": "2026-10-31T05:00:27.026Z"
+  },
+  "marshals a yellowstone story|spencer hudnut 2026": {
+    "value": {
+      "tmdbId": 290856,
+      "title": "Marshals: A Yellowstone Story",
+      "overview": "Lasciato il ranch Yellowstone, Kayce Dutton si unisce agli U.S. Marshal, unendo le sue doti da cowboy e Navy SEAL per riportare giustizia nel Montana. Con la sua squadra è l'ultima linea di difesa nella guerra alla violenza che travolge il Montana.",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": "Marshals",
+      "genres": [
+        "Dramma",
+        "Crime",
+        "Action & Adventure"
+      ],
+      "episodeRuntime": 41,
+      "firstAired": "2026-03-01",
+      "lastAired": "2026-11-22",
+      "status": "Returning Series",
+      "seasons": 2,
+      "episodes": 23,
+      "seasonList": [
+        {
+          "n": 1,
+          "name": "Stagione 1",
+          "date": "2026-03-01",
+          "episodes": 13
+        },
+        {
+          "n": 2,
+          "name": "Stagione 2",
+          "date": "2026-10-04",
+          "episodes": 10
+        }
+      ],
+      "nextEpisode": {
+        "date": "2027-01-17",
+        "season": 2,
+        "episode": 10
+      },
+      "networks": [
+        "CBS"
+      ],
+      "vote": 8,
+      "votes": 453,
+      "poster": "https://image.tmdb.org/t/p/w500/53zfAh8EAUaKYbKhCS7Nf3IvvQm.jpg",
+      "creators": [
+        {
+          "id": 1408429,
+          "name": "Spencer Hudnut"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Luke Grimes",
+          "character": "Kayce Dutton"
+        },
+        {
+          "name": "Logan Marshall-Green",
+          "character": "Pete Calvin"
+        },
+        {
+          "name": "Arielle Kebbel",
+          "character": "Belle Skinner"
+        },
+        {
+          "name": "Ash Santos",
+          "character": "Andrea Cruz"
+        },
+        {
+          "name": "Tatanka Means",
+          "character": "Miles Kittle"
+        },
+        {
+          "name": "Brecken Merrill",
+          "character": "Tate Dutton"
+        },
+        {
+          "name": "Mo Brings Plenty",
+          "character": "Mo"
+        },
+        {
+          "name": "Gil Birmingham",
+          "character": "Thomas Rainwater"
+        }
+      ],
+      "trailer": "FGKuQa6ulEQ",
+      "watch": {
+        "link": "https://www.themoviedb.org/tv/290856-marshals/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Paramount Plus",
+            "logo": "https://image.tmdb.org/t/p/w92/pkx3klJlwW5JdtaulvDx6hDNtch.png"
+          },
+          {
+            "name": "Timvision",
+            "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+          },
+          {
+            "name": "Paramount+ Amazon Channel",
+            "logo": "https://image.tmdb.org/t/p/w92/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png"
+          },
+          {
+            "name": "Paramount Plus Apple TV channel",
+            "logo": "https://image.tmdb.org/t/p/w92/xu4LyKTwasTbta1Z0qWtZG48yZ3.png"
+          }
+        ],
+        "rent": [],
+        "buy": [
+          {
+            "name": "Amazon Video",
+            "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+          }
+        ]
+      }
+    },
+    "fetchedAt": "2026-12-11T20:56:27.581Z"
   },
   "mindhunter|joe penhall 2017": {
     "value": {
@@ -23393,6 +23638,116 @@
       }
     },
     "fetchedAt": "2026-12-09T18:02:05.242Z"
+  },
+  "tracker|ben h winters 2024": {
+    "value": {
+      "tmdbId": 211288,
+      "title": "Tracker",
+      "overview": "Colter Shaw, un survivalista solitario, si aggira per il paese come \"cercatore di ricompense\", usando le sue abilità di localizzatore per aiutare i cittadini privati e le forze dell'ordine a risolvere ogni sorta di mistero, mentre è alle prese con la sua famiglia in crisi.",
+      "overviewLang": "it",
+      "tagline": "Siamo tutti alla ricerca di qualcosa.",
+      "originalTitle": null,
+      "genres": [
+        "Dramma",
+        "Crime"
+      ],
+      "episodeRuntime": 42,
+      "firstAired": "2024-02-11",
+      "lastAired": "2026-11-29",
+      "status": "Returning Series",
+      "seasons": 4,
+      "episodes": 65,
+      "seasonList": [
+        {
+          "n": 1,
+          "name": "Stagione 1",
+          "date": "2024-02-11",
+          "episodes": 13
+        },
+        {
+          "n": 2,
+          "name": "Stagione 2",
+          "date": "2024-10-13",
+          "episodes": 20
+        },
+        {
+          "n": 3,
+          "name": "Stagione 3",
+          "date": "2025-10-19",
+          "episodes": 22
+        },
+        {
+          "n": 4,
+          "name": "Stagione 4",
+          "date": "2026-10-04",
+          "episodes": 10
+        }
+      ],
+      "nextEpisode": {
+        "date": "2027-01-17",
+        "season": 4,
+        "episode": 10
+      },
+      "networks": [
+        "CBS"
+      ],
+      "vote": 7.6,
+      "votes": 361,
+      "poster": "https://image.tmdb.org/t/p/w500/otula4h1ITZ0eV84eg7Lb8u614C.jpg",
+      "creators": [
+        {
+          "id": 2347594,
+          "name": "Ben H. Winters"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Justin Hartley",
+          "character": "Colter Shaw"
+        },
+        {
+          "name": "Robin Weigert",
+          "character": "Teddi Bruin"
+        },
+        {
+          "name": "Abby McEnany",
+          "character": "Velma Bruin"
+        },
+        {
+          "name": "Eric Graise",
+          "character": "Bob Exley"
+        },
+        {
+          "name": "Fiona Rene",
+          "character": "Reenie Greene"
+        },
+        {
+          "name": "Chris Lee",
+          "character": "Randy Davis"
+        },
+        {
+          "name": "Cassady McClincy-Zhang",
+          "character": "Melanie 'Mel' Day"
+        },
+        {
+          "name": "Lee Tergesen",
+          "character": "Ashton Shaw"
+        }
+      ],
+      "trailer": "Hw6RlFyPbNM",
+      "watch": {
+        "link": "https://www.themoviedb.org/tv/211288-tracker/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Disney Plus",
+            "logo": "https://image.tmdb.org/t/p/w92/5eZ872CghnHFLB1j8grszbrx0dx.png"
+          }
+        ],
+        "rent": [],
+        "buy": []
+      }
+    },
+    "fetchedAt": "2026-12-11T20:56:27.526Z"
   },
   "trinity|stagione 1": {
     "value": {

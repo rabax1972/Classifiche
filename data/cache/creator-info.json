@@ -767,6 +767,34 @@
     },
     "fetchedAt": "2026-11-06T05:12:51.737Z"
   },
+  "ben h winters": {
+    "value": {
+      "tmdbId": 2347594,
+      "wiki": {
+        "lang": "it",
+        "title": "Ben H. Winters",
+        "url": "https://it.wikipedia.org/wiki/Ben_H._Winters",
+        "extract": "Benjamin Allen H. Winters (Potomac, 14 giugno 1976) è uno scrittore, poeta e drammaturgo statunitense."
+      },
+      "bio": null,
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Ben_H_Winters.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File:Ben_H_Winters.jpg",
+        "author": "Nicola Goode",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "tmdbPhoto": null,
+      "series": [
+        {
+          "id": 211288,
+          "title": "Tracker",
+          "year": "2024"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-11T20:56:28.035Z"
+  },
   "bernard vaillot": {
     "value": {
       "tmdbId": 1706457,
@@ -7592,6 +7620,26 @@
       ]
     },
     "fetchedAt": "2026-10-17T12:49:30.189Z"
+  },
+  "spencer hudnut": {
+    "value": {
+      "tmdbId": 1408429,
+      "wiki": null,
+      "bio": {
+        "text": "Spencer Hudnut is an American television writer and supervising producer.",
+        "lang": "en"
+      },
+      "photo": null,
+      "tmdbPhoto": "https://image.tmdb.org/t/p/w300/wAefSW7B4jLA4ocW0TvqypP6NdN.jpg",
+      "series": [
+        {
+          "id": 290856,
+          "title": "Marshals: A Yellowstone Story",
+          "year": "2026"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-11T20:56:28.981Z"
   },
   "stephen butchard": {
     "value": {
