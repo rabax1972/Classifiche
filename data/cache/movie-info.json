@@ -4017,6 +4017,77 @@
     },
     "fetchedAt": "2026-10-18T09:33:07.791Z"
   },
+  "bad day|jake szymanski 2026": {
+    "value": {
+      "tmdbId": 1515392,
+      "title": "Bad Day",
+      "overview": "In questa commedia interpretata da Cameron Diaz, la madre single Joy lotta per mantenere una piccola promessa fatta alla figlia nella giornata più folle e difficile della sua vita.",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": null,
+      "genres": [
+        "Commedia"
+      ],
+      "runtime": 103,
+      "released": "2026-12-11",
+      "vote": 6.4,
+      "votes": 56,
+      "poster": "https://image.tmdb.org/t/p/w500/sWtEGYtjxdWnStGDObst0QQK7Ij.jpg",
+      "directors": [
+        {
+          "id": 1061773,
+          "name": "Jake Szymanski"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Cameron Diaz",
+          "character": "Joy"
+        },
+        {
+          "name": "Ed O'Neill",
+          "character": "Henry"
+        },
+        {
+          "name": "John Higgins",
+          "character": "Detective Madewell"
+        },
+        {
+          "name": "Jessica Belkin",
+          "character": "Bella"
+        },
+        {
+          "name": "Rhenzy Feliz",
+          "character": "Casey"
+        },
+        {
+          "name": "Danielle Brooks",
+          "character": "Detective Jackson"
+        },
+        {
+          "name": "Emma Pearson",
+          "character": "Katie"
+        },
+        {
+          "name": "Ben Schwartz",
+          "character": "Ed Crombie"
+        }
+      ],
+      "trailer": "zHSYXDLH4io",
+      "watch": {
+        "link": "https://www.themoviedb.org/movie/1515392-bad-day/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          }
+        ],
+        "rent": [],
+        "buy": []
+      }
+    },
+    "fetchedAt": "2026-12-12T19:40:58.348Z"
+  },
   "balla coi lupi|kevin costner 1990": {
     "value": {
       "tmdbId": 581,
@@ -15802,6 +15873,72 @@
     },
     "fetchedAt": "2026-11-11T05:20:30.074Z"
   },
+  "il caso marie claire|yvo muller": {
+    "value": {
+      "tmdbId": 1003494,
+      "title": "Il caso Marie-Claire",
+      "overview": "Bobigny, 1972. Michelle Chevalier, madre single di tre ragazze, e sua figlia sedicenne Marie-Claire vengono accusate a causa dell'aborto compiuto dalla minorenne. A denunciarle è stato proprio il ragazzo che aveva violentato e messa incinta Marie-Claire, e con loro sono accusate anche la donna che ha procurato l'aborto e la collega di Michelle che aveva trovato il contatto. Nessuno vuole difenderle tranne Gisèle Halimi, un'avvocatessa di origine tunisina vicina ai movimenti femministi e amica della scrittrice e filosofa Simone de Beauvoir.",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": "L’Affaire Marie-Claire",
+      "genres": [
+        "Storia",
+        "Dramma"
+      ],
+      "runtime": 102,
+      "released": "2026-12-10",
+      "vote": 7.5,
+      "votes": 48,
+      "poster": "https://image.tmdb.org/t/p/w500/mpofe3PLhZNwrgoohnFg2TmbFxP.jpg",
+      "directors": [
+        {
+          "id": 1369186,
+          "name": "Yvo Muller"
+        },
+        {
+          "id": 582612,
+          "name": "Lauriane Escaffre"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Charlotte Gainsbourg",
+          "character": "Gisèle Halimi"
+        },
+        {
+          "name": "Cécile de France",
+          "character": "Michèle Chevalier"
+        },
+        {
+          "name": "Grégory Gadebois",
+          "character": "Claude Faux"
+        },
+        {
+          "name": "Saül Benchetrit",
+          "character": "Marie-Claire Chevalier"
+        },
+        {
+          "name": "Sarah Suco",
+          "character": "Lucette Duboucheix"
+        },
+        {
+          "name": "Florence Loiret Caille",
+          "character": "Micheline Bambuck"
+        },
+        {
+          "name": "Xavier Robic",
+          "character": "Le procureur"
+        },
+        {
+          "name": "Quentin Gouverneur",
+          "character": "Daniel"
+        }
+      ],
+      "trailer": "vAuHygZ9laE",
+      "watch": null
+    },
+    "fetchedAt": "2026-12-12T19:40:58.322Z"
+  },
   "il caso spotlight|tom mccarthy 2015": {
     "value": {
       "tmdbId": 314365,
@@ -19360,6 +19497,79 @@
       }
     },
     "fetchedAt": "2026-12-09T17:57:50.145Z"
+  },
+  "in nome di altri|oriol paulo 2026": {
+    "value": {
+      "tmdbId": 1623160,
+      "title": "In nome di altri",
+      "overview": "La mattina del 24 dicembre, un uomo si presenta alla polizia e confessa di avere ucciso due o tre persone. Ma dietro la sua confessione si cela una domanda ben più difficile: perché ha deciso di costituirsi proprio in quel momento e cosa spera di ottenere? Ben presto la sua storia si intreccia con un altro caso archiviato, che sfida ogni logica.",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": "En nombre de otro",
+      "genres": [
+        "Mistero",
+        "Thriller",
+        "Dramma"
+      ],
+      "runtime": 126,
+      "released": "2026-12-11",
+      "vote": 8.3,
+      "votes": 29,
+      "poster": "https://image.tmdb.org/t/p/w500/q2brRu8MGb9YuRzMhJ7Dj0vMHbB.jpg",
+      "directors": [
+        {
+          "id": 1051305,
+          "name": "Oriol Paulo"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Eduard Fernández",
+          "character": "Ezequiel"
+        },
+        {
+          "name": "Mario Casas",
+          "character": "Víctor"
+        },
+        {
+          "name": "Blanca Suárez",
+          "character": "Mirna"
+        },
+        {
+          "name": "Nicolás Francella",
+          "character": "Sergio"
+        },
+        {
+          "name": "Alexandra Jiménez",
+          "character": "Paula"
+        },
+        {
+          "name": "Blanca Parés",
+          "character": "Peque"
+        },
+        {
+          "name": "Javier Beltrán",
+          "character": "Oficial Sanz"
+        },
+        {
+          "name": "Ana Wagener",
+          "character": "Goodrich"
+        }
+      ],
+      "trailer": "ycnjjYovLww",
+      "watch": {
+        "link": "https://www.themoviedb.org/movie/1623160-en-nombre-de-otro/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          }
+        ],
+        "rent": [],
+        "buy": []
+      }
+    },
+    "fetchedAt": "2026-12-12T19:40:58.445Z"
   },
   "in the heart of the sea|": {
     "value": {

@@ -1405,6 +1405,15 @@
     },
     "fetchedAt": "2026-10-19T04:48:44.152Z"
   },
+  "b k borison": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/b-k-borison/1626725175",
+      "died": null
+    },
+    "fetchedAt": "2026-12-12T19:40:57.738Z"
+  },
   "bal khabra": {
     "value": {
       "wiki": null,
@@ -6797,6 +6806,26 @@
     },
     "fetchedAt": "2026-11-13T10:28:20.045Z"
   },
+  "lucinda riley": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Lucinda Riley",
+        "url": "https://it.wikipedia.org/wiki/Lucinda_Riley",
+        "extract": "Lucinda Riley, nome d'arte di Lucinda Edmonds (Lisburn, 16 febbraio 1965 – 11 giugno 2021), è stata una scrittrice e attrice nordirlandese."
+      },
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Lucinda_Riley.jpg/500px-Lucinda_Riley.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Lucinda_Riley.jpg",
+        "author": "Unnamed photographer for Cappelen Damm publishers, Oslo",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "appleUrl": "https://books.apple.com/it/artist/lucinda-riley/401210503",
+      "died": 2021
+    },
+    "fetchedAt": "2026-12-12T19:40:57.738Z"
+  },
   "lucy king": {
     "value": {
       "wiki": null,
@@ -7258,6 +7287,15 @@
       "died": null
     },
     "fetchedAt": "2026-10-27T04:47:39.585Z"
+  },
+  "martina owens": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/martina-owens/1800083040",
+      "died": null
+    },
+    "fetchedAt": "2026-12-12T19:40:57.738Z"
   },
   "martis lisbon": {
     "value": {

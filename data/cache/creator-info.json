@@ -6193,6 +6193,28 @@
     },
     "fetchedAt": "2026-10-21T04:53:53.147Z"
   },
+  "mitchell burgess": {
+    "value": {
+      "tmdbId": 1215437,
+      "wiki": {
+        "lang": "en",
+        "title": "Mitchell Burgess",
+        "url": "https://en.wikipedia.org/wiki/Mitchell_Burgess",
+        "extract": "Mitchell Burgess is an American writer and producer. He was a writer and an executive producer on The Sopranos. He was a creator and executive producer for Blue Bloods. He frequently works with his wife Robin Green."
+      },
+      "bio": null,
+      "photo": null,
+      "tmdbPhoto": "https://image.tmdb.org/t/p/w300/7K1D3FvUwzv902NzihG02iFVGKB.jpg",
+      "series": [
+        {
+          "id": 32692,
+          "title": "Blue Bloods",
+          "year": "2010"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-12T19:41:31.773Z"
+  },
   "naomi sheldon": {
     "value": {
       "tmdbId": 1768997,
@@ -7202,6 +7224,28 @@
       ]
     },
     "fetchedAt": "2026-10-21T04:53:45.733Z"
+  },
+  "robin green": {
+    "value": {
+      "tmdbId": 1215436,
+      "wiki": {
+        "lang": "en",
+        "title": "Robin Green",
+        "url": "https://en.wikipedia.org/wiki/Robin_Green",
+        "extract": "Robin Green (born July 31, 1945) is an American writer and producer. She was a writer and executive producer on the HBO series The Sopranos and was the co-creator and executive producer of the CBS series Blue Bloods. In the 1970s, Green was a writer for Rolling Stone."
+      },
+      "bio": null,
+      "photo": null,
+      "tmdbPhoto": "https://image.tmdb.org/t/p/w300/7i59ozcPAKKkMaH6i1Eubf0zrcu.jpg",
+      "series": [
+        {
+          "id": 32692,
+          "title": "Blue Bloods",
+          "year": "2010"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-12T19:41:30.797Z"
   },
   "ronan bennett": {
     "value": {

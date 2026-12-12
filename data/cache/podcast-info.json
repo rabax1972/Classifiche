@@ -91,6 +91,53 @@
     },
     "fetchedAt": "2026-12-09T18:02:25.163Z"
   },
+  "podcast:3 fattori": {
+    "value": {
+      "appleUrl": "https://podcasts.apple.com/it/podcast/3-fattori-il-podcast-di-mariangela-pira/id1650539882",
+      "genres": [
+        "Notizie: approfondimenti",
+        "News"
+      ],
+      "episodes": 361,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/9f/d6/1a/9fd61a8d-dcaf-3ea2-3864-39e1ace1e31f/mza_14160289162999991149.jpg/600x600bb.jpg",
+      "feedUrl": "https://feeds.megaphone.fm/SIS9501329551",
+      "description": "3 Fattori è il podcast nato dalla rubrica di Mariangela Pira, giornalista di Sky Tg24, su Linkedin. Ogni venerdì esce un nuovo episodio. Il proposito è quello di raccontare a chiunque, anche al lattaio dell'Ohio, ciò che accade in finanza, economia e in geopolitica economica. In ogni puntata, con un linguaggio chiaro e semplice, vengono snocciolate le tematiche di attualità: dall'energia all'inflazione, dalle banche centrali ai programmi economici del governo, dal commercio globale a ciò che banalmente accade alle nostre imprese e nel nostro quotidiano. Vi aspettiamo.",
+      "website": null,
+      "latest": [
+        {
+          "title": "Trump-Warsh, la manovra finanziaria, l’Italia e i giovani – Ep.359",
+          "date": "2026-12-11",
+          "seconds": 3197,
+          "url": null
+        },
+        {
+          "title": "Bitcoin, Pensioni, Siderurgia (e Buffett!) – Ep.358",
+          "date": "2026-12-04",
+          "seconds": 3444,
+          "url": null
+        },
+        {
+          "title": "Oro, crollo tech, debito mondiale – Ep.357",
+          "date": "2026-11-27",
+          "seconds": 2846,
+          "url": null
+        },
+        {
+          "title": "L’Ipo di Anthropic e il crollo di Tokyo, Revolut Italia, Patrimoniale – Ep. 356",
+          "date": "2026-11-20",
+          "seconds": 2819,
+          "url": null
+        },
+        {
+          "title": "Nvidia, manovra e banche, il potere dell'IA - Ep.355",
+          "date": "2026-11-13",
+          "seconds": 2732,
+          "url": null
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-12T19:43:08.745Z"
+  },
   "podcast:actually": {
     "value": {
       "appleUrl": "https://podcasts.apple.com/it/podcast/actually/id1516817035",
@@ -193,12 +240,18 @@
         "Notizie: approfondimenti",
         "News"
       ],
-      "episodes": 117,
+      "episodes": 118,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b7/0f/6a/b70f6a94-73ab-c4ae-85a6-df67b72c7374/mza_9804753119780339118.jpg/600x600bb.jpg",
       "feedUrl": "https://feeds.megaphone.fm/BCS2941287819",
       "description": "Gli Stati Uniti sono un Paese in continua trasformazione, attraversato da profonde divisioni politiche, sociali e culturali. E quello che succede lì ha conseguenze che vanno ben oltre i suoi confini.\nIn Altre/Storie Americane, Marco Bardazzi, Liliana Faccioli Pintozzi e Pietro Bellini raccontano la politica statunitense attraverso i protagonisti e le storie che aiutano a capire come sta cambiando l’America e in quale direzione si sta muovendo. Uno sguardo sulla politica e sulla società americana, per comprendere meglio anche il mondo in cui viviamo.",
       "website": "https://www.spreaker.com/show/altre-storie",
       "latest": [
+        {
+          "title": "La fine del sogno americano? | Federico Petroni a Voci dall'America",
+          "date": "2026-12-11",
+          "seconds": 2891,
+          "url": null
+        },
         {
           "title": "Cosa vuole Trump da Jensen Huang?",
           "date": "2026-12-04",
@@ -222,16 +275,10 @@
           "date": "2026-11-20",
           "seconds": 2561,
           "url": null
-        },
-        {
-          "title": "Come si sconfigge Donald Trump? Con Francesco Costa | Voci dall'America",
-          "date": "2026-11-16",
-          "seconds": 2030,
-          "url": null
         }
       ]
     },
-    "fetchedAt": "2026-12-05T13:28:43.850Z"
+    "fetchedAt": "2026-12-12T19:42:23.685Z"
   },
   "podcast:altri orienti": {
     "value": {
@@ -290,7 +337,7 @@
       "website": null,
       "latest": []
     },
-    "fetchedAt": "2026-12-05T13:29:01.735Z"
+    "fetchedAt": "2026-12-12T19:43:14.479Z"
   },
   "podcast:bazar atomico": {
     "value": {
@@ -337,6 +384,54 @@
       ]
     },
     "fetchedAt": "2026-12-10T19:44:11.249Z"
+  },
+  "podcast:behind the stories": {
+    "value": {
+      "appleUrl": "https://podcasts.apple.com/it/podcast/behind-the-stories/id1896933860",
+      "genres": [
+        "Cultura e società",
+        "Musica",
+        "Musica: interviste"
+      ],
+      "episodes": 27,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/fb/1e/52/fb1e521c-e2bd-1a73-e694-475d7343654e/mza_9029351315686526414.jpg/600x600bb.jpg",
+      "feedUrl": "https://feeds.megaphone.fm/CNE3963049079",
+      "description": "Behind the Stories è il podcast che entra nelle storie di Vanity Fair, grazie al racconto e alla voce dei suoi autori.\nOgni puntata parte da un racconto dell'edizione cartacea: com'è nata l'idea, come si è svolta la conversazione, cosa c'è dietro le righe. A parlare sono le giornaliste e i giornalisti che hanno incontrato i personaggi, che hanno scelto le parole.\nPerché ogni articolo ha una storia nella storia. Un retroscena, un momento che non è finito sul giornale, una risposta che ha cambiato tutto. Uno spazio per rallentare, per approfondire, per capire non solo cosa è successo ma come si racconta qualcosa che conta.\nA cura di Valentina Colosimo, entertainment editor",
+      "website": null,
+      "latest": [
+        {
+          "title": "E adesso parla Camihawke, quando ridere di sé diventa uno spettacolo",
+          "date": "2026-12-12",
+          "seconds": 996,
+          "url": null
+        },
+        {
+          "title": "Fiorello, cosa succede prima e dopo la diretta",
+          "date": "2026-12-09",
+          "seconds": 1392,
+          "url": null
+        },
+        {
+          "title": "Jolanda Renga è pronta per il nostro colloquio dopo The Traitors?",
+          "date": "2026-12-05",
+          "seconds": 888,
+          "url": null
+        },
+        {
+          "title": "Vivere meglio, più a lungo: le scoperte che stanno cambiando la medicina",
+          "date": "2026-12-01",
+          "seconds": 1221,
+          "url": null
+        },
+        {
+          "title": "Herbert Ballerina, curriculum alla mano",
+          "date": "2026-11-28",
+          "seconds": 930,
+          "url": null
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-12T19:41:59.652Z"
   },
   "podcast:black box": {
     "value": {
@@ -386,101 +481,6 @@
     },
     "fetchedAt": "2026-12-11T20:57:41.439Z"
   },
-  "podcast:bouquet of madness": {
-    "value": {
-      "appleUrl": "https://podcasts.apple.com/it/podcast/bouquet-of-madness/id1523673044",
-      "genres": [
-        "True crime"
-      ],
-      "episodes": 183,
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/68/38/b9/6838b90c-7c57-43f1-6733-9291e9567864/mza_4573577065433580506.jpg/600x600bb.jpg",
-      "feedUrl": "https://feeds.megaphone.fm/CSRL6075351570",
-      "description": "Bouquet of Madness si occupa di storie misteriose, senza soluzioni, ma solo tante domande. Esce ogni due settimane, la domenica alle 17.\nIl nostro sito: https://www.bouquetofmadness.it/",
-      "website": "https://www.bouquetofmadness.it/",
-      "latest": [
-        {
-          "title": "#177 - Un messaggio per chi?",
-          "date": "2026-11-29",
-          "seconds": 4841,
-          "url": null
-        },
-        {
-          "title": "#176 - Chi aveva la chiave?",
-          "date": "2026-11-15",
-          "seconds": 6403,
-          "url": null
-        },
-        {
-          "title": "#175 - Sai dire la verità?",
-          "date": "2026-11-01",
-          "seconds": 6335,
-          "url": null
-        },
-        {
-          "title": "#174 - Finché morte non ci separi?",
-          "date": "2026-10-18",
-          "seconds": 6598,
-          "url": null
-        },
-        {
-          "title": "#173 - Sapevi fosse veleno?",
-          "date": "2026-10-04",
-          "seconds": 4937,
-          "url": null
-        }
-      ]
-    },
-    "fetchedAt": "2026-12-05T13:28:58.742Z"
-  },
-  "podcast:brandy": {
-    "value": {
-      "appleUrl": "https://podcasts.apple.com/it/podcast/brandy-storie-di-brand-daily-show/id1590831722",
-      "genres": [
-        "Marketing",
-        "Economia",
-        "News",
-        "News - Affari"
-      ],
-      "episodes": 1270,
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/9b/f1/11/9bf111f8-7be3-6684-3c48-003048fbdb10/mza_11891032912529896347.jpg/600x600bb.jpg",
-      "feedUrl": "https://feeds.megaphone.fm/brandy",
-      "description": "Brandy! Ogni settimana dal lunedì al venerdì un distillato di fatti curiosi dal magico mondo del marketing e del business in generale.\nMax Corona, già autore di Storie di Brand, ti porterà ogni mattina in un viaggio alla scoperta di tutte quelle invenzioni dimenticate che ci circondano, magici avventurieri nel mondo del marketing, campagne pubblicitarie e curiosi approfondimenti.\nChi ha inventato il divano letto? Quali sono le campagne pubblicitarie più famose della storia? Perché in Thailandia TUTTI odiano la Pepsi? Questo e molto altro nel tuo bicchiere di Brandy quotidiano.\n.\nQuesto podcast fa parte dell'universo di VOIS. Per scoprire di più, segui @vois.fm su Instagram o visita il sito https://vois.fm/\n—\n📩 Per Collaborazioni o Sponsorship: sales@vois.fm",
-      "website": null,
-      "latest": [
-        {
-          "title": "La peggiore pubblicità di LG",
-          "date": "2026-12-04",
-          "seconds": 530,
-          "url": null
-        },
-        {
-          "title": "Consorzio Vini Alto Adige",
-          "date": "2026-12-03",
-          "seconds": 542,
-          "url": null
-        },
-        {
-          "title": "L'inganno nella rete telecom",
-          "date": "2026-12-02",
-          "seconds": 1024,
-          "url": null
-        },
-        {
-          "title": "E se le auto a guida autonoma diventassero la normalità?",
-          "date": "2026-12-01",
-          "seconds": 528,
-          "url": null
-        },
-        {
-          "title": "Il gobbo",
-          "date": "2026-11-30",
-          "seconds": 660,
-          "url": null
-        }
-      ]
-    },
-    "fetchedAt": "2026-12-05T13:29:49.752Z"
-  },
   "podcast:casa zagato": {
     "value": {
       "appleUrl": "https://podcasts.apple.com/it/podcast/casa-zagato/id1858537950",
@@ -488,12 +488,18 @@
         "Diari",
         "Cultura e società"
       ],
-      "episodes": 32,
+      "episodes": 33,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/b5/07/93/b50793e5-5f2f-df8a-0805-4212ca600926/mza_13940203939389022155.jpeg/600x600bb.jpg",
       "feedUrl": "https://feeds.megaphone.fm/BACIONESSRLS1304833549",
       "description": "Quattro fratelli. Una casa. Troppe opinioni.\nBenvenuti in quel tipo di conversazioni che iniziano tranquille e finiscono con qualcuno che minaccia di andarsene… per poi tornare cinque minuti dopo.\nIn questo podcast non troverai saggezza illuminata né consigli di vita: solo noi, che proviamo a capirci (spoiler: non ci riusciamo sempre). Tra drammi minuscoli, ricordi imbarazzanti e discussioni su chi ha ragione — di solito nessuno — raccontiamo la nostra famiglia senza prenderci troppo sul serio.\nSe volevi un podcast educativo… mi sa che hai sbagliato casa.\nSe volevi ridere delle dinamiche degli altri, invece, benvenuto a Casa Zagato.",
       "website": "https://www.youtube.com/@Casazagato",
       "latest": [
+        {
+          "title": "DISASTRI ALLE POSTE E VIDEOGIOCHI PROBLEMATICI - S4 EP.2",
+          "date": "2026-12-09",
+          "seconds": 3281,
+          "url": null
+        },
         {
           "title": "ABBIAMO UN QUINTO FRATELLO - S.4 EP.1",
           "date": "2026-12-02",
@@ -517,16 +523,10 @@
           "date": "2026-10-21",
           "seconds": 3811,
           "url": null
-        },
-        {
-          "title": "SCANTINATO HORROR E ACCUMULATORI SERIALI - Ep.7 S.3",
-          "date": "2026-10-14",
-          "seconds": 3232,
-          "url": null
         }
       ]
     },
-    "fetchedAt": "2026-12-05T13:28:46.869Z"
+    "fetchedAt": "2026-12-12T19:42:17.707Z"
   },
   "podcast:cenni storici per fare lo splendido": {
     "value": {
@@ -534,45 +534,45 @@
       "genres": [
         "Cultura e società"
       ],
-      "episodes": 311,
+      "episodes": 316,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/23/b5/1b/23b51b9d-2827-b089-0378-30a1c7a95b00/mza_13207465462832006168.jpg/600x600bb.jpg",
       "feedUrl": "https://www.omnycontent.com/d/playlist/60311b15-274a-4e3f-8ba9-ac3000834f37/73cf63ba-3e89-4257-971e-b1a40105abd8/e1fed94e-ef28-48ef-bfbb-b1a40105ac11/podcast.rss",
       "description": "Chi l’ha detto che la storia è un argomento polveroso? NESSUNO! Infatti da anni le conferenze di storia sono più gremite del Coachella e i suoi protagonisti sono le nuove rockstar (ogni riferimento a persone e cose etc etc…).\nLa storia è diventata inaspettatamente cool e allora perché non approfittarne per il fine più prosaico? Ovvero apparire interessante agli occhi della persona che ti piace e che, contro ogni probabilità, ha accettato di uscire con te.\nHai un appuntamento ma non hai il tempo di ascoltare 2 ore di Barbero? Nessun problema c’è Guido Damini, storico da bar, che ogni giorno ti regala una perla da giocarti per risultare colto e brillante.\n“Guido Damini: il tuo fornitore quotidiano di CENNI STORICI PER FARE LO SPLENDIDO”",
       "website": "https://www.deejay.it/podcast/cenni-storici-per-fare-lo-splendido/",
       "latest": [
         {
-          "title": "310. LORD BYRON = MALESSERE (Storicissimo) 2/3",
-          "date": "2026-12-04",
-          "seconds": 455,
-          "url": "https://www.deejay.it/podcast/cenni-storici-per-fare-lo-splendido/stagione-4-di-cenni-storici-per-fare-lo-splendido/310-lord-byron-malessere-storicissimo-2-3/"
+          "title": "315. LORD BYRON = MALESSERE (Storicissimo) 3/3",
+          "date": "2026-12-11",
+          "seconds": 457,
+          "url": "https://www.deejay.it/podcast/cenni-storici-per-fare-lo-splendido/stagione-4-di-cenni-storici-per-fare-lo-splendido/315-lord-byron-malessere-storicissimo-3-3/"
         },
         {
-          "title": "309.GUIDO D'AREZZO ERA UN CA**O DI GENIO",
-          "date": "2026-12-03",
-          "seconds": 386,
-          "url": "https://www.deejay.it/podcast/cenni-storici-per-fare-lo-splendido/stagione-4-di-cenni-storici-per-fare-lo-splendido/309-guido-darezzo-era-un-cao-di-genio/"
+          "title": "314. SPARTANI SENZA FRONZOLI",
+          "date": "2026-12-10",
+          "seconds": 300,
+          "url": "https://www.deejay.it/podcast/cenni-storici-per-fare-lo-splendido/stagione-4-di-cenni-storici-per-fare-lo-splendido/314-spartani-senza-fronzoli/"
         },
         {
-          "title": "308. CARAVAGGIO vs. BAGLIONE (dissing rinascimentali)",
-          "date": "2026-12-02",
-          "seconds": 260,
-          "url": "https://www.deejay.it/podcast/cenni-storici-per-fare-lo-splendido/stagione-4-di-cenni-storici-per-fare-lo-splendido/308-dissing-rinascimentali-bernini-vs-borromini/"
+          "title": "313. BERNINI vs. BORROMINI (dissing rinascimentali)",
+          "date": "2026-12-09",
+          "seconds": 376,
+          "url": "https://www.deejay.it/podcast/cenni-storici-per-fare-lo-splendido/stagione-4-di-cenni-storici-per-fare-lo-splendido/313-bernini-vs-borromini-dissing-rinascimentali/"
         },
         {
-          "title": "307. CAPORETTO INGLESE IN CRIMEA 2/3",
-          "date": "2026-12-01",
-          "seconds": 365,
-          "url": "https://www.deejay.it/podcast/cenni-storici-per-fare-lo-splendido/stagione-4-di-cenni-storici-per-fare-lo-splendido/307-caporetto-inglese-in-crimea-2-3/"
+          "title": "312. CAPORETTO INGLESE IN CRIMEA 3/3",
+          "date": "2026-12-08",
+          "seconds": 499,
+          "url": "https://www.deejay.it/podcast/cenni-storici-per-fare-lo-splendido/stagione-4-di-cenni-storici-per-fare-lo-splendido/312-caporetto-inglese-in-crimea-3-3/"
         },
         {
-          "title": "306. POLIZIOTTO BUONO NAZI",
-          "date": "2026-11-30",
-          "seconds": 411,
-          "url": "https://www.deejay.it/podcast/cenni-storici-per-fare-lo-splendido/stagione-4-di-cenni-storici-per-fare-lo-splendido/306-poliziotto-buono-nazi/"
+          "title": "311. PAURA E DELIRIO ALLA SCALA",
+          "date": "2026-12-07",
+          "seconds": 453,
+          "url": "https://www.deejay.it/podcast/cenni-storici-per-fare-lo-splendido/stagione-4-di-cenni-storici-per-fare-lo-splendido/311-paura-e-delirio-alla-scala/"
         }
       ]
     },
-    "fetchedAt": "2026-12-05T13:29:13.808Z"
+    "fetchedAt": "2026-12-12T19:42:35.456Z"
   },
   "podcast:chapeau": {
     "value": {
@@ -580,12 +580,18 @@
       "genres": [
         "Economia"
       ],
-      "episodes": 96,
+      "episodes": 97,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d4/12/36/d41236ae-5cf7-d0d4-7c14-b236209ff164/mza_2254030333906806026.jpg/600x600bb.jpg",
       "feedUrl": "https://anchor.fm/s/feb0cea4/podcast/rss",
       "description": "Parliamo con gli imprenditori e i CEO più importanti d'Italia.\nRaccontiamo le loro storie per scoprire come hanno fatto DAVVERO ad arrivare dove sono, i loro errori e i consigli PRATICI.",
       "website": "https://podcasters.spotify.com/pod/show/giacomo-luppi8",
       "latest": [
+        {
+          "title": "La Famiglia Italiana che fa €3.7 MILIARDI coi Freni di Ferrari, Porsche e Lamborghini ​🏎️ Brembo",
+          "date": "2026-12-08",
+          "seconds": 1966,
+          "url": "https://podcasters.spotify.com/pod/show/giacomo-luppi8/episodes/La-Famiglia-Italiana-che-fa-3-7-MILIARDI-coi-Freni-di-Ferrari--Porsche-e-Lamborghini--Brembo-e3tqq82"
+        },
         {
           "title": "Da ZERO a +€100 MILIONI in 3 ANNI: La Storia di Lexroom 👩🏼‍⚖️",
           "date": "2026-12-03",
@@ -609,16 +615,10 @@
           "date": "2026-11-25",
           "seconds": 3689,
           "url": "https://podcasters.spotify.com/pod/show/giacomo-luppi8/episodes/Elisabetta-Franchi-lImprenditrice-pi-DISCUSSA-dItalia--170-MILIONI-con-la-Moda-e3t0lp6"
-        },
-        {
-          "title": "Nella Vita di Alberto Forchielli: Accordi con Prodi, Fondo da €1 Miliardo e Ricatti dalla Cina 🇨🇳",
-          "date": "2026-11-17",
-          "seconds": 1717,
-          "url": "https://podcasters.spotify.com/pod/show/giacomo-luppi8/episodes/Nella-Vita-di-Alberto-Forchielli-Accordi-con-Prodi--Fondo-da-1-Miliardo-e-Ricatti-dalla-Cina-e3siaks"
         }
       ]
     },
-    "fetchedAt": "2026-12-05T13:28:55.963Z"
+    "fetchedAt": "2026-12-12T19:43:11.566Z"
   },
   "podcast:chiedilo alla storia": {
     "value": {
@@ -626,12 +626,18 @@
       "genres": [
         "Cultura e società"
       ],
-      "episodes": 203,
+      "episodes": 204,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a3/bf/dc/a3bfdc90-8ad2-75d1-a530-57ed41a8a6ab/mza_15808895706461493237.png/600x600bb.jpg",
       "feedUrl": "https://d172q3toj7w1md.cloudfront.net/rss-xml-files/8fb9b8f2-590b-48f9-a566-a95b7950af68.xml",
       "description": "CHIEDILO ALLA STORIA:\nDopo due anni al fianco del professor Barbero, Davide Savelli affronta una nuova sfida: continuare ad appassionare il vasto pubblico degli amanti della Storia, cercando di soddisfare le loro infinite curiosità, grazie al contributo di storiche e storici, su qualsiasi argomento, personaggio e periodo. Ascoltate Chiedilo alla Storia!\nCHIEDILO A BARBERO:\nUn nuovo imperdibile appuntamento settimanale, in compagnia del Professore di storia più celebre del web, per rispondere a tutte le domande che hai sempre voluto fare sulla Storia, i suoi protagonisti e i suoi stravolgimenti. In questo talk podcast di Intesa Sanpaolo On Air e Chora Media, ogni settimana il Prof. Alessandro Barbero risponde a dubbi, perplessità e curiosità sulla materia che conosce meglio, la Storia, in un Q&A serrato che toccherà ogni epoca, senza risparmiare consigli di lettura, film da vedere, luoghi da visitare e musica da ascoltare.",
       "website": "https://group.intesasanpaolo.com/it/sezione-editoriale/intesa-sanpaolo-on-air",
       "latest": [
+        {
+          "title": "Episodio 64: La furia dei berserker",
+          "date": "2026-12-09",
+          "seconds": 1208,
+          "url": "https://group.intesasanpaolo.com/it/sezione-editoriale/intesa-sanpaolo-on-air"
+        },
         {
           "title": "Episodio 63: Matilde di Canossa",
           "date": "2026-12-02",
@@ -655,16 +661,10 @@
           "date": "2026-11-18",
           "seconds": 1703,
           "url": "https://group.intesasanpaolo.com/it/sezione-editoriale/intesa-sanpaolo-on-air"
-        },
-        {
-          "title": "Episodio 60: Storia e Fumetti - Live a Lucca Comics con Alessandro Barbero",
-          "date": "2026-11-13",
-          "seconds": 2057,
-          "url": "https://group.intesasanpaolo.com/it/sezione-editoriale/intesa-sanpaolo-on-air"
         }
       ]
     },
-    "fetchedAt": "2026-12-05T13:29:34.759Z"
+    "fetchedAt": "2026-12-12T19:42:59.401Z"
   },
   "podcast:come le cipolle": {
     "value": {
@@ -712,53 +712,6 @@
     },
     "fetchedAt": "2026-12-10T19:44:05.782Z"
   },
-  "podcast:cose molto umane di gianpiero kesten": {
-    "value": {
-      "appleUrl": "https://podcasts.apple.com/it/podcast/cose-molto-umane-di-gianpiero-kesten/id1544521916",
-      "genres": [
-        "Umorismo",
-        "Cultura e società"
-      ],
-      "episodes": 2000,
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts122/v4/7e/b6/c0/7eb6c0ed-dbcf-c17a-79af-b4af3fb3da95/mza_8817806991653770590.jpg/600x600bb.jpg",
-      "feedUrl": "https://feeds.megaphone.fm/cosemoltoumane",
-      "description": "Cose interessanti spiegate in modo semplice, ogni giorno, a milioni di ascoltatori. Se non vuoi perderti i nuovi episodi, clicca segui! Se vuoi ascoltarlo senza adv e vuoi proporre le tue domande sostieni CMU su patreon.com/cosemoltoumane\nI miei altri Podcast: Avanti Veloce - viaggio nell'ADHD, Umani Molto Umani, il talk in cui a rispondere alle vostre domande sono gli esperti del loro settore🎙 Cose Molto Americane, una guida veloce e divertente agli USA che non conosci, raccontati da Gianpiero Kesten e il giornalista Cristiano Valli.\nQuesto podcast fa parte dell'universo di VOIS. Per scoprire di più, segui @vois.fm su Instagram o visita il sito https://vois.fm/\nPer Collaborazioni o Sponsorship: sales@vois.fm",
-      "website": "https://www.patreon.com/cosemoltoumane?fan_landing=true",
-      "latest": [
-        {
-          "title": "2391 - Da dove viene \"Cesso a Pedali\"?",
-          "date": "2026-12-05",
-          "seconds": 440,
-          "url": null
-        },
-        {
-          "title": "2390 - Chi accende i lumini del cimitero?",
-          "date": "2026-12-04",
-          "seconds": 396,
-          "url": null
-        },
-        {
-          "title": "2389 - Perché l'AI di colpo ha cambiato nome?",
-          "date": "2026-12-03",
-          "seconds": 521,
-          "url": null
-        },
-        {
-          "title": "2388 - Perchè il legno e la plastica ingialliscono?",
-          "date": "2026-12-02",
-          "seconds": 512,
-          "url": null
-        },
-        {
-          "title": "2387 - Che cos'erano le Società Anonime?",
-          "date": "2026-11-30",
-          "seconds": 349,
-          "url": null
-        }
-      ]
-    },
-    "fetchedAt": "2026-12-05T13:29:47.487Z"
-  },
   "podcast:crime scene podcast": {
     "value": {
       "appleUrl": "https://podcasts.apple.com/it/podcast/crime-scene-podcast/id1839917426",
@@ -805,6 +758,54 @@
     },
     "fetchedAt": "2026-12-08T15:36:53.403Z"
   },
+  "podcast:de core": {
+    "value": {
+      "appleUrl": "https://podcasts.apple.com/it/podcast/de-core-podcast/id1694669718",
+      "genres": [
+        "Umorismo: interviste",
+        "Umorismo",
+        "Cultura e società"
+      ],
+      "episodes": 179,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/13/d7/16/13d7162a-f259-7a12-9d23-09d418b311c8/mza_9686696573083754774.jpeg/600x600bb.jpg",
+      "feedUrl": "https://feeds.megaphone.fm/decorepodcast",
+      "description": "Il Podcast di interviste condotte da Alessandro Pieravanti e Danilo da Fiumicino. Un ospite ogni puntata per parlare delle cose che lo fanno stare bene: musica, cinema, viaggi, sport, cucina e tanto altro. Una produzione Dopcast.",
+      "website": null,
+      "latest": [
+        {
+          "title": "Ep.179 Valentina Lodovini - De Core Podcast",
+          "date": "2026-11-26",
+          "seconds": 6892,
+          "url": null
+        },
+        {
+          "title": "Ep.178 Francesco Gabbani - De Core Podcast",
+          "date": "2026-11-19",
+          "seconds": 5913,
+          "url": null
+        },
+        {
+          "title": "Ep.177 Andrea Delogu - De Core Podcast",
+          "date": "2026-11-12",
+          "seconds": 7199,
+          "url": null
+        },
+        {
+          "title": "Ep.176 Ariete - De Core Podcast",
+          "date": "2026-11-05",
+          "seconds": 6700,
+          "url": null
+        },
+        {
+          "title": "Ep.175 Manuel Agnelli - De Core Podcast",
+          "date": "2026-10-29",
+          "seconds": 6236,
+          "url": null
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-12T19:42:14.516Z"
+  },
   "podcast:dee giallo": {
     "value": {
       "appleUrl": "https://podcasts.apple.com/it/podcast/dee-giallo/id1605369639",
@@ -812,12 +813,18 @@
         "Cultura e società",
         "True crime"
       ],
-      "episodes": 263,
+      "episodes": 264,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/a0/49/b0/a049b099-0e03-2598-bdce-64e7325975f5/mza_4828595167633096995.jpg/600x600bb.jpg",
       "feedUrl": "https://www.omnycontent.com/d/playlist/60311b15-274a-4e3f-8ba9-ac3000834f37/2a18ba1c-489d-4aa0-ba47-ae3d009f0571/d040552e-a61e-4085-abe5-ae3d009f0589/podcast.rss",
       "description": "Ci sono storie, storie vere, che quando le incontri ti piacciono, ti appassionano, ti commuovono, ti fanno ridere o ti fanno arrabbiare. Ma soprattutto, sono così belle, così piene di snodi e colpi di scena e con un finale così sorprendente, che ti viene voglia di raccontarle. A modo tuo, ricombinando le cose, senza inventare niente, solo sistemando i punti dove ti sembra più giusto. Sono Carlo Lucarelli, sono uno scrittore, sono un narratore, e queste sono le strane, straordinarie, incredibili, surreali e misteriose storie che non vedo l’ora di raccontare.",
       "website": "https://www.deejay.it/podcast/dee-giallo/",
       "latest": [
+        {
+          "title": "Dee Giallo Story - Mozart (2008)",
+          "date": "2026-12-10",
+          "seconds": 741,
+          "url": "https://www.deejay.it/podcast/dee-giallo/dee-giallo-story/dee-giallo-story-mozart-2008/"
+        },
         {
           "title": "Dee Giallo Story - Danny Greene (2012)",
           "date": "2026-12-03",
@@ -841,16 +848,10 @@
           "date": "2026-11-12",
           "seconds": 954,
           "url": "https://www.deejay.it/podcast/dee-giallo/dee-giallo-story/dee-giallo-story-balto-togo-e-la-corsa-del-siero-2016/"
-        },
-        {
-          "title": "Dee Giallo Story - David Frost (2011)",
-          "date": "2026-11-05",
-          "seconds": 752,
-          "url": "https://www.deejay.it/podcast/dee-giallo/dee-giallo-story/dee-giallo-story-david-frost-2011/"
         }
       ]
     },
-    "fetchedAt": "2026-12-05T13:29:25.759Z"
+    "fetchedAt": "2026-12-12T19:42:47.490Z"
   },
   "podcast:deejay adventures": {
     "value": {
@@ -911,38 +912,38 @@
       "website": "https://www.deejay.it/programmi/deejay-chiama-italia/",
       "latest": [
         {
-          "title": "Al telefono con Topo Gigio per la nuova edizione dello Zecchino d'Oro",
-          "date": "2026-12-04",
-          "seconds": 379,
-          "url": "https://www.deejay.it/programmi/deejay-chiama-italia/highlights/al-telefono-con-topo-gigio-per-la-nuova-edizione-dello-zecchino-doro/"
+          "title": "Puntata del 11/12/2026",
+          "date": "2026-12-11",
+          "seconds": 5529,
+          "url": "https://www.deejay.it/programmi/deejay-chiama-italia/puntate/deejay-chiama-italia-del-11-12-2026/"
         },
         {
-          "title": "La nuova canzone di Natale di Radio Deejay: Natale con la D",
-          "date": "2026-12-04",
-          "seconds": 172,
-          "url": "https://www.deejay.it/programmi/deejay-chiama-italia/highlights/la-nuova-canzone-di-natale-di-radio-deejay-natale-con-la-d/"
+          "title": "Aldo Rock dell'11 dicembre",
+          "date": "2026-12-11",
+          "seconds": 772,
+          "url": "https://www.deejay.it/programmi/deejay-chiama-italia/highlights/aldo-rock-dell11-dicembre/"
         },
         {
-          "title": "Puntata del 04/12/2026",
-          "date": "2026-12-04",
-          "seconds": 5427,
-          "url": "https://www.deejay.it/programmi/deejay-chiama-italia/puntate/deejay-chiama-italia-del-04-12-2026/"
+          "title": "Linus e i pacchi spariti",
+          "date": "2026-12-11",
+          "seconds": 329,
+          "url": "https://www.deejay.it/programmi/deejay-chiama-italia/highlights/linus-e-i-pacchi-spariti/"
         },
         {
-          "title": "Aldo Rock del 4 dicembre",
-          "date": "2026-12-04",
-          "seconds": 779,
-          "url": "https://www.deejay.it/programmi/deejay-chiama-italia/highlights/aldo-rock-del-4-dicembre/"
+          "title": "Stasera verranno svelati i nomi di Sanremo 77",
+          "date": "2026-12-11",
+          "seconds": 341,
+          "url": "https://www.deejay.it/programmi/deejay-chiama-italia/highlights/stasera-verranno-svelati-i-nomi-di-sanremo-77/"
         },
         {
-          "title": "Puntata del 03/12/2026",
-          "date": "2026-12-03",
-          "seconds": 5434,
-          "url": "https://www.deejay.it/programmi/deejay-chiama-italia/puntate/deejay-chiama-italia-del-03-12-2026/"
+          "title": "Puntata del 10/12/2026",
+          "date": "2026-12-10",
+          "seconds": 5504,
+          "url": "https://www.deejay.it/programmi/deejay-chiama-italia/puntate/deejay-chiama-italia-del-10-12-2026/"
         }
       ]
     },
-    "fetchedAt": "2026-12-05T13:29:08.082Z"
+    "fetchedAt": "2026-12-12T19:42:29.812Z"
   },
   "podcast:delitti invisibili": {
     "value": {
@@ -1137,12 +1138,24 @@
         "Cultura e società",
         "Storia"
       ],
-      "episodes": 45,
+      "episodes": 47,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a2/29/d5/a229d511-1759-111d-6cfe-142b5247ba35/mza_10709861329326268423.jpg/600x600bb.jpg",
       "feedUrl": "https://www.spreaker.com/show/6755193/episodes/feed",
       "description": "Barbero non smette mai di stupirci, per questo raccoglieremo qui le sue conferenze più belle!\nUn nuovo episodio ogni venerdi alle ore 14:00\nPer rimozione contenuti scrivere a samuelebernardi95@gmail.com\nDiventa un supporter di questo podcast: https://www.spreaker.com/podcast/di-nuovo-barbero-alessandro-barbero-podcast--6755193/support.",
       "website": "https://www.spreaker.com/podcast/di-nuovo-barbero-alessandro-barbero-podcast--6755193",
       "latest": [
+        {
+          "title": "Alessandro Barbero - la Rivolta dei Contadini Francesi",
+          "date": "2026-12-11",
+          "seconds": 4010,
+          "url": "https://www.spreaker.com/episode/alessandro-barbero-la-rivolta-dei-contadini-francesi--75425881"
+        },
+        {
+          "title": "Alessandro Barbero racconta il suo Storico preferito",
+          "date": "2026-12-08",
+          "seconds": 4241,
+          "url": "https://www.spreaker.com/episode/alessandro-barbero-racconta-il-suo-storico-preferito--75019100"
+        },
         {
           "title": "La QUARTA CROCIATA raccontata da Alessandro BARBERO",
           "date": "2026-12-04",
@@ -1160,69 +1173,10 @@
           "date": "2026-11-27",
           "seconds": 3544,
           "url": "https://www.spreaker.com/episode/barbero-racconta-la-seconda-guerra-di-indipendenza-alessandro-barbero--74681079"
-        },
-        {
-          "title": "Alessandro Barbero - La Prima Guerra di Indipendenza",
-          "date": "2026-11-20",
-          "seconds": 3575,
-          "url": "https://www.spreaker.com/episode/alessandro-barbero-la-prima-guerra-di-indipendenza--72700927"
-        },
-        {
-          "title": "Alessandro Barbero - La Battaglia di Adrianopoli",
-          "date": "2026-11-13",
-          "seconds": 5487,
-          "url": "https://www.spreaker.com/episode/alessandro-barbero-la-battaglia-di-adrianopoli--72700900"
         }
       ]
     },
-    "fetchedAt": "2026-12-05T13:29:22.761Z"
-  },
-  "podcast:direful tales": {
-    "value": {
-      "appleUrl": "https://podcasts.apple.com/it/podcast/direful-tales/id1544996218",
-      "genres": [
-        "True crime",
-        "Istruzione"
-      ],
-      "episodes": 358,
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c0/ad/f2/c0adf2fd-3a9c-de17-6743-0e2669581b45/mza_6408399598496336356.jpg/600x600bb.jpg",
-      "feedUrl": "https://feeds.megaphone.fm/direfultales",
-      "description": "Misteri irrisolti e omicidi efferati sono i temi principali di Direful Tales. Lasciatevi guidare dalla voce di Valentina e sollevate con noi il velo dell'ignoto.\nVISITA IL NOSTRO SITO: https://www.direfultales.com/\nSEGUI SU INSTAGRAM: @direfultales\nSOSTIENICI SU PATREON: patreon.com/ladireful\nQuesto podcast fa parte dell'universo di VOIS. Per scoprire di più, segui @vois.fm su Instagram o visita il sito https://vois.fm/ — 📩 Per Collaborazioni o Sponsorship: sales@vois.fm",
-      "website": "https://www.direfultales.com/",
-      "latest": [
-        {
-          "title": "(9X14) Il massacro del Ticino",
-          "date": "2026-11-30",
-          "seconds": 2214,
-          "url": null
-        },
-        {
-          "title": "(9X13) Sto tornando a casa - Giulia Tramontano SECONDA PARTE",
-          "date": "2026-11-27",
-          "seconds": 3151,
-          "url": null
-        },
-        {
-          "title": "(9X12) Sto tornando a casa - Giulia Tramontano PRIMA PARTE",
-          "date": "2026-11-25",
-          "seconds": 2979,
-          "url": null
-        },
-        {
-          "title": "(9x11) Melania Rea",
-          "date": "2026-11-16",
-          "seconds": 4367,
-          "url": null
-        },
-        {
-          "title": "(9X10) Macelleria Messicana - La Scuola Diaz",
-          "date": "2026-11-09",
-          "seconds": 2759,
-          "url": null
-        }
-      ]
-    },
-    "fetchedAt": "2026-12-05T13:29:52.710Z"
+    "fetchedAt": "2026-12-12T19:42:41.375Z"
   },
   "podcast:don chisciotte": {
     "value": {
@@ -1232,12 +1186,24 @@
         "News",
         "Economia"
       ],
-      "episodes": 521,
+      "episodes": 523,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts122/v4/9a/ef/d4/9aefd4cc-15ff-a86f-8fe8-b97eaad8a9ad/mza_14603662794180435362.png/600x600bb.jpg",
       "feedUrl": "https://feeds.megaphone.fm/ISM3660516866",
       "description": "Don Chisciotte racconta l’attualità economica a partire dai dati e dai report delle più importanti istituzioni di statistica e ricerca sia a livello nazionale che internazionale, e da oggi si unisce al catalogo dei nostri podcast e nella nostra programmazione editoriale.\nIn un mondo in continua trasformazione, dove l'economia influenza ogni aspetto delle nostre vite, \"Don Chisciotte\" offre gli strumenti necessari per capire i cambiamenti che ci circondano per ispirare un mondo con un nuovo motore economico. Un podcast per lottare con i dati contro le frasi fatte e i mulini a vento del dibattito economico in Italia, condotto da Oscar Giannino con Carlo Alberto Carnevale Maffé e Renato Cifarelli.\nScopri di più sul sito: https://www.donchisciottepodcast.it",
       "website": "https://www.donchisciottepodcast.it",
       "latest": [
+        {
+          "title": "Dove vanno i nostri soldi: l’AI al servizio della trasparenza e della consapevolezza dei cittadini",
+          "date": "2026-12-11",
+          "seconds": 4235,
+          "url": null
+        },
+        {
+          "title": "Le Pen ad Atreju: la santa alleanza delle destre europee alla prova delle urne",
+          "date": "2026-12-09",
+          "seconds": 4052,
+          "url": null
+        },
         {
           "title": "Energia e permitting: quando il costo più alto è quello della burocrazia",
           "date": "2026-12-04",
@@ -1255,22 +1221,10 @@
           "date": "2026-11-27",
           "seconds": 4016,
           "url": null
-        },
-        {
-          "title": "NVIDIA, Huang torna per ordine di Trump: il capitalismo americano prende ordini dalla Casa Bianca",
-          "date": "2026-11-24",
-          "seconds": 4527,
-          "url": null
-        },
-        {
-          "title": "Anthropic vola, il Nasdaq affonda: il grande travaso di capitali nell’intelligenza artificiale",
-          "date": "2026-11-20",
-          "seconds": 4215,
-          "url": null
         }
       ]
     },
-    "fetchedAt": "2026-12-05T13:29:43.871Z"
+    "fetchedAt": "2026-12-12T19:42:53.693Z"
   },
   "podcast:dpen crimini": {
     "value": {
@@ -1390,38 +1344,38 @@
       "website": "https://www.radio24.ilsole24ore.com/programmi/focus-economia",
       "latest": [
         {
-          "title": "La società del fai-da-te: ceto medio in affanno, giovani senza prospettive e sfiducia nelle istituzioni. L’Italia secondo il Censis",
-          "date": "2026-12-04",
+          "title": "La Classifica degli sprechi",
+          "date": "2026-12-11",
           "seconds": null,
-          "url": "https://podcast-radio24.ilsole24ore.com/radio24_audio/2026/261204-focus-economia.mp3?awCollectionId=focus-economia&awEpisodeId=261204-focus-economia"
+          "url": "https://podcast-radio24.ilsole24ore.com/radio24_audio/2026/261211-focus-economia.mp3?awCollectionId=focus-economia&awEpisodeId=261211-focus-economia"
         },
         {
-          "title": "Gas, stoccaggi Ue ai minimi e stop al Gnl russo: si prospetta un inverno record per le bollette",
-          "date": "2026-12-03",
+          "title": "Fed alza i tassi d’interesse al 4%-4,25%. Trump: «Fanno di tutto per distruggere l’economia»",
+          "date": "2026-12-10",
           "seconds": null,
-          "url": "https://podcast-radio24.ilsole24ore.com/radio24_audio/2026/261203-focus-economia.mp3?awCollectionId=focus-economia&awEpisodeId=261203-focus-economia"
+          "url": "https://podcast-radio24.ilsole24ore.com/radio24_audio/2026/261210-focus-economia.mp3?awCollectionId=focus-economia&awEpisodeId=261210-focus-economia"
         },
         {
-          "title": "Istat, occupazione stabile al 63%, ma frena tra le donne: 42 mila unità in meno su mese",
-          "date": "2026-12-02",
+          "title": "Puntata del 09/12/2026",
+          "date": "2026-12-09",
           "seconds": null,
-          "url": "https://podcast-radio24.ilsole24ore.com/radio24_audio/2026/261202-focus-economia.mp3?awCollectionId=focus-economia&awEpisodeId=261202-focus-economia"
+          "url": "https://podcast-radio24.ilsole24ore.com/radio24_audio/2026/261209-focus-economia.mp3?awCollectionId=focus-economia&awEpisodeId=261209-focus-economia"
         },
         {
-          "title": "Lavoro 2026: crescono le richieste di laureati e diplomati, ma le competenze restano difficili da trovare",
-          "date": "2026-12-01",
+          "title": "Puntata del 08/12/2026",
+          "date": "2026-12-08",
           "seconds": null,
-          "url": "https://podcast-radio24.ilsole24ore.com/radio24_audio/2026/261201-focus-economia.mp3?awCollectionId=focus-economia&awEpisodeId=261201-focus-economia"
+          "url": "https://podcast-radio24.ilsole24ore.com/radio24_audio/2026/261208-focus-economia.mp3?awCollectionId=focus-economia&awEpisodeId=261208-focus-economia"
         },
         {
-          "title": "Difesa e Ai: rischi reali e pericoli da scongiurare",
-          "date": "2026-11-30",
+          "title": "Condono, pronto l’emendamento con la sanatoria: legittimità piena per le case sanate",
+          "date": "2026-12-07",
           "seconds": null,
-          "url": "https://podcast-radio24.ilsole24ore.com/radio24_audio/2026/261130-focus-economia.mp3?awCollectionId=focus-economia&awEpisodeId=261130-focus-economia"
+          "url": "https://podcast-radio24.ilsole24ore.com/radio24_audio/2026/261207-focus-economia.mp3?awCollectionId=focus-economia&awEpisodeId=261207-focus-economia"
         }
       ]
     },
-    "fetchedAt": "2026-12-05T13:29:20.975Z"
+    "fetchedAt": "2026-12-12T19:42:39.102Z"
   },
   "podcast:forse fame forse trauma": {
     "value": {
@@ -1437,6 +1391,52 @@
       "latest": []
     },
     "fetchedAt": "2026-12-06T13:37:37.886Z"
+  },
+  "podcast:fuori da qui": {
+    "value": {
+      "appleUrl": "https://podcasts.apple.com/it/podcast/fuori-da-qui/id1691855830",
+      "genres": [
+        "News"
+      ],
+      "episodes": 166,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/02/ed/cf/02edcf91-1943-0cbe-fb9d-bb9a12f9feb5/mza_12980534058933573539.jpeg/600x600bb.jpg",
+      "feedUrl": "https://feeds.megaphone.fm/BCS7597999447",
+      "description": "Fuori da qui è un podcast settimanale per tutti quelli che vogliono uscire dalla bolla, quelli che sono stanchi del sovranismo delle notizie e vogliono aprire gli occhi per accorgersi di cosa succede intorno a noi. Fuori da qui è per chi ha uno sguardo curioso sul mondo e vuole capire di cosa si discute fuori dei nostri confini. Fuori da qui è un podcast di Chora News, condotto da Simone Pieranni, con Mario Calabresi, Cecilia Sala, Francesca Milano, Guido Brera e tanti ospiti che ci daranno il loro contribuito per allargare i nostri orizzonti.\nFUORI DA QUI è un podcast di Chora News, prodotto da Chora Media.\nScritto e raccontato da Simone Pieranni.\nIl Sound Design è a cura di Mattia Liciotti, Emanuele Moscatelli e Aurora Ricci.\nIn redazione Flavia Bevilacqua, Ilaria Ferraresi e Chiara Godino.\nLa producer è Martina Conte.\nIl coordinamento della post-produzione è di Matteo Scelsa.\nLa fonica di studio e Lucrezia Marcelli.\nIl progetto grafico è di Rebecca Grassi.\nMusiche su licenza di Universal Music Publishing Ricordi Srl e di Machiavelli Music.",
+      "website": "https://www.spreaker.com/show/fuori-da-qui",
+      "latest": [
+        {
+          "title": "Ep.157: \"The primary contact\"",
+          "date": "2026-12-12",
+          "seconds": 2314,
+          "url": null
+        },
+        {
+          "title": "Ep.156: Dedicato a tutti quelli che non stanno scappando",
+          "date": "2026-12-05",
+          "seconds": 1748,
+          "url": null
+        },
+        {
+          "title": "Ep.155: Quante vite stanno dentro a una casa",
+          "date": "2026-11-28",
+          "seconds": 1638,
+          "url": null
+        },
+        {
+          "title": "Ep.154: Tracce K",
+          "date": "2026-11-21",
+          "seconds": 1274,
+          "url": null
+        },
+        {
+          "title": "PER LE ALTRE: storie di sottomissione chimica in Italia | Una nuova inchiesta di Chora",
+          "date": "2026-11-18",
+          "seconds": 196,
+          "url": null
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-12T19:43:05.661Z"
   },
   "podcast:fuori dal buio": {
     "value": {
@@ -1636,12 +1636,18 @@
         "News",
         "Governo"
       ],
-      "episodes": 328,
+      "episodes": 329,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/91/68/5a/91685a5c-0058-d250-3d54-4137c1f5dc52/mza_3203592046319083774.jpg/600x600bb.jpg",
       "feedUrl": "https://feeds.megaphone.fm/ISM5684255413",
       "description": "Il mondo non è mai stato così veloce, complesso, in crisi. Le storie da raccontare sono tante e serve chiarezza. Questo è Globally, il podcast di Will in collaborazione con ISPI dove spieghiamo la geopolitica in modo chiaro.\nSeguici anche su Instagram @will_ita",
       "website": "https://www.spreaker.com/show/globally",
       "latest": [
+        {
+          "title": "Trump ridisegna il G20",
+          "date": "2026-12-11",
+          "seconds": 1328,
+          "url": null
+        },
         {
           "title": "Israele, coloni e guerra: la svolta è possibile?",
           "date": "2026-12-04",
@@ -1665,16 +1671,10 @@
           "date": "2026-11-13",
           "seconds": 1669,
           "url": null
-        },
-        {
-          "title": "Ucraina, cosa cambia dopo le midterm USA",
-          "date": "2026-11-06",
-          "seconds": 1359,
-          "url": null
         }
       ]
     },
-    "fetchedAt": "2026-12-05T13:28:52.931Z"
+    "fetchedAt": "2026-12-12T19:42:26.636Z"
   },
   "podcast:golden boy": {
     "value": {
@@ -1861,7 +1861,7 @@
         }
       ]
     },
-    "fetchedAt": "2026-12-05T13:28:40.703Z"
+    "fetchedAt": "2026-12-12T19:42:02.508Z"
   },
   "podcast:illumina show": {
     "value": {
@@ -2242,45 +2242,45 @@
       "genres": [
         "Cultura e società"
       ],
-      "episodes": 1074,
+      "episodes": 1080,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/80/04/43/8004439a-fba7-8137-9237-0724cd8b9045/mza_18004868742121630882.jpg/600x600bb.jpg",
       "feedUrl": "https://www.omnycontent.com/d/playlist/60311b15-274a-4e3f-8ba9-ac3000834f37/3fbddd6a-ef2f-494d-bdc7-af8f00f3c16f/73175d2f-b9a3-4deb-ba0d-af8f00f3c178/podcast.rss",
       "description": "Non sempre capiamo davvero e in profondit&agrave; ci&ograve; che leggiamo. Anzi, il pi&ugrave; delle volte prendiamo tutto come assodato, cos&igrave; com&rsquo;&egrave;, senza domandarci il perch&egrave; delle cose. Ad esempio, sappiamo che gli stipendi in Italia sono bassi o che Xi Jinping e Putin sono alleati, o che il 2022 &egrave; stato un anno nero per le criptovalute. Bene, ma perch&eacute;? Ogni giorno Marco Maisano assieme ad un esperto proveniente dal mondo della politica o dell&rsquo;economia, della scienza o della cultura, riparte dalle basi, facendo una semplice domanda. Anzi la domanda pi&ugrave; semplice del mondo: ma perch&eacute;?",
       "website": "https://www.deejay.it/podcast/ma-perche/",
       "latest": [
         {
-          "title": "Il nuovo farmaco contro il tumore al pancreas ha scatenato una polemica. Ma perché? | 1072",
-          "date": "2026-12-05",
-          "seconds": 461,
-          "url": "https://www.deejay.it/podcast/ma-perche/stagione-2026-di-ma-perche/il-nuovo-farmaco-contro-il-tumore-al-pancreas-ha-scatenato-una-polemica-ma-perche-1072/"
+          "title": "Il nuovo governo israeliano è estremamente fragile. Ma perché? | 1078",
+          "date": "2026-12-12",
+          "seconds": 593,
+          "url": "https://www.deejay.it/podcast/ma-perche/stagione-2026-di-ma-perche/il-nuovo-governo-israeliano-e-estremamente-fragile-ma-perche-1078/"
         },
         {
-          "title": "La guerra tra Russia e Ucraina rischia di arrivare nel Mediterraneo. Ma perché? | 1071",
-          "date": "2026-12-04",
-          "seconds": 495,
-          "url": "https://www.deejay.it/podcast/ma-perche/stagione-2026-di-ma-perche/la-guerra-tra-russia-e-ucraina-rischia-di-arrivare-nel-mediterraneo-ma-perche-1071/"
+          "title": "Meloni non rinuncia ai centri per migranti in Albania Ma perché? | 1077",
+          "date": "2026-12-11",
+          "seconds": 544,
+          "url": "https://www.deejay.it/podcast/ma-perche/stagione-2026-di-ma-perche/meloni-non-rinuncia-ai-centri-per-migranti-in-albania-ma-perche-1077/"
         },
         {
-          "title": "Fermare i coloni sarà una delle sfide più difficili per Eisenkot. Ma perché? | 1070",
-          "date": "2026-12-03",
-          "seconds": 705,
-          "url": "https://www.deejay.it/podcast/ma-perche/stagione-2026-di-ma-perche/fermare-i-coloni-sara-una-delle-sfide-piu-difficili-per-eisenkot-ma-perche-1070/"
+          "title": "Il \"cordone sanitario\" contro l'AfD potrebbe essere già crollato. Ma perché? | 1076",
+          "date": "2026-12-10",
+          "seconds": 564,
+          "url": "https://www.deejay.it/podcast/ma-perche/stagione-2026-di-ma-perche/il-cordone-sanitario-contro-lafd-potrebbe-essere-gia-crollato-ma-perche-1076/"
         },
         {
-          "title": "La richiesta di revisione della condanna di Stasi non era scontata. Ma perché? | 1069",
-          "date": "2026-12-02",
-          "seconds": 574,
-          "url": "https://www.deejay.it/podcast/ma-perche/stagione-2026-di-ma-perche/la-richiesta-di-revisione-della-condanna-di-stasi-non-era-scontata-ma-perche-1069/"
+          "title": "Mélenchon ha aperto all’invio di armi all’Ucraina. Ma perché? | 1075",
+          "date": "2026-12-09",
+          "seconds": 444,
+          "url": "https://www.deejay.it/podcast/ma-perche/stagione-2026-di-ma-perche/melenchon-ha-aperto-allinvio-di-armi-allucraina-ma-perche-1075/"
         },
         {
-          "title": "La Spagna va a destra nonostante la crescita economica. Ma perché? | 1068",
-          "date": "2026-12-01",
-          "seconds": 609,
-          "url": "https://www.deejay.it/podcast/ma-perche/stagione-2026-di-ma-perche/la-spagna-va-a-destra-nonostante-la-crescita-economica-ma-perche-1068/"
+          "title": "Il campo largo non ha ancora un programma condiviso. Ma perché? | 1074",
+          "date": "2026-12-08",
+          "seconds": 528,
+          "url": "https://www.deejay.it/podcast/ma-perche/stagione-2026-di-ma-perche/il-campo-largo-non-ha-ancora-un-programma-condiviso-ma-perche-1074/"
         }
       ]
     },
-    "fetchedAt": "2026-12-05T13:29:31.921Z"
+    "fetchedAt": "2026-12-12T19:42:56.639Z"
   },
   "podcast:maradona una storia politica": {
     "value": {
@@ -2334,45 +2334,45 @@
       "genres": [
         "News"
       ],
-      "episodes": 1358,
+      "episodes": 1363,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/78/b1/37/78b1373a-414d-4275-5af2-d2b0ecbbdbd4/mza_4557844297068798423.jpg/600x600bb.jpg",
       "feedUrl": "https://feeds.megaphone.fm/ISOS1907906070",
       "description": "Le variabili che influenzano l’andamento dei listini, le storie societarie del momento e i protagonisti dell’attualità finanziaria. Questi e altri temi sono oggetto di approfondimento di Market Mover, il podcast del Sole 24 Ore che vi racconta le notizie che muovono i mercati. Dal lunedì al sabato il punto sui mercati finanziari, l’analisi dello scenario e delle prospettive future ma anche l’approfondimento delle notizie societarie più importanti. L’attualità finanziaria più complessa spiegata con parole semplici.",
       "website": "https://podcast.ilsole24ore.com/serie/market-mover-ADIwje3",
       "latest": [
         {
-          "title": "C’è un fattore politico dietro la debolezza dell’euro?",
-          "date": "2026-12-05",
-          "seconds": 732,
-          "url": "https://podcast.ilsole24ore.com/serie/market-mover-ADIwje3/c-e-fattore-politico-dietro-debolezza-dell-euro-AJkJVVcC"
+          "title": "Rischi Ai sui fondi obbligazionari",
+          "date": "2026-12-12",
+          "seconds": 802,
+          "url": "https://podcast.ilsole24ore.com/serie/market-mover-ADIwje3/rischi-sui-fondi-obbligazionari-AJ2qTgjC"
         },
         {
-          "title": "Attacco alla crittografia",
-          "date": "2026-12-04",
-          "seconds": 697,
-          "url": "https://podcast.ilsole24ore.com/serie/market-mover-ADIwje3/attacco-crittografia-AJKpzYbC"
-        },
-        {
-          "title": "L’eredità di Buffett e le prospettive di Wall Street",
-          "date": "2026-12-03",
+          "title": "Tesla-SpaceX, la fusione è solo rimandata",
+          "date": "2026-12-11",
           "seconds": 942,
-          "url": "https://podcast.ilsole24ore.com/serie/market-mover-ADIwje3/l-eredita-buffett-e-prospettive-wall-street-AJxcYBaC"
+          "url": "https://podcast.ilsole24ore.com/serie/market-mover-ADIwje3/tesla-spacex-fusione-e-solo-rimandata-AJDkHSiC"
         },
         {
-          "title": "Wall Street si prepara al test della Fed",
-          "date": "2026-12-02",
-          "seconds": 928,
-          "url": "https://podcast.ilsole24ore.com/serie/market-mover-ADIwje3/wall-street-si-prepara-test-fed-AJfzbvYC"
+          "title": "Nvidia, bufera continua",
+          "date": "2026-12-10",
+          "seconds": 779,
+          "url": "https://podcast.ilsole24ore.com/serie/market-mover-ADIwje3/nvidia-bufera-continua-AJe2dfhC"
         },
         {
-          "title": "Spagna, l’economia dopo il voto",
-          "date": "2026-12-01",
-          "seconds": 716,
-          "url": "https://podcast.ilsole24ore.com/serie/market-mover-ADIwje3/spagna-l-economia-il-voto-AJrSSlXC"
+          "title": "Mercati, cosa si aspetta Blackrock",
+          "date": "2026-12-09",
+          "seconds": 1197,
+          "url": "https://podcast.ilsole24ore.com/serie/market-mover-ADIwje3/mercati-cosa-si-aspetta-blackrock-AJC6yAgC"
+        },
+        {
+          "title": "Wall Street 23 ore su 24",
+          "date": "2026-12-07",
+          "seconds": 694,
+          "url": "https://podcast.ilsole24ore.com/serie/market-mover-ADIwje3/wall-street-23-ore-24-AJAmYAeC"
         }
       ]
     },
-    "fetchedAt": "2026-12-05T13:29:16.918Z"
+    "fetchedAt": "2026-12-12T19:42:32.680Z"
   },
   "podcast:miti da sfatare": {
     "value": {
@@ -2419,52 +2419,6 @@
       ]
     },
     "fetchedAt": "2026-12-08T15:36:56.348Z"
-  },
-  "podcast:nessun luogo e lontano": {
-    "value": {
-      "appleUrl": "https://podcasts.apple.com/it/podcast/nessun-luogo-%C3%A8-lontano/id673961966",
-      "genres": [
-        "News"
-      ],
-      "episodes": 35,
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/01/65/d4/0165d45b-146a-2ce3-136f-e96d2456f419/mza_7859702383535306488.jpg/600x600bb.jpg",
-      "feedUrl": "https://backr24.ilsole24ore.com/podcast/luogo-lontano.xml",
-      "description": "Storie, notizie, analisi, per raccontare ogni giorno tutto ciò che accade fuori dai confini italiani. Fatti apparentemente lontani che ci riguardano sempre di più, quotidianamente. Dopo un anno di reportage, Giampaolo Musumeci posa lo zaino, accende il microfono e accoglie reporter, fotografi, analisti, i più autorevoli a livello internazionale.",
-      "website": "https://www.radio24.ilsole24ore.com/programmi/luogo-lontano",
-      "latest": [
-        {
-          "title": "Russia e Ucraina: attacchi, minacce e disinformazione",
-          "date": "2026-12-04",
-          "seconds": null,
-          "url": "https://podcast-radio24.ilsole24ore.com/radio24_audio/2026/261204-luogo-lontano.mp3?awCollectionId=luogo-lontano&awEpisodeId=261204-luogo-lontano"
-        },
-        {
-          "title": "Haftar a Roma, altro giro di valzer (libico)",
-          "date": "2026-12-03",
-          "seconds": null,
-          "url": "https://podcast-radio24.ilsole24ore.com/radio24_audio/2026/261203-luogo-lontano.mp3?awCollectionId=luogo-lontano&awEpisodeId=261203-luogo-lontano"
-        },
-        {
-          "title": "Interministeriale Nato, tra dubbi e incertezze",
-          "date": "2026-12-02",
-          "seconds": null,
-          "url": "https://podcast-radio24.ilsole24ore.com/radio24_audio/2026/261202-luogo-lontano.mp3?awCollectionId=luogo-lontano&awEpisodeId=261202-luogo-lontano"
-        },
-        {
-          "title": "Chiese bruciate nei territori palestinesi",
-          "date": "2026-12-01",
-          "seconds": null,
-          "url": "https://podcast-radio24.ilsole24ore.com/radio24_audio/2026/261201-luogo-lontano.mp3?awCollectionId=luogo-lontano&awEpisodeId=261201-luogo-lontano"
-        },
-        {
-          "title": "Spagna: vittoria delle destre, Sanchez sconfitto",
-          "date": "2026-11-30",
-          "seconds": null,
-          "url": "https://podcast-radio24.ilsole24ore.com/radio24_audio/2026/261130-luogo-lontano.mp3?awCollectionId=luogo-lontano&awEpisodeId=261130-luogo-lontano"
-        }
-      ]
-    },
-    "fetchedAt": "2026-12-05T13:29:39.365Z"
   },
   "podcast:noir italiano": {
     "value": {
@@ -2675,12 +2629,24 @@
       "genres": [
         "News"
       ],
-      "episodes": 213,
+      "episodes": 215,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/fe/33/2a/fe332ab6-7188-1aee-8af5-d42d170c1cdd/mza_15339167274041311372.jpeg/600x600bb.jpg",
       "feedUrl": "https://feeds.megaphone.fm/MCR6971806545",
       "description": "Il podcast che ti racconta le notizie che ci riguardano, anche quando non sembra, e soprattutto dove ci domandiamo: e adesso, cosa accade?",
       "website": null,
       "latest": [
+        {
+          "title": "Preparati al peggio",
+          "date": "2026-12-10",
+          "seconds": 1225,
+          "url": null
+        },
+        {
+          "title": "L'agente AI che ti risolve la vita",
+          "date": "2026-12-07",
+          "seconds": 1110,
+          "url": null
+        },
         {
           "title": "Il metodo Buffet",
           "date": "2026-12-03",
@@ -2698,22 +2664,10 @@
           "date": "2026-11-26",
           "seconds": 1135,
           "url": null
-        },
-        {
-          "title": "Cosa accade in Israele?",
-          "date": "2026-11-23",
-          "seconds": 1180,
-          "url": null
-        },
-        {
-          "title": "Presidente judoka?",
-          "date": "2026-11-19",
-          "seconds": 762,
-          "url": null
         }
       ]
     },
-    "fetchedAt": "2026-12-05T13:28:29.355Z"
+    "fetchedAt": "2026-12-12T19:41:50.895Z"
   },
   "podcast:one more time di luca casadei": {
     "value": {
@@ -2768,45 +2722,45 @@
         "Cultura e società",
         "News"
       ],
-      "episodes": 713,
+      "episodes": 718,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/df/b2/b6/dfb2b672-3718-91c2-cad3-d70189ac17d0/mza_7396593969339403369.jpg/600x600bb.jpg",
       "feedUrl": "https://feeds.megaphone.fm/RCS3221705137",
       "description": "Ascolta il racconto dell'attualità con Lilli Gruber e i suoi ospiti. Tutti i giorni le puntate integrali di Otto e Mezzo.",
       "website": "https://www.la7.it/otto-e-mezzo",
       "latest": [
         {
-          "title": "Puntata del 4/12/2026",
-          "date": "2026-12-04",
-          "seconds": 1915,
+          "title": "Puntata del 11/12/2026",
+          "date": "2026-12-11",
+          "seconds": 2067,
           "url": null
         },
         {
-          "title": "Puntata del 3/12/2026",
-          "date": "2026-12-03",
-          "seconds": 2031,
+          "title": "Puntata del 10/12/2026",
+          "date": "2026-12-10",
+          "seconds": 1998,
           "url": null
         },
         {
-          "title": "Puntata del 2/12/2026",
-          "date": "2026-12-02",
-          "seconds": 1916,
+          "title": "Puntata del 9/12/2026",
+          "date": "2026-12-10",
+          "seconds": 2184,
           "url": null
         },
         {
-          "title": "Puntata del 1/12/2026",
-          "date": "2026-12-01",
-          "seconds": 2045,
+          "title": "Puntata del 8/12/2026",
+          "date": "2026-12-08",
+          "seconds": 2026,
           "url": null
         },
         {
-          "title": "Puntata del 30/11/2026",
-          "date": "2026-11-30",
-          "seconds": 2203,
+          "title": "Puntata del 7/12/2026",
+          "date": "2026-12-07",
+          "seconds": 2256,
           "url": null
         }
       ]
     },
-    "fetchedAt": "2026-12-05T13:29:30.085Z"
+    "fetchedAt": "2026-12-12T19:42:50.653Z"
   },
   "podcast:parlarne tra amici": {
     "value": {
@@ -2814,14 +2768,20 @@
       "genres": [
         "Cultura e società"
       ],
-      "episodes": 62,
+      "episodes": 63,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/64/56/57/64565726-984b-a82a-8b6d-cb9597872aa4/mza_256902751181361679.jpg/600x600bb.jpg",
       "feedUrl": "https://feeds.megaphone.fm/AMCS4081483768",
       "description": "Parlarne tra amici è il podcast di libri di Daria Bignardi. Dentro, ci sono i libri che le piacciono, quelli che non la convincono, quelli che spopolano nelle classifiche, quelli che non si possono non leggere. Con un microfono aperto davanti e due amici - Silvia Righini e Stefano Sgambati - al fianco, Daria parla di libri coi libri e qualche volta con i loro autori.",
       "website": "https://video.repubblica.it/rss/parlare-tra-amici-ll-podcast-di-libri-di-daria-bignardi.rss",
       "latest": [
         {
-          "title": "YESTERYEAR: PER DARIA È NO",
+          "title": "MADAME BOVARY SIAMO NOI",
+          "date": "2026-12-09",
+          "seconds": 4855,
+          "url": null
+        },
+        {
+          "title": "IL LIBRO DI CUI PARLANO TUTTI NON CI HA CONVINTI",
           "date": "2026-12-02",
           "seconds": 3633,
           "url": null
@@ -2843,16 +2803,10 @@
           "date": "2026-11-11",
           "seconds": 4783,
           "url": null
-        },
-        {
-          "title": "TEA HACIC, LA BRET EASTON ELLIS COL TOPO?",
-          "date": "2026-11-04",
-          "seconds": 2655,
-          "url": null
         }
       ]
     },
-    "fetchedAt": "2026-12-05T13:28:34.931Z"
+    "fetchedAt": "2026-12-12T19:41:56.638Z"
   },
   "podcast:partners in true crime": {
     "value": {
@@ -3046,12 +3000,24 @@
       "genres": [
         "Cultura e società"
       ],
-      "episodes": 211,
+      "episodes": 213,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/a7/26/c2/a726c265-f4b2-42f5-22fb-fa0c97eb5355/mza_12520394166236752036.jpeg/600x600bb.jpg",
       "feedUrl": "https://feeds.megaphone.fm/CSRL4651102462",
       "description": "Un vodcast pieno di spirito!\nOspiti diversi che con me non c'entrano praticamente niente!\nUna produzione Corax.",
       "website": null,
       "latest": [
+        {
+          "title": "Ep. 11 S5 FABIO BALSAMO | \"Il potere dell'umorismo\" | PORETCAST",
+          "date": "2026-12-09",
+          "seconds": 4203,
+          "url": null
+        },
+        {
+          "title": "Cosa succede in una passeggiata spaziale | Samantha Cristoforetti al PoretCast",
+          "date": "2026-12-07",
+          "seconds": 582,
+          "url": null
+        },
         {
           "title": "Ep.10 S5 PACO ARANGO | Il numero di telefono di Dio | PORETCAST",
           "date": "2026-12-05",
@@ -3069,22 +3035,10 @@
           "date": "2026-11-30",
           "seconds": 644,
           "url": null
-        },
-        {
-          "title": "Ep. 8 S5 CONCITA DE GREGORIO | \"Abbiamo smesso di rispettarci\" | PORETCAST",
-          "date": "2026-11-25",
-          "seconds": 3743,
-          "url": null
-        },
-        {
-          "title": "Ep.7 S5 FICARRA E PICONE | Lo facciamo un film insieme? | PORETCAST",
-          "date": "2026-11-21",
-          "seconds": 4311,
-          "url": null
         }
       ]
     },
-    "fetchedAt": "2026-12-05T13:28:26.360Z"
+    "fetchedAt": "2026-12-12T19:41:47.797Z"
   },
   "podcast:pulp podcast": {
     "value": {
@@ -3178,7 +3132,7 @@
         }
       ]
     },
-    "fetchedAt": "2026-12-05T13:28:31.739Z"
+    "fetchedAt": "2026-12-12T19:41:53.671Z"
   },
   "podcast:rasoiate": {
     "value": {
@@ -3234,45 +3188,45 @@
         "Automiglioramento",
         "Istruzione"
       ],
-      "episodes": 147,
+      "episodes": 154,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c0/1c/20/c01c20d6-ce17-af50-264d-c2370fdf6458/mza_1867147454613227756.jpg/600x600bb.jpg",
       "feedUrl": "https://feeds.megaphone.fm/chiaraasmr",
       "description": "Rilassati con Chiara ASMR è un podcast che ti permette di prenderti un momento di pausa nel caos della vita di tutti i giorni. Indossa le cuffie, mettiti in una posizione comoda e lasciati trasportare da un tono di voce pacato e suoni piacevoli. I contenuti ASMR possono essere d'aiuto per addormentarsi, ma anche per concentrarsi. Buon ascolto!\nQuesto podcast fa parte dell'universo di VOIS. Per scoprire di più, segui @vois.fm su Instagram o visita il sito https://vois.fm/ — 📩 Per Collaborazioni o Sponsorship: sales@vois.fm",
       "website": null,
       "latest": [
         {
-          "title": "EP.5 10 LIVELLI ASMR pt2 | ASMR Calendario dell'avvento",
-          "date": "2026-12-05",
-          "seconds": 924,
+          "title": "la casella 12 è.. | ASMR Calendario dell'avvento",
+          "date": "2026-12-12",
+          "seconds": 811,
           "url": null
         },
         {
-          "title": "EP.4 Tapping che ti scioglie | ASMR calendario dell'avvento",
-          "date": "2026-12-04",
-          "seconds": 636,
+          "title": "ep. 11 : ASMR con.. | calendario dell'avvento",
+          "date": "2026-12-11",
+          "seconds": 953,
           "url": null
         },
         {
-          "title": "EP.3 10 LIVELLI ASMR pt1 | ASMR Calendario dell'avvento",
-          "date": "2026-12-03",
-          "seconds": 930,
+          "title": "ep.10 segui le mie istruzioni per dormire | ASMR calendario dell'avvento",
+          "date": "2026-12-10",
+          "seconds": 655,
           "url": null
         },
         {
-          "title": "EP.2 Visualizzazione guidata | ASMR Calendario dell'avvento",
-          "date": "2026-12-02",
-          "seconds": 722,
+          "title": "ep.9 il suono della tastiere | ASMR calendario dell'avvento (keyboard sound)",
+          "date": "2026-12-09",
+          "seconds": 984,
           "url": null
         },
         {
-          "title": "EP.1 Dormi in 10 minuti! ASMR calendario dell'avvento",
-          "date": "2026-12-01",
+          "title": "EP.8 Tico tico, puff.. unusual mouth sounds | ASMR calendario dell'avvento",
+          "date": "2026-12-08",
           "seconds": 623,
           "url": null
         }
       ]
     },
-    "fetchedAt": "2026-12-05T13:29:05.154Z"
+    "fetchedAt": "2026-12-12T19:42:11.761Z"
   },
   "podcast:scatenate": {
     "value": {
@@ -3326,45 +3280,45 @@
       "genres": [
         "Scienze"
       ],
-      "episodes": 225,
+      "episodes": 229,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/5c/dc/b1/5cdcb1aa-a864-18f3-889d-27d405d52ee8/mza_651095319530752578.jpg/600x600bb.jpg",
       "feedUrl": "https://anchor.fm/s/10cc2b368/podcast/rss",
       "description": "Scienze X Storia è un podcast che raccoglie conferenze, lezioni e dibattiti di storici, scienziati ed esperti, per capire il mondo attraverso i fatti, i dati e il contesto.\nDalla storia antica alla contemporaneità, dalla scienza alle grandi trasformazioni sociali e tecnologiche, ogni episodio mette in dialogo discipline diverse per andare oltre le semplificazioni e le narrazioni ideologiche.\nhttps://linktr.ee/ScienzeXStoria",
       "website": "https://podcasters.spotify.com/pod/show/dario-faiella",
       "latest": [
         {
+          "title": "Ep. 235: Barbero - Il MILIONE di Marco Polo (Shanghai, 2026)",
+          "date": "2026-12-12",
+          "seconds": 3146,
+          "url": "https://podcasters.spotify.com/pod/show/dario-faiella/episodes/Ep--235-Barbero---Il-MILIONE-di-Marco-Polo-Shanghai--2026-e3tnp39"
+        },
+        {
+          "title": "Ep. 234: Telmo Pievani - La scienza è di tutti? (2026)",
+          "date": "2026-12-10",
+          "seconds": 5891,
+          "url": "https://podcasters.spotify.com/pod/show/dario-faiella/episodes/Ep--234-Telmo-Pievani---La-scienza--di-tutti--2026-e3tnmml"
+        },
+        {
+          "title": "Ep. 233: Vittorio Emanuele Parsi - Fuoco e ordine internazionale (Sarzana, 2026)",
+          "date": "2026-12-08",
+          "seconds": 3049,
+          "url": "https://podcasters.spotify.com/pod/show/dario-faiella/episodes/Ep--233-Vittorio-Emanuele-Parsi---Fuoco-e-ordine-internazionale-Sarzana--2026-e3tnkl2"
+        },
+        {
+          "title": "Ep. 232: Barbero - Garibaldi, Cavour e la nascita dell'Italia Unita (Perth, 2025)",
+          "date": "2026-12-06",
+          "seconds": 4362,
+          "url": "https://podcasters.spotify.com/pod/show/dario-faiella/episodes/Ep--232-Barbero---Garibaldi--Cavour-e-la-nascita-dellItalia-Unita-Perth--2025-e3tbai1"
+        },
+        {
           "title": "Ep. 231: Barbero - Una lezione di storia (Camogli, 2025)",
           "date": "2026-12-04",
           "seconds": 2812,
           "url": "https://podcasters.spotify.com/pod/show/dario-faiella/episodes/Ep--231-Barbero---Una-lezione-di-storia-Camogli--2025-e3tb8nk"
-        },
-        {
-          "title": "Ep. 230: Telmo Pievani - Imparo, dunque evolvo (Modena, 2025)",
-          "date": "2026-12-02",
-          "seconds": 3074,
-          "url": "https://podcasters.spotify.com/pod/show/dario-faiella/episodes/Ep--230-Telmo-Pievani---Imparo--dunque-evolvo-Modena--2025-e3tb75n"
-        },
-        {
-          "title": "Ep. 229: Barbero - I Longobardi: L'invasione che creò l'Italia Medievale",
-          "date": "2026-11-30",
-          "seconds": 3846,
-          "url": "https://podcasters.spotify.com/pod/show/dario-faiella/episodes/Ep--229-Barbero---I-Longobardi-Linvasione-che-cre-lItalia-Medievale-e3t5njr"
-        },
-        {
-          "title": "Ep. 228: Roberto Mercadini - La Bomba Atomica (Lugano, 2022)",
-          "date": "2026-11-28",
-          "seconds": 6623,
-          "url": "https://podcasters.spotify.com/pod/show/dario-faiella/episodes/Ep--228-Roberto-Mercadini---La-Bomba-Atomica-Lugano--2022-e3sqm59"
-        },
-        {
-          "title": "Ep. 227: Roberto Mercadini - Io dico l'universo (Milano, 2026)",
-          "date": "2026-11-26",
-          "seconds": 2593,
-          "url": "https://podcasters.spotify.com/pod/show/dario-faiella/episodes/Ep--227-Roberto-Mercadini---Io-dico-luniverso-Milano--2026-e3sqjce"
         }
       ]
     },
-    "fetchedAt": "2026-12-05T13:28:49.816Z"
+    "fetchedAt": "2026-12-12T19:42:20.502Z"
   },
   "podcast:seietrenta": {
     "value": {
@@ -3528,7 +3482,7 @@
         "Storia"
       ],
       "episodes": 198,
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/76/cb/d8/76cbd87b-06c7-fb1a-224b-2c87e828fa9e/mza_7273347631833084429.jpg/600x600bb.jpg",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/22/31/34/223134dd-18b4-6d5a-6484-86b3c2091cf0/mza_8984552556130043051.jpg/600x600bb.jpg",
       "feedUrl": "https://feeds.megaphone.fm/storiedibrand",
       "description": "Storie di uomini e donne, storie di fallimenti e successi, storie di sogni…. storie di brand!\nScritto e interpretato da Max Corona.\n—\nQuesto podcast fa parte dell'universo di VOIS. Per scoprire di più, segui @vois.fm su Instagram o visita il sito https://vois.fm/\n—\n📩 Per Collaborazioni o Sponsorship: sales@vois.fm",
       "website": null,
@@ -3565,7 +3519,7 @@
         }
       ]
     },
-    "fetchedAt": "2026-12-05T13:29:40.806Z"
+    "fetchedAt": "2026-12-12T19:43:02.920Z"
   },
   "podcast:storie per dormire bene": {
     "value": {
@@ -3574,14 +3528,14 @@
         "Documentari",
         "Cultura e società"
       ],
-      "episodes": 139,
+      "episodes": 142,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d4/32/91/d432917a-cc01-cf2f-08aa-cac5a742b74e/mza_17087540738210147479.jpg/600x600bb.jpg",
       "feedUrl": null,
       "description": null,
       "website": null,
       "latest": []
     },
-    "fetchedAt": "2026-12-05T13:29:10.693Z"
+    "fetchedAt": "2026-12-12T19:42:44.466Z"
   },
   "podcast:stories": {
     "value": {
@@ -3733,12 +3687,24 @@
         "News",
         "Notizie: approfondimenti"
       ],
-      "episodes": 105,
+      "episodes": 107,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/17/53/7c/17537c28-438e-3bf6-45da-f0535e2fc503/mza_6510109983038207250.jpeg/600x600bb.jpg",
       "feedUrl": "https://feeds.megaphone.fm/CSRL9427895119",
       "description": "Terruzzi Racconta è tornato!\nUn incontro ad alto gradimento su ciò che accade in pista nei GP. Analisi, aneddoti, storie romantiche di ieri e di oggi con Giorgio Terruzzi, Pino Allievi e Stefano Nicoli.\nNuovo format, 25 puntate, video e audio\nPrimo episodio sabato 1 marzo alle 17:00\nSeguiteci su YouTube, Spotify e su tutte le principali piattaforme di ascolto. Dai, dai, dai!\nUna produzione Corax",
       "website": null,
       "latest": [
+        {
+          "title": "Terruzzi Racconta il GP di Abu Dhabi 2026 | Nessun dorma",
+          "date": "2026-12-07",
+          "seconds": 3325,
+          "url": null
+        },
+        {
+          "title": "Pagelline GP Abu Dhabi 2026 | Terruzzi Racconta",
+          "date": "2026-12-06",
+          "seconds": 250,
+          "url": null
+        },
         {
           "title": "Terruzzi Racconta il GP del Qatar 2026 | Agli ordini!",
           "date": "2026-11-30",
@@ -3756,22 +3722,10 @@
           "date": "2026-11-23",
           "seconds": 3736,
           "url": null
-        },
-        {
-          "title": "Pagelline GP Las Vegas 2026 | Terruzzi Racconta",
-          "date": "2026-11-22",
-          "seconds": 266,
-          "url": null
-        },
-        {
-          "title": "Terruzzi Racconta il GP del Brasile 2026 | Stelle filanti e stelle cadenti",
-          "date": "2026-11-09",
-          "seconds": 3284,
-          "url": null
         }
       ]
     },
-    "fetchedAt": "2026-12-05T13:28:37.763Z"
+    "fetchedAt": "2026-12-12T19:42:08.585Z"
   },
   "podcast:tg la7": {
     "value": {
@@ -4114,5 +4068,18 @@
       ]
     },
     "fetchedAt": "2026-12-11T20:57:11.418Z"
+  },
+  "podcast:uno di troppo": {
+    "value": {
+      "appleUrl": null,
+      "genres": [],
+      "episodes": null,
+      "cover": null,
+      "feedUrl": null,
+      "description": null,
+      "website": null,
+      "latest": []
+    },
+    "fetchedAt": "2026-12-12T19:42:05.480Z"
   }
 }

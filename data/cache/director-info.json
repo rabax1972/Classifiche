@@ -10727,6 +10727,83 @@
     },
     "fetchedAt": "2026-12-04T05:16:03.616Z"
   },
+  "jake szymanski": {
+    "value": {
+      "tmdbId": 1061773,
+      "wiki": {
+        "lang": "en",
+        "title": "Jake Szymanski",
+        "url": "https://en.wikipedia.org/wiki/Jake_Szymanski",
+        "extract": "Jake Szymanski (born November 27, 1981) is an actor, writer, director, and producer known for Funny or Die, SNL Digital Shorts, Mike and Dave Need Wedding Dates (2016), 7 Days in Hell (2015), Tour de Pharmacy (2017), and The Package (2018).\n\nSzymanski directed the 2023 television miniseries Jury Duty, which won a 2023 Peabody Award as an Entertainment Honoree."
+      },
+      "bio": null,
+      "photo": null,
+      "tmdbPhoto": "https://image.tmdb.org/t/p/w300/9gHwR9DJr0AA0bY6kHdp5xpT3Ab.jpg",
+      "films": [
+        {
+          "id": 1515392,
+          "title": "Bad Day",
+          "year": "2026"
+        },
+        {
+          "id": 733906,
+          "title": "John Bronco",
+          "year": "2020"
+        },
+        {
+          "id": 503619,
+          "title": "Il pacco",
+          "year": "2018"
+        },
+        {
+          "id": 458506,
+          "title": "Tour de Pharmacy",
+          "year": "2017"
+        },
+        {
+          "id": 316023,
+          "title": "Mike & Dave: Un matrimonio da sballo",
+          "year": "2016"
+        },
+        {
+          "id": 287689,
+          "title": "7 Days in Hell",
+          "year": "2015"
+        },
+        {
+          "id": 317664,
+          "title": "Beef",
+          "year": "2014"
+        },
+        {
+          "id": 86705,
+          "title": "John Mulaney: New in Town",
+          "year": "2012"
+        },
+        {
+          "id": 159410,
+          "title": "Dirty Dancing 3: Capoeira Nights",
+          "year": "2010"
+        },
+        {
+          "id": 659800,
+          "title": "Presidential Reunion",
+          "year": "2010"
+        },
+        {
+          "id": 1282595,
+          "title": "Pete Carroll's Trip to Seattle Delayed",
+          "year": "2010"
+        },
+        {
+          "id": 659793,
+          "title": "Zac Efron's Pool Party",
+          "year": "2009"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-12T19:41:00.737Z"
+  },
   "james ashcroft": {
     "value": {
       "tmdbId": 33308,
@@ -14867,6 +14944,43 @@
     },
     "fetchedAt": "2026-10-30T08:47:27.642Z"
   },
+  "lauriane escaffre": {
+    "value": {
+      "tmdbId": 582612,
+      "wiki": null,
+      "bio": null,
+      "photo": null,
+      "tmdbPhoto": "https://image.tmdb.org/t/p/w300/zy1DVPJaVPSRGg6ar3eZpStqjAV.jpg",
+      "films": [
+        {
+          "id": 1003494,
+          "title": "Il caso Marie-Claire",
+          "year": "2026"
+        },
+        {
+          "id": 960057,
+          "title": "Maria e l'amore",
+          "year": "2022"
+        },
+        {
+          "id": 828750,
+          "title": "Audacieuses",
+          "year": "2021"
+        },
+        {
+          "id": 950938,
+          "title": "Génération \"Open Your Mind\"",
+          "year": "2020"
+        },
+        {
+          "id": 583994,
+          "title": "Per un pelo",
+          "year": "2019"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-12T19:40:59.721Z"
+  },
   "leandro manuel emede": {
     "value": {
       "tmdbId": 3839006,
@@ -18809,6 +18923,59 @@
       ]
     },
     "fetchedAt": "2026-10-18T17:57:25.841Z"
+  },
+  "oriol paulo": {
+    "value": {
+      "tmdbId": 1051305,
+      "wiki": {
+        "lang": "it",
+        "title": "Oriol Paulo",
+        "url": "https://it.wikipedia.org/wiki/Oriol_Paulo",
+        "extract": "Oriol Paulo (Barcellona, 30 luglio 1975) è un regista e sceneggiatore spagnolo."
+      },
+      "bio": null,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Festival_de_cinema_de_Sitges_2018_%2831305141408%29_%28cropped4%29.jpg/500px-Festival_de_cinema_de_Sitges_2018_%2831305141408%29_%28cropped4%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Festival_de_cinema_de_Sitges_2018_(31305141408)_(cropped4).jpg",
+        "author": "Moritz Barcelona from Barcelona, Catalunya",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      },
+      "tmdbPhoto": null,
+      "films": [
+        {
+          "id": 1623160,
+          "title": "In nome di altri",
+          "year": "2026"
+        },
+        {
+          "id": 890980,
+          "title": "Quando Dio imparò a scrivere",
+          "year": "2022"
+        },
+        {
+          "id": 529216,
+          "title": "Durante la tormenta",
+          "year": "2018"
+        },
+        {
+          "id": 411088,
+          "title": "Contrattempo",
+          "year": "2017"
+        },
+        {
+          "id": 111083,
+          "title": "El cuerpo",
+          "year": "2012"
+        },
+        {
+          "id": 334574,
+          "title": "Ecos",
+          "year": "2006"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-12T19:41:02.685Z"
   },
   "oscar pedraza": {
     "value": {
@@ -27174,6 +27341,43 @@
       ]
     },
     "fetchedAt": "2026-10-17T09:31:23.828Z"
+  },
+  "yvo muller": {
+    "value": {
+      "tmdbId": 1369186,
+      "wiki": null,
+      "bio": null,
+      "photo": null,
+      "tmdbPhoto": "https://image.tmdb.org/t/p/w300/iWIsHgaEEym5hzr0Nzz6BOLEBJy.jpg",
+      "films": [
+        {
+          "id": 1003494,
+          "title": "Il caso Marie-Claire",
+          "year": "2026"
+        },
+        {
+          "id": 960057,
+          "title": "Maria e l'amore",
+          "year": "2022"
+        },
+        {
+          "id": 828750,
+          "title": "Audacieuses",
+          "year": "2021"
+        },
+        {
+          "id": 950938,
+          "title": "Génération \"Open Your Mind\"",
+          "year": "2020"
+        },
+        {
+          "id": 583994,
+          "title": "Per un pelo",
+          "year": "2019"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-12T19:40:58.726Z"
   },
   "zach cregger": {
     "value": {
