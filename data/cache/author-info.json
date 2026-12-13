@@ -6284,6 +6284,26 @@
     },
     "fetchedAt": "2026-10-17T09:03:31.747Z"
   },
+  "larry mcmurtry": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Larry McMurtry",
+        "url": "https://it.wikipedia.org/wiki/Larry_McMurtry",
+        "extract": "Larry McMurtry (Archer City, 3 giugno 1936 – Archer City, 25 marzo 2021) è stato uno scrittore e sceneggiatore statunitense."
+      },
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Larry_McMurtry_Photo_Last_Picture_Show_1966.png/500px-Larry_McMurtry_Photo_Last_Picture_Show_1966.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Larry_McMurtry_Photo_Last_Picture_Show_1966.png",
+        "author": "Douglas Peel",
+        "license": "Public domain",
+        "licenseUrl": null
+      },
+      "appleUrl": "https://books.apple.com/it/artist/larry-mcmurtry/2071937",
+      "died": 2021
+    },
+    "fetchedAt": "2026-12-13T19:08:23.486Z"
+  },
   "lars kepler": {
     "value": {
       "wiki": {
@@ -8898,6 +8918,15 @@
     },
     "fetchedAt": "2026-11-24T14:57:30.697Z"
   },
+  "raffaele scarabelli": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/raffaele-scarabelli/1837123006",
+      "died": null
+    },
+    "fetchedAt": "2026-12-13T19:08:23.486Z"
+  },
   "rainer maria rilke": {
     "value": {
       "wiki": {
@@ -9551,6 +9580,20 @@
     },
     "fetchedAt": "2026-10-17T09:03:31.748Z"
   },
+  "salvo toscano": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Salvo Toscano",
+        "url": "https://it.wikipedia.org/wiki/Salvo_Toscano",
+        "extract": "Salvo Toscano, all'anagrafe Salvatore Marco Maria Toscano (Palermo, 23 luglio 1975), è uno scrittore, giornalista e blogger italiano."
+      },
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/salvo-toscano/1005641118",
+      "died": null
+    },
+    "fetchedAt": "2026-12-13T19:08:23.486Z"
+  },
   "samantha bruzzone": {
     "value": {
       "wiki": null,
@@ -9645,6 +9688,15 @@
       "died": null
     },
     "fetchedAt": "2026-10-23T04:46:52.228Z"
+  },
+  "sarina bowen": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": null,
+      "died": null
+    },
+    "fetchedAt": "2026-12-13T19:08:23.486Z"
   },
   "saro trovato": {
     "value": {
@@ -10365,6 +10417,15 @@
     },
     "fetchedAt": "2026-11-16T12:49:50.098Z"
   },
+  "tirzah price": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/tirzah-price/1517373470",
+      "died": null
+    },
+    "fetchedAt": "2026-12-13T19:08:23.486Z"
+  },
   "tiziano bonini": {
     "value": {
       "wiki": null,
@@ -10483,6 +10544,15 @@
       "died": null
     },
     "fetchedAt": "2026-11-01T05:00:39.462Z"
+  },
+  "valentina daniele": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": null,
+      "died": null
+    },
+    "fetchedAt": "2026-12-13T19:08:23.486Z"
   },
   "valentina ferraro": {
     "value": {

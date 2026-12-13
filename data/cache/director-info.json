@@ -18476,6 +18476,31 @@
     },
     "fetchedAt": "2026-10-17T09:33:02.730Z"
   },
+  "nicolas reza g v": {
+    "value": {
+      "tmdbId": 4133451,
+      "wiki": null,
+      "bio": {
+        "text": "Born in 1996, Nicolás Reza Garduño Vázquez is a Mexican filmmaker and writer based in Europe. A graduate of the Lodz Film School, he explores identity, memory, and displacement through character-driven genre films. His work blends speculative fiction with intimate drama, focusing on emotional bonds, agency, and social questions. He has directed narrative, documentary, and experimental projects, and is developing his first feature.",
+        "lang": "en"
+      },
+      "photo": null,
+      "tmdbPhoto": "https://image.tmdb.org/t/p/w300/cVdqpiUuXsABHIBQNSUw8cNpX8n.jpg",
+      "films": [
+        {
+          "id": 1816581,
+          "title": "Still Life",
+          "year": "2026"
+        },
+        {
+          "id": 1145029,
+          "title": "Impasse",
+          "year": "2022"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-13T19:08:24.827Z"
+  },
   "nicolas winding refn": {
     "value": {
       "tmdbId": 21183,
@@ -19543,6 +19568,81 @@
       ]
     },
     "fetchedAt": "2026-11-05T05:13:25.769Z"
+  },
+  "patrik eklund": {
+    "value": {
+      "tmdbId": 986759,
+      "wiki": null,
+      "bio": {
+        "text": "Patrik Eklund, born July 7, 1978, in Arvidsjaur, is a Swedish film director and screenwriter.",
+        "lang": "en"
+      },
+      "photo": null,
+      "tmdbPhoto": "https://image.tmdb.org/t/p/w300/oC80UzWmiVxgFu6VJKxw3BGT9FY.jpg",
+      "films": [
+        {
+          "id": 746432,
+          "title": "The Comeback",
+          "year": null
+        },
+        {
+          "id": 1625106,
+          "title": "Permafrost",
+          "year": "2026"
+        },
+        {
+          "id": 1423380,
+          "title": "Öronmask",
+          "year": "2025"
+        },
+        {
+          "id": 1236336,
+          "title": "Jag är elden",
+          "year": "2024"
+        },
+        {
+          "id": 1161048,
+          "title": "Il convegno",
+          "year": "2023"
+        },
+        {
+          "id": 785588,
+          "title": "Finito",
+          "year": "2021"
+        },
+        {
+          "id": 545081,
+          "title": "Bergman Revisited",
+          "year": "2019"
+        },
+        {
+          "id": 509913,
+          "title": "Infektionen",
+          "year": "2018"
+        },
+        {
+          "id": 450506,
+          "title": "Anatomi",
+          "year": "2016"
+        },
+        {
+          "id": 360499,
+          "title": "Of Biblical Proportions",
+          "year": "2015"
+        },
+        {
+          "id": 364334,
+          "title": "Syndromeda",
+          "year": "2013"
+        },
+        {
+          "id": 117377,
+          "title": "Flimmer",
+          "year": "2012"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-13T19:08:25.781Z"
   },
   "patrik pass": {
     "value": {

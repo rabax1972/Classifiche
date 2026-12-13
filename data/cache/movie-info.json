@@ -30608,6 +30608,78 @@
     },
     "fetchedAt": "2026-11-22T12:40:48.652Z"
   },
+  "permafrost|patrik eklund 2026": {
+    "value": {
+      "tmdbId": 1625106,
+      "title": "Permafrost",
+      "overview": "Un virus letale finisce nelle mani sbagliate e due poliziotti molto diversi tra loro devono unire le forze per sventare un attentato durante la cerimonia dei Nobel a Stoccolma.",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": null,
+      "genres": [
+        "Azione",
+        "Commedia"
+      ],
+      "runtime": 105,
+      "released": "2026-12-10",
+      "vote": 6.9,
+      "votes": 24,
+      "poster": "https://image.tmdb.org/t/p/w500/oC0klFKBs9KqSWSslMWW7OEJxJA.jpg",
+      "directors": [
+        {
+          "id": 986759,
+          "name": "Patrik Eklund"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Björn Gustafsson",
+          "character": "Marcus Tell"
+        },
+        {
+          "name": "Aliette Opheim",
+          "character": "Ann Wilding"
+        },
+        {
+          "name": "Bahador Foladi",
+          "character": "Sandor"
+        },
+        {
+          "name": "Marie Richardson",
+          "character": "Gabriella Sundin"
+        },
+        {
+          "name": "Vera Vitali",
+          "character": "Jenny Ovelius"
+        },
+        {
+          "name": "Peter Eggers",
+          "character": "Sebastian Marksman"
+        },
+        {
+          "name": "Maria Lundqvist",
+          "character": "Monika T Lindahl"
+        },
+        {
+          "name": "Jimmy Lindström",
+          "character": "Birger"
+        }
+      ],
+      "trailer": "T_JZ0pYKxl8",
+      "watch": {
+        "link": "https://www.themoviedb.org/movie/1625106-permafrost/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          }
+        ],
+        "rent": [],
+        "buy": []
+      }
+    },
+    "fetchedAt": "2026-12-13T19:08:24.296Z"
+  },
   "pinocchio unstrung|rhys frake waterfield 2026": {
     "value": {
       "tmdbId": 1232569,
@@ -35663,6 +35735,64 @@
       }
     },
     "fetchedAt": "2026-11-22T12:40:48.757Z"
+  },
+  "still life|nicolas reza g v 2026": {
+    "value": {
+      "tmdbId": 1816581,
+      "title": "Still Life",
+      "overview": "In a near-future Western Poland, where protests and violence erupt over the rights of Artificial Companions, an aging android faces an impossible choice when his human wife asks him to help her die.",
+      "overviewLang": "en",
+      "tagline": null,
+      "originalTitle": null,
+      "genres": [
+        "Dramma",
+        "Fantascienza"
+      ],
+      "runtime": 23,
+      "released": "2026-11-05",
+      "vote": null,
+      "votes": 0,
+      "poster": "https://image.tmdb.org/t/p/w500/51ECfvzjVBDHK2NZqtSe08kjlfl.jpg",
+      "directors": [
+        {
+          "id": 4133451,
+          "name": "Nicolás Reza G.V."
+        }
+      ],
+      "cast": [
+        {
+          "name": "Mateusz Więcławek",
+          "character": "Apolo"
+        },
+        {
+          "name": "Krystyna Krotoska",
+          "character": "Aura"
+        },
+        {
+          "name": "Robert Gulaczyk",
+          "character": "Łukasz"
+        },
+        {
+          "name": "Mateusz Czwartosz",
+          "character": "Funeral Manager"
+        },
+        {
+          "name": "Karolina Rzepa",
+          "character": "Lucia"
+        },
+        {
+          "name": "Giovanni Pierangeli",
+          "character": "Sebastian"
+        },
+        {
+          "name": "Irmina Liszkowska",
+          "character": "Celina/ CA Model/ Homeless CA"
+        }
+      ],
+      "trailer": null,
+      "watch": null
+    },
+    "fetchedAt": "2026-12-13T19:08:24.214Z"
   },
   "storie parallele|2026": {
     "value": {
