@@ -17384,6 +17384,142 @@
     },
     "fetchedAt": "2026-12-03T03:58:20.748Z"
   },
+  "il grinch|yarrow cheney": {
+    "value": {
+      "tmdbId": 360920,
+      "title": "Il Grinch",
+      "overview": "Al di sopra della città di Chissarà, dentro una grotta profonda e confortevole, vive il Grinch col suo cane Max. Verde, peloso e solitario, il Grinch odia il Natale, ne odia le assemblee di persone, lo spirito allegro e cordiale e soprattutto i canti. Per cinquantatré lunghi anni l'ha sopportato, ma ora non ce la fa più e prende una decisione radicale: ruberà il Natale ai ChiNonSo. Nottetempo, porterà loro via tutti i regali, gli addobbi, la felicità. Allora sì che smetteranno di cantare. O ancora no?",
+      "overviewLang": "it",
+      "tagline": "Il Grinch rovinerà anche il prossimo Natale? La creatura verde infatti pensa che ci sia solo un modo per ritrovare la sua pace e tranquillità: rubare il Natale.",
+      "originalTitle": "The Grinch",
+      "genres": [
+        "Animazione",
+        "Commedia",
+        "Famiglia",
+        "Fantasy"
+      ],
+      "runtime": 86,
+      "released": "2018-11-29",
+      "vote": 6.9,
+      "votes": 4636,
+      "poster": "https://image.tmdb.org/t/p/w500/h0UVVMiSMbHS10kghelPYpQFKGj.jpg",
+      "directors": [
+        {
+          "id": 61300,
+          "name": "Yarrow Cheney"
+        },
+        {
+          "id": 20503,
+          "name": "Scott Mosier"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Benedict Cumberbatch",
+          "character": "The Grinch (voice)"
+        },
+        {
+          "name": "Rashida Jones",
+          "character": "Donna Who (voice)"
+        },
+        {
+          "name": "Kenan Thompson",
+          "character": "Bricklebaum (voice)"
+        },
+        {
+          "name": "Cameron Seely",
+          "character": "Cindy-Lou Who (voice)"
+        },
+        {
+          "name": "Angela Lansbury",
+          "character": "Mayor McGerkle (voice)"
+        },
+        {
+          "name": "Pharrell Williams",
+          "character": "Narrator (voice)"
+        },
+        {
+          "name": "Ramone Hamilton",
+          "character": "Axl (voice)"
+        },
+        {
+          "name": "Sam Lavagnino",
+          "character": "Ozzy (voice)"
+        }
+      ],
+      "trailer": "7g7ODDlhPQ0",
+      "watch": {
+        "link": "https://www.themoviedb.org/movie/360920-the-grinch/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          },
+          {
+            "name": "Amazon Prime Video",
+            "logo": "https://image.tmdb.org/t/p/w92/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+          },
+          {
+            "name": "Disney Plus",
+            "logo": "https://image.tmdb.org/t/p/w92/5eZ872CghnHFLB1j8grszbrx0dx.png"
+          },
+          {
+            "name": "Sky Go",
+            "logo": "https://image.tmdb.org/t/p/w92/1Yvl9eP3pmktqChitnFhHJHcBtX.png"
+          },
+          {
+            "name": "Timvision",
+            "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+          },
+          {
+            "name": "Now TV",
+            "logo": "https://image.tmdb.org/t/p/w92/oFAnvlaEW2KT6J7XM0DXjlWqKu9.png"
+          },
+          {
+            "name": "Amazon Prime Video with Ads",
+            "logo": "https://image.tmdb.org/t/p/w92/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
+          }
+        ],
+        "rent": [
+          {
+            "name": "Apple TV Store",
+            "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+          },
+          {
+            "name": "Rakuten TV",
+            "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+          },
+          {
+            "name": "Amazon Video",
+            "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+          },
+          {
+            "name": "CHILI",
+            "logo": "https://image.tmdb.org/t/p/w92/xfDy4aGaOqbUqKPVQobjoJ9ZsSs.png"
+          }
+        ],
+        "buy": [
+          {
+            "name": "Apple TV Store",
+            "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+          },
+          {
+            "name": "Rakuten TV",
+            "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+          },
+          {
+            "name": "Amazon Video",
+            "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+          },
+          {
+            "name": "CHILI",
+            "logo": "https://image.tmdb.org/t/p/w92/xfDy4aGaOqbUqKPVQobjoJ9ZsSs.png"
+          }
+        ]
+      }
+    },
+    "fetchedAt": "2026-12-14T20:54:41.113Z"
+  },
   "il miglio verde|frank darabont 1999": {
     "value": {
       "tmdbId": 497,

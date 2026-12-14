@@ -4434,6 +4434,23 @@
     },
     "fetchedAt": "2026-12-01T22:47:48.653Z"
   },
+  "john hoffman": {
+    "value": {
+      "tmdbId": 89113,
+      "wiki": null,
+      "bio": null,
+      "photo": null,
+      "tmdbPhoto": "https://image.tmdb.org/t/p/w300/k6wbhAzmcpPHxeVhCgAnfr2ZBYa.jpg",
+      "series": [
+        {
+          "id": 107113,
+          "title": "Only Murders in the Building",
+          "year": "2021"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-14T20:54:58.912Z"
+  },
   "john schulian": {
     "value": {
       "tmdbId": 1219783,
@@ -7774,6 +7791,44 @@
       ]
     },
     "fetchedAt": "2026-11-16T12:54:14.921Z"
+  },
+  "steve martin": {
+    "value": {
+      "tmdbId": 67773,
+      "wiki": {
+        "lang": "it",
+        "title": "Steve Martin",
+        "url": "https://it.wikipedia.org/wiki/Steve_Martin",
+        "extract": "Stephen Glenn Martin, detto Steve (Waco, 14 agosto 1945), è un attore, comico, sceneggiatore, produttore cinematografico e musicista statunitense."
+      },
+      "bio": null,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Steve_Martin%2C_120th_Anniversary_Of_Carnegie_Hall.jpg/500px-Steve_Martin%2C_120th_Anniversary_Of_Carnegie_Hall.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Steve_Martin,_120th_Anniversary_Of_Carnegie_Hall.jpg",
+        "author": "Joella Marano from Manhattan, NY",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "tmdbPhoto": null,
+      "series": [
+        {
+          "id": 107113,
+          "title": "Only Murders in the Building",
+          "year": "2021"
+        },
+        {
+          "id": 10717,
+          "title": "Leo & Liz in Beverly Hills",
+          "year": "1986"
+        },
+        {
+          "id": 23846,
+          "title": "Domestic Life",
+          "year": "1984"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-14T20:54:55.928Z"
   },
   "steven knight": {
     "value": {

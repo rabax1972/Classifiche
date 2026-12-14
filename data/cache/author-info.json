@@ -669,6 +669,15 @@
     },
     "fetchedAt": "2026-11-03T05:06:12.473Z"
   },
+  "amanda ashby": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/amanda-ashby/355739502",
+      "died": null
+    },
+    "fetchedAt": "2026-12-14T20:54:40.286Z"
+  },
   "amanda bouchet": {
     "value": {
       "wiki": null,
@@ -3872,6 +3881,26 @@
     },
     "fetchedAt": "2026-12-09T17:57:48.882Z"
   },
+  "franco cardini": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Franco Cardini",
+        "url": "https://it.wikipedia.org/wiki/Franco_Cardini",
+        "extract": "Franco Cardini (Firenze, 5 agosto 1940) è uno storico e saggista italiano."
+      },
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Presentazione_Radici_Cristiane_d%27Europa.jpg/500px-Presentazione_Radici_Cristiane_d%27Europa.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Presentazione_Radici_Cristiane_d%27Europa.jpg",
+        "author": "Camera dei deputati",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "appleUrl": "https://books.apple.com/it/artist/franco-cardini/473196426",
+      "died": null
+    },
+    "fetchedAt": "2026-12-14T20:54:40.286Z"
+  },
   "francois mauriac": {
     "value": {
       "wiki": {
@@ -5784,6 +5813,26 @@
       "died": null
     },
     "fetchedAt": "2026-10-29T04:59:24.841Z"
+  },
+  "john ronald reuel tolkien": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "J. R. R. Tolkien",
+        "url": "https://it.wikipedia.org/wiki/J._R._R._Tolkien",
+        "extract": "John Ronald Reuel Tolkien (pronuncia /ˈtɒlkiːn/; Bloemfontein, 3 gennaio 1892 – Bournemouth, 2 settembre 1973) è stato uno scrittore, filologo, glottoteta e linguista britannico.\n\nImportante studioso della lingua inglese antica, è conosciuto principalmente per essere l'autore di Lo Hobbit (pubblicato nel 1937), Il Signore degli Anelli (pubblicato tra il 1954 e il 1955) e Il Silmarillion (pubblicato postumo nel 1977)."
+      },
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/J._R._R._Tolkien%2C_ca._1925.jpg/500px-J._R._R._Tolkien%2C_ca._1925.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:J._R._R._Tolkien,_ca._1925.jpg",
+        "author": "Unknown photo studio commissioned by Tolkien's students 1925/6 (private communi…",
+        "license": "Public domain",
+        "licenseUrl": null
+      },
+      "appleUrl": "https://books.apple.com/it/artist/john-ronald-reuel-tolkien/1225273533",
+      "died": 1973
+    },
+    "fetchedAt": "2026-12-14T20:54:40.286Z"
   },
   "john steinbeck": {
     "value": {
@@ -7774,6 +7823,26 @@
     },
     "fetchedAt": "2026-12-04T05:15:58.559Z"
   },
+  "michela ponzani": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Michela Ponzani",
+        "url": "https://it.wikipedia.org/wiki/Michela_Ponzani",
+        "extract": "Michela Ponzani (Roma, 12 febbraio 1978) è una storica e conduttrice televisiva italiana."
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Michela_Ponzani_2024_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File:Michela_Ponzani_2024_(cropped).jpg",
+        "author": "Original: Zintosch7 / Derivative work: Danyele",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "appleUrl": "https://books.apple.com/it/artist/michela-ponzani/980691370",
+      "died": null
+    },
+    "fetchedAt": "2026-12-14T20:54:40.286Z"
+  },
   "michela proietti": {
     "value": {
       "wiki": null,
@@ -9143,6 +9212,20 @@
     },
     "fetchedAt": "2026-10-23T04:46:52.229Z"
   },
+  "riley sager": {
+    "value": {
+      "wiki": {
+        "lang": "en",
+        "title": "Riley Sager",
+        "url": "https://en.wikipedia.org/wiki/Riley_Sager",
+        "extract": "Todd Ritter, also known under the noms de plume of Riley Sager and Alan Finn, is an American author of thriller novels."
+      },
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/riley-sager/1167845991",
+      "died": null
+    },
+    "fetchedAt": "2026-12-14T20:54:40.286Z"
+  },
   "rina kent": {
     "value": {
       "wiki": null,
@@ -9651,6 +9734,15 @@
       "died": null
     },
     "fetchedAt": "2026-11-12T12:47:02.884Z"
+  },
+  "santina cosetta": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/santina-cosetta/1896598369",
+      "died": null
+    },
+    "fetchedAt": "2026-12-14T20:54:40.286Z"
   },
   "sara d amario": {
     "value": {
@@ -10318,6 +10410,26 @@
       "died": null
     },
     "fetchedAt": "2026-10-25T04:47:00.737Z"
+  },
+  "thomas hardy": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Thomas Hardy",
+        "url": "https://it.wikipedia.org/wiki/Thomas_Hardy",
+        "extract": "Thomas Hardy (Upper Bockhampton, 2 giugno 1840 – Dorchester, 11 gennaio 1928) è stato un poeta e scrittore britannico.\n\nDivenne famoso per i suoi romanzi improntati alla nuova corrente letteraria del realismo, ma con notevoli influenze romantiche. Quasi tutti i suoi romanzi si svolgono nel Wessex, una contea inesistente, regno anglosassone medievale e narrano di storie d'amore tormentate con risvolti tragici. L'opera che lo fece conoscere è Via dalla pazza folla."
+      },
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Thomashardy_restored.jpg/500px-Thomashardy_restored.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Thomashardy_restored.jpg",
+        "author": "Bain News Service, publisher",
+        "license": "Public domain",
+        "licenseUrl": null
+      },
+      "appleUrl": "https://books.apple.com/it/artist/thomas-hardy/5652602",
+      "died": 1928
+    },
+    "fetchedAt": "2026-12-14T20:54:40.286Z"
   },
   "thomas mann": {
     "value": {

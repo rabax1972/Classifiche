@@ -1319,6 +1319,53 @@
     },
     "fetchedAt": "2026-12-12T19:42:41.375Z"
   },
+  "podcast:direful tales": {
+    "value": {
+      "appleUrl": "https://podcasts.apple.com/it/podcast/direful-tales/id1544996218",
+      "genres": [
+        "True crime",
+        "Istruzione"
+      ],
+      "episodes": 360,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c0/ad/f2/c0adf2fd-3a9c-de17-6743-0e2669581b45/mza_6408399598496336356.jpg/600x600bb.jpg",
+      "feedUrl": "https://feeds.megaphone.fm/direfultales",
+      "description": "Misteri irrisolti e omicidi efferati sono i temi principali di Direful Tales. Lasciatevi guidare dalla voce di Valentina e sollevate con noi il velo dell'ignoto.\nVISITA IL NOSTRO SITO: https://www.direfultales.com/\nSEGUI SU INSTAGRAM: @direfultales\nSOSTIENICI SU PATREON: patreon.com/ladireful\nQuesto podcast fa parte dell'universo di VOIS. Per scoprire di più, segui @vois.fm su Instagram o visita il sito https://vois.fm/ — 📩 Per Collaborazioni o Sponsorship: sales@vois.fm",
+      "website": "https://www.direfultales.com/",
+      "latest": [
+        {
+          "title": "(S9X16) La Strage di Erba - SECONDA PARTE",
+          "date": "2026-12-14",
+          "seconds": 5236,
+          "url": null
+        },
+        {
+          "title": "(S9e15) La Strage di Erba - PRIMA PARTE",
+          "date": "2026-12-07",
+          "seconds": 1968,
+          "url": null
+        },
+        {
+          "title": "(9X14) Il massacro del Ticino",
+          "date": "2026-11-30",
+          "seconds": 2214,
+          "url": null
+        },
+        {
+          "title": "(9X13) Sto tornando a casa - Giulia Tramontano SECONDA PARTE",
+          "date": "2026-11-27",
+          "seconds": 3151,
+          "url": null
+        },
+        {
+          "title": "(9X12) Sto tornando a casa - Giulia Tramontano PRIMA PARTE",
+          "date": "2026-11-25",
+          "seconds": 2979,
+          "url": null
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-14T20:55:04.799Z"
+  },
   "podcast:don chisciotte": {
     "value": {
       "appleUrl": "https://podcasts.apple.com/it/podcast/don-chisciotte/id1546749645",
@@ -1373,12 +1420,18 @@
       "genres": [
         "True crime"
       ],
-      "episodes": 335,
+      "episodes": 336,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b5/e8/c6/b5e8c67e-a488-9d26-4a0b-27640d3f583c/mza_4600444727411874338.jpg/600x600bb.jpg",
       "feedUrl": "https://feeds.megaphone.fm/DPENPODCAST2708549029",
       "description": "Racconteremo nel dettaglio alcuni dei crimini italiani più famosi e celebri la cui ricostruzione, anche a distanza di anni, non è ancora chiara. Cercheremo di fare chiarezza sulle ricostruzioni più agghiaccianti di omicidi che hanno sconvolto l'opinione pubblica italiana. In tutti questi crimini il colpevole non ha confessato e non esiste la certezza assoluta della colpevolezza degli indagati. Dpen Crimini vuole indagare le profondità più oscure dell'animo umano.",
       "website": "https://dpenpodcast.wixsite.com/website",
       "latest": [
+        {
+          "title": "Il Delitto di Via Levanna: L'Omicidio di Cristiano Aprile (parte 3)",
+          "date": "2026-12-14",
+          "seconds": 3258,
+          "url": null
+        },
         {
           "title": "Il Delitto di Via Levanna: l'Omicidio di Cristiano Aprile (parte 2)",
           "date": "2026-12-06",
@@ -1402,16 +1455,10 @@
           "date": "2026-11-16",
           "seconds": 3076,
           "url": null
-        },
-        {
-          "title": "Valentina Salamone — La ragazza che non si è uccisa (Parte 1)",
-          "date": "2026-11-09",
-          "seconds": 3197,
-          "url": null
         }
       ]
     },
-    "fetchedAt": "2026-12-07T15:28:26.021Z"
+    "fetchedAt": "2026-12-14T20:55:10.436Z"
   },
   "podcast:elisa true crime": {
     "value": {
@@ -1471,6 +1518,52 @@
       "latest": []
     },
     "fetchedAt": "2026-12-09T18:02:20.809Z"
+  },
+  "podcast:flashover la strage di crans montana": {
+    "value": {
+      "appleUrl": "https://podcasts.apple.com/it/podcast/flashover-la-strage-di-crans-montana/id6839525238",
+      "genres": [
+        "Cultura e società"
+      ],
+      "episodes": 7,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ca/bc/a3/cabca355-eb3a-95d2-e608-15a6779947da/mza_6473061770937167532.jpg/600x600bb.jpg",
+      "feedUrl": "https://feeds.megaphone.fm/AMCS9249256638",
+      "description": "Flashover: \"La fase critica di un incendio in un ambiente chiuso, in cui la totalità dei materiali combustibili presenti prende fuoco quasi simultaneamente, senza necessità di contatto diretto con il focolaio iniziale, a causa dell’improvviso innalzamento della temperatura che provoca la decomposizione termica dei materiali e il conseguente rilascio di gas infiammabili.\" (dal Vocabolario Treccani)\nÈ la notte di Capodanno del 2026, la località sciistica di Crans-Montana, in Svizzera, è affollata e tanti ragazzi hanno deciso di festeggiare il nuovo anno al Le Constellation. Si tratta di un locale di proprietà di una coppia di imprenditori, Jacques e Jessica Moretti. Le Constellation si riempie di ragazze e ragazzi molto giovani, tra cui numerosi italiani, e all’1.26 va in scena quello che è un rito del locale: una cameriera, portata sulle spalle da un collega, raggiunge un tavolo portando alcune bottiglie. In cima ci sono delle candele pirotecniche che sprigionano scintille. La ragazza allunga un po' il braccio destro e i pannelli fonoassorbenti prendono fuoco. Pochi secondi e quel focolaio, ripreso dai tanti cellulari dei ragazzi, si trasformerà in un incendio devastante.",
+      "website": null,
+      "latest": [
+        {
+          "title": "6.La tempra",
+          "date": "2026-12-09",
+          "seconds": 2306,
+          "url": null
+        },
+        {
+          "title": "5.Sopravvivere",
+          "date": "2026-12-09",
+          "seconds": 1162,
+          "url": null
+        },
+        {
+          "title": "4.I soccorsi",
+          "date": "2026-12-09",
+          "seconds": 878,
+          "url": null
+        },
+        {
+          "title": "3.Due minuti per fuggire",
+          "date": "2026-12-02",
+          "seconds": 1055,
+          "url": null
+        },
+        {
+          "title": "2.I Moretti",
+          "date": "2026-12-02",
+          "seconds": 1279,
+          "url": null
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-14T20:55:07.600Z"
   },
   "podcast:flush it con turbopaolo": {
     "value": {
@@ -1956,52 +2049,6 @@
       ]
     },
     "fetchedAt": "2026-12-12T19:42:02.508Z"
-  },
-  "podcast:illumina show": {
-    "value": {
-      "appleUrl": "https://podcasts.apple.com/it/podcast/illumina-show/id1809772659",
-      "genres": [
-        "Umorismo"
-      ],
-      "episodes": 58,
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ff/a5/f2/ffa5f214-b71d-66ad-eefd-2da603519066/mza_3151973963532053214.jpg/600x600bb.jpg",
-      "feedUrl": "https://anchor.fm/s/b17245c8/podcast/rss",
-      "description": "Valdostani non troppo seri",
-      "website": "https://podcasters.spotify.com/pod/show/illumina-show",
-      "latest": [
-        {
-          "title": "LIVE! Confessioni ai MATRIMONI: la perpetua scoppiata, suore, invitati pericolosi, mentire ai preti",
-          "date": "2026-11-30",
-          "seconds": 5730,
-          "url": "https://podcasters.spotify.com/pod/show/illumina-show/episodes/LIVE--Confessioni-ai-MATRIMONI-la-perpetua-scoppiata--suore--invitati-pericolosi--mentire-ai-preti-e3t63jd"
-        },
-        {
-          "title": "LIVE! Le confessioni degli AVVOCATI: anziani performanti, vendette tra vicini e sciami d’api",
-          "date": "2026-11-16",
-          "seconds": 5005,
-          "url": "https://podcasters.spotify.com/pod/show/illumina-show/episodes/LIVE--Le-confessioni-degli-AVVOCATI-anziani-performanti--vendette-tra-vicini-e-sciami-dapi-e3sckv9"
-        },
-        {
-          "title": "LIVE! Le confessioni delle OSTETRICHE: domande dei papà, nomi assurdi e scene da sala parto",
-          "date": "2026-11-02",
-          "seconds": 5584,
-          "url": "https://podcasters.spotify.com/pod/show/illumina-show/episodes/LIVE--Le-confessioni-delle-OSTETRICHE-domande-dei-pap--nomi-assurdi-e-scene-da-sala-parto-e3rfk3e"
-        },
-        {
-          "title": "LIVE! Cagare nel bosco, Papa Ratzinger, i nostri algoritmi e Stephen Hawking",
-          "date": "2026-10-19",
-          "seconds": 4009,
-          "url": "https://podcasters.spotify.com/pod/show/illumina-show/episodes/LIVE--Cagare-nel-bosco--Papa-Ratzinger--i-nostri-algoritmi-e-Stephen-Hawking-e3qldh0"
-        },
-        {
-          "title": "Temptation, news estive, pavoni remigrati e live di Illumina",
-          "date": "2026-09-22",
-          "seconds": 3991,
-          "url": "https://podcasters.spotify.com/pod/show/illumina-show/episodes/Temptation--news-estive--pavoni-remigrati-e-live-di-Illumina-e3p6okf"
-        }
-      ]
-    },
-    "fetchedAt": "2026-12-07T15:28:23.005Z"
   },
   "podcast:indagini": {
     "value": {
@@ -2513,6 +2560,52 @@
       ]
     },
     "fetchedAt": "2026-12-08T15:36:56.348Z"
+  },
+  "podcast:nera": {
+    "value": {
+      "appleUrl": "https://podcasts.apple.com/it/podcast/nera/id1779458186",
+      "genres": [
+        "True crime"
+      ],
+      "episodes": 76,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/a5/e0/2d/a5e02dd2-ef87-96a7-e70f-aa4a5cf1c5ec/mza_18392886043353641725.jpg/600x600bb.jpg",
+      "feedUrl": "https://www.omnycontent.com/d/playlist/60311b15-274a-4e3f-8ba9-ac3000834f37/f8ba916e-eccf-4cf4-a089-b22500e845ec/035aec69-8440-4b86-9639-b22500e84621/podcast.rss",
+      "description": "Per cinquant'anni Massimo Lugli ha seguito per Repubblica e altri quotidiani i principali casi di cronaca nera italiana, incontrando investigatori, magistrati, avvocati e familiari delle vittime. Antonio Iovane ha realizzato podcast che raccontano alcuni dei delitti più noti della storia d'Italia. Cosa succede nelle redazioni dei giornali quando arriva la notizia di un delitto?\nCome si muove un giornalista davanti a un omicidio? Insieme a voi, Iovane e Lugli torneranno sui luoghi del delitto, per ricostruire indagini, errori e tutto il dietro le quinte della ricerca dei colpevoli e del racconto giornalistico. Il 20 di ogni mese, una nuova storia da ascoltare.",
+      "website": "https://video.repubblica.it/rss/nera.rss",
+      "latest": [
+        {
+          "title": "Il mio nuovo podcast",
+          "date": "2026-12-13",
+          "seconds": 134,
+          "url": "https://video.onepodcast.it/audioseries/nera/il-mio-nuovo-podcast/4989/4992"
+        },
+        {
+          "title": "Maurizio Giugliano: mitomane o serial killer? - Prima parte",
+          "date": "2026-11-19",
+          "seconds": 741,
+          "url": "https://video.onepodcast.it/audioseries/nera/maurizio-giugliano-mitomane-o-serial-killer-prima-parte/4846/4849"
+        },
+        {
+          "title": "Maurizio Giugliano: mitomane o serial killer? - Seconda parte",
+          "date": "2026-11-19",
+          "seconds": 1184,
+          "url": "https://video.onepodcast.it/audioseries/nera/maurizio-giugliano-mitomane-o-serial-killer-seconda-parte/4845/4848"
+        },
+        {
+          "title": "Maurizio Giugliano: mitomane o serial killer? - Terza parte",
+          "date": "2026-11-19",
+          "seconds": 1086,
+          "url": "https://video.onepodcast.it/audioseries/nera/maurizio-giugliano-mitomane-o-serial-killer-terza-parte/4844/4847"
+        },
+        {
+          "title": "Uccidete Katty Skerl - Prima parte",
+          "date": "2026-10-19",
+          "seconds": 891,
+          "url": "https://video.onepodcast.it/audioseries/nera/uccidete-katty-skerl-prima-parte/4687/4689"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-14T20:55:13.641Z"
   },
   "podcast:noir italiano": {
     "value": {
@@ -3875,45 +3968,45 @@
         "Cultura e società",
         "Musica"
       ],
-      "episodes": 760,
+      "episodes": 766,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/80/2b/e8/802be832-1862-6a38-1b4f-3b819ab53dfa/mza_394471813939632872.jpg/600x600bb.jpg",
       "feedUrl": "https://feeds.megaphone.fm/BSMT6291075949",
       "description": "BSMT è un progetto nato per raccontare storie di ispirazione, punti di vista originali e conversazioni che lasciano il segno. Diversi format, un’unica visione: creare connessioni vere, attraverso le parole e i luoghi.\nPassa Dal BSMT è il cuore di tutto: una chiacchierata tra amici, nel Basement di Gianluca Gazzoli. Un luogo creativo dove si incontrano personaggi incredibili, legati da un solo filo conduttore: qualcosa di speciale da condividere. Attualità, sport, musica, spettacolo, scienza, imprenditoria… ogni episodio è un frammento di mondo raccontato a occhi negli occhi. Due nuove puntate ogni settimana, il lunedì e il giovedì.\nParliamone al BSMT prevede due ospiti che, accomunati da un tema filo conduttore dell’intera puntata, si siedono al tavolo insieme a Gianluca Gazzoli. Al centro, l’argomento di discussione dà vita a un dialogo autentico e stimolante arricchito da esperienze, racconti e visioni differenti.\nBSMT On The Map è la sua naturale evoluzione: usciamo dal Basement e andiamo noi a incontrare le persone nei luoghi che le hanno ispirate, formate, definite. Un nuovo modo di ascoltare e guardare le storie, a partire da chi le ha vissute davvero.",
       "website": "https://podcasters.spotify.com/pod/show/gianluca-gazzoli",
       "latest": [
         {
-          "title": "VALENTINO ROSSI E GIORGIO TERRUZZI | Storie eterne in pista e fuori 🏁 | Parliamone al BSMT S01E01",
-          "date": "2026-12-07",
-          "seconds": 8647,
+          "title": "SAMURAI JAY | Voleva MOLLARE tutto ora lo ascoltano MILIONI di persone! Passa dal BSMT S06E23",
+          "date": "2026-12-14",
+          "seconds": 5069,
           "url": null
         },
         {
-          "title": "Herbert Ballerina | L'AMICIZIA CON STEFANO DE MARTINO | Passa dal BSMT S06E21 Highlights",
-          "date": "2026-12-05",
-          "seconds": 146,
-          "url": "https://open.spotify.com/episode/60m47vJZQHWq6uywtzze49?si=-HjBH2ctRG26sbiN0fy13A&utm_source=copy-link"
+          "title": "Raz Degan | IL TRADIMENTO CHE MI HA CAMBIATO LA VITA | Passa dal BSMT S06E22",
+          "date": "2026-12-12",
+          "seconds": 169,
+          "url": "https://open.spotify.com/episode/0463TSxck24J2vI3xKolYH?si=-1NQ-TaHTwSI0gcBmSHQUA&utm_source=copy-link"
         },
         {
-          "title": "Herbert Ballerina | IL MESSAGGIO DI CHECCO ZALONE | Passa dal BSMT S06E21 Highlights",
-          "date": "2026-12-04",
-          "seconds": 179,
-          "url": "https://open.spotify.com/episode/60m47vJZQHWq6uywtzze49?si=-HjBH2ctRG26sbiN0fy13A&utm_source=copy-link"
+          "title": "Raz Degan | LA FILOSOFIA DEL DIGIUNO | Passa Dal BSMT S06E22",
+          "date": "2026-12-11",
+          "seconds": 168,
+          "url": "https://open.spotify.com/episode/0463TSxck24J2vI3xKolYH?si=-1NQ-TaHTwSI0gcBmSHQUA&utm_source=copy-link"
         },
         {
-          "title": "HERBERT BALLERINA | Voleva fare l'usciere, ora lo guardano milioni di persone | Passa dal BSMT S06E21",
-          "date": "2026-12-03",
-          "seconds": 5372,
+          "title": "RAZ DEGAN | Da icona degli anni '90 a una favela di LIMA | Passa Dal BSMT S06E22",
+          "date": "2026-12-10",
+          "seconds": 8099,
           "url": null
         },
         {
-          "title": "Ghemon | IL SIGNIFICATO DELL'AMORE | Passa dal BSMT S06E20 Highlights",
-          "date": "2026-12-02",
-          "seconds": 178,
-          "url": "https://open.spotify.com/episode/7dYrWfrmJILZDIvOESMsDV?si=XXr0avroTSmb0ps7mEQtSQ&utm_source=copy-link"
+          "title": "Valentino Rossi e Giorgio Terruzzi | AFFRONTARE LA SCOMPARSA DEL SIC | Parliamone al BSMT S01E01",
+          "date": "2026-12-09",
+          "seconds": 182,
+          "url": "https://open.spotify.com/episode/29sfgcq5jJqlctgOGL7b2O?si=tuzlmDX9TgukNKfLgKPkrA&utm_source=copy-link"
         }
       ]
     },
-    "fetchedAt": "2026-12-07T15:28:19.964Z"
+    "fetchedAt": "2026-12-14T20:55:02.222Z"
   },
   "podcast:the bull": {
     "value": {
@@ -4115,6 +4208,54 @@
       "latest": []
     },
     "fetchedAt": "2026-12-10T19:44:30.122Z"
+  },
+  "podcast:ultimi attimi": {
+    "value": {
+      "appleUrl": "https://podcasts.apple.com/it/podcast/ultimi-attimi/id1524361166",
+      "genres": [
+        "Storia",
+        "Tempo libero",
+        "Aviazione"
+      ],
+      "episodes": 105,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/92/37/fb/9237fb9e-d6dd-c550-4414-92fa64244ade/mza_1172533726683726672.jpeg/600x600bb.jpg",
+      "feedUrl": "https://feeds.megaphone.fm/ultimiattimi",
+      "description": "Le storie degli incidenti aerei che hanno colpito l'opinione pubblica, e cambiato la storia dell'aviazione. Gli ultimi attimi di voli maledetti, tra eroismi estremi ed errori evitabili.\nSupporta il podcast qui: www.patreon.com/ultimiattimi\nTutti i link qui: https://linktr.ee/ultimiattimi\nQuesto podcast fa parte dell'universo di VOIS. Per scoprire di più, segui @vois.fm su Instagram o visita il sito https://vois.fm/ — 📩 Per Collaborazioni o Sponsorship: sales@vois.fm",
+      "website": "http://www.ultimiattimi.it",
+      "latest": [
+        {
+          "title": "Un atto di Dio - La tragedia di Nettuno PARTE I",
+          "date": "2026-12-14",
+          "seconds": 2498,
+          "url": null
+        },
+        {
+          "title": "Un atto di Dio - La tragedia di Nettuno PARTE II",
+          "date": "2026-12-14",
+          "seconds": 2336,
+          "url": null
+        },
+        {
+          "title": "The Italian Marine - Il più lungo dirottamento della storia PARTE I",
+          "date": "2026-11-30",
+          "seconds": 2930,
+          "url": null
+        },
+        {
+          "title": "The Italian Marine - Il più lungo dirottamento della storia PARTE II",
+          "date": "2026-11-30",
+          "seconds": 3190,
+          "url": null
+        },
+        {
+          "title": "Miracolo a Sioux City - volo United Airlines 232 PARTE I",
+          "date": "2026-11-16",
+          "seconds": 2784,
+          "url": null
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-14T20:55:16.781Z"
   },
   "podcast:un avvertimento prima di iniziare": {
     "value": {

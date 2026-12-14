@@ -23425,6 +23425,43 @@
     },
     "fetchedAt": "2026-11-03T05:06:14.726Z"
   },
+  "scott mosier": {
+    "value": {
+      "tmdbId": 20503,
+      "wiki": {
+        "lang": "en",
+        "title": "Scott Mosier",
+        "url": "https://en.wikipedia.org/wiki/Scott_Mosier",
+        "extract": "Scott A. Mosier (born March 5, 1971) is an American-Canadian film producer, director and editor best known for his work with director Kevin Smith, with whom he occasionally co-hosts the weekly podcast SModcast."
+      },
+      "bio": null,
+      "photo": null,
+      "tmdbPhoto": "https://image.tmdb.org/t/p/w300/tuRQwgHYG4iAQXxU3R1CLPnto0w.jpg",
+      "films": [
+        {
+          "id": 1045644,
+          "title": "Minions & More Volume 2",
+          "year": "2022"
+        },
+        {
+          "id": 360920,
+          "title": "Il Grinch",
+          "year": "2018"
+        },
+        {
+          "id": 449655,
+          "title": "Eddie's Life Coach",
+          "year": "2017"
+        },
+        {
+          "id": 160020,
+          "title": "Mae Day: The Crumbling of a Documentary",
+          "year": "1992"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-14T20:54:42.449Z"
+  },
   "scott waugh": {
     "value": {
       "tmdbId": 293911,
@@ -27325,6 +27362,59 @@
       ]
     },
     "fetchedAt": "2026-10-17T09:32:11.422Z"
+  },
+  "yarrow cheney": {
+    "value": {
+      "tmdbId": 61300,
+      "wiki": {
+        "lang": "en",
+        "title": "Yarrow Cheney",
+        "url": "https://en.wikipedia.org/wiki/Yarrow_Cheney",
+        "extract": "Yarrow Cheney (born June 27, 1973) is an American director, artist, designer, author, illustrator and animator. He was a production designer in Despicable Me 2 (2013), The Lorax (2012), and Despicable Me (2010), for which he received Primetime Emmy and Annie Awards nominations.\n\nIn 2016, Cheney co-directed Illumination Entertainment's The Secret Life of Pets with Chris Renaud, that received positive reviews and became the sixth highest grossing-film of 2016. In 2018, he directed The Grinch with Scott Mosier.\n\nHis debut children's book, Superworld: Save Noah, the first in a middle-grade series written by his wife Carrie Cheney, was published on October 4, 2022. An animated film adaptation of the book series is in development by Paramount Animation and Temple Hill Entertainment."
+      },
+      "bio": null,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Yarrow_Cheney.jpg/500px-Yarrow_Cheney.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Yarrow_Cheney.jpg",
+        "author": "Boungawa",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "tmdbPhoto": null,
+      "films": [
+        {
+          "id": 1029119,
+          "title": "Minions & More Volume 1",
+          "year": "2022"
+        },
+        {
+          "id": 778370,
+          "title": "Illumination Presents: 10 Minion Mini-Movies",
+          "year": "2019"
+        },
+        {
+          "id": 360920,
+          "title": "Il Grinch",
+          "year": "2018"
+        },
+        {
+          "id": 326396,
+          "title": "Cattivissimo Me 2: 3 Mini-Movie Collection",
+          "year": "2014"
+        },
+        {
+          "id": 229407,
+          "title": "Cattivissimo Me - Puppy",
+          "year": "2013"
+        },
+        {
+          "id": 13642,
+          "title": "The Very First Noel",
+          "year": "2006"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-14T20:54:41.638Z"
   },
   "yeon sang ho": {
     "value": {

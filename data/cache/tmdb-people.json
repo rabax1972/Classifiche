@@ -147,6 +147,10 @@
     "value": "曹盾",
     "fetchedAt": "2026-10-30T04:58:37.239Z"
   },
+  "movie:1090869": {
+    "value": "Andy Serkis",
+    "fetchedAt": "2026-12-14T20:53:52.189Z"
+  },
   "movie:1094138": {
     "value": "Paul Feig",
     "fetchedAt": "2026-10-15T04:42:51.927Z"
@@ -1555,6 +1559,10 @@
     "value": "Antoine Fuqua",
     "fetchedAt": "2026-10-15T04:42:51.444Z"
   },
+  "movie:1560520": {
+    "value": "Jeff Wamester",
+    "fetchedAt": "2026-12-14T20:53:52.286Z"
+  },
   "movie:1560766": {
     "value": "Sergio Rubini",
     "fetchedAt": "2026-11-08T05:03:14.857Z"
@@ -2835,6 +2843,10 @@
     "value": "Walt Dohrn",
     "fetchedAt": "2026-10-23T04:45:47.630Z"
   },
+  "movie:447273": {
+    "value": "Marc Webb",
+    "fetchedAt": "2026-12-14T20:53:51.515Z"
+  },
   "movie:447365": {
     "value": "James Gunn",
     "fetchedAt": "2026-10-19T04:45:37.466Z"
@@ -3618,6 +3630,10 @@
   "tv:136315": {
     "value": "Christopher Storer",
     "fetchedAt": "2026-10-21T04:46:16.256Z"
+  },
+  "tv:138503": {
+    "value": null,
+    "fetchedAt": "2026-12-14T20:53:52.687Z"
   },
   "tv:1396": {
     "value": "Vince Gilligan",

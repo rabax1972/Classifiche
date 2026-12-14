@@ -15676,6 +15676,137 @@
     },
     "fetchedAt": "2026-11-05T05:17:36.696Z"
   },
+  "only murders in the building|steve martin": {
+    "value": {
+      "tmdbId": 107113,
+      "title": "Only Murders in the Building",
+      "overview": "Only Murders in the Building segue tre sconosciuti che condividono un'ossessione per i crimini e all'improvviso si ritrovano coinvolti in uno di essi, mentre indagano sulla morte misteriosa di un vicino di casa nel loro condominio di New York.",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": null,
+      "genres": [
+        "Commedia",
+        "Mistero",
+        "Crime"
+      ],
+      "episodeRuntime": 37,
+      "firstAired": "2021-08-31",
+      "lastAired": "2026-12-08",
+      "status": "Returning Series",
+      "seasons": 6,
+      "episodes": 60,
+      "seasonList": [
+        {
+          "n": 1,
+          "name": "Stagione 1",
+          "date": "2021-08-31",
+          "episodes": 10
+        },
+        {
+          "n": 2,
+          "name": "Stagione 2",
+          "date": "2022-06-28",
+          "episodes": 10
+        },
+        {
+          "n": 3,
+          "name": "Stagione 3",
+          "date": "2023-08-07",
+          "episodes": 10
+        },
+        {
+          "n": 4,
+          "name": "Stagione 4",
+          "date": "2024-08-27",
+          "episodes": 10
+        },
+        {
+          "n": 5,
+          "name": "Stagione 5",
+          "date": "2025-09-09",
+          "episodes": 10
+        },
+        {
+          "n": 6,
+          "name": "Stagione 6",
+          "date": "2026-12-08",
+          "episodes": 10
+        }
+      ],
+      "nextEpisode": {
+        "date": "2026-12-15",
+        "season": 6,
+        "episode": 3
+      },
+      "networks": [
+        "Hulu"
+      ],
+      "vote": 8.4,
+      "votes": 2384,
+      "poster": "https://image.tmdb.org/t/p/w500/dGzOXiVFZRfIWCPE82bYqfEOxb1.jpg",
+      "creators": [
+        {
+          "id": 67773,
+          "name": "Steve Martin"
+        },
+        {
+          "id": 89113,
+          "name": "John Hoffman"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Steve Martin",
+          "character": "Charles-Haden Savage"
+        },
+        {
+          "name": "Martin Short",
+          "character": "Oliver Putnam"
+        },
+        {
+          "name": "Selena Gomez",
+          "character": "Mabel Mora"
+        },
+        {
+          "name": "Amy Ryan",
+          "character": "Jan Bellows"
+        },
+        {
+          "name": "Aaron Dominguez",
+          "character": "Óscar Torres"
+        },
+        {
+          "name": "Michael Cyril Creighton",
+          "character": "Howard Morris"
+        },
+        {
+          "name": "Cara Delevingne",
+          "character": "Alice Banks"
+        },
+        {
+          "name": "Quincy Dunn-Baker",
+          "character": "Kev"
+        }
+      ],
+      "trailer": "HYI9I_vjurs",
+      "watch": {
+        "link": "https://www.themoviedb.org/tv/107113-only-murders-in-the-building/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Disney Plus",
+            "logo": "https://image.tmdb.org/t/p/w92/5eZ872CghnHFLB1j8grszbrx0dx.png"
+          },
+          {
+            "name": "Timvision",
+            "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+          }
+        ],
+        "rent": [],
+        "buy": []
+      }
+    },
+    "fetchedAt": "2026-12-14T20:54:55.623Z"
+  },
   "operazione speciale lioness|taylor sheridan 2023": {
     "value": {
       "tmdbId": 113962,
