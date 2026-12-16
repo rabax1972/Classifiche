@@ -499,6 +499,10 @@
     "value": "Dara Van Dusen",
     "fetchedAt": "2026-11-07T05:03:33.517Z"
   },
+  "movie:1241052": {
+    "value": "Alex Thompson, Kelly O'Sullivan",
+    "fetchedAt": "2026-12-16T15:24:21.999Z"
+  },
   "movie:1242332": {
     "value": "Ben Wheatley",
     "fetchedAt": "2026-10-12T07:24:29.384Z"
@@ -1567,6 +1571,10 @@
     "value": "Tyler Perry",
     "fetchedAt": "2026-11-12T12:46:14.139Z"
   },
+  "movie:1559982": {
+    "value": "Tasha Smith",
+    "fetchedAt": "2026-12-16T15:24:21.387Z"
+  },
   "movie:156022": {
     "value": "Antoine Fuqua",
     "fetchedAt": "2026-10-15T04:42:51.444Z"
@@ -2235,6 +2243,14 @@
     "value": "Bianca Ansems",
     "fetchedAt": "2026-11-03T05:05:19.264Z"
   },
+  "movie:1760638": {
+    "value": "Scott Windhauser",
+    "fetchedAt": "2026-12-16T15:24:21.591Z"
+  },
+  "movie:1760714": {
+    "value": "Ricardo Elias",
+    "fetchedAt": "2026-12-16T15:24:21.786Z"
+  },
   "movie:1765072": {
     "value": "Nathan Fielder, Lance Oppenheim",
     "fetchedAt": "2026-10-12T07:24:55.974Z"
@@ -2282,6 +2298,10 @@
   "movie:1780005": {
     "value": "Jorge Michel Grau",
     "fetchedAt": "2026-10-24T04:43:02.115Z"
+  },
+  "movie:1780021": {
+    "value": "Rethabile Ramaphakela",
+    "fetchedAt": "2026-12-16T15:24:21.687Z"
   },
   "movie:1780359": {
     "value": "Maria Luísa Alves",
@@ -2459,6 +2479,10 @@
     "value": "Ryan Polito",
     "fetchedAt": "2026-11-25T14:27:36.160Z"
   },
+  "movie:1824565": {
+    "value": "Marc Clebanoff",
+    "fetchedAt": "2026-12-16T15:24:21.892Z"
+  },
   "movie:1824685": {
     "value": "Maxi González",
     "fetchedAt": "2026-12-05T13:23:07.382Z"
@@ -2486,6 +2510,10 @@
   "movie:1830834": {
     "value": null,
     "fetchedAt": "2026-11-19T13:09:46.703Z"
+  },
+  "movie:1831555": {
+    "value": "Lyttanya Shannon",
+    "fetchedAt": "2026-12-16T15:24:21.488Z"
   },
   "movie:1841136": {
     "value": "Christian Breslauer, Ariana Grande",
@@ -3210,6 +3238,10 @@
   "movie:755898": {
     "value": "Rich Lee",
     "fetchedAt": "2026-10-12T07:24:36.708Z"
+  },
+  "movie:760104": {
+    "value": "Ti West",
+    "fetchedAt": "2026-12-16T15:24:20.691Z"
   },
   "movie:76203": {
     "value": "Steve McQueen",
@@ -3987,6 +4019,10 @@
     "value": "Andy Cohen",
     "fetchedAt": "2026-10-12T07:24:44.209Z"
   },
+  "tv:230003": {
+    "value": "Franck Gastambide, Sylvain Caron",
+    "fetchedAt": "2026-12-16T15:24:22.530Z"
+  },
   "tv:230050": {
     "value": null,
     "fetchedAt": "2026-10-15T04:42:56.124Z"
@@ -4014,6 +4050,10 @@
   "tv:233732": {
     "value": "Momina Duraid",
     "fetchedAt": "2026-12-05T13:23:08.574Z"
+  },
+  "tv:233970": {
+    "value": null,
+    "fetchedAt": "2026-12-16T15:24:22.731Z"
   },
   "tv:234310": {
     "value": "Oliver Lansley, Zoltan Spirandelli",
@@ -4086,6 +4126,10 @@
   "tv:249023": {
     "value": "Stacey Aglok MacDonald, Alethea Arnaquq-Baril",
     "fetchedAt": "2026-11-06T05:08:16.131Z"
+  },
+  "tv:249522": {
+    "value": "Jimmy Donaldson, Tyler Conklin",
+    "fetchedAt": "2026-12-16T15:24:22.629Z"
   },
   "tv:249565": {
     "value": null,
@@ -4319,6 +4363,10 @@
     "value": null,
     "fetchedAt": "2026-11-06T05:08:16.830Z"
   },
+  "tv:279592": {
+    "value": null,
+    "fetchedAt": "2026-12-16T15:24:22.932Z"
+  },
   "tv:279923": {
     "value": null,
     "fetchedAt": "2026-10-17T04:42:35.792Z"
@@ -4370,6 +4418,10 @@
   "tv:283981": {
     "value": null,
     "fetchedAt": "2026-12-07T15:22:39.263Z"
+  },
+  "tv:284200": {
+    "value": null,
+    "fetchedAt": "2026-12-16T15:24:22.427Z"
   },
   "tv:284558": {
     "value": "Conor Keane",
@@ -4854,6 +4906,10 @@
   "tv:313738": {
     "value": "두부",
     "fetchedAt": "2026-11-10T05:03:02.129Z"
+  },
+  "tv:314054": {
+    "value": null,
+    "fetchedAt": "2026-12-16T15:24:23.028Z"
   },
   "tv:314271": {
     "value": "LeSean Thomas",
@@ -5406,6 +5462,10 @@
   "tv:345433": {
     "value": "Gooseworx",
     "fetchedAt": "2026-12-12T19:40:32.320Z"
+  },
+  "tv:345796": {
+    "value": null,
+    "fetchedAt": "2026-12-16T15:24:22.831Z"
   },
   "tv:37606": {
     "value": "Ben Bocquelet",

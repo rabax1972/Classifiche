@@ -3797,6 +3797,28 @@
     },
     "fetchedAt": "2026-10-31T05:00:38.314Z"
   },
+  "james manos jr": {
+    "value": {
+      "tmdbId": 1223737,
+      "wiki": {
+        "lang": "en",
+        "title": "James Manos Jr.",
+        "url": "https://en.wikipedia.org/wiki/James_Manos_Jr.",
+        "extract": "James Manos Jr. is an American film and television writer and producer."
+      },
+      "bio": null,
+      "photo": null,
+      "tmdbPhoto": "https://image.tmdb.org/t/p/w300/iFPjg94U6LFZnp6oaN1Twift0Hn.jpg",
+      "series": [
+        {
+          "id": 1405,
+          "title": "Dexter",
+          "year": "2006"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-16T15:25:25.483Z"
+  },
   "jan trygve r yneland": {
     "value": {
       "tmdbId": 1748539,

@@ -1697,6 +1697,89 @@
     },
     "fetchedAt": "2026-10-24T04:44:09.150Z"
   },
+  "anton corbijn": {
+    "value": {
+      "tmdbId": 45052,
+      "wiki": {
+        "lang": "it",
+        "title": "Anton Corbijn",
+        "url": "https://it.wikipedia.org/wiki/Anton_Corbijn",
+        "extract": "Anton Corbijn, nome completo Anton Johannes Gerrit Corbijn van Willenswaard (Strijen, 20 maggio 1955), è un fotografo e regista olandese."
+      },
+      "bio": null,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Anton_Corbijn_at_the_2026_Toronto_International_Film_Festival_%28cropped%29.jpg/500px-Anton_Corbijn_at_the_2026_Toronto_International_Film_Festival_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Anton_Corbijn_at_the_2026_Toronto_International_Film_Festival_(cropped).jpg",
+        "author": "Patrick.suechan",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "tmdbPhoto": null,
+      "films": [
+        {
+          "id": 1084409,
+          "title": "Un talento per il crimine",
+          "year": "2026"
+        },
+        {
+          "id": 1749588,
+          "title": "Joy Division: Plan K, Brussels 16th October, 1979",
+          "year": "2026"
+        },
+        {
+          "id": 1749594,
+          "title": "Joy Division: Apollo Theater, Manchester  27 and 28th October 1979",
+          "year": "2026"
+        },
+        {
+          "id": 1787936,
+          "title": "Eternal: Live",
+          "year": "2026"
+        },
+        {
+          "id": 949808,
+          "title": "Squaring the Circle (The Story of Hipgnosis)",
+          "year": "2023"
+        },
+        {
+          "id": 719520,
+          "title": "Depeche Mode: LiVE SPiRiTS",
+          "year": "2020"
+        },
+        {
+          "id": 634571,
+          "title": "Depeche Mode: Spirits in the Forest",
+          "year": "2019"
+        },
+        {
+          "id": 720094,
+          "title": "LiVE SPiRiTS Depeche Mode At The Waldbühne",
+          "year": "2019"
+        },
+        {
+          "id": 433858,
+          "title": "Depeche Mode: Video Singles Collection",
+          "year": "2016"
+        },
+        {
+          "id": 300153,
+          "title": "Life",
+          "year": "2015"
+        },
+        {
+          "id": 1452304,
+          "title": "Depeche Mode: Alive in Berlin",
+          "year": "2014"
+        },
+        {
+          "id": 304802,
+          "title": "Depeche Mode: Live in Berlin",
+          "year": "2014"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-16T15:25:14.681Z"
+  },
   "ashley miller": {
     "value": {
       "tmdbId": 5409972,
@@ -8338,6 +8421,89 @@
     },
     "fetchedAt": "2026-10-18T17:57:13.632Z"
   },
+  "ferzan ozpetek": {
+    "value": {
+      "tmdbId": 72197,
+      "wiki": {
+        "lang": "it",
+        "title": "Ferzan Özpetek",
+        "url": "https://it.wikipedia.org/wiki/Ferzan_%C3%96zpetek",
+        "extract": "Ferzan Özpetek (Istanbul, 3 febbraio 1959) è un regista, sceneggiatore e scrittore turco naturalizzato italiano."
+      },
+      "bio": null,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Ferzan_%C3%96zpetek.jpg/500px-Ferzan_%C3%96zpetek.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Ferzan_%C3%96zpetek.jpg",
+        "author": "TW8 MGP",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "tmdbPhoto": null,
+      "films": [
+        {
+          "id": 1558639,
+          "title": "Bir İstanbul Üçlemesi: Meze-Müzik-Muhabbet",
+          "year": null
+        },
+        {
+          "id": 1632174,
+          "title": "Nella gioia e nel dolore",
+          "year": "2026"
+        },
+        {
+          "id": 1299046,
+          "title": "Diamanti",
+          "year": "2024"
+        },
+        {
+          "id": 1187962,
+          "title": "Istanbul Trilogy: Music",
+          "year": "2024"
+        },
+        {
+          "id": 1187960,
+          "title": "Istanbul Trilogy: Muhabbet",
+          "year": "2024"
+        },
+        {
+          "id": 1187958,
+          "title": "Istanbul Trilogy: Meze",
+          "year": "2024"
+        },
+        {
+          "id": 1044648,
+          "title": "Nuovo Olimpo",
+          "year": "2023"
+        },
+        {
+          "id": 910860,
+          "title": "L'uomo che inventò il futuro",
+          "year": "2021"
+        },
+        {
+          "id": 606952,
+          "title": "La dea fortuna",
+          "year": "2019"
+        },
+        {
+          "id": 485894,
+          "title": "Napoli velata",
+          "year": "2017"
+        },
+        {
+          "id": 443486,
+          "title": "Rosso Istanbul",
+          "year": "2017"
+        },
+        {
+          "id": 258322,
+          "title": "Allacciate le cinture",
+          "year": "2014"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-16T15:25:15.667Z"
+  },
   "florian henckel von donnersmarck": {
     "value": {
       "tmdbId": 8193,
@@ -13188,6 +13354,46 @@
       ]
     },
     "fetchedAt": "2026-12-08T15:32:34.683Z"
+  },
+  "john rice": {
+    "value": {
+      "tmdbId": 93883,
+      "wiki": null,
+      "bio": {
+        "text": "John Rice (born May 5, 1970) is a film and television animation director and story artist. He recently co-directed “The Angry Birds Movie 2” which was released by Sony Pictures in August 2019. Rice has directed on “Rick and Morty,” “Bob’s Burgers,” “The Simpsons Ride” at Universal Studios, “King of the Hill,” and “Beavis and Butt-head.”  He was born and raised in Peoria, Illinois and attended Otis Art Institute in Los Angeles, California.",
+        "lang": "en"
+      },
+      "photo": null,
+      "tmdbPhoto": "https://image.tmdb.org/t/p/w300/mJ1A7pv4NlvfpD8ZqqXGLo8IGAm.jpg",
+      "films": [
+        {
+          "id": 1300926,
+          "title": "Angry Birds 3 - Terremoto in famiglia",
+          "year": "2026"
+        },
+        {
+          "id": 828947,
+          "title": "Beavis & Butt-Head alla conquista dell'Universo",
+          "year": "2022"
+        },
+        {
+          "id": 657273,
+          "title": "Angry Birds: Live Stream",
+          "year": "2019"
+        },
+        {
+          "id": 408992,
+          "title": "Angry Birds: The Early Hatchling Gets the Worm",
+          "year": "2016"
+        },
+        {
+          "id": 13699,
+          "title": "The Happy Elf",
+          "year": "2005"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-16T15:25:14.323Z"
   },
   "john schlesinger": {
     "value": {

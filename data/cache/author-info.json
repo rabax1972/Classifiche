@@ -136,6 +136,15 @@
     },
     "fetchedAt": "2026-10-21T04:48:51.364Z"
   },
+  "al jackson": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/al-jackson/686256",
+      "died": null
+    },
+    "fetchedAt": "2026-12-16T15:25:09.092Z"
+  },
   "alafair burke": {
     "value": {
       "wiki": {
@@ -3987,6 +3996,26 @@
     },
     "fetchedAt": "2026-10-17T09:03:31.749Z"
   },
+  "frank herbert": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Frank Herbert",
+        "url": "https://it.wikipedia.org/wiki/Frank_Herbert",
+        "extract": "Frank Patrick Herbert (Tacoma, 8 ottobre 1920 – Madison, 11 febbraio 1986) è stato uno scrittore di fantascienza statunitense.\n\nAutore acclamato dalla critica, ha contemporaneamente riportato un successo di pubblico a livello mondiale. Rimane noto soprattutto per il suo romanzo Dune che ha dato vita a una serie di romanzi: il ciclo di Dune affronta temi complessi cari allo scrittore come la sopravvivenza umana, l'evoluzione, l'ecologia e la commistione di religione, politica e potere.\n\nDune vinse nel 1965 il Premio Nebula, a cui fece seguito il Premio Hugo nel 1966, cioè entrambi i massimi riconoscimenti nell'ambito fantascientifico. È comunemente considerato tra i romanzi di fantascienza più celebri ed è fra i più popolari, con traduzioni in oltre 20 lingue e vendite stimate in circa 20 milioni di copie."
+      },
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Frank_Herbert_1984_%28square%29.jpg/500px-Frank_Herbert_1984_%28square%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Frank_Herbert_1984_(square).jpg",
+        "author": "Unknown photographer",
+        "license": "Public domain",
+        "licenseUrl": null
+      },
+      "appleUrl": "https://books.apple.com/it/artist/frank-herbert/296898111",
+      "died": 1986
+    },
+    "fetchedAt": "2026-12-16T15:25:09.092Z"
+  },
   "franz kafka": {
     "value": {
       "wiki": {
@@ -6002,6 +6031,15 @@
     },
     "fetchedAt": "2026-10-24T04:44:07.102Z"
   },
+  "josie lloyd": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/josie-lloyd/340155593",
+      "died": null
+    },
+    "fetchedAt": "2026-12-16T15:25:09.092Z"
+  },
   "jules renard": {
     "value": {
       "wiki": {
@@ -6656,6 +6694,15 @@
     },
     "fetchedAt": "2026-10-21T04:48:51.364Z"
   },
+  "lindsay straube": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/lindsay-straube/1779629140",
+      "died": null
+    },
+    "fetchedAt": "2026-12-16T15:25:09.092Z"
+  },
   "lisa graf": {
     "value": {
       "wiki": null,
@@ -6721,10 +6768,10 @@
     "value": {
       "wiki": null,
       "photo": null,
-      "appleUrl": null,
+      "appleUrl": "https://books.apple.com/it/artist/lizzy-snow-white/1867641705",
       "died": null
     },
-    "fetchedAt": "2026-10-29T04:59:24.841Z"
+    "fetchedAt": "2026-12-16T15:25:07.081Z"
   },
   "lonely planet": {
     "value": {
@@ -7201,6 +7248,15 @@
     },
     "fetchedAt": "2026-10-18T04:45:57.229Z"
   },
+  "marco mattei": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/marco-mattei/421353415",
+      "died": null
+    },
+    "fetchedAt": "2026-12-16T15:25:09.092Z"
+  },
   "marco travaglio": {
     "value": {
       "wiki": {
@@ -7390,6 +7446,26 @@
       "died": null
     },
     "fetchedAt": "2026-10-17T09:03:31.748Z"
+  },
+  "mark manson": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Mark Manson",
+        "url": "https://it.wikipedia.org/wiki/Mark_Manson",
+        "extract": "Mark Manson (Austin, 9 marzo 1984) è uno scrittore statunitense."
+      },
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Mark_Manson_by_Maria_Midoes_3.jpg/500px-Mark_Manson_by_Maria_Midoes_3.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Mark_Manson_by_Maria_Midoes_3.jpg",
+        "author": "Maria Midoes",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "appleUrl": "https://books.apple.com/it/artist/mark-manson/543049691",
+      "died": null
+    },
+    "fetchedAt": "2026-12-16T15:25:09.092Z"
   },
   "marsha linehan": {
     "value": {

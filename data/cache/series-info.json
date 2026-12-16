@@ -5566,6 +5566,147 @@
     },
     "fetchedAt": "2026-10-31T05:00:26.642Z"
   },
+  "dexter|james manos jr 2006": {
+    "value": {
+      "tmdbId": 1405,
+      "title": "Dexter",
+      "overview": "Dexter Morgan, all'apparenza un tranquillo e metodico tecnico della polizia scientifica di Miami, è in realtà un feroce e spietato serial killer, che però agisce seguendo un proprio rigoroso codice: uccidere soltanto criminali che sono sfuggiti alla giustizia.",
+      "overviewLang": "it",
+      "tagline": "Questo serial killer ha un cuore...Prega che non sia il tuo.",
+      "originalTitle": null,
+      "genres": [
+        "Crime",
+        "Dramma",
+        "Mistero"
+      ],
+      "episodeRuntime": 60,
+      "firstAired": "2006-10-01",
+      "lastAired": "2013-09-22",
+      "status": "Ended",
+      "seasons": 8,
+      "episodes": 96,
+      "seasonList": [
+        {
+          "n": 1,
+          "name": "Stagione 1",
+          "date": "2006-10-01",
+          "episodes": 12
+        },
+        {
+          "n": 2,
+          "name": "Stagione 2",
+          "date": "2007-09-30",
+          "episodes": 12
+        },
+        {
+          "n": 3,
+          "name": "Stagione 3",
+          "date": "2008-09-28",
+          "episodes": 12
+        },
+        {
+          "n": 4,
+          "name": "Stagione 4",
+          "date": "2009-09-27",
+          "episodes": 12
+        },
+        {
+          "n": 5,
+          "name": "Stagione 5",
+          "date": "2010-09-26",
+          "episodes": 12
+        },
+        {
+          "n": 6,
+          "name": "Stagione 6",
+          "date": "2011-10-02",
+          "episodes": 12
+        },
+        {
+          "n": 7,
+          "name": "Stagione 7",
+          "date": "2012-09-30",
+          "episodes": 12
+        },
+        {
+          "n": 8,
+          "name": "Stagione 8",
+          "date": "2013-06-30",
+          "episodes": 12
+        },
+        {
+          "n": 0,
+          "name": "Speciali",
+          "date": "2009-10-25",
+          "episodes": 85
+        }
+      ],
+      "nextEpisode": null,
+      "networks": [
+        "Showtime"
+      ],
+      "vote": 8.2,
+      "votes": 6126,
+      "poster": "https://image.tmdb.org/t/p/w500/i8ORB1biusVy703lGxUi5Rle6zA.jpg",
+      "creators": [
+        {
+          "id": 1223737,
+          "name": "James Manos Jr."
+        }
+      ],
+      "cast": [
+        {
+          "name": "Michael C. Hall",
+          "character": "Dexter Morgan"
+        },
+        {
+          "name": "Julia Stiles",
+          "character": "Lumen Ann Pierce"
+        },
+        {
+          "name": "Julie Benz",
+          "character": "Rita Bennett"
+        },
+        {
+          "name": "Jennifer Carpenter",
+          "character": "Debra Morgan"
+        },
+        {
+          "name": "Luna Lauren Vélez",
+          "character": "Maria LaGuerta"
+        },
+        {
+          "name": "Geoff Pierson",
+          "character": "Tom Matthews"
+        },
+        {
+          "name": "Erik King",
+          "character": "James Doakes"
+        },
+        {
+          "name": "David Zayas",
+          "character": "Angel Batista"
+        }
+      ],
+      "trailer": "YQeUmSD1c3g",
+      "watch": {
+        "link": "https://www.themoviedb.org/tv/1405-dexter/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Paramount Plus",
+            "logo": "https://image.tmdb.org/t/p/w92/pkx3klJlwW5JdtaulvDx6hDNtch.png"
+          },
+          {
+            "name": "Paramount Plus Apple TV channel",
+            "logo": "https://image.tmdb.org/t/p/w92/xu4LyKTwasTbta1Z0qWtZG48yZ3.png"
+          }
+        ],
+        "rent": [],
+        "buy": []
+      }
+    },
+    "fetchedAt": "2026-12-16T15:25:25.092Z"
+  },
   "dr house medical division|david shore 2004": {
     "value": {
       "tmdbId": 1408,

@@ -3514,7 +3514,11 @@
     "1003596": {
       "imdbId": "tt21357150",
       "imdb": null,
-      "rt": null
+      "rt": {
+        "score": 50,
+        "date": "2026-12-15",
+        "url": "https://www.rottentomatoes.com/m/avengers_doomsday"
+      }
     },
     "1010581": {
       "imdbId": "tt21909764",
@@ -3662,6 +3666,18 @@
         "score": 92,
         "date": "2026-11-07",
         "url": "https://www.rottentomatoes.com/m/toy_story_5"
+      }
+    },
+    "1084409": {
+      "imdbId": "tt14129116",
+      "imdb": {
+        "value": 6.2,
+        "votes": 4016
+      },
+      "rt": {
+        "score": 78,
+        "date": "2026-11-19",
+        "url": "https://www.rottentomatoes.com/m/a_talent_for_murder_2026"
       }
     },
     "1096831": {
@@ -4251,6 +4267,11 @@
         "value": 5,
         "votes": 430
       },
+      "rt": null
+    },
+    "1300926": {
+      "imdbId": "tt32557122",
+      "imdb": null,
       "rt": null
     },
     "1300968": {
@@ -5215,6 +5236,11 @@
         "value": 6.1,
         "votes": 147
       },
+      "rt": null
+    },
+    "1632174": {
+      "imdbId": "tt39787583",
+      "imdb": null,
       "rt": null
     },
     "1632188": {
