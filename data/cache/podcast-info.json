@@ -853,52 +853,6 @@
     },
     "fetchedAt": "2026-12-13T19:09:08.364Z"
   },
-  "podcast:crime scene podcast": {
-    "value": {
-      "appleUrl": "https://podcasts.apple.com/it/podcast/crime-scene-podcast/id1839917426",
-      "genres": [
-        "True crime"
-      ],
-      "episodes": 62,
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/09/15/66/091566b3-a67b-fb93-74ae-bab3ff18a5ee/mza_11987938713312787833.jpg/600x600bb.jpg",
-      "feedUrl": "https://www.spreaker.com/show/6737553/episodes/feed",
-      "description": "Crime Scene è il podcast che racconta storie vere di crimini, sparizioni e misteri irrisolti. Ogni episodio è un’indagine narrativa che ricostruisce i fatti, analizza i dettagli e dà voce alle domande che spesso restano senza risposta.",
-      "website": "https://www.spreaker.com/podcast/crime-scene-podcast--6737553",
-      "latest": [
-        {
-          "title": "62 La Storia del Delitto di Vercelli",
-          "date": "2026-12-07",
-          "seconds": 2158,
-          "url": "https://www.spreaker.com/episode/62-la-storia-del-delitto-di-vercelli--76857325"
-        },
-        {
-          "title": "61 La Storia di Gisella Orrù",
-          "date": "2026-11-23",
-          "seconds": 2149,
-          "url": "https://www.spreaker.com/episode/61-la-storia-di-gisella-orru--76534712"
-        },
-        {
-          "title": "60 La Storia di Luigi Criscuolo",
-          "date": "2026-11-16",
-          "seconds": 2192,
-          "url": "https://www.spreaker.com/episode/60-la-storia-di-luigi-criscuolo--76393643"
-        },
-        {
-          "title": "59 La Storia di Bianca Devins",
-          "date": "2026-11-09",
-          "seconds": 2222,
-          "url": "https://www.spreaker.com/episode/59-la-storia-di-bianca-devins--76250069"
-        },
-        {
-          "title": "58 La Storia del Purificatore di Anime",
-          "date": "2026-11-02",
-          "seconds": 1915,
-          "url": "https://www.spreaker.com/episode/58-la-storia-del-purificatore-di-anime--76088820"
-        }
-      ]
-    },
-    "fetchedAt": "2026-12-08T15:36:53.403Z"
-  },
   "podcast:de core": {
     "value": {
       "appleUrl": "https://podcasts.apple.com/it/podcast/de-core-podcast/id1694669718",
@@ -2050,6 +2004,52 @@
     },
     "fetchedAt": "2026-12-12T19:42:02.508Z"
   },
+  "podcast:il volo del mattino": {
+    "value": {
+      "appleUrl": "https://podcasts.apple.com/it/podcast/il-volo-del-mattino/id716679011",
+      "genres": [
+        "News"
+      ],
+      "episodes": 2000,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e5/5a/b5/e55ab529-17bf-df46-4cd9-a0b65f4b350b/mza_10603482787777641780.jpg/600x600bb.jpg",
+      "feedUrl": "https://www.omnycontent.com/d/playlist/60311b15-274a-4e3f-8ba9-ac3000834f37/01821ba4-b896-495c-bd4f-ae3d00a7c45d/5e153015-3c8c-423b-8593-ae3d00a7c474/podcast.rss",
+      "description": "Fabio Volo ti aspetta in diretta da lunedì a venerdì alle 9. Solo su Radio Deejay.",
+      "website": "https://www.deejay.it/programmi/il-volo-del-mattino/",
+      "latest": [
+        {
+          "title": "Puntata del 15/12/2026",
+          "date": "2026-12-15",
+          "seconds": 2660,
+          "url": "https://www.deejay.it/programmi/il-volo-del-mattino/puntate/il-volo-del-mattino-del-15-12-2026/"
+        },
+        {
+          "title": "Lettura sulle cose che diamo per scontate",
+          "date": "2026-12-15",
+          "seconds": 162,
+          "url": "https://www.deejay.it/programmi/il-volo-del-mattino/highlights/lettura-sulle-cose-che-diamo-per-scontate-2/"
+        },
+        {
+          "title": "La storia del vecchio del bambino e dell'asino",
+          "date": "2026-12-14",
+          "seconds": 190,
+          "url": "https://www.deejay.it/programmi/il-volo-del-mattino/highlights/la-storia-del-vecchio-del-bambino-e-dellasino/"
+        },
+        {
+          "title": "Puntata del 14/12/2026",
+          "date": "2026-12-14",
+          "seconds": 2646,
+          "url": "https://www.deejay.it/programmi/il-volo-del-mattino/puntate/il-volo-del-mattino-del-14-12-2026/"
+        },
+        {
+          "title": "Puntata del 11/12/2026",
+          "date": "2026-12-11",
+          "seconds": 2631,
+          "url": "https://www.deejay.it/programmi/il-volo-del-mattino/puntate/il-volo-del-mattino-del-11-12-2026/"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-16T00:24:43.659Z"
+  },
   "podcast:indagini": {
     "value": {
       "appleUrl": "https://podcasts.apple.com/it/podcast/indagini/id1616476688",
@@ -2329,7 +2329,7 @@
         }
       ]
     },
-    "fetchedAt": "2026-12-08T15:36:50.299Z"
+    "fetchedAt": "2026-12-16T00:24:37.796Z"
   },
   "podcast:lupi mannari di via massena": {
     "value": {
@@ -2521,45 +2521,45 @@
       "genres": [
         "Cultura e società"
       ],
-      "episodes": 946,
+      "episodes": 953,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/60/df/86/60df8673-646c-3f2a-f8b7-9760f600dde9/mza_14624240689900897619.jpg/600x600bb.jpg",
       "feedUrl": "https://www.omnycontent.com/d/playlist/60311b15-274a-4e3f-8ba9-ac3000834f37/79898bd7-e2b3-461d-ac48-b08c00647ce3/b231fed3-1e9e-4280-b585-b08c00647d45/podcast.rss",
       "description": "Miti da sfatare è una guida pratica per smontare le moltissime convinzioni che hanno influenzato le nostre vite sin da bambini e che, in molti casi, continuano ancora a condizionare. Il nostro obiettivo è quello di sfidare le nostre e le vostre certezze, offrendo un approccio basato su fonti autorevoli, ricerche approfondite e esperimenti concreti, al fine di promuovere una comprensione più accurata e informata della realtà. In ogni puntata analizzeremo un mito diverso: le sue origini storiche, quelle culturali, ma soprattutto la sua (spesso) totale infondatezza scientifica. Una possibile fonte per soddisfare la vostra sete di curiosità quotidiana o, se non altro, degli ottimi spunti di conversazione per ravvivare quelle cene piene di silenzi imbarazzanti che tutti odiamo.",
       "website": "https://video.repubblica.it/rss/miti-da-sfatare.rss",
       "latest": [
         {
-          "title": "Un freddo del trentadue | 885",
-          "date": "2026-12-07",
-          "seconds": 473,
-          "url": "https://video.onepodcast.it/audioseries/miti-da-sfatare/un-freddo-del-trentadue-%7C-885/4947/4950"
+          "title": "Memo per palestra a gennaio | 892",
+          "date": "2026-12-15",
+          "seconds": 551,
+          "url": "https://video.onepodcast.it/audioseries/miti-da-sfatare/memo-per-palestra-a-gennaio-%7C-892/4988/4991"
         },
         {
-          "title": "Dittatore estero preferito | 884",
-          "date": "2026-12-06",
-          "seconds": 554,
-          "url": "https://video.onepodcast.it/audioseries/miti-da-sfatare/dittatore-estero-preferito-%7C-884/4946/4949"
+          "title": "I nomi dei bambini nel 1379 | 891",
+          "date": "2026-12-14",
+          "seconds": 705,
+          "url": "https://video.onepodcast.it/audioseries/miti-da-sfatare/i-nomi-dei-bambini-nel-1379-%7C-891/4987/4990"
         },
         {
-          "title": "Nirvana e Spongebob con Sabwayroll | 883",
-          "date": "2026-12-04",
-          "seconds": 496,
-          "url": "https://video.onepodcast.it/audioseries/miti-da-sfatare/nirvana-e-spongebob-con-sabwayroll-%7C-883/4926/4929"
+          "title": "Modalità Aereo | 890",
+          "date": "2026-12-13",
+          "seconds": 526,
+          "url": "https://video.onepodcast.it/audioseries/miti-da-sfatare/modalita-aereo-%7C-890/4986/4989"
         },
         {
-          "title": "Il vero Squid game | 882",
-          "date": "2026-12-03",
-          "seconds": 462,
-          "url": "https://video.onepodcast.it/audioseries/miti-da-sfatare/il-vero-squid-game-%7C-882/4925/4928"
+          "title": "La rana bollita con Sabwayroll | 889",
+          "date": "2026-12-11",
+          "seconds": 477,
+          "url": "https://video.onepodcast.it/audioseries/miti-da-sfatare/la-rana-bollita-con-sabwayroll-%7C-889/4951/4954"
         },
         {
-          "title": "L’uomo che faceva ridere tutti | 881",
-          "date": "2026-12-02",
-          "seconds": 560,
-          "url": "https://video.onepodcast.it/audioseries/miti-da-sfatare/l-uomo-che-faceva-ridere-tutti-%7C-881/4893/4896"
+          "title": "Il prigioniero a cui le hanno suonate | 888",
+          "date": "2026-12-10",
+          "seconds": 389,
+          "url": "https://video.onepodcast.it/audioseries/miti-da-sfatare/il-prigioniero-a-cui-le-hanno-suonate-%7C-888/4950/4953"
         }
       ]
     },
-    "fetchedAt": "2026-12-08T15:36:56.348Z"
+    "fetchedAt": "2026-12-16T00:24:40.599Z"
   },
   "podcast:nera": {
     "value": {
@@ -3601,19 +3601,6 @@
       ]
     },
     "fetchedAt": "2026-12-11T20:57:59.559Z"
-  },
-  "podcast:spiegato da will": {
-    "value": {
-      "appleUrl": null,
-      "genres": [],
-      "episodes": null,
-      "cover": null,
-      "feedUrl": null,
-      "description": null,
-      "website": null,
-      "latest": []
-    },
-    "fetchedAt": "2026-12-08T15:36:47.360Z"
   },
   "podcast:start": {
     "value": {

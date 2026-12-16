@@ -6623,6 +6623,106 @@
     },
     "fetchedAt": "2026-11-09T05:19:25.174Z"
   },
+  "david schwimmer": {
+    "value": {
+      "tmdbId": 14409,
+      "wiki": {
+        "lang": "it",
+        "title": "David Schwimmer",
+        "url": "https://it.wikipedia.org/wiki/David_Schwimmer",
+        "extract": "David Lawrence Schwimmer (New York, 2 novembre 1966) è un attore, regista e produttore cinematografico statunitense, famoso per aver interpretato il ruolo di Ross Geller nella serie televisiva Friends, del capitano Herbert Sobel in Band of Brothers - Fratelli al fronte e di Tom Thompson in Tre amici, un matrimonio e un funerale."
+      },
+      "bio": null,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/DavidSchwimmer10TIFF.jpg/500px-DavidSchwimmer10TIFF.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:DavidSchwimmer10TIFF.jpg",
+        "author": "gdcgraphics",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "tmdbPhoto": null,
+      "films": [
+        {
+          "id": 44945,
+          "title": "Trust",
+          "year": "2010"
+        },
+        {
+          "id": 7942,
+          "title": "Run Fatboy Run",
+          "year": "2007"
+        },
+        {
+          "id": 1426820,
+          "title": "New Car Smell",
+          "year": "2005"
+        },
+        {
+          "id": 61168,
+          "title": "Da quando te ne sei andato",
+          "year": "1998"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-16T00:24:10.780Z"
+  },
+  "david siegel": {
+    "value": {
+      "tmdbId": 101446,
+      "wiki": {
+        "lang": "en",
+        "title": "David Siegel (musician)",
+        "url": "https://en.wikipedia.org/wiki/David_Siegel_(musician)",
+        "extract": "David Siegel  is an American record producer and songwriter from Miami, Florida. He is best known for co-writing Enrique Iglesias' 2002 single \"Escape\", as well as T.I.'s octuple platinum-certified 2008 single \"Whatever You Like\", the latter of which remained atop the Billboard Hot 100 for seven non-consecutive weeks. He often contributed to productions by fellow record producer Jim Jonsin, and has been credited on songs by music industry acts such as Beyoncé, Kara DioGuardi, Christina Aguilera, Cathy Dennis, Shelly Peiken, and Linda Perry.\n\nIn May 2009, Siegel ranked third on Billboard's Top Ten Songwriters Chart, for the magazine's First Publishers Quarterly Edition."
+      },
+      "bio": null,
+      "photo": null,
+      "tmdbPhoto": "https://image.tmdb.org/t/p/w300/lKitRDUyyPxtL82oBGXG3Q0VG4p.jpg",
+      "films": [
+        {
+          "id": 1186563,
+          "title": "L'amico fedele",
+          "year": "2025"
+        },
+        {
+          "id": 785037,
+          "title": "Montana Story",
+          "year": "2022"
+        },
+        {
+          "id": 127373,
+          "title": "Quel che sapeva Maisie",
+          "year": "2013"
+        },
+        {
+          "id": 28520,
+          "title": "Uncertainty",
+          "year": "2009"
+        },
+        {
+          "id": 24618,
+          "title": "Parole d'amore",
+          "year": "2005"
+        },
+        {
+          "id": 24936,
+          "title": "I segreti del lago",
+          "year": "2001"
+        },
+        {
+          "id": 87078,
+          "title": "Suture",
+          "year": "1993"
+        },
+        {
+          "id": 390831,
+          "title": "Birds Past",
+          "year": "1989"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-16T00:24:17.872Z"
+  },
   "david yates": {
     "value": {
       "tmdbId": 11343,
@@ -7716,6 +7816,73 @@
       ]
     },
     "fetchedAt": "2026-10-22T04:45:46.484Z"
+  },
+  "enzo d alo": {
+    "value": {
+      "tmdbId": 147001,
+      "wiki": {
+        "lang": "it",
+        "title": "Enzo D'Alò",
+        "url": "https://it.wikipedia.org/wiki/Enzo_D'Al%C3%B2",
+        "extract": "Enzo d'Alò (Napoli, 7 settembre 1953) è un regista, scrittore e sceneggiatore italiano."
+      },
+      "bio": null,
+      "photo": null,
+      "tmdbPhoto": "https://image.tmdb.org/t/p/w300/xQlkhskOUa3dF58Os8ATMoLNydd.jpg",
+      "films": [
+        {
+          "id": 1560012,
+          "title": "Rokia nel deserto",
+          "year": null
+        },
+        {
+          "id": 588564,
+          "title": "Mary e lo spirito di mezzanotte",
+          "year": "2023"
+        },
+        {
+          "id": 487382,
+          "title": "Pipì, Pupù & Rosmarina: Il mistero delle note rapite",
+          "year": "2017"
+        },
+        {
+          "id": 744736,
+          "title": "Pipì Pupù e Rosmarina in Opera Collection",
+          "year": "2015"
+        },
+        {
+          "id": 136619,
+          "title": "Pinocchio",
+          "year": "2012"
+        },
+        {
+          "id": 78328,
+          "title": "Opopomoz",
+          "year": "2003"
+        },
+        {
+          "id": 24179,
+          "title": "Momo alla conquista del tempo",
+          "year": "2001"
+        },
+        {
+          "id": 49992,
+          "title": "La gabbianella e il gatto",
+          "year": "1998"
+        },
+        {
+          "id": 52989,
+          "title": "La freccia azzurra",
+          "year": "1996"
+        },
+        {
+          "id": 956003,
+          "title": "Kamillo Kromo",
+          "year": "1993"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-16T00:24:07.734Z"
   },
   "eric toledano": {
     "value": {
@@ -9224,6 +9391,89 @@
       ]
     },
     "fetchedAt": "2026-10-30T08:47:27.552Z"
+  },
+  "george d baker": {
+    "value": {
+      "tmdbId": 1144696,
+      "wiki": {
+        "lang": "it",
+        "title": "George D. Baker",
+        "url": "https://it.wikipedia.org/wiki/George_D._Baker",
+        "extract": "George D. Baker, nome completo George Duane Baker (Champaign, 22 aprile 1868 – Los Angeles, 2 giugno 1933), è stato un regista e sceneggiatore statunitense."
+      },
+      "bio": null,
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/dd/George-D-Baker-01.JPG?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File:George-D-Baker-01.JPG",
+        "author": "Photograph from a 90 year old publication and believed to be in the Public Doma…",
+        "license": "Public domain",
+        "licenseUrl": null
+      },
+      "tmdbPhoto": null,
+      "films": [
+        {
+          "id": 616129,
+          "title": "Revelation",
+          "year": "1924"
+        },
+        {
+          "id": 769653,
+          "title": "Slave of Desire",
+          "year": "1923"
+        },
+        {
+          "id": 937268,
+          "title": "Little Eva Ascends",
+          "year": "1922"
+        },
+        {
+          "id": 1605578,
+          "title": "Garments of Truth",
+          "year": "1921"
+        },
+        {
+          "id": 623318,
+          "title": "Proxies",
+          "year": "1921"
+        },
+        {
+          "id": 493967,
+          "title": "Buried Treasure",
+          "year": "1921"
+        },
+        {
+          "id": 651126,
+          "title": "Without Limit",
+          "year": "1921"
+        },
+        {
+          "id": 719476,
+          "title": "Heliotrope",
+          "year": "1920"
+        },
+        {
+          "id": 1581833,
+          "title": "The Man Who Lost Himself",
+          "year": "1920"
+        },
+        {
+          "id": 162537,
+          "title": "The Cinema Murder",
+          "year": "1919"
+        },
+        {
+          "id": 349387,
+          "title": "The Lion's Den",
+          "year": "1919"
+        },
+        {
+          "id": 1616992,
+          "title": "Castles in the Air",
+          "year": "1919"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-16T00:24:11.847Z"
   },
   "george lucas": {
     "value": {
@@ -15276,6 +15526,28 @@
     },
     "fetchedAt": "2026-10-30T08:47:27.646Z"
   },
+  "leonardo barone": {
+    "value": {
+      "tmdbId": 4505535,
+      "wiki": null,
+      "bio": null,
+      "photo": null,
+      "tmdbPhoto": null,
+      "films": [
+        {
+          "id": 1708376,
+          "title": "Droid House",
+          "year": "2026"
+        },
+        {
+          "id": 1226235,
+          "title": "Negli occhi della preda",
+          "year": "2022"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-16T00:24:08.856Z"
+  },
   "leonardo pieraccioni": {
     "value": {
       "tmdbId": 120271,
@@ -15821,6 +16093,79 @@
       ]
     },
     "fetchedAt": "2026-10-17T09:32:10.438Z"
+  },
+  "marc webb": {
+    "value": {
+      "tmdbId": 87742,
+      "wiki": {
+        "lang": "it",
+        "title": "Marc Webb",
+        "url": "https://it.wikipedia.org/wiki/Marc_Webb",
+        "extract": "Marc Preston Webb (Bloomington, 31 agosto 1974) è un regista e produttore televisivo statunitense."
+      },
+      "bio": null,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Marc_Webb_by_Gage_Skidmore_2.jpg/500px-Marc_Webb_by_Gage_Skidmore_2.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Marc_Webb_by_Gage_Skidmore_2.jpg",
+        "author": "Gage Skidmore",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "tmdbPhoto": null,
+      "films": [
+        {
+          "id": 1857290,
+          "title": "In the Olympic Village",
+          "year": null
+        },
+        {
+          "id": 1266643,
+          "title": "Day Drinker",
+          "year": "2027"
+        },
+        {
+          "id": 447273,
+          "title": "Biancaneve",
+          "year": "2025"
+        },
+        {
+          "id": 95608,
+          "title": "The Only Living Boy in New York",
+          "year": "2017"
+        },
+        {
+          "id": 400928,
+          "title": "Gifted - Il dono del talento",
+          "year": "2017"
+        },
+        {
+          "id": 102382,
+          "title": "The Amazing Spider-Man 2 - Il potere di Electro",
+          "year": "2014"
+        },
+        {
+          "id": 1930,
+          "title": "The Amazing Spider-Man",
+          "year": "2012"
+        },
+        {
+          "id": 19913,
+          "title": "(500) giorni insieme",
+          "year": "2009"
+        },
+        {
+          "id": 1586943,
+          "title": "Jesse McCartney: Up Close",
+          "year": "2005"
+        },
+        {
+          "id": 40418,
+          "title": "Green Day: International Supervideos!",
+          "year": "2001"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-16T00:24:09.867Z"
   },
   "marcel barelli": {
     "value": {
@@ -23424,6 +23769,61 @@
       ]
     },
     "fetchedAt": "2026-11-03T05:06:14.726Z"
+  },
+  "scott mcgehee": {
+    "value": {
+      "tmdbId": 101444,
+      "wiki": null,
+      "bio": {
+        "text": "​From Wikipedia, the free encyclopedia\n\nScott McGehee is an American film director and screenwriter. He is a Columbia University graduate, born in California, but currently residing in New York City.\n\nHe is half of a long-standing writing-directing partnership with filmmaker David Siegel.\n\nHe was a member of the US Dramatic Jury at the 2009 Sundance Film Festival.\n\nDescription above from the Wikipedia article Scott McGehee, licensed under CC-BY-SA, full list of contributors on Wikipedia.",
+        "lang": "en"
+      },
+      "photo": null,
+      "tmdbPhoto": "https://image.tmdb.org/t/p/w300/4I5llE9lE10Z6u8GFyhhPcUtazE.jpg",
+      "films": [
+        {
+          "id": 1186563,
+          "title": "L'amico fedele",
+          "year": "2025"
+        },
+        {
+          "id": 785037,
+          "title": "Montana Story",
+          "year": "2022"
+        },
+        {
+          "id": 127373,
+          "title": "Quel che sapeva Maisie",
+          "year": "2013"
+        },
+        {
+          "id": 28520,
+          "title": "Uncertainty",
+          "year": "2009"
+        },
+        {
+          "id": 24618,
+          "title": "Parole d'amore",
+          "year": "2005"
+        },
+        {
+          "id": 24936,
+          "title": "I segreti del lago",
+          "year": "2001"
+        },
+        {
+          "id": 87078,
+          "title": "Suture",
+          "year": "1993"
+        },
+        {
+          "id": 390831,
+          "title": "Birds Past",
+          "year": "1989"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-16T00:24:12.820Z"
   },
   "scott mosier": {
     "value": {

@@ -4017,6 +4017,77 @@
     },
     "fetchedAt": "2026-10-18T09:33:07.791Z"
   },
+  "bad day|": {
+    "value": {
+      "tmdbId": 1515392,
+      "title": "Bad Day",
+      "overview": "In questa commedia interpretata da Cameron Diaz, la madre single Joy lotta per mantenere una piccola promessa fatta alla figlia nella giornata più folle e difficile della sua vita.",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": null,
+      "genres": [
+        "Commedia"
+      ],
+      "runtime": 103,
+      "released": "2026-12-11",
+      "vote": 6.4,
+      "votes": 56,
+      "poster": "https://image.tmdb.org/t/p/w500/sWtEGYtjxdWnStGDObst0QQK7Ij.jpg",
+      "directors": [
+        {
+          "id": 1061773,
+          "name": "Jake Szymanski"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Cameron Diaz",
+          "character": "Joy"
+        },
+        {
+          "name": "Ed O'Neill",
+          "character": "Henry"
+        },
+        {
+          "name": "John Higgins",
+          "character": "Detective Madewell"
+        },
+        {
+          "name": "Jessica Belkin",
+          "character": "Bella"
+        },
+        {
+          "name": "Rhenzy Feliz",
+          "character": "Casey"
+        },
+        {
+          "name": "Danielle Brooks",
+          "character": "Detective Jackson"
+        },
+        {
+          "name": "Emma Pearson",
+          "character": "Katie"
+        },
+        {
+          "name": "Ben Schwartz",
+          "character": "Ed Crombie"
+        }
+      ],
+      "trailer": "zHSYXDLH4io",
+      "watch": {
+        "link": "https://www.themoviedb.org/movie/1515392-bad-day/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          }
+        ],
+        "rent": [],
+        "buy": []
+      }
+    },
+    "fetchedAt": "2026-12-16T00:24:07.071Z"
+  },
   "bad day|jake szymanski 2026": {
     "value": {
       "tmdbId": 1515392,
@@ -4727,6 +4798,108 @@
       }
     },
     "fetchedAt": "2026-10-30T08:47:26.698Z"
+  },
+  "biancaneve|marc webb 2025": {
+    "value": {
+      "tmdbId": 447273,
+      "title": "Biancaneve",
+      "overview": "Una rivisitazione musicale live-action del classico film del 1937. La magica avventura musicale torna alla storia senza tempo con gli amati personaggi Mammolo, Dotto, Cucciolo, Brontolo, Gongolo, Pisolo e Eolo.",
+      "overviewLang": "it",
+      "tagline": "Il racconto classico prende vita.",
+      "originalTitle": "Snow White",
+      "genres": [
+        "Famiglia",
+        "Fantasy"
+      ],
+      "runtime": 109,
+      "released": "2025-03-20",
+      "vote": 4.2,
+      "votes": 1812,
+      "poster": "https://image.tmdb.org/t/p/w500/zo5pLqZXhxnXkedT8l35WPHIFqB.jpg",
+      "directors": [
+        {
+          "id": 87742,
+          "name": "Marc Webb"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Rachel Zegler",
+          "character": "Snow White"
+        },
+        {
+          "name": "Gal Gadot",
+          "character": "Evil Queen"
+        },
+        {
+          "name": "Andrew Burnap",
+          "character": "Jonathan"
+        },
+        {
+          "name": "Andrew Barth Feldman",
+          "character": "Dopey / Narrator (voice)"
+        },
+        {
+          "name": "Jeremy Swift",
+          "character": "Doc (voice)"
+        },
+        {
+          "name": "Martin Klebba",
+          "character": "Grumpy (voice)"
+        },
+        {
+          "name": "Jason Kravits",
+          "character": "Sneezy (voice)"
+        },
+        {
+          "name": "George Salazar",
+          "character": "Happy (voice)"
+        }
+      ],
+      "trailer": "aaG-8xl0fLo",
+      "watch": {
+        "link": "https://www.themoviedb.org/movie/447273-snow-white/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Disney Plus",
+            "logo": "https://image.tmdb.org/t/p/w92/5eZ872CghnHFLB1j8grszbrx0dx.png"
+          },
+          {
+            "name": "Timvision",
+            "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+          }
+        ],
+        "rent": [
+          {
+            "name": "Apple TV Store",
+            "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+          },
+          {
+            "name": "Rakuten TV",
+            "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+          },
+          {
+            "name": "Amazon Video",
+            "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+          }
+        ],
+        "buy": [
+          {
+            "name": "Apple TV Store",
+            "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+          },
+          {
+            "name": "Rakuten TV",
+            "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+          },
+          {
+            "name": "Amazon Video",
+            "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+          }
+        ]
+      }
+    },
+    "fetchedAt": "2026-12-16T00:24:06.996Z"
   },
   "birdman o l imprevedibile virtu dell ignoranza|alejandro g inarritu 2014": {
     "value": {
@@ -8496,6 +8669,117 @@
     },
     "fetchedAt": "2026-10-18T17:56:48.389Z"
   },
+  "doctor strange nel multiverso della follia|sam raimi 2022": {
+    "value": {
+      "tmdbId": 453395,
+      "title": "Doctor Strange nel Multiverso della Follia",
+      "overview": "Stephen Strange fa terribili incubi, in cui un suo alter ego fugge con una ragazzina in uno scenario surreale. Cerca di raggiungere un arcano libro bianco, ma un demone vuole invece prendere il controllo della ragazza e rubarle i poteri transdimensionali - uccidendola nel mentre. Quando si risveglia, Strange si reca al matrimonio della sua amata Christine con un altro uomo. Il mago cerca con scarso successo di nascondere il proprio dolore e, quasi per fortuna, arriva a toglierlo d'impiccio un enorme mostro che insegue la stessa ragazzina del suo sogno. Strange e Wong fanno così la conoscenza della giovane: America Chavez, che dovranno proteggere da una minaccia nascosta nel multiverso. In cerca di aiuto, il mago si reca così da Wanda Maximoff, la potentissima Scarlet Witch.",
+      "overviewLang": "it",
+      "tagline": "Entra in una nuova dimensione.",
+      "originalTitle": "Doctor Strange in the Multiverse of Madness",
+      "genres": [
+        "Fantasy",
+        "Azione",
+        "Avventura"
+      ],
+      "runtime": 126,
+      "released": "2022-05-04",
+      "vote": 7.2,
+      "votes": 11312,
+      "poster": "https://image.tmdb.org/t/p/w500/fh62tD1EuavkTpEgVA7U4V7d2Yj.jpg",
+      "directors": [
+        {
+          "id": 7623,
+          "name": "Sam Raimi"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Benedict Cumberbatch",
+          "character": "Doctor Stephen Strange"
+        },
+        {
+          "name": "Xochitl Gomez",
+          "character": "America Chavez"
+        },
+        {
+          "name": "Elizabeth Olsen",
+          "character": "Wanda Maximoff / The Scarlet Witch"
+        },
+        {
+          "name": "Chiwetel Ejiofor",
+          "character": "Baron Mordo"
+        },
+        {
+          "name": "Benedict Wong",
+          "character": "Wong"
+        },
+        {
+          "name": "Rachel McAdams",
+          "character": "Dr. Christine Palmer"
+        },
+        {
+          "name": "Jett Klyne",
+          "character": "Tommy Maximoff"
+        },
+        {
+          "name": "Julian Hilliard",
+          "character": "Billy Maximoff"
+        }
+      ],
+      "trailer": "DkqjdOIi6tk",
+      "watch": {
+        "link": "https://www.themoviedb.org/movie/453395-doctor-strange-in-the-multiverse-of-madness/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Disney Plus",
+            "logo": "https://image.tmdb.org/t/p/w92/5eZ872CghnHFLB1j8grszbrx0dx.png"
+          },
+          {
+            "name": "Timvision",
+            "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+          }
+        ],
+        "rent": [
+          {
+            "name": "Apple TV Store",
+            "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+          },
+          {
+            "name": "Timvision",
+            "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+          },
+          {
+            "name": "Rakuten TV",
+            "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+          },
+          {
+            "name": "Amazon Video",
+            "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+          }
+        ],
+        "buy": [
+          {
+            "name": "Apple TV Store",
+            "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+          },
+          {
+            "name": "Timvision",
+            "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+          },
+          {
+            "name": "Rakuten TV",
+            "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+          },
+          {
+            "name": "Amazon Video",
+            "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+          }
+        ]
+      }
+    },
+    "fetchedAt": "2026-12-16T00:24:07.070Z"
+  },
   "doing life|": {
     "value": {
       "tmdbId": 1458857,
@@ -8845,6 +9129,69 @@
       }
     },
     "fetchedAt": "2026-10-31T04:56:24.937Z"
+  },
+  "droid house|leonardo barone 2026": {
+    "value": {
+      "tmdbId": 1708376,
+      "title": "Droid House",
+      "overview": "Two thieves don't expect to encounter a young woman hired to watch the expensive villa they are robbing. An advanced AI model, she has adapted to methods used by serial killers, turning the house into her own hunting ground.",
+      "overviewLang": "en",
+      "tagline": null,
+      "originalTitle": null,
+      "genres": [
+        "Fantascienza",
+        "Thriller",
+        "Horror"
+      ],
+      "runtime": 141,
+      "released": "2026-12-01",
+      "vote": 5,
+      "votes": 1,
+      "poster": "https://image.tmdb.org/t/p/w500/vXwIK9RAZ2BPpoorIzztQ7Kzdu7.jpg",
+      "directors": [
+        {
+          "id": 4505535,
+          "name": "Leonardo Barone"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Eleonora Mancini",
+          "character": "Rebecca"
+        },
+        {
+          "name": "Caterina Cioli Puviani",
+          "character": "Samantha"
+        },
+        {
+          "name": "Giorgia Barroni",
+          "character": "Angelo/Oscar"
+        },
+        {
+          "name": "Marco Antonini",
+          "character": "Meskal"
+        },
+        {
+          "name": "Paolo Massaria",
+          "character": "Dottor Aba"
+        },
+        {
+          "name": "Daniele Favilli",
+          "character": "Mister Rocca"
+        },
+        {
+          "name": "Ilaria Monfardini",
+          "character": "Brenda"
+        },
+        {
+          "name": "Barbara Patarini Valenza",
+          "character": "Anna Saenko"
+        }
+      ],
+      "trailer": "fIDzo_5DvYE",
+      "watch": null
+    },
+    "fetchedAt": "2026-12-16T00:24:06.861Z"
   },
   "drop|": {
     "value": {
@@ -23952,6 +24299,78 @@
     },
     "fetchedAt": "2026-10-30T08:47:26.388Z"
   },
+  "la gabbianella e il gatto|enzo d alo 1998": {
+    "value": {
+      "tmdbId": 49992,
+      "title": "La gabbianella e il gatto",
+      "overview": "Avvelenata da una macchia di petrolio, una gabbiana riesce ad affidare il proprio uovo ad un gatto facendosi promettere di prendersi cura e di insegnare a volare al nascituro.",
+      "overviewLang": "it",
+      "tagline": "Insieme imparano il vero significato dell'amicizia.",
+      "originalTitle": null,
+      "genres": [
+        "Famiglia",
+        "Animazione"
+      ],
+      "runtime": 75,
+      "released": "1998-12-23",
+      "vote": 7.6,
+      "votes": 651,
+      "poster": "https://image.tmdb.org/t/p/w500/asxZY6vnrbHx3QF5FeaAgUqiXTM.jpg",
+      "directors": [
+        {
+          "id": 147001,
+          "name": "Enzo D'Alò"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Carlo Verdone",
+          "character": "Zorba (voice)"
+        },
+        {
+          "name": "Antonio Albanese",
+          "character": "Grande Topo (voice)"
+        },
+        {
+          "name": "Melba Ruffo",
+          "character": "Bobulina (voice)"
+        },
+        {
+          "name": "Sofia Baratta",
+          "character": "Fortunata neonata (voice)"
+        },
+        {
+          "name": "Veronica Puccio",
+          "character": "Fortunata bambina (voice)"
+        },
+        {
+          "name": "Domitilla D'Amico",
+          "character": "Fortunata adolescente (voice)"
+        },
+        {
+          "name": "Margherita Birri",
+          "character": "Nina (voice)"
+        },
+        {
+          "name": "Luis Sepúlveda",
+          "character": "Poeta (voice)"
+        }
+      ],
+      "trailer": "geF6ZDcNVPY",
+      "watch": {
+        "link": "https://www.themoviedb.org/movie/49992-la-gabbianella-e-il-gatto/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Infinity Selection Amazon Channel",
+            "logo": "https://image.tmdb.org/t/p/w92/7bLI3pIxIlURo1tYrfChgtJSZQF.png"
+          }
+        ],
+        "rent": [],
+        "buy": []
+      }
+    },
+    "fetchedAt": "2026-12-16T00:24:06.718Z"
+  },
   "la gradiva|marine atlan 2026": {
     "value": {
       "tmdbId": 1154730,
@@ -31410,6 +31829,68 @@
     },
     "fetchedAt": "2026-10-18T17:56:57.538Z"
   },
+  "proxies|": {
+    "value": {
+      "tmdbId": 623318,
+      "title": "Proxies",
+      "overview": "Carlotta Darley (Dean) is engaged to Homer Carleton (Crosby), but regrets that Homer is not as tall and handsome as the butler Peter (Kerry).",
+      "overviewLang": "en",
+      "tagline": null,
+      "originalTitle": null,
+      "genres": [
+        "Dramma",
+        "Crime"
+      ],
+      "runtime": 70,
+      "released": "1921-05-01",
+      "vote": 9,
+      "votes": 1,
+      "poster": "https://image.tmdb.org/t/p/w500/eNcY1ooRQjX8xhNVRwJPlcFgwfr.jpg",
+      "directors": [
+        {
+          "id": 1144696,
+          "name": "George D. Baker"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Norman Kerry",
+          "character": "Peter Mendoza"
+        },
+        {
+          "name": "Zena Keefe",
+          "character": "Clare Conway"
+        },
+        {
+          "name": "Raye Dean",
+          "character": "Carlotta Darley"
+        },
+        {
+          "name": "Jack Crosby",
+          "character": "Homer Carleton"
+        },
+        {
+          "name": "Paul Everton",
+          "character": "John Stover"
+        },
+        {
+          "name": "William H. Tooker",
+          "character": "Christopher Darley"
+        },
+        {
+          "name": "Mrs. Schaffer",
+          "character": "Mrs. Darley"
+        },
+        {
+          "name": "Robert Broderick",
+          "character": "Detective Linton"
+        }
+      ],
+      "trailer": null,
+      "watch": null
+    },
+    "fetchedAt": "2026-12-16T00:24:07.356Z"
+  },
   "psyco|alfred hitchcock 1960": {
     "value": {
       "tmdbId": 539,
@@ -37890,6 +38371,112 @@
     },
     "fetchedAt": "2026-11-29T13:28:18.832Z"
   },
+  "the friend|": {
+    "value": {
+      "tmdbId": 1186563,
+      "title": "L'amico fedele",
+      "overview": "Dopo l'improvvisa scomparsa del suo più caro amico e mentore, Iris, autrice e insegnante di scrittura a New York, si ritrova a dover custodire sia l'eredità letteraria dell'uomo sia il suo amatissimo alano, Apollo. Pur con molte esitazioni, Iris accoglie il gigantesco cane nel suo minuscolo appartamento di Manhattan, instaurando con lui un legame sorprendente e profondo, anche se la presenza imponente di Apollo finisce per stravolgere i suoi impegni professionali e la sua quotidianità. Insieme, questa strana coppia comincia lentamente a elaborare il lutto condiviso, intraprendendo un inaspettato percorso verso l'accettazione e la guarigione.",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": "The Friend",
+      "genres": [
+        "Commedia",
+        "Dramma"
+      ],
+      "runtime": 119,
+      "released": "2025-06-05",
+      "vote": 6.6,
+      "votes": 146,
+      "poster": "https://image.tmdb.org/t/p/w500/f0Ewky0Rz2vOc83L72JTmwYVh04.jpg",
+      "directors": [
+        {
+          "id": 101444,
+          "name": "Scott McGehee"
+        },
+        {
+          "id": 101446,
+          "name": "David Siegel"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Naomi Watts",
+          "character": "Iris"
+        },
+        {
+          "name": "Bill Murray",
+          "character": "Walter"
+        },
+        {
+          "name": "Ann Dowd",
+          "character": "Marjorie"
+        },
+        {
+          "name": "Constance Wu",
+          "character": "Tuesday"
+        },
+        {
+          "name": "Sarah Pidgeon",
+          "character": "Val"
+        },
+        {
+          "name": "Carla Gugino",
+          "character": "Elaine"
+        },
+        {
+          "name": "Noma Dumezweni",
+          "character": "Barbara"
+        },
+        {
+          "name": "Felix Solis",
+          "character": "Hektor"
+        }
+      ],
+      "trailer": "oDgmAO66SCk",
+      "watch": {
+        "link": "https://www.themoviedb.org/movie/1186563-the-friend/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          }
+        ],
+        "rent": [
+          {
+            "name": "Apple TV Store",
+            "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+          },
+          {
+            "name": "Rakuten TV",
+            "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+          },
+          {
+            "name": "CHILI",
+            "logo": "https://image.tmdb.org/t/p/w92/xfDy4aGaOqbUqKPVQobjoJ9ZsSs.png"
+          }
+        ],
+        "buy": [
+          {
+            "name": "Apple TV Store",
+            "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+          },
+          {
+            "name": "Rakuten TV",
+            "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+          },
+          {
+            "name": "Amazon Video",
+            "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+          },
+          {
+            "name": "CHILI",
+            "logo": "https://image.tmdb.org/t/p/w92/xfDy4aGaOqbUqKPVQobjoJ9ZsSs.png"
+          }
+        ]
+      }
+    },
+    "fetchedAt": "2026-12-16T00:24:07.523Z"
+  },
   "the gallerist|cathy yan 2026": {
     "value": {
       "tmdbId": 1379537,
@@ -41153,6 +41740,69 @@
       }
     },
     "fetchedAt": "2026-10-23T04:46:52.737Z"
+  },
+  "trust|": {
+    "value": {
+      "tmdbId": 44945,
+      "title": "Trust",
+      "overview": "Una famiglia suburbana viene fatta a pezzi quando la quattordicenne Annie incontra il suo primo fidanzato online. Dopo mesi di comunicazione tramite chat e telefono online, Annie scopre che il suo amico non è chi originariamente affermava di essere. Sconvolti dall'incredulità, i suoi genitori sono sconvolti dalle azioni della figlia e lottano per sostenerla mentre affronta ciò che è accaduto alla sua vita, una volta innocente.",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": null,
+      "genres": [
+        "Crime",
+        "Dramma",
+        "Thriller"
+      ],
+      "runtime": 104,
+      "released": "2010-09-10",
+      "vote": 6.6,
+      "votes": 1081,
+      "poster": "https://image.tmdb.org/t/p/w500/rXoZYWd2G7pBh8N8Cp5ZO5Sjzbl.jpg",
+      "directors": [
+        {
+          "id": 14409,
+          "name": "David Schwimmer"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Clive Owen",
+          "character": "William \"Will\" Cameron"
+        },
+        {
+          "name": "Catherine Keener",
+          "character": "Lynn Cameron"
+        },
+        {
+          "name": "Liana Liberato",
+          "character": "Annie Cameron"
+        },
+        {
+          "name": "Jason Clarke",
+          "character": "FBI Agent Doug Tate"
+        },
+        {
+          "name": "Viola Davis",
+          "character": "Gail Friedman"
+        },
+        {
+          "name": "Chris Henry Coffey",
+          "character": "Mr. Weston"
+        },
+        {
+          "name": "Spencer Curnutt",
+          "character": "Peter Cameron"
+        },
+        {
+          "name": "Aislinn DeButch",
+          "character": "Katie Cameron"
+        }
+      ],
+      "trailer": "eHo2Z3tTuZI",
+      "watch": null
+    },
+    "fetchedAt": "2026-12-16T00:24:07.181Z"
   },
   "tuner l accordatore|daniel roher 2026": {
     "value": {

@@ -41,6 +41,13 @@
     },
     "fetchedAt": "2026-11-04T05:13:52.233Z"
   },
+  "movie:bad day": {
+    "value": {
+      "cover": "https://image.tmdb.org/t/p/w185/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
+      "url": "https://www.themoviedb.org/movie/1515392"
+    },
+    "fetchedAt": "2026-12-16T00:23:22.094Z"
+  },
   "movie:ballerina": {
     "value": {
       "cover": "https://image.tmdb.org/t/p/w185/fgzv2GA50AcvajcrIsShEOJ8G5v.jpg",
@@ -419,6 +426,13 @@
     },
     "fetchedAt": "2026-10-12T07:25:08.085Z"
   },
+  "movie:proxies": {
+    "value": {
+      "cover": "https://image.tmdb.org/t/p/w185/eNcY1ooRQjX8xhNVRwJPlcFgwfr.jpg",
+      "url": "https://www.themoviedb.org/movie/623318"
+    },
+    "fetchedAt": "2026-12-16T00:23:22.276Z"
+  },
   "movie:race for glory audi vs lancia": {
     "value": {
       "cover": "https://image.tmdb.org/t/p/w185/zlLPXso858vUMIIy8ISLQ0qFgct.jpg",
@@ -488,6 +502,13 @@
       "url": "https://www.themoviedb.org/movie/1757174"
     },
     "fetchedAt": "2026-11-18T13:08:48.585Z"
+  },
+  "movie:the friend": {
+    "value": {
+      "cover": "https://image.tmdb.org/t/p/w185/f0Ewky0Rz2vOc83L72JTmwYVh04.jpg",
+      "url": "https://www.themoviedb.org/movie/1186563"
+    },
+    "fetchedAt": "2026-12-16T00:23:22.443Z"
   },
   "movie:the good lawyer": {
     "value": {
@@ -586,6 +607,13 @@
       "url": "https://www.themoviedb.org/movie/59108"
     },
     "fetchedAt": "2026-12-01T22:42:25.918Z"
+  },
+  "movie:trust": {
+    "value": {
+      "cover": "https://image.tmdb.org/t/p/w185/rXoZYWd2G7pBh8N8Cp5ZO5Sjzbl.jpg",
+      "url": "https://www.themoviedb.org/movie/44945"
+    },
+    "fetchedAt": "2026-12-16T00:23:22.167Z"
   },
   "movie:turning point generation 9 11": {
     "value": {
@@ -796,6 +824,13 @@
       "url": "https://www.themoviedb.org/tv/111474"
     },
     "fetchedAt": "2026-10-12T07:25:14.091Z"
+  },
+  "tv:grifters": {
+    "value": {
+      "cover": "https://image.tmdb.org/t/p/w185/jmVHnZZanA76GxSci0vssnktu9Y.jpg",
+      "url": "https://www.themoviedb.org/tv/336108"
+    },
+    "fetchedAt": "2026-12-16T00:23:22.585Z"
   },
   "tv:habeas corpus": {
     "value": {
@@ -1048,6 +1083,13 @@
       "url": "https://www.themoviedb.org/tv/332839"
     },
     "fetchedAt": "2026-11-25T14:27:42.066Z"
+  },
+  "tv:the murder of jonbenet ramsey": {
+    "value": {
+      "cover": "https://image.tmdb.org/t/p/w185/gshvsXik2EE82KfUiZ02QzEXzJj.jpg",
+      "url": "https://www.themoviedb.org/tv/270596"
+    },
+    "fetchedAt": "2026-12-16T00:23:22.489Z"
   },
   "tv:the one about matthew perry": {
     "value": {

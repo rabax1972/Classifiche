@@ -1376,6 +1376,20 @@
     },
     "fetchedAt": "2026-11-15T12:01:33.429Z"
   },
+  "aurelio picca": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Aurelio Picca",
+        "url": "https://it.wikipedia.org/wiki/Aurelio_Picca",
+        "extract": "Aurelio Picca (Velletri, 1957) è un poeta e scrittore italiano."
+      },
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/aurelio-picca/446739713",
+      "died": null
+    },
+    "fetchedAt": "2026-12-16T00:24:06.133Z"
+  },
   "ava hunter": {
     "value": {
       "wiki": null,
@@ -3338,6 +3352,20 @@
       "died": null
     },
     "fetchedAt": "2026-11-17T13:30:55.455Z"
+  },
+  "enrico pandiani": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Enrico Pandiani",
+        "url": "https://it.wikipedia.org/wiki/Enrico_Pandiani",
+        "extract": "Enrico Pandiani (Torino, 16 luglio 1956) è uno scrittore italiano."
+      },
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/enrico-pandiani/497852678",
+      "died": null
+    },
+    "fetchedAt": "2026-12-16T00:24:06.133Z"
   },
   "enrico vanzina": {
     "value": {
@@ -6061,6 +6089,26 @@
     },
     "fetchedAt": "2026-10-17T09:03:31.748Z"
   },
+  "kang han": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Han Kang",
+        "url": "https://it.wikipedia.org/wiki/Han_Kang",
+        "extract": "Han Kang (한강, 韓江?; Gwangju, 27 novembre 1970) è una scrittrice sudcoreana, vincitrice del Man Booker International Prize nel 2016 con il romanzo La vegetariana e del Premio Nobel per la letteratura nel 2024."
+      },
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/%28G%EB%A7%88%EC%BC%93x%EC%9C%84%EC%A6%88%EB%8F%94%29_DreaminG_%EB%B9%84%EC%A0%84%EA%B0%95%EC%97%B0%EC%9B%8C%ED%81%AC%EC%83%B5_-23_%EC%86%8C%EC%84%A4%EA%B0%80_%ED%95%9C%EA%B0%95_2m45s.jpg/500px-%28G%EB%A7%88%EC%BC%93x%EC%9C%84%EC%A6%88%EB%8F%94%29_DreaminG_%EB%B9%84%EC%A0%84%EA%B0%95%EC%97%B0%EC%9B%8C%ED%81%AC%EC%83%B5_-23_%EC%86%8C%EC%84%A4%EA%B0%80_%ED%95%9C%EA%B0%95_2m45s.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:(G%EB%A7%88%EC%BC%93x%EC%9C%84%EC%A6%88%EB%8F%94)_DreaminG_%EB%B9%84%EC%A0%84%EA%B0%95%EC%97%B0%EC%9B%8C%ED%81%AC%EC%83%B5_-23_%EC%86%8C%EC%84%A4%EA%B0%80_%ED%95%9C%EA%B0%95_2m45s.jpg",
+        "author": "wisdo. me",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      },
+      "appleUrl": "https://books.apple.com/it/artist/kang-han/662106705",
+      "died": null
+    },
+    "fetchedAt": "2026-12-16T00:24:06.133Z"
+  },
   "kara lockharte": {
     "value": {
       "wiki": null,
@@ -6659,6 +6707,15 @@
       "died": null
     },
     "fetchedAt": "2026-10-19T04:48:44.152Z"
+  },
+  "liza ridzen": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/liza-ridz%C3%A9n/1804123434",
+      "died": null
+    },
+    "fetchedAt": "2026-12-16T00:24:06.133Z"
   },
   "lizzy snow white": {
     "value": {
@@ -8684,6 +8741,15 @@
       "died": null
     },
     "fetchedAt": "2026-10-28T05:04:00.437Z"
+  },
+  "penelope ward": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": null,
+      "died": null
+    },
+    "fetchedAt": "2026-12-16T00:24:06.133Z"
   },
   "peter straub": {
     "value": {
@@ -10741,6 +10807,26 @@
     },
     "fetchedAt": "2026-10-17T09:03:31.749Z"
   },
+  "vi keeland": {
+    "value": {
+      "wiki": {
+        "lang": "en",
+        "title": "Vi Keeland",
+        "url": "https://en.wikipedia.org/wiki/Vi_Keeland",
+        "extract": "Vi Keeland is an American author associated with Montlake Romance. Her books have become bestsellers on New York Times and USA Today listings,  have been translated worldwide, and have appeared on the German, Brazilian, and US bestseller lists. Fourteen of her novels have appeared on the New York Times bestseller list, and Bossman placed at #1 on both The New York Times and Wall Street Journal bestseller lists. Her short stories, Dry Spell, The Merry Mistake, and Scrooged were turned into movies by Passionflix. and her full-length novel, Egomaniac, is currently optioned for film by TaleFlick."
+      },
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/VivienneHeadshotWeb-3.jpg/500px-VivienneHeadshotWeb-3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:VivienneHeadshotWeb-3.jpg",
+        "author": "Brooketayc",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "appleUrl": null,
+      "died": null
+    },
+    "fetchedAt": "2026-12-16T00:24:06.133Z"
+  },
   "victor hugo": {
     "value": {
       "wiki": {
@@ -11149,6 +11235,15 @@
       "died": 1970
     },
     "fetchedAt": "2026-11-02T05:13:11.244Z"
+  },
+  "yuto suzuki": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/yuto-suzuki/1547957816",
+      "died": null
+    },
+    "fetchedAt": "2026-12-16T00:24:06.133Z"
   },
   "zerocalcare": {
     "value": {

@@ -8031,6 +8031,98 @@
     },
     "fetchedAt": "2026-10-18T14:25:23.101Z"
   },
+  "grifters|stagione 1": {
+    "value": {
+      "tmdbId": 336108,
+      "title": "Rauls – Truffatori senza limiti",
+      "overview": "Stanco di essere al verde e sommerso dai debiti di famiglia, Gabriel è tentato di unirsi ai suoi amici truffatori che commettono frodi online e vivono nel lusso…",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": "Rauls",
+      "genres": [
+        "Dramma",
+        "Crime"
+      ],
+      "episodeRuntime": 56,
+      "firstAired": "2026-12-09",
+      "lastAired": "2026-12-09",
+      "status": "Returning Series",
+      "seasons": 1,
+      "episodes": 8,
+      "seasonList": [
+        {
+          "n": 1,
+          "name": "Stagione 1",
+          "date": "2026-12-09",
+          "episodes": 8
+        }
+      ],
+      "nextEpisode": null,
+      "networks": [
+        "Netflix"
+      ],
+      "vote": 5.7,
+      "votes": 10,
+      "poster": "https://image.tmdb.org/t/p/w500/jmVHnZZanA76GxSci0vssnktu9Y.jpg",
+      "creators": [
+        {
+          "id": 3921837,
+          "name": "Kaique Alves"
+        },
+        {
+          "id": 2374737,
+          "name": "KondZilla"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Samuel Naor",
+          "character": "Biel"
+        },
+        {
+          "name": "Giovanna Cremonezi",
+          "character": "Patrícia"
+        },
+        {
+          "name": "Traplaudo",
+          "character": "Richard"
+        },
+        {
+          "name": "MC Chaverin",
+          "character": "Lukinhas"
+        },
+        {
+          "name": "MC Drika",
+          "character": "Thamyres"
+        },
+        {
+          "name": "MC GP",
+          "character": "TH"
+        },
+        {
+          "name": "Nath Fischer",
+          "character": "Lara"
+        },
+        {
+          "name": "Nilo",
+          "character": "Chacota"
+        }
+      ],
+      "trailer": null,
+      "watch": {
+        "link": "https://www.themoviedb.org/tv/336108-rauls/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          }
+        ],
+        "rent": [],
+        "buy": []
+      }
+    },
+    "fetchedAt": "2026-12-16T00:24:27.629Z"
+  },
   "habeas corpus|stagione 1": {
     "value": {
       "tmdbId": 308963,
@@ -23198,6 +23290,98 @@
       }
     },
     "fetchedAt": "2026-10-18T14:25:23.075Z"
+  },
+  "the murder of jonbenet ramsey|miniserie": {
+    "value": {
+      "tmdbId": 270596,
+      "title": "L'omicidio di JonBenét Ramsey",
+      "overview": "Miniserie incentrata sul famigerato caso irrisolto di omicidio avvenuto a Boulder, in Colorado, e sulle devastanti conseguenze personali e pubbliche che seguirono la morte di JonBenét Ramsey; la storia è raccontata attraverso diverse prospettive, tra cui quella della famiglia Ramsey, degli investigatori e dei media.",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": "The Murder of JonBenét Ramsey",
+      "genres": [
+        "Dramma",
+        "Crime"
+      ],
+      "episodeRuntime": 55,
+      "firstAired": "2026-12-10",
+      "lastAired": "2026-12-10",
+      "status": "Ended",
+      "seasons": 1,
+      "episodes": 6,
+      "seasonList": [
+        {
+          "n": 1,
+          "name": "Miniserie",
+          "date": "2026-12-10",
+          "episodes": 6
+        }
+      ],
+      "nextEpisode": null,
+      "networks": [
+        "Netflix"
+      ],
+      "vote": 7.2,
+      "votes": 19,
+      "poster": "https://image.tmdb.org/t/p/w500/gshvsXik2EE82KfUiZ02QzEXzJj.jpg",
+      "creators": [
+        {
+          "id": 1779492,
+          "name": "Harrison Query"
+        },
+        {
+          "id": 3181803,
+          "name": "Tommy Wallach"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Melissa McCarthy",
+          "character": "Patsy Ramsey"
+        },
+        {
+          "name": "Clive Owen",
+          "character": "John Ramsey"
+        },
+        {
+          "name": "Emily Mitchell",
+          "character": "JonBenét Ramsey"
+        },
+        {
+          "name": "Garrett Hedlund",
+          "character": "Det. Steve Thomas"
+        },
+        {
+          "name": "Alison Pill",
+          "character": "Det. Linda Arndt"
+        },
+        {
+          "name": "Shea Whigham",
+          "character": "Alex Hunter"
+        },
+        {
+          "name": "Owen Teague",
+          "character": "Shane Edwards"
+        },
+        {
+          "name": "Clifton Collins Jr.",
+          "character": "Det. Tom Trujillo"
+        }
+      ],
+      "trailer": "rOV5MZxuLMQ",
+      "watch": {
+        "link": "https://www.themoviedb.org/tv/270596-the-murder-of-jonbenet-ramsey/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          }
+        ],
+        "rent": [],
+        "buy": []
+      }
+    },
+    "fetchedAt": "2026-12-16T00:24:27.578Z"
   },
   "the office us|greg daniels 2005": {
     "value": {

@@ -3573,6 +3573,26 @@
     },
     "fetchedAt": "2026-12-01T22:47:49.261Z"
   },
+  "harrison query": {
+    "value": {
+      "tmdbId": 1779492,
+      "wiki": null,
+      "bio": {
+        "text": "Harrison Query is a Colorado native whose work as a writer has spanned multiple genres. He has developed screenplays for a variety of film companies and has worked with Ridley Scott, Chris Columbus, Robert Zemeckis, and more. He and his brother are the authors of Old Country, Wilderness Reform, and Blood Trail.",
+        "lang": "en"
+      },
+      "photo": null,
+      "tmdbPhoto": "https://image.tmdb.org/t/p/w300/xGCRmNwUaS09c8oh6uiFHfGWK0P.jpg",
+      "series": [
+        {
+          "id": 270596,
+          "title": "L'omicidio di JonBenét Ramsey",
+          "year": "2026"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-16T00:24:28.040Z"
+  },
   "hart hanson": {
     "value": {
       "tmdbId": 1212569,
@@ -4887,6 +4907,23 @@
     },
     "fetchedAt": "2026-10-17T12:49:42.353Z"
   },
+  "kaique alves": {
+    "value": {
+      "tmdbId": 3921837,
+      "wiki": null,
+      "bio": null,
+      "photo": null,
+      "tmdbPhoto": null,
+      "series": [
+        {
+          "id": 336108,
+          "title": "Rauls – Truffatori senza limiti",
+          "year": "2026"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-16T00:24:29.945Z"
+  },
   "keith chapman": {
     "value": {
       "tmdbId": 1242988,
@@ -5001,6 +5038,39 @@
       ]
     },
     "fetchedAt": "2026-10-31T05:00:32.346Z"
+  },
+  "kondzilla": {
+    "value": {
+      "tmdbId": 2374737,
+      "wiki": {
+        "lang": "en",
+        "title": "KondZilla",
+        "url": "https://en.wikipedia.org/wiki/KondZilla",
+        "extract": "Konrad Cunha Dantas (Brazilian Portuguese: [ˈkõʁadʒi ˈkũɲɐ ˈdɐ̃tɐs]; born 13 September 1988), better known by the stage name KondZilla (pronounced [ˌkõdʒiˈzilɐ]), or just KOND, is a Brazilian screenwriter and director. He is the founder of KondZilla Records, which is a music video production company and record label often credited for being the main popularizer of funk ostentação. He currently owns the largest YouTube channel in Brazil and Latin America, and the third largest music channel in the world, with 68.1 million subscribers and 40.5 billion views. In addition to his music videos, he is also the creator and director of the Netflix drama Sintonia.\n\nAmong the artists who have worked with KondZilla are funk, rock bands and rap artists such as: MC Guimê, DJ Marlboro, Mr. Catra, Charlie Brown Jr., Karol Conka, Racionais MC's, and Aloe Blacc."
+      },
+      "bio": null,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/KondZilla_%2852864335157%29_%28cropped%29.jpg/500px-KondZilla_%2852864335157%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:KondZilla_(52864335157)_(cropped).jpg",
+        "author": "Web Summit Rio from Rio de Janeiro, Brazil",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      },
+      "tmdbPhoto": null,
+      "series": [
+        {
+          "id": 336108,
+          "title": "Rauls – Truffatori senza limiti",
+          "year": "2026"
+        },
+        {
+          "id": 78074,
+          "title": "Sintonia",
+          "year": "2019"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-16T00:24:31.028Z"
   },
   "larry david": {
     "value": {
@@ -8234,6 +8304,34 @@
       ]
     },
     "fetchedAt": "2026-11-04T05:19:34.694Z"
+  },
+  "tommy wallach": {
+    "value": {
+      "tmdbId": 3181803,
+      "wiki": {
+        "lang": "en",
+        "title": "Tommy Wallach",
+        "url": "https://en.wikipedia.org/wiki/Tommy_Wallach",
+        "extract": "Tommy Wallach is an American author, musician, screenwriter, and game designer.\n\nWallach is best known for his YA novel We All Looked Up, which spent over six months on the New York Times bestseller list. He is also the co-creator of The Murder of JonBenét Ramsey, starring Melissa McCarthy and Clive Owen. The series premiered on Netflix on December 10, 2026.\n\nWallach co-owns Hatch Escapes, an immersive experience and gaming company based in Los Angeles, which created The Ladder, winner of a 2025 THEA alongside The Sphere in Las Vegas, Tokyo DisneySea, and the Paris Olympics Opening Ceremony. He was also placed on the 2025 XLIST, recognizing innovators in experiential design.\n\nIn 2008, Wallach was signed to Decca Records, who released his self-titled EP. He has released two full-length albums independently, and has performed in such venues as the Guggenheim Museum and Joe's Pub."
+      },
+      "bio": null,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/TommyWallach.jpg/500px-TommyWallach.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:TommyWallach.jpg",
+        "author": "SomeThoughts1996",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      },
+      "tmdbPhoto": null,
+      "series": [
+        {
+          "id": 270596,
+          "title": "L'omicidio di JonBenét Ramsey",
+          "year": "2026"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-16T00:24:29.093Z"
   },
   "trey parker": {
     "value": {
