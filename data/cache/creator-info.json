@@ -2195,6 +2195,44 @@
     },
     "fetchedAt": "2026-10-17T12:49:51.300Z"
   },
+  "david chase": {
+    "value": {
+      "tmdbId": 99898,
+      "wiki": {
+        "lang": "it",
+        "title": "David Chase",
+        "url": "https://it.wikipedia.org/wiki/David_Chase",
+        "extract": "David Henry Chase (Mount Vernon, 22 agosto 1945) è uno sceneggiatore, regista, produttore televisivo e produttore cinematografico statunitense."
+      },
+      "bio": null,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/David_Chase_2015.jpg/500px-David_Chase_2015.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:David_Chase_2015.jpg",
+        "author": "US Embassy Dublin",
+        "license": "Public domain",
+        "licenseUrl": null
+      },
+      "tmdbPhoto": null,
+      "series": [
+        {
+          "id": 327167,
+          "title": "Project: MKUltra",
+          "year": null
+        },
+        {
+          "id": 1398,
+          "title": "I Soprano",
+          "year": "1999"
+        },
+        {
+          "id": 14554,
+          "title": "Quasi adulti",
+          "year": "1988"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-17T10:58:45.768Z"
+  },
   "david crane": {
     "value": {
       "tmdbId": 1216352,

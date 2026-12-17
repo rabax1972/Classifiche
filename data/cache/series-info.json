@@ -9331,6 +9331,147 @@
     },
     "fetchedAt": "2026-10-18T14:25:22.973Z"
   },
+  "i soprano|david chase 1999": {
+    "value": {
+      "tmdbId": 1398,
+      "title": "I Soprano",
+      "overview": "La famiglia Soprano, i cui avi italiani sono originari di Avellino, vanta importanti contatti con le cosche newyorkesi e mantiene relazioni affaristiche con la Camorra napoletana. Il boss è soggetto ad attacchi di panico che lo portano sul lettino di una psicoanalista, alla quale confida ben presto i suoi turbamenti legati alla famiglia, in particolare nel rapporto col terribile personaggio della madre Livia: i suoi guai però passano anche attraverso il complesso legame con la moglie Carmela (connivente ma estranea alle imprese criminali del marito), i figli adolescenti, lo zio (fratello del padre) che non lo considera come boss e lo contrasta in ogni modo. A questi problemi personali si aggiungono quelli \"lavorativi\", in cui Tony deve destreggiarsi fra l'FBI, traditori della sua stessa famiglia e boss in ascesa di famiglie rivali.",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": "The Sopranos",
+      "genres": [
+        "Crime",
+        "Dramma"
+      ],
+      "episodeRuntime": 61,
+      "firstAired": "1999-01-10",
+      "lastAired": "2007-06-10",
+      "status": "Ended",
+      "seasons": 6,
+      "episodes": 86,
+      "seasonList": [
+        {
+          "n": 1,
+          "name": "Stagione 1",
+          "date": "1999-01-10",
+          "episodes": 13
+        },
+        {
+          "n": 2,
+          "name": "Stagione 2",
+          "date": "2000-01-16",
+          "episodes": 13
+        },
+        {
+          "n": 3,
+          "name": "Stagione 3",
+          "date": "2001-03-04",
+          "episodes": 13
+        },
+        {
+          "n": 4,
+          "name": "Stagione 4",
+          "date": "2002-09-15",
+          "episodes": 13
+        },
+        {
+          "n": 5,
+          "name": "Stagione 5",
+          "date": "2004-03-07",
+          "episodes": 13
+        },
+        {
+          "n": 6,
+          "name": "Stagione 6",
+          "date": "2006-03-12",
+          "episodes": 21
+        },
+        {
+          "n": 0,
+          "name": "Speciali",
+          "date": "2009-08-03",
+          "episodes": 14
+        }
+      ],
+      "nextEpisode": null,
+      "networks": [
+        "HBO"
+      ],
+      "vote": 8.7,
+      "votes": 3861,
+      "poster": "https://image.tmdb.org/t/p/w500/7tsJV3jjjGr70eh3WSOLXj8Z65A.jpg",
+      "creators": [
+        {
+          "id": 99898,
+          "name": "David Chase"
+        }
+      ],
+      "cast": [
+        {
+          "name": "James Gandolfini",
+          "character": "Tony Soprano"
+        },
+        {
+          "name": "Edie Falco",
+          "character": "Carmela Soprano"
+        },
+        {
+          "name": "Jamie-Lynn Sigler",
+          "character": "Meadow Soprano"
+        },
+        {
+          "name": "Robert Iler",
+          "character": "A.J. Soprano"
+        },
+        {
+          "name": "Lorraine Bracco",
+          "character": "Jennifer Melfi"
+        },
+        {
+          "name": "Michael Imperioli",
+          "character": "Christopher Moltisanti"
+        },
+        {
+          "name": "Steven Van Zandt",
+          "character": "Silvio Dante"
+        },
+        {
+          "name": "Tony Sirico",
+          "character": "Paulie Gualtieri"
+        }
+      ],
+      "trailer": "Q8cBFvpqmH0",
+      "watch": {
+        "link": "https://www.themoviedb.org/tv/1398-the-sopranos/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Timvision",
+            "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+          },
+          {
+            "name": "HBO Max Amazon Channel",
+            "logo": "https://image.tmdb.org/t/p/w92/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
+          },
+          {
+            "name": "HBO Max",
+            "logo": "https://image.tmdb.org/t/p/w92/skypuy7SXuugIQeYg0IglmzoKaS.png"
+          }
+        ],
+        "rent": [],
+        "buy": [
+          {
+            "name": "Amazon Video",
+            "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+          },
+          {
+            "name": "CHILI",
+            "logo": "https://image.tmdb.org/t/p/w92/xfDy4aGaOqbUqKPVQobjoJ9ZsSs.png"
+          }
+        ]
+      }
+    },
+    "fetchedAt": "2026-12-17T10:58:45.355Z"
+  },
   "il signore degli anelli gli anelli del potere|patrick mckay": {
     "value": {
       "tmdbId": 84773,
@@ -9594,6 +9735,123 @@
       }
     },
     "fetchedAt": "2026-10-18T14:25:23.271Z"
+  },
+  "inazuma eleven|2008": {
+    "value": {
+      "tmdbId": 42912,
+      "title": "Inazuma Eleven",
+      "overview": "Mark Evans (Mamoru Endō nella versione originale) è uno studente delle medie che frequenta l'istituto Raimon, dove vorrebbe fondare un club di calcio. All’inizio i membri sono solo in sette, ma Mark non si arrenderà e riuscirà a far crescere la squadra con l'intenzione di partecipare al Football Frontier, un torneo nazionale tra squadre dei vari istituti del Giappone.",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": "イナズマイレブン",
+      "genres": [
+        "Animazione",
+        "Sci-Fi & Fantasy"
+      ],
+      "episodeRuntime": 24,
+      "firstAired": "2008-10-05",
+      "lastAired": "2014-03-19",
+      "status": "Ended",
+      "seasons": 4,
+      "episodes": 268,
+      "seasonList": [
+        {
+          "n": 1,
+          "name": "Inazuma Eleven",
+          "date": "2008-10-05",
+          "episodes": 127
+        },
+        {
+          "n": 2,
+          "name": "Inazuma Eleven GO",
+          "date": "2011-05-04",
+          "episodes": 47
+        },
+        {
+          "n": 3,
+          "name": "Inazuma Eleven GO: Chrono Stone",
+          "date": "2012-04-18",
+          "episodes": 51
+        },
+        {
+          "n": 4,
+          "name": "Inazuma Eleven GO: Galaxy",
+          "date": "2013-05-08",
+          "episodes": 43
+        },
+        {
+          "n": 0,
+          "name": "Speciali",
+          "date": "2011-12-07",
+          "episodes": 2
+        }
+      ],
+      "nextEpisode": null,
+      "networks": [
+        "TV Tokyo",
+        "TV Aichi",
+        "TVQ"
+      ],
+      "vote": 8,
+      "votes": 323,
+      "poster": "https://image.tmdb.org/t/p/w500/fYwU1zSZlq9wGyc054DqBoe98a9.jpg",
+      "creators": [],
+      "cast": [
+        {
+          "name": "寺崎裕香",
+          "character": "松风天马"
+        },
+        {
+          "name": "Junko Takeuchi",
+          "character": "圆堂守"
+        },
+        {
+          "name": "Haruka Tomatsu",
+          "character": "Kudou Fuyuka (voice)"
+        },
+        {
+          "name": "北原沙弥香",
+          "character": "Aoi Sorano (voice)"
+        },
+        {
+          "name": "Aya Endo",
+          "character": "野咲 樱"
+        },
+        {
+          "name": "Mitsuki Saiga",
+          "character": "神童拓人"
+        },
+        {
+          "name": "小林ゆう",
+          "character": "雾野兰丸"
+        },
+        {
+          "name": "Fumiko Orikasa",
+          "character": "Aki Kino (voice)"
+        }
+      ],
+      "trailer": null,
+      "watch": {
+        "link": "https://www.themoviedb.org/tv/42912-inazumairebun/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Amazon Prime Video",
+            "logo": "https://image.tmdb.org/t/p/w92/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+          },
+          {
+            "name": "Timvision",
+            "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+          },
+          {
+            "name": "Amazon Prime Video with Ads",
+            "logo": "https://image.tmdb.org/t/p/w92/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
+          }
+        ],
+        "rent": [],
+        "buy": []
+      }
+    },
+    "fetchedAt": "2026-12-17T10:58:45.291Z"
   },
   "indagini ad alta quota|bernard vaillot": {
     "value": {
