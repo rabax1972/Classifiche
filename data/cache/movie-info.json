@@ -11179,6 +11179,117 @@
     },
     "fetchedAt": "2026-10-18T09:33:07.798Z"
   },
+  "free guy eroe per gioco|shawn levy 2021": {
+    "value": {
+      "tmdbId": 550988,
+      "title": "Free Guy - Eroe per gioco",
+      "overview": "Guy, un impiegato di banca,  scopre di essere un personaggio all'interno di un videogame. Dopo aver realizzato che non è una persona reale, l'uomo intraprende una crociata contro i creatori del gioco, intenzionati a chiudere baracca.",
+      "overviewLang": "it",
+      "tagline": "Al mondo servirà un eroe, ma avrà solo Guy",
+      "originalTitle": "Free Guy",
+      "genres": [
+        "Commedia",
+        "Avventura",
+        "Fantascienza"
+      ],
+      "runtime": 115,
+      "released": "2021-08-11",
+      "vote": 7.4,
+      "votes": 10493,
+      "poster": "https://image.tmdb.org/t/p/w500/whNGUq2gwiw8VQtGqvfijYPzekk.jpg",
+      "directors": [
+        {
+          "id": 17825,
+          "name": "Shawn Levy"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Ryan Reynolds",
+          "character": "Guy"
+        },
+        {
+          "name": "Jodie Comer",
+          "character": "Millie Rusk / Molotovgirl"
+        },
+        {
+          "name": "Lil Rel Howery",
+          "character": "Buddy"
+        },
+        {
+          "name": "Joe Keery",
+          "character": "Keys"
+        },
+        {
+          "name": "Utkarsh Ambudkar",
+          "character": "Mouser"
+        },
+        {
+          "name": "Taika Waititi",
+          "character": "Antwan"
+        },
+        {
+          "name": "Channing Tatum",
+          "character": "Revenjamin Buttons"
+        },
+        {
+          "name": "Aaron W Reed",
+          "character": "Dude"
+        }
+      ],
+      "trailer": "KHGQDwxyvDE",
+      "watch": {
+        "link": "https://www.themoviedb.org/movie/550988-free-guy/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Disney Plus",
+            "logo": "https://image.tmdb.org/t/p/w92/5eZ872CghnHFLB1j8grszbrx0dx.png"
+          },
+          {
+            "name": "Timvision",
+            "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+          }
+        ],
+        "rent": [
+          {
+            "name": "Apple TV Store",
+            "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+          },
+          {
+            "name": "Timvision",
+            "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+          },
+          {
+            "name": "Rakuten TV",
+            "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+          },
+          {
+            "name": "Amazon Video",
+            "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+          }
+        ],
+        "buy": [
+          {
+            "name": "Apple TV Store",
+            "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+          },
+          {
+            "name": "Timvision",
+            "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+          },
+          {
+            "name": "Rakuten TV",
+            "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+          },
+          {
+            "name": "Amazon Video",
+            "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+          }
+        ]
+      }
+    },
+    "fetchedAt": "2026-12-18T10:34:17.946Z"
+  },
   "fronte del porto|elia kazan 1954": {
     "value": {
       "tmdbId": 654,
@@ -35180,6 +35291,117 @@
       }
     },
     "fetchedAt": "2026-10-30T08:47:26.541Z"
+  },
+  "shang chi e la leggenda dei dieci anelli|destin daniel cretton 2021": {
+    "value": {
+      "tmdbId": 566525,
+      "title": "Shang-Chi e la leggenda dei dieci anelli",
+      "overview": "Xu Shang-Chi è il figlio di un potente criminale cinese. Cresciuto in un complesso isolato dal resto del mondo, è stato addestrato nelle arti marziali e ha sviluppato abilità senza precedenti. Si è però lasciato il passato alle spalle trasferendosi a San Francisco. Ben presto, il padre e la sua associazione lo costringeranno a fare i conti con chi è e con l'eredità che si porta appresso.",
+      "overviewLang": "it",
+      "tagline": "Una nuova legenda Marvel è sorta.",
+      "originalTitle": "Shang-Chi and the Legend of the Ten Rings",
+      "genres": [
+        "Azione",
+        "Avventura",
+        "Fantasy"
+      ],
+      "runtime": 132,
+      "released": "2021-09-01",
+      "vote": 7.5,
+      "votes": 11128,
+      "poster": "https://image.tmdb.org/t/p/w500/rhW4Uo7iVdAf2wgAjpIgkkObBE8.jpg",
+      "directors": [
+        {
+          "id": 1144604,
+          "name": "Destin Daniel Cretton"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Simu Liu",
+          "character": "Shaun / Shang-Chi"
+        },
+        {
+          "name": "Tony Leung Chiu-wai",
+          "character": "Xu Wenwu"
+        },
+        {
+          "name": "Awkwafina",
+          "character": "Katy"
+        },
+        {
+          "name": "Ben Kingsley",
+          "character": "Trevor Slattery"
+        },
+        {
+          "name": "张梦儿",
+          "character": "Xialing"
+        },
+        {
+          "name": "Fala Chen",
+          "character": "Li"
+        },
+        {
+          "name": "Michelle Yeoh",
+          "character": "Ying Nan"
+        },
+        {
+          "name": "Yuen Wah",
+          "character": "Master Guang Bo"
+        }
+      ],
+      "trailer": "siWoO_0LSxM",
+      "watch": {
+        "link": "https://www.themoviedb.org/movie/566525-shang-chi-and-the-legend-of-the-ten-rings/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Disney Plus",
+            "logo": "https://image.tmdb.org/t/p/w92/5eZ872CghnHFLB1j8grszbrx0dx.png"
+          },
+          {
+            "name": "Timvision",
+            "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+          }
+        ],
+        "rent": [
+          {
+            "name": "Apple TV Store",
+            "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+          },
+          {
+            "name": "Timvision",
+            "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+          },
+          {
+            "name": "Rakuten TV",
+            "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+          },
+          {
+            "name": "Amazon Video",
+            "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+          }
+        ],
+        "buy": [
+          {
+            "name": "Apple TV Store",
+            "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+          },
+          {
+            "name": "Timvision",
+            "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+          },
+          {
+            "name": "Rakuten TV",
+            "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+          },
+          {
+            "name": "Amazon Video",
+            "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+          }
+        ]
+      }
+    },
+    "fetchedAt": "2026-12-18T10:34:17.991Z"
   },
   "shaun vita da pecora operazione z u c c a|steve cox": {
     "value": {

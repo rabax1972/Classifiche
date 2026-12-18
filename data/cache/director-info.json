@@ -7077,6 +7077,89 @@
     },
     "fetchedAt": "2026-10-17T09:36:01.934Z"
   },
+  "destin daniel cretton": {
+    "value": {
+      "tmdbId": 1144604,
+      "wiki": {
+        "lang": "it",
+        "title": "Destin Daniel Cretton",
+        "url": "https://it.wikipedia.org/wiki/Destin_Daniel_Cretton",
+        "extract": "Destin Daniel Cretton (Haiku, 23 novembre 1978) è un regista, sceneggiatore, produttore cinematografico e montatore statunitense."
+      },
+      "bio": null,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Destin_Daniel_Cretton_by_Gage_Skidmore.jpg/500px-Destin_Daniel_Cretton_by_Gage_Skidmore.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Destin_Daniel_Cretton_by_Gage_Skidmore.jpg",
+        "author": "Gage Skidmore",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "tmdbPhoto": null,
+      "films": [
+        {
+          "id": 1210043,
+          "title": "Naruto",
+          "year": null
+        },
+        {
+          "id": 1737233,
+          "title": "Shang-Chi 2",
+          "year": null
+        },
+        {
+          "id": 1767843,
+          "title": "Untitled Hawaii Five-0 Film",
+          "year": null
+        },
+        {
+          "id": 969681,
+          "title": "Spider-Man: Brand New Day",
+          "year": "2026"
+        },
+        {
+          "id": 566525,
+          "title": "Shang-Chi e la leggenda dei dieci anelli",
+          "year": "2021"
+        },
+        {
+          "id": 522212,
+          "title": "Il diritto di opporsi",
+          "year": "2019"
+        },
+        {
+          "id": 336000,
+          "title": "Il castello di vetro",
+          "year": "2017"
+        },
+        {
+          "id": 169813,
+          "title": "Short Term 12",
+          "year": "2013"
+        },
+        {
+          "id": 84283,
+          "title": "I Am Not a Hipster",
+          "year": "2013"
+        },
+        {
+          "id": 125507,
+          "title": "Short Term 12",
+          "year": "2008"
+        },
+        {
+          "id": 710719,
+          "title": "Deacon's Mondays",
+          "year": "2007"
+        },
+        {
+          "id": 167551,
+          "title": "Drakmar: A Vassal's Journey",
+          "year": "2006"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-18T10:34:18.438Z"
+  },
   "domingo gonzalez": {
     "value": {
       "tmdbId": 1739102,
