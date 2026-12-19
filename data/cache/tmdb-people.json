@@ -415,6 +415,10 @@
     "value": "Mysskin",
     "fetchedAt": "2026-12-03T03:56:59.205Z"
   },
+  "movie:1213643": {
+    "value": "Eif Rivera",
+    "fetchedAt": "2026-12-19T10:03:07.481Z"
+  },
   "movie:1214130": {
     "value": "Steve Hudson",
     "fetchedAt": "2026-10-14T04:45:57.729Z"
@@ -974,6 +978,10 @@
   "movie:1393929": {
     "value": "Ben Sottak",
     "fetchedAt": "2026-10-17T04:42:34.193Z"
+  },
+  "movie:1393964": {
+    "value": "Michael Marantz",
+    "fetchedAt": "2026-12-19T10:03:07.792Z"
   },
   "movie:1394740": {
     "value": "최국희",
@@ -1835,6 +1843,10 @@
     "value": "Murat Dündar",
     "fetchedAt": "2026-10-18T17:54:25.634Z"
   },
+  "movie:1619544": {
+    "value": "Álex de la Iglesia",
+    "fetchedAt": "2026-12-19T10:03:07.374Z"
+  },
   "movie:1620080": {
     "value": "Kristoffer Rus",
     "fetchedAt": "2026-10-12T07:24:55.546Z"
@@ -2335,6 +2347,10 @@
     "value": null,
     "fetchedAt": "2026-10-26T04:48:34.808Z"
   },
+  "movie:1783597": {
+    "value": "Alberto Nicco, Andrea D'Eredità",
+    "fetchedAt": "2026-12-19T10:03:06.170Z"
+  },
   "movie:1788814": {
     "value": "Guia Zapponi",
     "fetchedAt": "2026-10-24T04:43:00.811Z"
@@ -2487,6 +2503,10 @@
     "value": "Jason B. Bergh",
     "fetchedAt": "2026-11-16T12:48:59.743Z"
   },
+  "movie:1822888": {
+    "value": "Dallas Jenkins",
+    "fetchedAt": "2026-12-19T10:03:07.586Z"
+  },
   "movie:1823449": {
     "value": null,
     "fetchedAt": "2026-11-27T13:54:14.074Z"
@@ -2558,6 +2578,10 @@
   "movie:1876373": {
     "value": null,
     "fetchedAt": "2026-12-13T19:07:44.913Z"
+  },
+  "movie:1884240": {
+    "value": "Michael Su",
+    "fetchedAt": "2026-12-19T10:03:07.675Z"
   },
   "movie:1891": {
     "value": "Irvin Kershner",
@@ -2847,6 +2871,10 @@
     "value": "Barry Levinson",
     "fetchedAt": "2026-11-29T13:27:55.399Z"
   },
+  "movie:38580": {
+    "value": "Roger Allers",
+    "fetchedAt": "2026-12-19T10:03:06.569Z"
+  },
   "movie:387": {
     "value": "Wolfgang Petersen",
     "fetchedAt": "2026-10-18T17:55:09.543Z"
@@ -3082,6 +3110,10 @@
   "movie:582": {
     "value": "Florian Henckel von Donnersmarck",
     "fetchedAt": "2026-10-18T17:54:32.580Z"
+  },
+  "movie:5825": {
+    "value": "Jeremiah S. Chechik",
+    "fetchedAt": "2026-12-19T10:03:06.670Z"
   },
   "movie:585": {
     "value": "Pete Docter",
@@ -5519,6 +5551,10 @@
     "value": "정종연",
     "fetchedAt": "2026-11-17T13:29:33.827Z"
   },
+  "tv:342511": {
+    "value": null,
+    "fetchedAt": "2026-12-19T10:03:08.386Z"
+  },
   "tv:342646": {
     "value": null,
     "fetchedAt": "2026-11-20T12:54:54.076Z"
@@ -5551,6 +5587,10 @@
     "value": "Naglaa Al Hedeny",
     "fetchedAt": "2026-12-04T05:14:58.812Z"
   },
+  "tv:344510": {
+    "value": null,
+    "fetchedAt": "2026-12-19T10:03:08.284Z"
+  },
   "tv:345187": {
     "value": "Yunus Ozan Korkut",
     "fetchedAt": "2026-12-18T10:33:30.714Z"
@@ -5567,9 +5607,17 @@
     "value": "Gooseworx",
     "fetchedAt": "2026-12-12T19:40:32.320Z"
   },
+  "tv:345777": {
+    "value": null,
+    "fetchedAt": "2026-12-19T10:03:08.482Z"
+  },
   "tv:345796": {
     "value": null,
     "fetchedAt": "2026-12-16T15:24:22.831Z"
+  },
+  "tv:346145": {
+    "value": "علي كاكولي, عبدالله السيف",
+    "fetchedAt": "2026-12-19T10:03:08.177Z"
   },
   "tv:37606": {
     "value": "Ben Bocquelet",

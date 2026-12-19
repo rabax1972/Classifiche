@@ -4351,6 +4351,34 @@
     },
     "fetchedAt": "2026-10-19T04:48:51.886Z"
   },
+  "jim dauterive": {
+    "value": {
+      "tmdbId": 1229349,
+      "wiki": {
+        "lang": "en",
+        "title": "Jim Dauterive",
+        "url": "https://en.wikipedia.org/wiki/Jim_Dauterive",
+        "extract": "James Thomas Dauterive (; born June 22, 1957) is an American animation producer and writer, widely known for his work on King of the Hill (1997–2010) and Bob's Burgers (2011–present)."
+      },
+      "bio": null,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Jim_Dauterive_by_Gage_Skidmore.jpg/500px-Jim_Dauterive_by_Gage_Skidmore.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Jim_Dauterive_by_Gage_Skidmore.jpg",
+        "author": "Gage Skidmore",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "tmdbPhoto": null,
+      "series": [
+        {
+          "id": 32726,
+          "title": "Bob's Burgers",
+          "year": "2011"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-19T10:04:18.440Z"
+  },
   "joan ganz cooney": {
     "value": {
       "tmdbId": 1103687,
@@ -5428,6 +5456,59 @@
       ]
     },
     "fetchedAt": "2026-10-17T12:50:04.665Z"
+  },
+  "loren bouchard": {
+    "value": {
+      "tmdbId": 1230593,
+      "wiki": {
+        "lang": "it",
+        "title": "Loren Bouchard",
+        "url": "https://it.wikipedia.org/wiki/Loren_Bouchard",
+        "extract": "Loren Hal Bouchard (New York, 10 ottobre 1969) è un animatore, scrittore, produttore televisivo, regista e compositore statunitense.\n\nÈ noto per essere il creatore di varie serie animate per adulti tra cui Bob's Burgers, Lucy, the Daughter of the Devil e Central Park. Inoltre è il co-creatore di Home Movies insieme a Brendon Small, oltre a lavorare come produttore esecutivo per The Great North."
+      },
+      "bio": null,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Loren_Bouchard_by_Gage_Skidmore_3.jpg/500px-Loren_Bouchard_by_Gage_Skidmore_3.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Loren_Bouchard_by_Gage_Skidmore_3.jpg",
+        "author": "Gage Skidmore",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "tmdbPhoto": null,
+      "series": [
+        {
+          "id": 344696,
+          "title": "Untitled Loren Bouchard/Hulu Animated Series",
+          "year": null
+        },
+        {
+          "id": 98198,
+          "title": "Central Park",
+          "year": "2020"
+        },
+        {
+          "id": 32726,
+          "title": "Bob's Burgers",
+          "year": "2011"
+        },
+        {
+          "id": 2980,
+          "title": "Lucy, the Daughter of the Devil",
+          "year": "2005"
+        },
+        {
+          "id": 8778,
+          "title": "Saddle Rash",
+          "year": "2002"
+        },
+        {
+          "id": 2274,
+          "title": "Home Movies",
+          "year": "1999"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-19T10:04:19.365Z"
   },
   "luiz villaca": {
     "value": {
