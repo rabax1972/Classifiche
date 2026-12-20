@@ -2124,6 +2124,20 @@
     },
     "fetchedAt": "2026-12-03T03:58:18.622Z"
   },
+  "catharina maura": {
+    "value": {
+      "wiki": {
+        "lang": "en",
+        "title": "Catharina Maura",
+        "url": "https://en.wikipedia.org/wiki/Catharina_Maura",
+        "extract": "Catharina Maura is a Dutch author who writes contemporary romance books."
+      },
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/catharina-maura/1548075981",
+      "died": null
+    },
+    "fetchedAt": "2026-12-20T10:09:39.292Z"
+  },
   "catherine bilson": {
     "value": {
       "wiki": null,
@@ -2549,6 +2563,15 @@
       "died": 2026
     },
     "fetchedAt": "2026-11-20T12:56:22.767Z"
+  },
+  "cristian perfumo": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/cristian-perfumo/470190730",
+      "died": null
+    },
+    "fetchedAt": "2026-12-20T10:09:39.292Z"
   },
   "cristina caboni": {
     "value": {
@@ -9481,6 +9504,15 @@
     },
     "fetchedAt": "2026-10-17T09:03:31.749Z"
   },
+  "renee rose": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": null,
+      "died": null
+    },
+    "fetchedAt": "2026-12-20T10:09:39.292Z"
+  },
   "renzo piano": {
     "value": {
       "wiki": null,
@@ -11057,6 +11089,15 @@
     },
     "fetchedAt": "2026-10-29T04:59:24.841Z"
   },
+  "vanessa vale": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": null,
+      "died": null
+    },
+    "fetchedAt": "2026-12-20T10:09:39.292Z"
+  },
   "vasco brondi": {
     "value": {
       "wiki": {
@@ -11119,6 +11160,15 @@
       "died": null
     },
     "fetchedAt": "2026-12-16T00:24:06.133Z"
+  },
+  "victor diamandis": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/victor-diamandis/1739596417",
+      "died": null
+    },
+    "fetchedAt": "2026-12-20T10:09:39.292Z"
   },
   "victor hugo": {
     "value": {
