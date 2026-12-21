@@ -343,6 +343,26 @@
     },
     "fetchedAt": "2026-10-17T09:03:31.748Z"
   },
+  "alec ross": {
+    "value": {
+      "wiki": {
+        "lang": "en",
+        "title": "Alec Ross (author)",
+        "url": "https://en.wikipedia.org/wiki/Alec_Ross_(author)",
+        "extract": "Alec Ross (born November 30, 1971) is an American author, technology policy analyst, and educator.\n\nRoss was Senior Advisor for Innovation to Secretary of State Hillary Clinton for the duration of her term as Secretary of State. After leaving the Department of State in 2013 he joined the School of International and Public Affairs, Columbia University as a Senior Fellow. Ross subsequently became a visiting fellow at Johns Hopkins University. Ross is currently a distinguished adjunct professor at the University of Bologna Business School and a board partner at Amplo.\n\nRoss is the author of two books, The Industries of the Future and The Raging 2020s: Companies, Countries, People – and the Fight for Our Future."
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Alec_Ross%2C_state_dept.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File:Alec_Ross,_state_dept.jpg",
+        "author": "U.S. Federal Government",
+        "license": "Public domain",
+        "licenseUrl": null
+      },
+      "appleUrl": "https://books.apple.com/it/artist/alec-ross/974979323",
+      "died": null
+    },
+    "fetchedAt": "2026-12-21T11:50:14.810Z"
+  },
   "alejandro guillermo roemmers": {
     "value": {
       "wiki": null,
@@ -6368,6 +6388,15 @@
       "died": null
     },
     "fetchedAt": "2026-10-17T09:03:31.748Z"
+  },
+  "karl deisseroth": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/karl-deisseroth/412520445",
+      "died": null
+    },
+    "fetchedAt": "2026-12-21T11:50:14.810Z"
   },
   "karl marx": {
     "value": {

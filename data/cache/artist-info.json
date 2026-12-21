@@ -721,6 +721,25 @@
     },
     "fetchedAt": "2026-10-17T07:57:29.776Z"
   },
+  "ella fitzgerald": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Ella Fitzgerald",
+        "url": "https://it.wikipedia.org/wiki/Ella_Fitzgerald",
+        "extract": "Ella Jane Fitzgerald (Newport News, 25 aprile 1917 – Beverly Hills, 15 giugno 1996) è stata una cantante statunitense.\n\nSoprannominata Queen of Jazz e The First Lady of Song, è considerata una delle migliori e più influenti cantanti jazz della storia. Nel corso della sua carriera ha vinto 14 Grammy. Era dotata di un potente strumento vocale, vantando un'estensione di più di tre ottave.\n\nElla Fitzgerald è stata attiva per 59 anni e ha venduto circa 40 milioni di copie della sua settantina di album."
+      },
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Ella_Fitzgerald_%28Gottlieb_02871%29.jpg/500px-Ella_Fitzgerald_%28Gottlieb_02871%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Ella_Fitzgerald_(Gottlieb_02871).jpg",
+        "author": "William P. Gottlieb",
+        "license": "Public domain",
+        "licenseUrl": null
+      },
+      "appleUrl": "https://music.apple.com/it/artist/ella-fitzgerald/73568"
+    },
+    "fetchedAt": "2026-12-21T11:50:03.175Z"
+  },
   "elodie": {
     "value": {
       "wiki": {

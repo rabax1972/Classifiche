@@ -1538,6 +1538,69 @@
     },
     "fetchedAt": "2026-10-17T12:50:19.596Z"
   },
+  "clyde phillips": {
+    "value": {
+      "tmdbId": 1212409,
+      "wiki": {
+        "lang": "en",
+        "title": "Clyde Phillips (writer)",
+        "url": "https://en.wikipedia.org/wiki/Clyde_Phillips_(writer)",
+        "extract": "Clyde B. Phillips is an American film producer, television writer, television producer, and novelist."
+      },
+      "bio": null,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Clyde_Phillips_at_53rd_Saturn_Awards_2026.jpg/500px-Clyde_Phillips_at_53rd_Saturn_Awards_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Clyde_Phillips_at_53rd_Saturn_Awards_2026.jpg",
+        "author": "Kevin Paul",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "tmdbPhoto": null,
+      "series": [
+        {
+          "id": 259909,
+          "title": "Dexter: Resurrection",
+          "year": "2025"
+        },
+        {
+          "id": 219937,
+          "title": "Dexter: Original Sin",
+          "year": "2024"
+        },
+        {
+          "id": 131927,
+          "title": "Dexter: New Blood",
+          "year": "2021"
+        },
+        {
+          "id": 66316,
+          "title": "Feed the Beast",
+          "year": "2016"
+        },
+        {
+          "id": 3159,
+          "title": "Get Real",
+          "year": "1999"
+        },
+        {
+          "id": 1076,
+          "title": "Susan",
+          "year": "1996"
+        },
+        {
+          "id": 3089,
+          "title": "Parker Lewis Can't Lose",
+          "year": "1990"
+        },
+        {
+          "id": 23621,
+          "title": "Police Story",
+          "year": "1988"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-21T12:03:06.811Z"
+  },
   "courtney kemp agboh": {
     "value": {
       "tmdbId": 1224562,

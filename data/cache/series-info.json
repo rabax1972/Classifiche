@@ -5758,6 +5758,128 @@
     },
     "fetchedAt": "2026-10-31T05:00:26.642Z"
   },
+  "dexter resurrection|clyde phillips 2025": {
+    "value": {
+      "tmdbId": 259909,
+      "title": "Dexter: Resurrection",
+      "overview": "Dexter Morgan si risveglia dal coma e scopre che Harrison se n'è andato senza lasciare traccia. Rendendosi conto del peso di ciò che ha fatto passare a suo figlio, Dexter parte per New York City, determinato a trovarlo e sistemare le cose. Ma la chiusura dei conti non sarà facile. Quando Angel Batista della Metro Division di Miami arriva con delle domande, Dexter si rende conto che il suo passato lo sta raggiungendo velocemente. Mentre padre e figlio affrontano le proprie oscurità nella città che non dorme mai, si rendono presto conto di essere più coinvolti di quanto avessero mai immaginato – e che l'unica via d'uscita è insieme.",
+      "overviewLang": "it",
+      "tagline": "È vivo e sta dando il massimo...",
+      "originalTitle": null,
+      "genres": [
+        "Crime",
+        "Dramma",
+        "Mistero"
+      ],
+      "episodeRuntime": 53,
+      "firstAired": "2025-07-13",
+      "lastAired": "2026-12-20",
+      "status": "Returning Series",
+      "seasons": 2,
+      "episodes": 20,
+      "seasonList": [
+        {
+          "n": 1,
+          "name": "Stagione 1",
+          "date": "2025-07-13",
+          "episodes": 10
+        },
+        {
+          "n": 2,
+          "name": "Stagione 2",
+          "date": "2026-11-01",
+          "episodes": 10
+        },
+        {
+          "n": 0,
+          "name": "Speciali",
+          "date": "2026-02-17",
+          "episodes": 3
+        }
+      ],
+      "nextEpisode": {
+        "date": "2026-12-27",
+        "season": 2,
+        "episode": 9
+      },
+      "networks": [
+        "Paramount+ with Showtime"
+      ],
+      "vote": 8.5,
+      "votes": 836,
+      "poster": "https://image.tmdb.org/t/p/w500/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
+      "creators": [
+        {
+          "id": 1212409,
+          "name": "Clyde Phillips"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Michael C. Hall",
+          "character": "Dexter Morgan"
+        },
+        {
+          "name": "Uma Thurman",
+          "character": "Charley Brown"
+        },
+        {
+          "name": "Jack Alcott",
+          "character": "Harrison Morgan"
+        },
+        {
+          "name": "David Zayas",
+          "character": "Angel Batista"
+        },
+        {
+          "name": "Dan Stevens",
+          "character": "The Five Borough Killer"
+        },
+        {
+          "name": "Bokeem Woodbine",
+          "character": "Captain Mixon"
+        },
+        {
+          "name": "Ntare Guma Mbaho Mwine",
+          "character": "Blessing Kamara"
+        },
+        {
+          "name": "Kadia Saraf",
+          "character": "Claudette Wallace"
+        }
+      ],
+      "trailer": "84o1Q6fB20k",
+      "watch": {
+        "link": "https://www.themoviedb.org/tv/259909-dexter-resurrection/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Paramount Plus",
+            "logo": "https://image.tmdb.org/t/p/w92/pkx3klJlwW5JdtaulvDx6hDNtch.png"
+          },
+          {
+            "name": "Timvision",
+            "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+          },
+          {
+            "name": "Paramount+ Amazon Channel",
+            "logo": "https://image.tmdb.org/t/p/w92/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png"
+          },
+          {
+            "name": "Paramount Plus Apple TV channel",
+            "logo": "https://image.tmdb.org/t/p/w92/xu4LyKTwasTbta1Z0qWtZG48yZ3.png"
+          }
+        ],
+        "rent": [],
+        "buy": [
+          {
+            "name": "Amazon Video",
+            "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+          }
+        ]
+      }
+    },
+    "fetchedAt": "2026-12-21T12:03:06.193Z"
+  },
   "dexter|james manos jr 2006": {
     "value": {
       "tmdbId": 1405,

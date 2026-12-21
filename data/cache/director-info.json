@@ -25710,6 +25710,49 @@
     },
     "fetchedAt": "2026-11-07T05:05:03.979Z"
   },
+  "tasha smith": {
+    "value": {
+      "tmdbId": 74610,
+      "wiki": {
+        "lang": "it",
+        "title": "Tasha Smith",
+        "url": "https://it.wikipedia.org/wiki/Tasha_Smith",
+        "extract": "Tasha Smith (Camden, 28 febbraio 1971) è un'attrice statunitense."
+      },
+      "bio": null,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Tasha_Smith_2017.jpg/500px-Tasha_Smith_2017.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Tasha_Smith_2017.jpg",
+        "author": "wbls1075nyc",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      },
+      "tmdbPhoto": null,
+      "films": [
+        {
+          "id": 1738956,
+          "title": "Women Like Us",
+          "year": null
+        },
+        {
+          "id": 1559982,
+          "title": "Give Me Some Sugah",
+          "year": "2026"
+        },
+        {
+          "id": 473290,
+          "title": "When Love Kills: The Falicia Blakely Story",
+          "year": "2017"
+        },
+        {
+          "id": 898836,
+          "title": "Boxed in",
+          "year": "2015"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-21T11:50:15.712Z"
+  },
   "tazbah chavez": {
     "value": {
       "tmdbId": 2521383,

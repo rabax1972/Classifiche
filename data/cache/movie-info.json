@@ -11900,6 +11900,77 @@
     },
     "fetchedAt": "2026-10-30T08:47:26.760Z"
   },
+  "give me some sugah|tasha smith 2026": {
+    "value": {
+      "tmdbId": 1559982,
+      "title": "Give Me Some Sugah",
+      "overview": "In Give Me Some Sugah, ispirato all'incredibile storia vera di Lenore Lindsey, una scoperta sconvolgente spinge la proprietaria di una pasticceria di Chicago a recuperare il tempo perduto, rimarginare le ferite del passato e trovare un nuovo senso alla vita attraverso miracoli inaspettati.",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": null,
+      "genres": [
+        "Dramma"
+      ],
+      "runtime": 99,
+      "released": "2026-12-16",
+      "vote": 7.7,
+      "votes": 42,
+      "poster": "https://image.tmdb.org/t/p/w500/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
+      "directors": [
+        {
+          "id": 74610,
+          "name": "Tasha Smith"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Taraji P. Henson",
+          "character": "Lenore Lindsey"
+        },
+        {
+          "name": "Joey Bada$$",
+          "character": "Vamarr Hunter"
+        },
+        {
+          "name": "Aunjanue Ellis-Taylor",
+          "character": "Angie"
+        },
+        {
+          "name": "Russell Hornsby",
+          "character": "Robert"
+        },
+        {
+          "name": "Tasha Smith",
+          "character": "Toni"
+        },
+        {
+          "name": "DeVon Franklin",
+          "character": "Eric Johnson"
+        },
+        {
+          "name": "Alexis Louder",
+          "character": "Monique"
+        },
+        {
+          "name": "Semaj Prather",
+          "character": "Mayson"
+        }
+      ],
+      "trailer": "Sl9-8c0vkkM",
+      "watch": {
+        "link": "https://www.themoviedb.org/movie/1559982-give-me-some-sugah/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          }
+        ],
+        "rent": [],
+        "buy": []
+      }
+    },
+    "fetchedAt": "2026-12-21T11:50:15.348Z"
+  },
   "gli spietati|clint eastwood 1992": {
     "value": {
       "tmdbId": 33,

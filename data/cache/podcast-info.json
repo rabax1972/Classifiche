@@ -3,47 +3,47 @@
     "value": {
       "appleUrl": "https://podcasts.apple.com/it/podcast/2024/id290890570",
       "genres": [
-        "News"
+        "Tecnologia"
       ],
       "episodes": 31,
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/bd/78/27/bd782768-5312-20e0-6d58-6622176d9ed2/mza_14040079663532570953.jpg/600x600bb.jpg",
-      "feedUrl": "https://backr24.ilsole24ore.com/podcast/2024.xml",
-      "description": "Le tecnologie sono ovunque: nel nostro ufficio e in cucina, nell&rsquo;automobile e a scuola. Cambiano il modo di viaggiare e lavorare, di ascoltare la musica e di telefonare. Le usiamo per giocare, per divertirci, per conoscere. E sono le tecnologie a determinare le grandi variabili su cui si basa la vita: gli approvvigionamenti di energia, la cura della salute, la coltivazione del cibo. La velocit&agrave; con cui si sviluppano &egrave; esponenziale, inquietante e affascinante. Per questo 2024 si espande, allarga i suoi e i vostri orizzonti, per parlare del presente e guardare al futuro. Tre le grandi aree di contenuti: i nuovi prodotti hi-tech di largo consumo, il mondo dei video giochi, le novit&agrave; tecnologiche che stanno cambiando il mondo.",
-      "website": "https://www.radio24.ilsole24ore.com/programmi/2024",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/0c/00/bb/0c00bb8f-3081-f3cf-ad3e-5a49db462c6a/mza_15158479936603973284.jpg/600x600bb.jpg",
+      "feedUrl": "https://feeds.simplecast.com/fzIe0zBv",
+      "description": "Le tecnologie sono ovunque: nel nostro ufficio e in cucina, nell’automobile e a scuola. Cambiano il modo di viaggiare e lavorare, di ascoltare la musica e di telefonare. Le usiamo per giocare, per divertirci, per conoscere. E sono le tecnologie a determinare le grandi variabili su cui si basa la vita: gli approvvigionamenti di energia, la cura della salute, la coltivazione del cibo. La velocità con cui si sviluppano è esponenziale, inquietante e affascinante. Per questo 2024 si espande, allarga i suoi e i vostri orizzonti, per parlare del presente e guardare al futuro. Tre le grandi aree di contenuti: i nuovi prodotti hi-tech di largo consumo, il mondo dei video giochi, le novità tecnologiche che stanno cambiando il mondo.",
+      "website": "https://2024.simplecast.com",
       "latest": [
+        {
+          "title": "I pericoli dell’AI - Guida assistita - AI e privacy in azienda",
+          "date": "2026-12-18",
+          "seconds": 4111,
+          "url": "https://2024.simplecast.com/episodes/puntata-del-18-12-2026-c6IewMAb"
+        },
         {
           "title": "Muse - Euro digitale - AI e stampa 3D",
           "date": "2026-12-11",
-          "seconds": null,
-          "url": "https://podcast-radio24.ilsole24ore.com/radio24_audio/2026/261211-2024.mp3?awCollectionId=2024&awEpisodeId=261211-2024"
+          "seconds": 3901,
+          "url": "https://2024.simplecast.com/episodes/puntata-del-11-12-2026-HUyCHghH"
         },
         {
           "title": "Crittografia a rischio - GenAI fra modelli chiusi o aperti",
           "date": "2026-12-04",
-          "seconds": null,
-          "url": "https://podcast-radio24.ilsole24ore.com/radio24_audio/2026/261204-2024.mp3?awCollectionId=2024&awEpisodeId=261204-2024"
+          "seconds": 3927,
+          "url": "https://2024.simplecast.com/episodes/puntata-del-04-12-2026-qwewx2zY"
         },
         {
           "title": "Quantum Act – Dati e robot – ChipsIT",
           "date": "2026-11-27",
-          "seconds": null,
-          "url": "https://podcast-radio24.ilsole24ore.com/radio24_audio/2026/261127-2024.mp3?awCollectionId=2024&awEpisodeId=261127-2024"
+          "seconds": 3682,
+          "url": "https://2024.simplecast.com/episodes/puntata-del-27-11-2026-9KWzF6Of"
         },
         {
           "title": "Starship - GTA VI - AI e ritorno dell’investimento",
           "date": "2026-11-20",
-          "seconds": null,
-          "url": "https://podcast-radio24.ilsole24ore.com/radio24_audio/2026/261120-2024.mp3?awCollectionId=2024&awEpisodeId=261120-2024"
-        },
-        {
-          "title": "Nvidia Spark - Mercato PC - Sicurezza quantistica",
-          "date": "2026-11-13",
-          "seconds": null,
-          "url": "https://podcast-radio24.ilsole24ore.com/radio24_audio/2026/261113-2024.mp3?awCollectionId=2024&awEpisodeId=261113-2024"
+          "seconds": 4175,
+          "url": "https://2024.simplecast.com/episodes/puntata-del-20-11-2026-9QuZQQpv"
         }
       ]
     },
-    "fetchedAt": "2026-12-13T19:08:55.088Z"
+    "fetchedAt": "2026-12-21T12:03:34.242Z"
   },
   "podcast:24 mattino": {
     "value": {
@@ -90,6 +90,54 @@
       ]
     },
     "fetchedAt": "2026-12-17T10:58:48.909Z"
+  },
+  "podcast:actually": {
+    "value": {
+      "appleUrl": "https://podcasts.apple.com/it/podcast/actually/id1516817035",
+      "genres": [
+        "Notizie di tecnologia",
+        "News",
+        "Tecnologia"
+      ],
+      "episodes": 589,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/e4/5b/1b/e45b1b1b-ba45-6122-4210-9d56c72b907b/mza_13101311386068929468.jpg/600x600bb.jpg",
+      "feedUrl": "https://feeds.megaphone.fm/ISM7167031904",
+      "description": "Il mondo non è mai stato così complesso, connesso e tecnologico. Actually è il podcast in cui Riccardo Haupt, CEO di Chora e Will, e Riccardo Bassetto, Head of Operations, parlano dei grandi cambiamenti che stanno stravolgendo il mondo, attraverso le voci e le storie di chi questo cambiamento lo sta vivendo da dentro.\nSeguici anche su Instagram @will_ita",
+      "website": "https://www.spreaker.com/show/actually",
+      "latest": [
+        {
+          "title": "Perché i DATA CENTER fanno così PAURA? - con Rodolfo Bigolin",
+          "date": "2026-12-21",
+          "seconds": 2436,
+          "url": null
+        },
+        {
+          "title": "Abbiamo eletto la PERSONA DELL'ANNO della TECNOLOGIA",
+          "date": "2026-12-19",
+          "seconds": 2764,
+          "url": null
+        },
+        {
+          "title": "Giovanni Clementoni: L’azienda ITALIANA da 36 MILIONI di giochi all’anno",
+          "date": "2026-12-16",
+          "seconds": 3194,
+          "url": null
+        },
+        {
+          "title": "Claudio Domenicali: Come DUCATI ha conquistato la MotoGP",
+          "date": "2026-12-14",
+          "seconds": 3923,
+          "url": null
+        },
+        {
+          "title": "Si può essere TECNO-OTTIMISTI e di SINISTRA?",
+          "date": "2026-12-12",
+          "seconds": 2501,
+          "url": null
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-21T12:03:40.254Z"
   },
   "podcast:alessandro barbero podcast": {
     "value": {
@@ -430,7 +478,7 @@
         }
       ]
     },
-    "fetchedAt": "2026-12-13T19:09:05.287Z"
+    "fetchedAt": "2026-12-21T12:03:18.308Z"
   },
   "podcast:brandy": {
     "value": {
@@ -441,45 +489,94 @@
         "News",
         "News - Affari"
       ],
-      "episodes": 1274,
+      "episodes": 1280,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/9b/f1/11/9bf111f8-7be3-6684-3c48-003048fbdb10/mza_11891032912529896347.jpg/600x600bb.jpg",
       "feedUrl": "https://feeds.megaphone.fm/brandy",
       "description": "Brandy! Ogni settimana dal lunedì al venerdì un distillato di fatti curiosi dal magico mondo del marketing e del business in generale.\nMax Corona, già autore di Storie di Brand, ti porterà ogni mattina in un viaggio alla scoperta di tutte quelle invenzioni dimenticate che ci circondano, magici avventurieri nel mondo del marketing, campagne pubblicitarie e curiosi approfondimenti.\nChi ha inventato il divano letto? Quali sono le campagne pubblicitarie più famose della storia? Perché in Thailandia TUTTI odiano la Pepsi? Questo e molto altro nel tuo bicchiere di Brandy quotidiano.\n.\nQuesto podcast fa parte dell'universo di VOIS. Per scoprire di più, segui @vois.fm su Instagram o visita il sito https://vois.fm/\n—\n📩 Per Collaborazioni o Sponsorship: sales@vois.fm",
       "website": null,
       "latest": [
         {
-          "title": "Bud Light up for whatever",
-          "date": "2026-12-11",
-          "seconds": 521,
+          "title": "L'inganno della cadrega",
+          "date": "2026-12-21",
+          "seconds": 677,
           "url": null
         },
         {
-          "title": "L'assurda storia di Harrods",
-          "date": "2026-12-10",
-          "seconds": 831,
+          "title": "Columbia VS terrapiattisti",
+          "date": "2026-12-18",
+          "seconds": 702,
           "url": null
         },
         {
-          "title": "Ferrari, il potere di dire no",
-          "date": "2026-12-09",
-          "seconds": 573,
+          "title": "Il negozio che ha inventato il NATALE",
+          "date": "2026-12-17",
+          "seconds": 542,
           "url": null
         },
         {
-          "title": "La discutibile storia del Joystick",
-          "date": "2026-12-07",
-          "seconds": 401,
+          "title": "La parola dell'anno",
+          "date": "2026-12-16",
+          "seconds": 800,
           "url": null
         },
         {
-          "title": "La peggiore pubblicità di LG",
-          "date": "2026-12-04",
-          "seconds": 530,
+          "title": "La fine di bitcoin?",
+          "date": "2026-12-15",
+          "seconds": 1012,
           "url": null
         }
       ]
     },
-    "fetchedAt": "2026-12-13T19:09:26.344Z"
+    "fetchedAt": "2026-12-21T12:03:58.226Z"
+  },
+  "podcast:casa perfetta": {
+    "value": {
+      "appleUrl": "https://podcasts.apple.com/it/podcast/casa-perfetta/id1786398287",
+      "genres": [
+        "Casa e giardinaggio",
+        "Tempo libero",
+        "Cultura e società",
+        "Località e viaggi"
+      ],
+      "episodes": 27,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/4e/bc/d7/4ebcd72f-9da9-548c-e26d-20906ac45c7c/mza_7014419647690711396.jpg/600x600bb.jpg",
+      "feedUrl": "https://feeds.megaphone.fm/casaperfetta",
+      "description": "Gianluca Torre, l’agente immobiliare più conosciuto della tv, apre le porte di Casa Perfetta, il primo podcast in cui personalità del mondo dello spettacolo racconteranno le loro case, ma anche le loro storie. Parquet o resina? Muri total white o carta da parati? Funzionalità o estetica? In ogni puntata, Gianluca proverà a scoprire di più sulla vita dei suoi ospiti dimostrando quanto le case somiglino a chi le vive più di quanto si possa immaginare. Che experience! Una produzione Dopcast.",
+      "website": null,
+      "latest": [
+        {
+          "title": "FRANCESCA MANZINI - La fissa per i letti",
+          "date": "2026-12-21",
+          "seconds": 1915,
+          "url": null
+        },
+        {
+          "title": "FULVIO MARINO - Chi comanda in cucina?",
+          "date": "2026-12-14",
+          "seconds": 2154,
+          "url": null
+        },
+        {
+          "title": "NEFFA - L’acustica perfetta si trova sempre in bagno",
+          "date": "2026-12-07",
+          "seconds": 2198,
+          "url": null
+        },
+        {
+          "title": "MELISSA SATTA - Occhio alle ispezioni!",
+          "date": "2026-11-30",
+          "seconds": 1992,
+          "url": null
+        },
+        {
+          "title": "AWED - Le dimensioni contano?",
+          "date": "2026-11-23",
+          "seconds": 2610,
+          "url": null
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-21T12:03:15.813Z"
   },
   "podcast:casa zagato": {
     "value": {
@@ -726,85 +823,38 @@
       "website": "https://www.patreon.com/cosemoltoumane?fan_landing=true",
       "latest": [
         {
-          "title": "2398 - Birra! Le ALE",
-          "date": "2026-12-12",
-          "seconds": 431,
+          "title": "2406 - I sali che rianimano: esistono davvero?",
+          "date": "2026-12-21",
+          "seconds": 404,
           "url": null
         },
         {
-          "title": "2397 - Chi paga veramente l'AI?",
-          "date": "2026-12-11",
-          "seconds": 631,
+          "title": "2405 - Birre: la IPA",
+          "date": "2026-12-20",
+          "seconds": 579,
           "url": null
         },
         {
-          "title": "2396 - Il nome SCOTCH",
-          "date": "2026-12-09",
-          "seconds": 414,
+          "title": "2404 - Il Plan Continuation Bias",
+          "date": "2026-12-19",
+          "seconds": 576,
           "url": null
         },
         {
-          "title": "2395 - Come i distributori riconoscono le monete",
-          "date": "2026-12-09",
-          "seconds": 522,
+          "title": "2403 - Toponimi strani: Cocquio-Trevisago",
+          "date": "2026-12-18",
+          "seconds": 300,
           "url": null
         },
         {
-          "title": "2394 - Tagliare la testa al toro!",
-          "date": "2026-12-08",
-          "seconds": 422,
+          "title": "2402 - I calibri delle armi sono a caso?",
+          "date": "2026-12-16",
+          "seconds": 435,
           "url": null
         }
       ]
     },
-    "fetchedAt": "2026-12-13T19:08:59.501Z"
-  },
-  "podcast:crime e comedy": {
-    "value": {
-      "appleUrl": "https://podcasts.apple.com/it/podcast/crime-comedy/id1542508909",
-      "genres": [
-        "True crime",
-        "Umorismo"
-      ],
-      "episodes": 375,
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/10/0c/f4/100cf4e5-a0a3-ac67-c024-e085a4f287dc/mza_7498123032788726818.jpg/600x600bb.jpg",
-      "feedUrl": "https://feeds.megaphone.fm/crimeandcomedy",
-      "description": "Due comici, appassionati di Crime e Serial Killer, hanno deciso di parlarne seriamente... o quasi: Marco Champier e Clara Campi parlano dei casi di True Crime più sorprendenti, dei Serial Killer più efferati e di altre cose divertenti.\nOgni domenica mattina una nuova puntata del Podcast, così potete cominciare la giornata di slancio e fare colazione con i baiocchi mentre ascoltate parlare di morti ammazzati.\nPatreon: https://www.patreon.com/crimeandcomedy\nSpotify: https://spoti.fi/3aNw5GE\nTwitch: https://www.twitch.tv/crimeandcomedy\nApple Podcast: https://apple.co/3dZxD2g\nAmazon Music: https://amzn.to/3nxSVHb\nGoogle Podcast: https://bit.ly/3eznngc\nTelegram: https://t.me/crimeandcomedy\nSito: https://www.crimeandcomedy.it\n—\nQuesto podcast fa parte dell'universo di VOIS. Per scoprire di più, segui @vois.fm su Instagram o visita il sito https://vois.fm/\n—\n📩 Per Collaborazioni o Sponsorship: sales@vois.fm",
-      "website": "https://crimeandcomedy.it",
-      "latest": [
-        {
-          "title": "Danielle Kerr - Kill Bill (Stevenson) - 234",
-          "date": "2026-12-13",
-          "seconds": 3482,
-          "url": null
-        },
-        {
-          "title": "Nicole Johnson - L'Orrore dell'Indifferenza Generale - 233",
-          "date": "2026-12-06",
-          "seconds": 3240,
-          "url": null
-        },
-        {
-          "title": "Franklin Delano Floyd - La Ragazza nella Foto - 232",
-          "date": "2026-11-29",
-          "seconds": 10504,
-          "url": null
-        },
-        {
-          "title": "Kimberly Kessler - Una, Nessuna, Diciotto! - 231",
-          "date": "2026-11-22",
-          "seconds": 7200,
-          "url": null
-        },
-        {
-          "title": "Travis Lewis - Omicidi in Casa Snowden - 230",
-          "date": "2026-11-15",
-          "seconds": 6282,
-          "url": null
-        }
-      ]
-    },
-    "fetchedAt": "2026-12-13T19:09:08.364Z"
+    "fetchedAt": "2026-12-21T12:03:31.338Z"
   },
   "podcast:de core": {
     "value": {
@@ -993,53 +1043,6 @@
     },
     "fetchedAt": "2026-12-19T10:05:15.104Z"
   },
-  "podcast:democracy": {
-    "value": {
-      "appleUrl": "https://podcasts.apple.com/it/podcast/democracy-noi-siamo-politica/id6828918982",
-      "genres": [
-        "Cultura e società",
-        "Governo"
-      ],
-      "episodes": 32,
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/3e/79/3e/3e793e97-3293-f18c-8360-a8208c7f386d/mza_5516374211580419187.jpg/600x600bb.jpg",
-      "feedUrl": "https://feeds.megaphone.fm/BCS5341846304",
-      "description": "Che cosa succede quando il rapporto tra cittadini e potere comincia a incrinarsi? Come si difende la democrazia quando il confronto lascia spazio allo scontro e alla legge del più forte? E quanto conta ancora la nostra voce nelle decisioni di chi governa?\nDemocracy è il podcast di Chora Media in cui Andrea Malaguti parte dalle notizie e dalle storie dell'attualità per raccontare il rapporto tra noi cittadini e chi esercita il potere. Un patto sempre più fragile, in Italia e nel mondo, che riguarda i nostri diritti e le nostre libertà.\nIn ogni puntata Malaguti affronta un tema diverso, si rivolge a chi esercita il potere e pone domande sulle scelte che riguardano la vita di tutti noi. L'obiettivo è capire che cosa sta cambiando nelle nostre democrazie e come possiamo difenderle, senza rinunciare al confronto con chi non la pensa come noi.\nPerché la democrazia è un patto che abbiamo bisogno di difendere e ripensare, continuando a farci domande e ad ascoltarci. Anche quando non siamo d'accordo.\nDemocracy. Noi siamo politica è un podcast di Chora Media condotto da Andrea Malaguti\nCREDITS\nDEMOCRACY è un podcast di Chora News prodotto da Chora Media.\nÈ scritto da Andrea Malaguti.",
-      "website": null,
-      "latest": [
-        {
-          "title": "Così le guerre contemporanee fanno a pezzi i civili",
-          "date": "2026-12-11",
-          "seconds": 674,
-          "url": null
-        },
-        {
-          "title": "Sostiene D’Alema",
-          "date": "2026-12-10",
-          "seconds": 674,
-          "url": null
-        },
-        {
-          "title": "Il futuro nero delle nuove generazioni",
-          "date": "2026-12-09",
-          "seconds": 696,
-          "url": null
-        },
-        {
-          "title": "Il senso del giornalismo e l’orrore di Haiti",
-          "date": "2026-12-04",
-          "seconds": 653,
-          "url": null
-        },
-        {
-          "title": "Perché dei 12 milioni di caregiver non importa a nessuno",
-          "date": "2026-12-03",
-          "seconds": 682,
-          "url": null
-        }
-      ]
-    },
-    "fetchedAt": "2026-12-13T19:09:11.744Z"
-  },
   "podcast:dentro il caso": {
     "value": {
       "appleUrl": "https://podcasts.apple.com/it/podcast/dentro-il-caso/id1816664859",
@@ -1085,53 +1088,6 @@
       ]
     },
     "fetchedAt": "2026-12-19T10:05:45.094Z"
-  },
-  "podcast:dentro il mistero": {
-    "value": {
-      "appleUrl": "https://podcasts.apple.com/it/podcast/dentro-il-mistero/id1823679448",
-      "genres": [
-        "True crime",
-        "Storia"
-      ],
-      "episodes": 58,
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/2f/cd/2a/2fcd2a18-63bb-c96c-6808-cd7efc606572/mza_378064537378505191.jpg/600x600bb.jpg",
-      "feedUrl": "https://feeds.megaphone.fm/MNTHA1677259258",
-      "description": "Un podcast di giornalismo investigativo (o true crime, se preferite) che non si limita a raccontare una storia, ma compie un'analisi di ciò che è successo. Scomponendo e ricomponendo i pezzi, le verità, le possibilità, le psicologie, per cercare una risposta a ciò che accadde, per entrare dentro il mistero.\nForse hai paura di diventare una vittima. Forse hai paura di diventare un assassino. Quello che troverai qui sono tutte le risposte possibili al perché alcuni lo divennero.\nSenza dimenticare questo: che non avremo mai tutte le risposte.\n\"Dentro il mistero\" esce ogni due settimane, di sabato, per la precisione alle 7 di mattina.\nFabio Sanvitale è un giornalista investigativo, criminologo, scrittore di true crime e docente.\nPer contatti: dentroilmistero@hotmail.com YouTube\nLinkedinInstagramFacebook\nSubstack“Dentro il Mistero” ha finalità informative, giornalistiche, di intrattenimento e viene realizzato nell'esercizio del diritto di cronaca e critica tutelato dall'art. 21 della Costituzione.",
-      "website": "https://www.spreaker.com/podcast/dentro-il-mistero--6661956",
-      "latest": [
-        {
-          "title": "Oki. La terza vittima di Danilo Restivo?",
-          "date": "2026-12-12",
-          "seconds": 1857,
-          "url": null
-        },
-        {
-          "title": "Monica Busetto. Un clamoroso errore giudiziario.",
-          "date": "2026-12-05",
-          "seconds": 2696,
-          "url": null
-        },
-        {
-          "title": "Gli hotel del crimine.",
-          "date": "2026-11-28",
-          "seconds": 1919,
-          "url": null
-        },
-        {
-          "title": "Arnaldo Graziosi. Il mistero della stanza 22.",
-          "date": "2026-11-21",
-          "seconds": 1967,
-          "url": null
-        },
-        {
-          "title": "I fidanzati di Policoro. Non è un omicidio.",
-          "date": "2026-11-14",
-          "seconds": 3425,
-          "url": null
-        }
-      ]
-    },
-    "fetchedAt": "2026-12-13T19:09:02.402Z"
   },
   "podcast:di nuovo barbero": {
     "value": {
@@ -1426,53 +1382,6 @@
     },
     "fetchedAt": "2026-12-14T20:55:07.600Z"
   },
-  "podcast:flush it con turbopaolo": {
-    "value": {
-      "appleUrl": "https://podcasts.apple.com/it/podcast/flush-it-con-turbopaolo/id6819215801",
-      "genres": [
-        "Umorismo: interviste",
-        "Umorismo"
-      ],
-      "episodes": 7,
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/be/7e/6a/be7e6a14-e6f2-a6fa-cf70-73ee906cbdf0/mza_5143835871051845733.jpeg/600x600bb.jpg",
-      "feedUrl": "https://feeds.megaphone.fm/MNTHA1532214562",
-      "description": "Tutti i giorni qualcuno ci spiega come vivere meglio. Consigli non richiesti, trend fastidiosi, formule magiche, gadget inutili.\nMa ci serve davvero tutto questo? Forse è il momento di tirare lo sciacquone. Vi presentiamo Flush it, il nuovo video podcast prodotto da Vois in collaborazione con Geberit, in cui Turbopaolo e i suoi ospiti decidono cosa merita di restare a galla e cosa invece va giù per il tubo.\nOgni puntata è un bivio continuo: scelte drastiche, quiz, qualche approfondimento e tanta ironia, il tutto nel Geberit Experience Center, la location più adatta per parlare di sciacquoni.\nDal 7 Ottobre ore 12:30 è disponibile il primo episodio, su YouTube, Spotify e su tutte le piattaforme podcast.",
-      "website": "https://www.geberit.it/landingpages/per-un-bagno-migliore/?gad_source=1&gad_campaignid=24116718921&gbraid=0AAAAAqtOs84ESuZ5xogklN8xeHddrPLRM&gclid=CjwKCAjwrP3VBhBbEiwAnaqpQzXFxIP2CafoKKrLugh-SkdXzW6wt6WfcGpo3U4Z98s9P_Ok1w6X1xoCWLAQAvD_BwE#section-migliore-per-te",
-      "latest": [
-        {
-          "title": "Quanti lavabi ci sono nella casa perfetta? | con Lorenzo Magni",
-          "date": "2026-11-11",
-          "seconds": 1518,
-          "url": null
-        },
-        {
-          "title": "Pesi, cardio e sonno: quali abitudini ti fanno vivere più a lungo? | con Giacomo Spazzini",
-          "date": "2026-11-04",
-          "seconds": 1087,
-          "url": null
-        },
-        {
-          "title": "Design: bello o funzionale? | con Breccia",
-          "date": "2026-10-28",
-          "seconds": 1230,
-          "url": null
-        },
-        {
-          "title": "Hyrox, buone abitudini e allenamento: cosa funziona davvero | con Silvia Fascians",
-          "date": "2026-10-21",
-          "seconds": 1451,
-          "url": null
-        },
-        {
-          "title": "Ci serve davvero tutta questa tecnologia? Con Otto Climan",
-          "date": "2026-10-14",
-          "seconds": 1521,
-          "url": null
-        }
-      ]
-    },
-    "fetchedAt": "2026-12-13T19:09:23.384Z"
-  },
   "podcast:focus economia": {
     "value": {
       "appleUrl": "https://podcasts.apple.com/it/podcast/focus-economia/id291685321",
@@ -1526,14 +1435,14 @@
       "genres": [
         "Narrativa"
       ],
-      "episodes": 59,
+      "episodes": 61,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/38/c9/7d/38c97d3b-b8b4-cce2-a022-d1de082d9958/mza_15644050176641938132.jpeg/600x600bb.jpg",
       "feedUrl": null,
       "description": null,
       "website": null,
       "latest": []
     },
-    "fetchedAt": "2026-12-13T19:08:50.433Z"
+    "fetchedAt": "2026-12-21T12:03:49.562Z"
   },
   "podcast:fuori dal buio": {
     "value": {
@@ -2049,7 +1958,7 @@
         }
       ]
     },
-    "fetchedAt": "2026-12-13T19:09:32.480Z"
+    "fetchedAt": "2026-12-21T12:03:55.121Z"
   },
   "podcast:la vertigine": {
     "value": {
@@ -2957,12 +2866,18 @@
       "genres": [
         "True crime"
       ],
-      "episodes": 53,
+      "episodes": 54,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/1b/3c/e6/1b3ce69e-426e-1d50-a179-58ced31c0bec/mza_12287945269406338971.jpg/600x600bb.jpg",
       "feedUrl": "https://anchor.fm/s/10209254c/podcast/rss",
       "description": "Partners in True Crime è il podcast in cui Elisa racconta a Edoardo i casi e le storie più sconvolgenti, mentre lui reagisce e commenta senza filtri.\nUn viaggio tra misteri e colpi di scena * particolarmente scioccanti * attraverso le dinamiche di una coppia che condivide la passione per il True crime.\nDue venerdì al mese un nuovo episodio",
       "website": "https://www.youtube.com/@partnersintruecrime",
       "latest": [
+        {
+          "title": "\"CHI C'È IN CASA NOSTRA?\" L'INQUIETANTE STORIA DELLA FAMIGLIA BOWEN | EP. 42",
+          "date": "2026-12-18",
+          "seconds": 2656,
+          "url": "https://podcasters.spotify.com/pod/show/partnersintruecrime/episodes/CHI-C-IN-CASA-NOSTRA--LINQUIETANTE-STORIA-DELLA-FAMIGLIA-BOWEN--EP--42-e3ubtos"
+        },
         {
           "title": "SCOMPARSI NEL NULLA: | EP. 41",
           "date": "2026-12-04",
@@ -2986,16 +2901,10 @@
           "date": "2026-10-23",
           "seconds": 2742,
           "url": "https://podcasters.spotify.com/pod/show/partnersintruecrime/episodes/RUTH-THALA-QUANTO-VALE-LA-TUA-VERIT--EP-38-e3qtjj9"
-        },
-        {
-          "title": "LA MAESTRA CHE HA SCONVOLTO L'AMERICA | EP. 37",
-          "date": "2026-10-09",
-          "seconds": 3454,
-          "url": "https://podcasters.spotify.com/pod/show/partnersintruecrime/episodes/LA-MAESTRA-CHE-HA-SCONVOLTO-LAMERICA--EP--37-e3q34q1"
         }
       ]
     },
-    "fetchedAt": "2026-12-13T19:08:47.605Z"
+    "fetchedAt": "2026-12-21T12:03:21.622Z"
   },
   "podcast:passa dal bsmt": {
     "value": {
@@ -3004,45 +2913,45 @@
         "Cultura e società",
         "Musica"
       ],
-      "episodes": 765,
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/80/2b/e8/802be832-1862-6a38-1b4f-3b819ab53dfa/mza_394471813939632872.jpg/600x600bb.jpg",
+      "episodes": 772,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/d2/2e/95/d22e956e-e431-3c28-9b60-cead705abb95/mza_813790897856106938.jpg/600x600bb.jpg",
       "feedUrl": "https://feeds.megaphone.fm/BSMT6291075949",
       "description": "BSMT è un progetto nato per raccontare storie di ispirazione, punti di vista originali e conversazioni che lasciano il segno. Diversi format, un’unica visione: creare connessioni vere, attraverso le parole e i luoghi.\nPassa Dal BSMT è il cuore di tutto: una chiacchierata tra amici, nel Basement di Gianluca Gazzoli. Un luogo creativo dove si incontrano personaggi incredibili, legati da un solo filo conduttore: qualcosa di speciale da condividere. Attualità, sport, musica, spettacolo, scienza, imprenditoria… ogni episodio è un frammento di mondo raccontato a occhi negli occhi. Due nuove puntate ogni settimana, il lunedì e il giovedì.\nParliamone al BSMT prevede due ospiti che, accomunati da un tema filo conduttore dell’intera puntata, si siedono al tavolo insieme a Gianluca Gazzoli. Al centro, l’argomento di discussione dà vita a un dialogo autentico e stimolante arricchito da esperienze, racconti e visioni differenti.\nBSMT On The Map è la sua naturale evoluzione: usciamo dal Basement e andiamo noi a incontrare le persone nei luoghi che le hanno ispirate, formate, definite. Un nuovo modo di ascoltare e guardare le storie, a partire da chi le ha vissute davvero.",
       "website": "https://podcasters.spotify.com/pod/show/gianluca-gazzoli",
       "latest": [
         {
-          "title": "Raz Degan | IL TRADIMENTO CHE MI HA CAMBIATO LA VITA | Passa dal BSMT S06E22",
-          "date": "2026-12-12",
-          "seconds": 169,
-          "url": "https://open.spotify.com/episode/0463TSxck24J2vI3xKolYH?si=-1NQ-TaHTwSI0gcBmSHQUA&utm_source=copy-link"
-        },
-        {
-          "title": "Raz Degan | LA FILOSOFIA DEL DIGIUNO | Passa Dal BSMT S06E22",
-          "date": "2026-12-11",
-          "seconds": 168,
-          "url": "https://open.spotify.com/episode/0463TSxck24J2vI3xKolYH?si=-1NQ-TaHTwSI0gcBmSHQUA&utm_source=copy-link"
-        },
-        {
-          "title": "RAZ DEGAN | Da icona degli anni '90 a una favela di LIMA | Passa Dal BSMT S06E22",
-          "date": "2026-12-10",
-          "seconds": 8099,
+          "title": "FERZAN ÖZPETEK | Nessuno voleva il mio primo FILM | Passa dal BSMT S06E24",
+          "date": "2026-12-21",
+          "seconds": 6616,
           "url": null
         },
         {
-          "title": "Valentino Rossi e Giorgio Terruzzi | AFFRONTARE LA SCOMPARSA DEL SIC | Parliamone al BSMT S01E01",
-          "date": "2026-12-09",
-          "seconds": 182,
-          "url": "https://open.spotify.com/episode/29sfgcq5jJqlctgOGL7b2O?si=tuzlmDX9TgukNKfLgKPkrA&utm_source=copy-link"
+          "title": "Manuel Locatelli | IL PRIMO GIORNO ALLA JUVENTUS | Passa dal BSMT S06E24 Highlights",
+          "date": "2026-12-19",
+          "seconds": 192,
+          "url": "https://open.spotify.com/episode/3tyYmURhdCVEaJYBgbi5wy?si=juKQ4C0bQ5al7VOm7L7Q9g&utm_source=copy-link"
         },
         {
-          "title": "Valentino Rossi e Giorgio Terruzzi | ENTRARE NELLA STORIA | Parliamone al BSMT S01E01",
-          "date": "2026-12-08",
-          "seconds": 182,
-          "url": "https://open.spotify.com/episode/29sfgcq5jJqlctgOGL7b2O?si=tuzlmDX9TgukNKfLgKPkrA&utm_source=copy-link"
+          "title": "Manuel Locatelli | CAPIRE I PROPRI ERRORI | Passa dal BSMT S06E24 Highlights",
+          "date": "2026-12-18",
+          "seconds": 195,
+          "url": "https://open.spotify.com/episode/3tyYmURhdCVEaJYBgbi5wy?si=juKQ4C0bQ5al7VOm7L7Q9g&utm_source=copy-link"
+        },
+        {
+          "title": "MANUEL LOCATELLI | Sono dovuto crollare per diventare CAPITANO della JUVE ! Passa dal BSMT S06E24",
+          "date": "2026-12-17",
+          "seconds": 6456,
+          "url": null
+        },
+        {
+          "title": "Samurai Jay | BERE DAL PIEDE DI BELÈN | Passa dal BSMT S06E23",
+          "date": "2026-12-16",
+          "seconds": 147,
+          "url": "https://open.spotify.com/episode/2Halus65wdkvUmsxpXg466?si=y7Lw_n5LSoWQJ3orKs8t6g&utm_source=copy-link"
         }
       ]
     },
-    "fetchedAt": "2026-12-13T19:09:17.371Z"
+    "fetchedAt": "2026-12-21T12:03:46.164Z"
   },
   "podcast:phastidio podcast": {
     "value": {
@@ -3052,12 +2961,18 @@
         "News",
         "Politica"
       ],
-      "episodes": 336,
+      "episodes": 337,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/c5/19/a2/c519a21e-782f-808b-758a-f98e16c3b829/mza_7256711836556823119.jpg/600x600bb.jpg",
       "feedUrl": "https://www.spreaker.com/show/4672101/episodes/feed",
       "description": "\"Andrà molto peggio, prima di andare meglio\"\nUn post di Phastidio ma parlato anziché scritto\nDiventa un supporter di questo podcast: https://www.spreaker.com/podcast/phastidio-podcast--4672101/support.",
       "website": "https://phastidio.net",
       "latest": [
+        {
+          "title": "La settimana phastidiosa - 19 dicembre 2026",
+          "date": "2026-12-19",
+          "seconds": 5022,
+          "url": "https://www.spreaker.com/episode/la-settimana-phastidiosa-19-dicembre-2026--77129218"
+        },
         {
           "title": "La settimana phastidiosa - 12 dicembre 2026",
           "date": "2026-12-12",
@@ -3081,16 +2996,10 @@
           "date": "2026-11-21",
           "seconds": 4949,
           "url": "https://www.spreaker.com/episode/la-settimana-phastidiosa-21-novembre-2026--76479036"
-        },
-        {
-          "title": "La settimana phastidiosa - 14 novembre 2026",
-          "date": "2026-11-14",
-          "seconds": 5106,
-          "url": "https://www.spreaker.com/episode/la-settimana-phastidiosa-14-novembre-2026--76335459"
         }
       ]
     },
-    "fetchedAt": "2026-12-13T19:08:56.371Z"
+    "fetchedAt": "2026-12-21T12:03:37.276Z"
   },
   "podcast:pianeta b12": {
     "value": {
@@ -3098,12 +3007,24 @@
       "genres": [
         "Cultura e società"
       ],
-      "episodes": 224,
+      "episodes": 226,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/64/65/1a/64651a98-a1ea-5c0f-0c94-6015800a07cf/mza_16935587137288833016.jpg/600x600bb.jpg",
       "feedUrl": "https://feeds.megaphone.fm/CSRL4666548793",
       "description": "Il progetto Pianeta B12 nasce per trattare la sostenibilità a 360 gradi, coinvolgendo ospiti da diversi ambiti di attività. Ogni settimana viaggeremo insieme ad ospiti d'eccezione per esplorare temi caldi e attuali: ⬦ Etica e diritti umani/animali ⬦ Alimentazione e salute ⬦ Sostenibilità ambientale ⬦ Cultura e stile di vita Non solo dibattiti accesi e riflessioni profonde, ma anche momenti di leggerezza e divertimento.",
       "website": "https://pianetab12.com",
       "latest": [
+        {
+          "title": "Ep.130 - Effetti del Crack: cosa succede dopo la prima dose con Soufian Aghmir e San Patrignano | Pianeta B12",
+          "date": "2026-12-16",
+          "seconds": 7298,
+          "url": null
+        },
+        {
+          "title": "Genitori manipolatori: quanto hanno condizionato la tua vita? con Michele Mezzanotte | Pianeta B12",
+          "date": "2026-12-14",
+          "seconds": 2442,
+          "url": null
+        },
         {
           "title": "Ep. 129 – Faccia a faccia con il Demonio: la sconvolgente storia di Ania Goledzinowska | Pianeta B12",
           "date": "2026-12-09",
@@ -3121,22 +3042,10 @@
           "date": "2026-12-02",
           "seconds": 6512,
           "url": null
-        },
-        {
-          "title": "Se l'IA ci ruberà il lavoro, come ci guadagneremo da vivere? Con Raffaele Gaito | Pianeta B12",
-          "date": "2026-11-30",
-          "seconds": 3804,
-          "url": null
-        },
-        {
-          "title": "Ep.127 – Quando la giustizia condanna un' innocente: la storia incredibile di Monica Busetto con Edoardo Montolli e Max Andreetta | Pianeta B12",
-          "date": "2026-11-25",
-          "seconds": 4802,
-          "url": null
         }
       ]
     },
-    "fetchedAt": "2026-12-13T19:09:20.399Z"
+    "fetchedAt": "2026-12-21T12:03:31.052Z"
   },
   "podcast:poretcast di giacomo poretti": {
     "value": {
@@ -3465,6 +3374,53 @@
     },
     "fetchedAt": "2026-12-19T10:04:57.176Z"
   },
+  "podcast:shelf il posto dei libri": {
+    "value": {
+      "appleUrl": "https://podcasts.apple.com/it/podcast/shelf-il-posto-dei-libri/id1680441411",
+      "genres": [
+        "Libri",
+        "Arte"
+      ],
+      "episodes": 108,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/4b/f8/bf/4bf8bf4e-4c41-4b26-4018-ff2e35c7d4c4/mza_6389215179551681008.jpg/600x600bb.jpg",
+      "feedUrl": "https://www.spreaker.com/show/5823142/episodes/feed",
+      "description": "L'ultimo libro che hai comprato è finito e ora non sai come orientarti tra le mille uscite della settimana e i classici che prima o poi dovresti affrontare?\nShelf è il posto dei libri e anche quello per te.\nOgni settimana una novità editoriale scelta da Alessandro Barbaglia e poi si alterneranno i consigli e le riflessioni di Chiara Sgarbi, Eleonora C. Caruso, Manlio Castagna, Marco Ballarè e Petunia Ollister e l’intervista a un libraio, a uno scrittore o a un protagonista del mondo dell’editoria.\nAlessandro Barbaglia, poeta e libraio, vive a Novara. Ha pubblicato La Locanda dell’Ultima Solitudine, L’Atlante dell’Invisibile, Scacco matto tra le stelle e La verità sul caso Hansel e Gretel, tutti con Mondadori. Si diverte coi podcast e appena può racconta storie che in genere si rivelano vere al 97%.",
+      "website": "https://www.spreaker.com/podcast/shelf-il-posto-dei-libri--5823142",
+      "latest": [
+        {
+          "title": "Libri, mondi, storie | Di classici, avventure e romanzi divertenti con Roberto Mercadini",
+          "date": "2026-12-15",
+          "seconds": 2146,
+          "url": "https://www.spreaker.com/episode/libri-mondi-storie-di-classici-avventure-e-romanzi-divertenti-con-roberto-mercadini--76961733"
+        },
+        {
+          "title": "Ogni storia è una storia d'amore | Di classici, distopie, utopie e altre storie con Julie Demar",
+          "date": "2026-12-08",
+          "seconds": 1851,
+          "url": "https://www.spreaker.com/episode/ogni-storia-e-una-storia-d-amore-di-classici-distopie-utopie-e-altre-storie-con-julie-demar--76621958"
+        },
+        {
+          "title": "L'autore che salva il Natale | Di calcio, TV e altre storie con Cristiano Militello",
+          "date": "2026-12-01",
+          "seconds": 2170,
+          "url": "https://www.spreaker.com/episode/l-autore-che-salva-il-natale-di-calcio-tv-e-altre-storie-con-cristiano-militello--76560943"
+        },
+        {
+          "title": "82. Shelf | L'ultima puntata (o forse no) del 2026, tra audiolibri, Aleph di Borges e Scimmia Sapiens di Malvaldi. Ma SHELF torna presto!",
+          "date": "2026-11-24",
+          "seconds": 2012,
+          "url": "https://www.spreaker.com/episode/82-shelf-l-ultima-puntata-o-forse-no-del-2026-tra-audiolibri-aleph-di-borges-e-scimmia-sapiens-di-malvaldi-ma-shelf-torna-presto--76533968"
+        },
+        {
+          "title": "81. Shelf | Tra Carrie di Stephen King, le novità del 17 novembre e un invito: alzarsi presto con Sandro Campani",
+          "date": "2026-11-17",
+          "seconds": 1919,
+          "url": "https://www.spreaker.com/episode/81-shelf-tra-carrie-di-stephen-king-le-novita-del-17-novembre-e-un-invito-alzarsi-presto-con-sandro-campani--76397924"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-21T12:03:24.439Z"
+  },
   "podcast:sky crime podcast": {
     "value": {
       "appleUrl": "https://podcasts.apple.com/it/podcast/sky-crime-podcast/id1626183517",
@@ -3524,38 +3480,38 @@
       "website": "https://podcast.ilsole24ore.com/serie/start-ADRW1cD",
       "latest": [
         {
-          "title": "Case nel bosco, sommelier del burro e campi di microgermogli",
-          "date": "2026-12-12",
-          "seconds": 765,
-          "url": "https://podcast.ilsole24ore.com/serie/start-ADRW1cD/case-bosco-sommelier-burro-e-campi-microgermogli-AJjJr6iC"
+          "title": "Affitti in stand-by per cedolare, il fondo da 100 euro per i nuovi nati e gli aumenti per i lavoratori negli studi",
+          "date": "2026-12-21",
+          "seconds": 603,
+          "url": "https://podcast.ilsole24ore.com/serie/start-ADRW1cD/affitti-stand-by-cedolare-fondo-100-euro-i-nuovi-nati-e-aumenti-i-lavoratori-studi-AJJeSzqC"
         },
         {
-          "title": "Come funziona l’euro digitale, quando rinnovare l’Isee e come vengono conteggiate le trasferte di lavoro",
-          "date": "2026-12-11",
-          "seconds": 571,
-          "url": "https://podcast.ilsole24ore.com/serie/start-ADRW1cD/come-funziona-l-euro-digitale-quando-rinnovare-l-isee-e-come-vengono-conteggiate-trasferte-lavoro-AJhvdNiC"
+          "title": "La montagna che cura, gioielli da record, arredare con i profumi",
+          "date": "2026-12-19",
+          "seconds": 609,
+          "url": "https://podcast.ilsole24ore.com/serie/start-ADRW1cD/la-montagna-che-cura-gioielli-record-arredare-i-profumi-AJbvl9pC"
         },
         {
-          "title": "Il saldo Imu, le novità del 730 e le nuove risposte dell’Agenzia delle Entrate",
-          "date": "2026-12-10",
-          "seconds": 570,
-          "url": "https://podcast.ilsole24ore.com/serie/start-ADRW1cD/il-saldo-imu-novita-730-e-nuove-risposte-dell-agenzia-entrate-AJZY04gC"
+          "title": "Il caro carburanti non spegne l’auto, risparmi per un italiano su tre, aura parola dell’anno",
+          "date": "2026-12-18",
+          "seconds": 615,
+          "url": "https://podcast.ilsole24ore.com/serie/start-ADRW1cD/il-caro-carburanti-non-spegne-l-auto-risparmi-un-italiano-tre-aura-parola-dell-anno-AJ3NTgpC"
         },
         {
-          "title": "Ristrutturazioni e spese detraibili, gli aiuti per gli studenti fuori sede e le tutele per chi dona un immobile",
-          "date": "2026-12-09",
-          "seconds": 621,
-          "url": "https://podcast.ilsole24ore.com/serie/start-ADRW1cD/ristrutturazioni-e-spese-detraibili-aiuti-gli-studenti-fuori-sede-e-tutele-chi-dona-immobile-AJIaR7fC"
+          "title": "Bonus 300 euro per pensionati, contenziosi sui data center e startup italiane",
+          "date": "2026-12-17",
+          "seconds": 602,
+          "url": "https://podcast.ilsole24ore.com/serie/start-ADRW1cD/bonus-300-euro-pensionati-contenziosi-data-center-e-startup-italiane-AJiKeSoC"
         },
         {
-          "title": "Le auto aziendali più care, la scadenza per chi ha preso la Naspi e i soldi da recuperare dopo una convivenza",
-          "date": "2026-12-08",
-          "seconds": 571,
-          "url": "https://podcast.ilsole24ore.com/serie/start-ADRW1cD/le-auto-aziendali-piu-care-scadenza-chi-ha-preso-naspi-e-soldi-recuperare-una-convivenza-AJEdAveC"
+          "title": "Tesla guida da sola anche in Ue, stop ai licenziamenti con Ai, più italiano per imparare la matematica",
+          "date": "2026-12-16",
+          "seconds": 580,
+          "url": "https://podcast.ilsole24ore.com/serie/start-ADRW1cD/tesla-guida-sola-anche-ue-stop-licenziamenti-ai-piu-italiano-imparare-matematica-AJvCjUnC"
         }
       ]
     },
-    "fetchedAt": "2026-12-13T19:09:14.408Z"
+    "fetchedAt": "2026-12-21T12:03:43.537Z"
   },
   "podcast:storie di brand": {
     "value": {
@@ -3824,38 +3780,38 @@
       "website": "https://www.la7.it/tgla7",
       "latest": [
         {
-          "title": "Edizione ore 13:30 del 13/12/2026 edizione delle 13:30",
-          "date": "2026-12-13",
-          "seconds": 1753,
+          "title": "Edizione ore 7:30 del 21/12/2026 edizione delle 7:30",
+          "date": "2026-12-21",
+          "seconds": 714,
           "url": null
         },
         {
-          "title": "Edizione ore 7:30 del 13/12/2026 edizione delle 7:30",
-          "date": "2026-12-13",
-          "seconds": 733,
+          "title": "Edizione ore 20:00 del 20/12/2026 edizione delle 20:00",
+          "date": "2026-12-20",
+          "seconds": 1966,
           "url": null
         },
         {
-          "title": "Edizione ore 20:00 del 12/12/2026 edizione delle 20:00",
-          "date": "2026-12-12",
-          "seconds": 1983,
+          "title": "Edizione ore 13:30 del 20/12/2026 edizione delle 13:30",
+          "date": "2026-12-20",
+          "seconds": 1803,
           "url": null
         },
         {
-          "title": "Edizione ore 13:30 del 12/12/2026 edizione delle 13:30",
-          "date": "2026-12-12",
-          "seconds": 1897,
+          "title": "Edizione ore 7:30 del 20/12/2026 edizione delle 7:30",
+          "date": "2026-12-20",
+          "seconds": 836,
           "url": null
         },
         {
-          "title": "Edizione ore 7:30 del 12/12/2026 edizione delle 7:30",
-          "date": "2026-12-12",
-          "seconds": 763,
+          "title": "Edizione ore 20:00 del 19/12/2026 edizione delle 20:00",
+          "date": "2026-12-19",
+          "seconds": 1968,
           "url": null
         }
       ]
     },
-    "fetchedAt": "2026-12-13T19:09:29.536Z"
+    "fetchedAt": "2026-12-21T12:03:52.718Z"
   },
   "podcast:the bsmt by gianluca gazzoli": {
     "value": {
