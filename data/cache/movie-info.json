@@ -40659,6 +40659,129 @@
     },
     "fetchedAt": "2026-10-18T09:33:09.814Z"
   },
+  "the wolf of wall street|martin scorsese 2013": {
+    "value": {
+      "tmdbId": 106646,
+      "title": "The Wolf of Wall Street",
+      "overview": "Basato su una storia vera, The Wolf of Wall Street segue l’impressionante ascesa e la caduta di Jordan Belfort (interpretato dal tre volte candidato all’Academy Award® Leonardo DiCaprio), il broker di New York che conquista una fortuna incredibile truffando milioni di investitori. Il film segue la folle cavalcata di Belfort, un giovane “nuovo arrivato” a Wall Street che si trasforma via via in un corrotto manipolatore dei mercati e in un cowboy della Borsa. Avendo conquistato rapidamente una ricchezza enorme, Jordan la utilizza per comprarsi un’infinita gamma di afrodisiaci: donne, cocaina, automobili, la moglie supermodella e una vita leggendaria fatta di aspirazioni e acquisti senza limiti. Ma mentre la società di Belfort, la Stratton Oakmont, è sulla cresta dell’onda e sguazza nella gratificazione edonistica più estrema, la SEC e l’FBI tengono d’occhio il suo impero contrassegnato dagli eccessi.",
+      "overviewLang": "it",
+      "tagline": "Guadagna. Spendi. Festeggia.",
+      "originalTitle": null,
+      "genres": [
+        "Crime",
+        "Dramma",
+        "Commedia"
+      ],
+      "runtime": 180,
+      "released": "2014-01-23",
+      "vote": 8,
+      "votes": 27220,
+      "poster": "https://image.tmdb.org/t/p/w500/hwg3pXw2m4HfRGbyRMIP8laf5Lf.jpg",
+      "directors": [
+        {
+          "id": 1032,
+          "name": "Martin Scorsese"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Leonardo DiCaprio",
+          "character": "Jordan Belfort"
+        },
+        {
+          "name": "Jonah Hill",
+          "character": "Donnie Azoff"
+        },
+        {
+          "name": "Margot Robbie",
+          "character": "Naomi Lapaglia"
+        },
+        {
+          "name": "Matthew McConaughey",
+          "character": "Mark Hanna"
+        },
+        {
+          "name": "Kyle Chandler",
+          "character": "Agent Patrick Denham"
+        },
+        {
+          "name": "Rob Reiner",
+          "character": "Max Belfort"
+        },
+        {
+          "name": "Jon Bernthal",
+          "character": "Brad"
+        },
+        {
+          "name": "Jon Favreau",
+          "character": "Manny Riskin"
+        }
+      ],
+      "trailer": "RWwuqohlMj8",
+      "watch": {
+        "link": "https://www.themoviedb.org/movie/106646-the-wolf-of-wall-street/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Amazon Prime Video",
+            "logo": "https://image.tmdb.org/t/p/w92/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+          },
+          {
+            "name": "Sky Go",
+            "logo": "https://image.tmdb.org/t/p/w92/1Yvl9eP3pmktqChitnFhHJHcBtX.png"
+          },
+          {
+            "name": "Timvision",
+            "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+          },
+          {
+            "name": "Now TV",
+            "logo": "https://image.tmdb.org/t/p/w92/oFAnvlaEW2KT6J7XM0DXjlWqKu9.png"
+          },
+          {
+            "name": "HBO Max Amazon Channel",
+            "logo": "https://image.tmdb.org/t/p/w92/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
+          },
+          {
+            "name": "HBO Max",
+            "logo": "https://image.tmdb.org/t/p/w92/skypuy7SXuugIQeYg0IglmzoKaS.png"
+          },
+          {
+            "name": "Amazon Prime Video with Ads",
+            "logo": "https://image.tmdb.org/t/p/w92/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
+          }
+        ],
+        "rent": [
+          {
+            "name": "Apple TV Store",
+            "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+          },
+          {
+            "name": "Rakuten TV",
+            "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+          },
+          {
+            "name": "Amazon Video",
+            "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+          }
+        ],
+        "buy": [
+          {
+            "name": "Apple TV Store",
+            "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+          },
+          {
+            "name": "Rakuten TV",
+            "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+          },
+          {
+            "name": "Amazon Video",
+            "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+          }
+        ]
+      }
+    },
+    "fetchedAt": "2026-12-22T11:38:51.505Z"
+  },
   "thunderbolts|jake schreier 2025": {
     "value": {
       "tmdbId": 986056,

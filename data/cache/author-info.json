@@ -852,6 +852,26 @@
     },
     "fetchedAt": "2026-10-17T09:03:31.749Z"
   },
+  "andrea bajani": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Andrea Bajani",
+        "url": "https://it.wikipedia.org/wiki/Andrea_Bajani",
+        "extract": "Andrea Bajani (Roma, 16 agosto 1975) è uno scrittore e poeta italiano."
+      },
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Andrea_Bajani_2009_x_Wiki.jpg/500px-Andrea_Bajani_2009_x_Wiki.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Andrea_Bajani_2009_x_Wiki.jpg",
+        "author": "Danielebaj",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "appleUrl": "https://books.apple.com/it/artist/andrea-bajani/468039396",
+      "died": null
+    },
+    "fetchedAt": "2026-12-22T11:38:50.996Z"
+  },
   "andrea frediani": {
     "value": {
       "wiki": {
@@ -3153,6 +3173,15 @@
     },
     "fetchedAt": "2026-10-17T09:03:31.749Z"
   },
+  "edgardo fiorillo": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": null,
+      "died": null
+    },
+    "fetchedAt": "2026-12-22T11:38:50.996Z"
+  },
   "edmondo de amicis": {
     "value": {
       "wiki": {
@@ -3541,6 +3570,15 @@
       "died": null
     },
     "fetchedAt": "2026-12-01T22:43:32.947Z"
+  },
+  "erica s johnson": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/erica-s-johnson/6785306272",
+      "died": null
+    },
+    "fetchedAt": "2026-12-22T11:38:50.996Z"
   },
   "erich fromm": {
     "value": {
@@ -8305,6 +8343,26 @@
     },
     "fetchedAt": "2026-10-28T05:04:00.437Z"
   },
+  "mike michalowicz": {
+    "value": {
+      "wiki": {
+        "lang": "en",
+        "title": "Mike Michalowicz",
+        "url": "https://en.wikipedia.org/wiki/Mike_Michalowicz",
+        "extract": "Michael Michalowicz (/mɪˈkæləwɪts/ mick-AL-ə-wits; born September 19, 1970) is an American business author and entrepreneur. He is the author of nine business books published by Penguin Random House, including All In (2023), Get Different (2021), Profit First (2017), The Pumpkin Plan (2012) and Clockwork Revised & Expanded (2022).\n\nPreviously, he hosted the “Business Rescue” segment for MSNBC’s Your Business, was a small business columnist for The Wall Street Journal, and starred in the reality television program Bailout!."
+      },
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Mike_Michalowicz_Keynoting_at_Entreleadership_-_2024.jpg/500px-Mike_Michalowicz_Keynoting_at_Entreleadership_-_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Mike_Michalowicz_Keynoting_at_Entreleadership_-_2024.jpg",
+        "author": "Mikemichalowicz",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      },
+      "appleUrl": "https://books.apple.com/it/artist/mike-michalowicz/479452223",
+      "died": null
+    },
+    "fetchedAt": "2026-12-22T11:38:50.996Z"
+  },
   "milan kundera": {
     "value": {
       "wiki": {
@@ -9054,6 +9112,20 @@
       "died": null
     },
     "fetchedAt": "2026-12-16T00:24:06.133Z"
+  },
+  "peter cameron": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Peter Cameron",
+        "url": "https://it.wikipedia.org/wiki/Peter_Cameron",
+        "extract": "Peter Cameron (Pompton Plains, 29 novembre 1959) è uno scrittore statunitense."
+      },
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/peter-cameron/295639521",
+      "died": null
+    },
+    "fetchedAt": "2026-12-22T11:38:50.996Z"
   },
   "peter straub": {
     "value": {
@@ -10576,6 +10648,15 @@
       "died": null
     },
     "fetchedAt": "2026-11-02T05:13:11.244Z"
+  },
+  "stefano de bellis": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": null,
+      "died": null
+    },
+    "fetchedAt": "2026-12-22T11:38:50.996Z"
   },
   "stefano vitelli": {
     "value": {
