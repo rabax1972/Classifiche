@@ -4209,6 +4209,15 @@
     },
     "fetchedAt": "2026-10-17T09:03:31.748Z"
   },
+  "fratel lorenzo della risurrezione": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/fratel-lorenzo-della-risurrezione/6812064469",
+      "died": null
+    },
+    "fetchedAt": "2026-12-23T11:29:46.806Z"
+  },
   "freida mcfadden": {
     "value": {
       "wiki": {
@@ -4485,6 +4494,26 @@
       "died": null
     },
     "fetchedAt": "2026-10-17T09:03:31.748Z"
+  },
+  "giancarlo de cataldo": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Giancarlo De Cataldo",
+        "url": "https://it.wikipedia.org/wiki/Giancarlo_De_Cataldo",
+        "extract": "Giancarlo De Cataldo (Taranto, 7 febbraio 1956) è un ex magistrato, scrittore, sceneggiatore e drammaturgo italiano."
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Giancarlo_De_Cataldo_Interview_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File:Giancarlo_De_Cataldo_Interview_(cropped).jpg",
+        "author": "dadevoti",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      },
+      "appleUrl": "https://books.apple.com/it/artist/giancarlo-de-cataldo/426702151",
+      "died": null
+    },
+    "fetchedAt": "2026-12-23T11:29:46.806Z"
   },
   "gianfranco longo": {
     "value": {
@@ -6625,6 +6654,15 @@
       "died": null
     },
     "fetchedAt": "2026-12-07T15:24:15.667Z"
+  },
+  "kye hojo": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/kye-hojo/6797681052",
+      "died": null
+    },
+    "fetchedAt": "2026-12-23T11:29:46.806Z"
   },
   "l f koraline": {
     "value": {

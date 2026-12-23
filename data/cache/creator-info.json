@@ -2902,6 +2902,53 @@
     },
     "fetchedAt": "2026-11-28T13:07:22.551Z"
   },
+  "ece yorenc": {
+    "value": {
+      "tmdbId": 1255442,
+      "wiki": null,
+      "bio": null,
+      "photo": null,
+      "tmdbPhoto": "https://image.tmdb.org/t/p/w300/nMfYm1FJmhEJPNB36FsG9mj0Iqi.jpg",
+      "series": [
+        {
+          "id": 320759,
+          "title": "Hide and See!",
+          "year": "2026"
+        },
+        {
+          "id": 251883,
+          "title": "Thank You, Next",
+          "year": "2024"
+        },
+        {
+          "id": 68848,
+          "title": "BRAVE AND BEAUTIFUL",
+          "year": "2016"
+        },
+        {
+          "id": 61867,
+          "title": "Medcezir",
+          "year": "2013"
+        },
+        {
+          "id": 42099,
+          "title": "Kuzey Güney",
+          "year": "2011"
+        },
+        {
+          "id": 49865,
+          "title": "Aşk Yeniden",
+          "year": "2007"
+        },
+        {
+          "id": 53826,
+          "title": "Zeynep",
+          "year": "2005"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-23T11:30:14.995Z"
+  },
   "elizabeth meriwether": {
     "value": {
       "tmdbId": 513378,
@@ -8536,6 +8583,33 @@
       ]
     },
     "fetchedAt": "2026-12-16T00:24:29.093Z"
+  },
+  "tony schumacher": {
+    "value": {
+      "tmdbId": 3396626,
+      "wiki": {
+        "lang": "en",
+        "title": "Tony Schumacher (English author)",
+        "url": "https://en.wikipedia.org/wiki/Tony_Schumacher_(English_author)",
+        "extract": "Tony Schumacher (born 16 May 1967) is an English actor, novelist, and screenwriter, best known for creating the BBC One police drama The Responder, starring Martin Freeman."
+      },
+      "bio": null,
+      "photo": null,
+      "tmdbPhoto": null,
+      "series": [
+        {
+          "id": 287230,
+          "title": "The Cage",
+          "year": "2026"
+        },
+        {
+          "id": 155346,
+          "title": "The Responder",
+          "year": "2022"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-23T11:30:14.030Z"
   },
   "trey parker": {
     "value": {

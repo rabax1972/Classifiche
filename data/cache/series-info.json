@@ -8839,6 +8839,95 @@
     },
     "fetchedAt": "2026-10-21T04:53:24.986Z"
   },
+  "hide and see|miniserie": {
+    "value": {
+      "tmdbId": 320759,
+      "title": "Hide and See!",
+      "overview": "Un omicidio finisce sulla scrivania di un'audace giornalista, facendo emergere i legami e i segreti sepolti di una sonnolenta cittadina una devastante verità alla volta.",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": "Sonra Gözler Görür",
+      "genres": [
+        "Dramma",
+        "Mistero",
+        "Crime"
+      ],
+      "episodeRuntime": 52,
+      "firstAired": "2026-12-17",
+      "lastAired": "2026-12-17",
+      "status": "Returning Series",
+      "seasons": 1,
+      "episodes": 8,
+      "seasonList": [
+        {
+          "n": 1,
+          "name": "Stagione 1",
+          "date": "2026-12-17",
+          "episodes": 8
+        }
+      ],
+      "nextEpisode": null,
+      "networks": [
+        "Netflix"
+      ],
+      "vote": 6.1,
+      "votes": 7,
+      "poster": "https://image.tmdb.org/t/p/w500/k9SMusl7aw4yLe4n4s58c9pYmTO.jpg",
+      "creators": [
+        {
+          "id": 1255442,
+          "name": "Ece Yörenç"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Şevval Sam",
+          "character": "Ezgi Sezgin"
+        },
+        {
+          "name": "Okan Yalabık",
+          "character": "Orhan"
+        },
+        {
+          "name": "Fırat Çelik",
+          "character": "Cüneyt"
+        },
+        {
+          "name": "Cem Yiğit Üzümoğlu",
+          "character": null
+        },
+        {
+          "name": "Mert Fırat",
+          "character": null
+        },
+        {
+          "name": "Uğur Aslan",
+          "character": null
+        },
+        {
+          "name": "Serkan Keskin",
+          "character": null
+        },
+        {
+          "name": "Başak Daşman",
+          "character": null
+        }
+      ],
+      "trailer": "ZmMReYyT66k",
+      "watch": {
+        "link": "https://www.themoviedb.org/tv/320759-sonra-gozler-gorur/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          }
+        ],
+        "rent": [],
+        "buy": []
+      }
+    },
+    "fetchedAt": "2026-12-23T11:30:11.476Z"
+  },
   "how i met your mother|craig thomas": {
     "value": {
       "tmdbId": 1100,
@@ -22722,6 +22811,90 @@
       }
     },
     "fetchedAt": "2026-11-18T13:13:39.414Z"
+  },
+  "the cage|stagione 2": {
+    "value": {
+      "tmdbId": 287230,
+      "title": "The Cage",
+      "overview": "When Leanne and Matty discover they are both robbing from the safe at the inner-city casino they work in, their lives are set on a collision course; with each other, the local gangster they're stealing from, and the police.",
+      "overviewLang": "en",
+      "tagline": null,
+      "originalTitle": null,
+      "genres": [
+        "Dramma",
+        "Crime"
+      ],
+      "episodeRuntime": 58,
+      "firstAired": "2026-04-26",
+      "lastAired": "2026-05-18",
+      "status": "Canceled",
+      "seasons": 1,
+      "episodes": 5,
+      "seasonList": [
+        {
+          "n": 1,
+          "name": "Stagione 1",
+          "date": "2026-04-26",
+          "episodes": 5
+        },
+        {
+          "n": 0,
+          "name": "Speciali",
+          "date": "2026-05-27",
+          "episodes": 1
+        }
+      ],
+      "nextEpisode": null,
+      "networks": [
+        "BBC One"
+      ],
+      "vote": 7.4,
+      "votes": 15,
+      "poster": "https://image.tmdb.org/t/p/w500/hAcICUwR1wuP4PzGaVWlMVhD50l.jpg",
+      "creators": [
+        {
+          "id": 3396626,
+          "name": "Tony Schumacher"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Sheridan Smith",
+          "character": "Leanne"
+        },
+        {
+          "name": "Michael Socha",
+          "character": "Matty"
+        },
+        {
+          "name": "Geraldine James",
+          "character": "Nancy Packer"
+        },
+        {
+          "name": "Barry Sloane",
+          "character": "Gary Packer"
+        },
+        {
+          "name": "Sophie Mensah",
+          "character": "Fen Ning"
+        },
+        {
+          "name": "Sue Jenkins",
+          "character": "Shelagh"
+        },
+        {
+          "name": "Shaun Mason",
+          "character": "Alan"
+        },
+        {
+          "name": "Louis Emerick",
+          "character": "Paul"
+        }
+      ],
+      "trailer": "kQcWv6d-Q-k",
+      "watch": null
+    },
+    "fetchedAt": "2026-12-23T11:30:11.370Z"
   },
   "the crown|peter morgan 2016": {
     "value": {

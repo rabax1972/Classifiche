@@ -391,6 +391,33 @@
     },
     "fetchedAt": "2026-10-18T17:57:16.705Z"
   },
+  "alberto nicco": {
+    "value": {
+      "tmdbId": 6471933,
+      "wiki": null,
+      "bio": null,
+      "photo": null,
+      "tmdbPhoto": null,
+      "films": [
+        {
+          "id": 1783597,
+          "title": "Eclipse",
+          "year": "2026"
+        },
+        {
+          "id": 1791084,
+          "title": "Jouhatsu",
+          "year": "2026"
+        },
+        {
+          "id": 1791481,
+          "title": "XVI Barre",
+          "year": "2023"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-23T11:29:53.594Z"
+  },
   "alejandro g inarritu": {
     "value": {
       "tmdbId": 223,
@@ -1780,6 +1807,23 @@
     },
     "fetchedAt": "2026-12-16T15:25:14.681Z"
   },
+  "antonia liskova": {
+    "value": {
+      "tmdbId": 35127,
+      "wiki": null,
+      "bio": null,
+      "photo": null,
+      "tmdbPhoto": "https://image.tmdb.org/t/p/w300/uZ2xmUlsdtSZADvOKY3OUMd2TuU.jpg",
+      "films": [
+        {
+          "id": 1632190,
+          "title": "Il mio nemico immaginario",
+          "year": "2026"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-23T11:29:56.536Z"
+  },
   "ashley miller": {
     "value": {
       "tmdbId": 5409972,
@@ -2955,6 +2999,23 @@
       ]
     },
     "fetchedAt": "2026-10-17T09:31:08.950Z"
+  },
+  "brian johnston": {
+    "value": {
+      "tmdbId": 2672337,
+      "wiki": null,
+      "bio": null,
+      "photo": null,
+      "tmdbPhoto": "https://image.tmdb.org/t/p/w300/zGp9iQ0VtnaqSLjm6ADnY8DEcDV.jpg",
+      "films": [
+        {
+          "id": 1385823,
+          "title": "The Champ of Champs",
+          "year": "2019"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-23T11:29:57.569Z"
   },
   "bruce beresford": {
     "value": {
@@ -4572,6 +4633,84 @@
       ]
     },
     "fetchedAt": "2026-11-04T05:15:31.404Z"
+  },
+  "christopher mcquarrie": {
+    "value": {
+      "tmdbId": 9033,
+      "wiki": {
+        "lang": "it",
+        "title": "Christopher McQuarrie",
+        "url": "https://it.wikipedia.org/wiki/Christopher_McQuarrie",
+        "extract": "Christopher McQuarrie (Princeton, 25 ottobre 1968) è uno sceneggiatore, regista e produttore cinematografico statunitense.\n\nÈ stato lo sceneggiatore di molti film del regista Bryan Singer, vincendo nel 1996 l'Oscar alla migliore sceneggiatura originale per I soliti sospetti. È noto anche per aver diretto il quinto, il sesto, il settimo e l’ottavo capitolo della serie cinematografica di Mission: Impossible."
+      },
+      "bio": null,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Christopher_McQuarrie_at_the_2025_Cannes_Film_Festival_05.jpg/500px-Christopher_McQuarrie_at_the_2025_Cannes_Film_Festival_05.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Christopher_McQuarrie_at_the_2025_Cannes_Film_Festival_05.jpg",
+        "author": "Gabriel Hutchinson",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "tmdbPhoto": null,
+      "films": [
+        {
+          "id": 1321757,
+          "title": "Broadsword",
+          "year": null
+        },
+        {
+          "id": 1497665,
+          "title": "The Gauntlet",
+          "year": null
+        },
+        {
+          "id": 1648893,
+          "title": "King Conan",
+          "year": null
+        },
+        {
+          "id": 1680493,
+          "title": "Battlefield",
+          "year": null
+        },
+        {
+          "id": 1802866,
+          "title": "Compassionate Release",
+          "year": "2027"
+        },
+        {
+          "id": 575265,
+          "title": "Mission: Impossible - The Final Reckoning",
+          "year": "2025"
+        },
+        {
+          "id": 575264,
+          "title": "Mission: Impossible - Dead Reckoning Parte uno",
+          "year": "2023"
+        },
+        {
+          "id": 353081,
+          "title": "Mission: Impossible - Fallout",
+          "year": "2018"
+        },
+        {
+          "id": 177677,
+          "title": "Mission: Impossible - Rogue Nation",
+          "year": "2015"
+        },
+        {
+          "id": 75780,
+          "title": "Jack Reacher - La prova decisiva",
+          "year": "2012"
+        },
+        {
+          "id": 1619,
+          "title": "Le vie della violenza",
+          "year": "2000"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-23T11:29:58.572Z"
   },
   "christopher miller": {
     "value": {
@@ -6910,6 +7049,79 @@
       ]
     },
     "fetchedAt": "2026-10-29T04:59:28.817Z"
+  },
+  "dean deblois": {
+    "value": {
+      "tmdbId": 69797,
+      "wiki": {
+        "lang": "it",
+        "title": "Dean DeBlois",
+        "url": "https://it.wikipedia.org/wiki/Dean_DeBlois",
+        "extract": "Dean DeBlois (Brockville, 7 giugno 1970) è un regista, sceneggiatore e produttore cinematografico canadese, attivo nel campo dell'animazione.\n\nHa ottenuto una nomination ai Premi Oscar 2011 nella categoria miglior film d'animazione, insieme a Chris Sanders, per Dragon Trainer. Ha inoltre diretto i seguiti Dragon Trainer 2 (2014) , Dragon Trainer - Il mondo nascosto (2019) e il remake del primo film nel 2025. Nel 2011 ha vinto gli Annie Awards per la regia e la sceneggiatura. Tra gli altri suoi lavori vi è Lilo & Stitch (2002), candidato all'Oscar al miglior film d'animazione nel 2003."
+      },
+      "bio": null,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Dean_DeBlois%2C_2014_WonderCon-3.jpg/500px-Dean_DeBlois%2C_2014_WonderCon-3.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Dean_DeBlois,_2014_WonderCon-3.jpg",
+        "author": "Gage Skidmore",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "tmdbPhoto": null,
+      "films": [
+        {
+          "id": 1458319,
+          "title": "Dragon Trainer 2",
+          "year": "2027"
+        },
+        {
+          "id": 1087192,
+          "title": "Dragon Trainer",
+          "year": "2025"
+        },
+        {
+          "id": 965749,
+          "title": "Tíu",
+          "year": "2022"
+        },
+        {
+          "id": 166428,
+          "title": "Dragon Trainer - Il mondo nascosto",
+          "year": "2019"
+        },
+        {
+          "id": 82702,
+          "title": "Dragon Trainer 2",
+          "year": "2014"
+        },
+        {
+          "id": 91964,
+          "title": "Jónsi - Go Live",
+          "year": "2010"
+        },
+        {
+          "id": 80449,
+          "title": "Jónsi: Go Quiet",
+          "year": "2010"
+        },
+        {
+          "id": 10191,
+          "title": "Dragon Trainer",
+          "year": "2010"
+        },
+        {
+          "id": 14793,
+          "title": "Heima",
+          "year": "2007"
+        },
+        {
+          "id": 11544,
+          "title": "Lilo & Stitch",
+          "year": "2002"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-23T11:29:59.608Z"
   },
   "delbert mann": {
     "value": {
@@ -11163,6 +11375,89 @@
     },
     "fetchedAt": "2026-10-18T17:57:09.396Z"
   },
+  "jake kasdan": {
+    "value": {
+      "tmdbId": 51851,
+      "wiki": {
+        "lang": "it",
+        "title": "Jake Kasdan",
+        "url": "https://it.wikipedia.org/wiki/Jake_Kasdan",
+        "extract": "Jacob Kasdan, detto Jake (Detroit, 28 ottobre 1974), è un regista, sceneggiatore e produttore cinematografico statunitense."
+      },
+      "bio": null,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Jake_Kasdan.jpg/500px-Jake_Kasdan.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Jake_Kasdan.jpg",
+        "author": "Genevieve719",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      },
+      "tmdbPhoto": null,
+      "films": [
+        {
+          "id": 553040,
+          "title": "John Henry and the Statesmen",
+          "year": null
+        },
+        {
+          "id": 1380817,
+          "title": "Untitled Jake Kasdan LEGO Flim",
+          "year": null
+        },
+        {
+          "id": 1260649,
+          "title": "Jumanji: Open World",
+          "year": "2026"
+        },
+        {
+          "id": 845781,
+          "title": "Uno Rosso",
+          "year": "2024"
+        },
+        {
+          "id": 512200,
+          "title": "Jumanji - The Next Level",
+          "year": "2019"
+        },
+        {
+          "id": 353486,
+          "title": "Jumanji: Benvenuti nella giungla",
+          "year": "2017"
+        },
+        {
+          "id": 225886,
+          "title": "Sex Tape - Finiti in rete",
+          "year": "2014"
+        },
+        {
+          "id": 52449,
+          "title": "Bad Teacher - Una cattiva maestra",
+          "year": "2011"
+        },
+        {
+          "id": 6575,
+          "title": "Walk Hard - La storia di Dewey Cox",
+          "year": "2007"
+        },
+        {
+          "id": 17320,
+          "title": "The TV Set",
+          "year": "2007"
+        },
+        {
+          "id": 11857,
+          "title": "Orange County",
+          "year": "2002"
+        },
+        {
+          "id": 16148,
+          "title": "Zero Effect",
+          "year": "1998"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-23T11:29:49.670Z"
+  },
   "jake schreier": {
     "value": {
       "tmdbId": 836732,
@@ -14758,6 +15053,39 @@
     },
     "fetchedAt": "2026-10-24T04:44:08.165Z"
   },
+  "kasia smutniak": {
+    "value": {
+      "tmdbId": 120832,
+      "wiki": {
+        "lang": "it",
+        "title": "Kasia Smutniak",
+        "url": "https://it.wikipedia.org/wiki/Kasia_Smutniak",
+        "extract": "Katarzyna Anna Smutniak, detta Kasia (pron. polacca: [ˈkaɕa ˈsmutɲak]; Piła, 13 agosto 1979), è un'attrice, regista ed ex modella polacca naturalizzata italiana."
+      },
+      "bio": null,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Kasia_Smutniak_2018.jpg/500px-Kasia_Smutniak_2018.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Kasia_Smutniak_2018.jpg",
+        "author": "Pietro Luca Cassarino",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "tmdbPhoto": null,
+      "films": [
+        {
+          "id": 1729904,
+          "title": "Mustang",
+          "year": "2026"
+        },
+        {
+          "id": 1156632,
+          "title": "Mur",
+          "year": "2023"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-23T11:29:55.629Z"
+  },
   "kathryn bigelow": {
     "value": {
       "tmdbId": 14392,
@@ -16300,6 +16628,89 @@
     },
     "fetchedAt": "2026-10-18T17:57:19.863Z"
   },
+  "luca miniero": {
+    "value": {
+      "tmdbId": 223693,
+      "wiki": {
+        "lang": "it",
+        "title": "Luca Miniero",
+        "url": "https://it.wikipedia.org/wiki/Luca_Miniero",
+        "extract": "Luca Miniero (Napoli, 17 gennaio 1967) è un regista e sceneggiatore italiano."
+      },
+      "bio": null,
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Luca_Miniero%2C_2016.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File:Luca_Miniero,_2016.jpg",
+        "author": "Original: Mounir echchaoui / Derivative work: Danyele",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "tmdbPhoto": null,
+      "films": [
+        {
+          "id": 1544129,
+          "title": "Solo se canti tu - L'irresistibile storia di Gigi D'Alessio",
+          "year": null
+        },
+        {
+          "id": 1493004,
+          "title": "Bentornati al Sud",
+          "year": "2026"
+        },
+        {
+          "id": 1216937,
+          "title": "Napoli milionaria!",
+          "year": "2023"
+        },
+        {
+          "id": 853606,
+          "title": "Tutti a bordo",
+          "year": "2022"
+        },
+        {
+          "id": 567651,
+          "title": "Attenti al gorilla",
+          "year": "2019"
+        },
+        {
+          "id": 495766,
+          "title": "Sono tornato",
+          "year": "2018"
+        },
+        {
+          "id": 419504,
+          "title": "Non c'è più religione",
+          "year": "2016"
+        },
+        {
+          "id": 302798,
+          "title": "La scuola più bella del mondo",
+          "year": "2014"
+        },
+        {
+          "id": 247218,
+          "title": "Un boss in salotto",
+          "year": "2014"
+        },
+        {
+          "id": 85038,
+          "title": "Benvenuti al Nord",
+          "year": "2012"
+        },
+        {
+          "id": 48415,
+          "title": "Benvenuti al sud",
+          "year": "2010"
+        },
+        {
+          "id": 68063,
+          "title": "Questa notte è ancora nostra",
+          "year": "2008"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-23T11:29:54.634Z"
+  },
   "luca salmaso": {
     "value": {
       "tmdbId": 2333723,
@@ -17673,6 +18084,64 @@
       ]
     },
     "fetchedAt": "2026-10-18T17:57:29.808Z"
+  },
+  "michael dougherty": {
+    "value": {
+      "tmdbId": 11012,
+      "wiki": {
+        "lang": "it",
+        "title": "Michael Dougherty",
+        "url": "https://it.wikipedia.org/wiki/Michael_Dougherty",
+        "extract": "Michael Dougherty (Columbus, 28 ottobre 1974) è un regista, sceneggiatore e produttore cinematografico statunitense."
+      },
+      "bio": null,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Michael_Dougherty_by_Gage_Skidmore.jpg/500px-Michael_Dougherty_by_Gage_Skidmore.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Michael_Dougherty_by_Gage_Skidmore.jpg",
+        "author": "Gage Skidmore",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "tmdbPhoto": null,
+      "films": [
+        {
+          "id": 373571,
+          "title": "Godzilla II - King of the Monsters",
+          "year": "2019"
+        },
+        {
+          "id": 287903,
+          "title": "Krampus - Natale non è sempre Natale",
+          "year": "2015"
+        },
+        {
+          "id": 23202,
+          "title": "La vendetta di Halloween",
+          "year": "2007"
+        },
+        {
+          "id": 1251525,
+          "title": "Refrigerator Art: My Family",
+          "year": "2001"
+        },
+        {
+          "id": 877384,
+          "title": "Deadtime Stories",
+          "year": "2000"
+        },
+        {
+          "id": 140149,
+          "title": "Season's Greetings",
+          "year": "1996"
+        },
+        {
+          "id": 877379,
+          "title": "Crayons",
+          "year": "1995"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-23T11:30:00.585Z"
   },
   "michael mann": {
     "value": {
@@ -21268,6 +21737,89 @@
     },
     "fetchedAt": "2026-10-17T09:35:14.651Z"
   },
+  "pierre salvadori": {
+    "value": {
+      "tmdbId": 51116,
+      "wiki": {
+        "lang": "it",
+        "title": "Pierre Salvadori",
+        "url": "https://it.wikipedia.org/wiki/Pierre_Salvadori",
+        "extract": "Pierre Salvadori (Tunisia, 8 novembre 1964) è un regista, sceneggiatore e attore francese."
+      },
+      "bio": null,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Pierre_Salvadori_Cabourg_2014.jpg/500px-Pierre_Salvadori_Cabourg_2014.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Pierre_Salvadori_Cabourg_2014.jpg",
+        "author": "Georges Biard",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "tmdbPhoto": null,
+      "films": [
+        {
+          "id": 1442669,
+          "title": "La venere elettrica",
+          "year": "2026"
+        },
+        {
+          "id": 892270,
+          "title": "La Petite Bande",
+          "year": "2022"
+        },
+        {
+          "id": 519106,
+          "title": "Pallottole in libertà",
+          "year": "2018"
+        },
+        {
+          "id": 267804,
+          "title": "Piccole crepe grossi guai",
+          "year": "2014"
+        },
+        {
+          "id": 51072,
+          "title": "Beautiful Lies",
+          "year": "2010"
+        },
+        {
+          "id": 6691,
+          "title": "Ti va di pagare?",
+          "year": "2006"
+        },
+        {
+          "id": 16932,
+          "title": "In amore c'è posto per tutti",
+          "year": "2003"
+        },
+        {
+          "id": 232342,
+          "title": "Les marchands de sable",
+          "year": "2000"
+        },
+        {
+          "id": 80131,
+          "title": "…Comme elle respire",
+          "year": "1998"
+        },
+        {
+          "id": 408952,
+          "title": "L'@mour est à réinventer",
+          "year": "1997"
+        },
+        {
+          "id": 813050,
+          "title": "Un moment...",
+          "year": "1996"
+        },
+        {
+          "id": 62013,
+          "title": "Les Apprentis",
+          "year": "1995"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-23T11:29:51.623Z"
+  },
   "pif": {
     "value": {
       "tmdbId": 1274996,
@@ -21654,6 +22206,83 @@
       ]
     },
     "fetchedAt": "2026-10-30T04:59:48.266Z"
+  },
+  "riccardo milani": {
+    "value": {
+      "tmdbId": 126486,
+      "wiki": {
+        "lang": "it",
+        "title": "Riccardo Milani",
+        "url": "https://it.wikipedia.org/wiki/Riccardo_Milani",
+        "extract": "Riccardo Milani (Roma, 15 aprile 1958) è un regista e sceneggiatore italiano."
+      },
+      "bio": null,
+      "photo": null,
+      "tmdbPhoto": "https://image.tmdb.org/t/p/w300/tra0xzbkmH5DVV7FxW1qS2qdsRS.jpg",
+      "films": [
+        {
+          "id": 1698043,
+          "title": "Salute!",
+          "year": "2026"
+        },
+        {
+          "id": 1397375,
+          "title": "La vita va così",
+          "year": "2025"
+        },
+        {
+          "id": 1453366,
+          "title": "Virginia Raffaele - Samusà",
+          "year": "2025"
+        },
+        {
+          "id": 1109306,
+          "title": "Un mondo a parte",
+          "year": "2024"
+        },
+        {
+          "id": 1183354,
+          "title": "Io, noi e Gaber",
+          "year": "2023"
+        },
+        {
+          "id": 919950,
+          "title": "Grazie ragazzi",
+          "year": "2023"
+        },
+        {
+          "id": 851724,
+          "title": "Nel nostro cielo un rombo di tuono",
+          "year": "2022"
+        },
+        {
+          "id": 654895,
+          "title": "Corro da te",
+          "year": "2022"
+        },
+        {
+          "id": 708577,
+          "title": "Come un gatto in tangenziale - Ritorno a Coccia di Morto",
+          "year": "2021"
+        },
+        {
+          "id": 592336,
+          "title": "Ma cosa ci dice il cervello",
+          "year": "2019"
+        },
+        {
+          "id": 492282,
+          "title": "Come un gatto in tangenziale",
+          "year": "2017"
+        },
+        {
+          "id": 440708,
+          "title": "Mamma o papà?",
+          "year": "2017"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-23T11:29:52.420Z"
   },
   "rich lee": {
     "value": {
@@ -24582,6 +25211,74 @@
       ]
     },
     "fetchedAt": "2026-10-30T08:47:27.088Z"
+  },
+  "siddharth anand": {
+    "value": {
+      "tmdbId": 35785,
+      "wiki": {
+        "lang": "it",
+        "title": "Siddharth Anand",
+        "url": "https://it.wikipedia.org/wiki/Siddharth_Anand",
+        "extract": "Siddharth Anand (in hindī सिद्धार्थ आनन्द, Siddhārth Ānand; 31 luglio 1978) è un regista e sceneggiatore indiano."
+      },
+      "bio": null,
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Siddharth_Anand%2C_2016.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File:Siddharth_Anand,_2016.jpg",
+        "author": "Bollywood Hungama",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      },
+      "tmdbPhoto": null,
+      "films": [
+        {
+          "id": 1145110,
+          "title": "किंग",
+          "year": "2026"
+        },
+        {
+          "id": 784651,
+          "title": "फाइटर",
+          "year": "2024"
+        },
+        {
+          "id": 864692,
+          "title": "Pathaan",
+          "year": "2023"
+        },
+        {
+          "id": 585268,
+          "title": "War",
+          "year": "2019"
+        },
+        {
+          "id": 283589,
+          "title": "Bang Bang!",
+          "year": "2014"
+        },
+        {
+          "id": 44566,
+          "title": "Anjaana Anjaani",
+          "year": "2010"
+        },
+        {
+          "id": 15864,
+          "title": "बचना ऐ हसीनो",
+          "year": "2008"
+        },
+        {
+          "id": 14165,
+          "title": "Ta Ra Rum Pum",
+          "year": "2007"
+        },
+        {
+          "id": 15084,
+          "title": "Cuori in onda",
+          "year": "2005"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-23T11:29:50.607Z"
   },
   "sidharta tata": {
     "value": {

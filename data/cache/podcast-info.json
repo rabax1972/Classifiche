@@ -1381,6 +1381,53 @@
     },
     "fetchedAt": "2026-12-22T11:39:27.148Z"
   },
+  "podcast:flush it con turbopaolo": {
+    "value": {
+      "appleUrl": "https://podcasts.apple.com/it/podcast/flush-it-con-turbopaolo/id6819215801",
+      "genres": [
+        "Umorismo: interviste",
+        "Umorismo"
+      ],
+      "episodes": 7,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/PodcastContent221/v4/67/d9/a0/67d9a0a3-92ff-afaa-7da2-3494b72c8ae8/AIS_5353092282618240942.png/600x600bb.jpg",
+      "feedUrl": "https://feeds.megaphone.fm/MNTHA1532214562",
+      "description": "Tutti i giorni qualcuno ci spiega come vivere meglio. Consigli non richiesti, trend fastidiosi, formule magiche, gadget inutili.\nMa ci serve davvero tutto questo? Forse è il momento di tirare lo sciacquone. Vi presentiamo Flush it, il nuovo video podcast prodotto da Vois in collaborazione con Geberit, in cui Turbopaolo e i suoi ospiti decidono cosa merita di restare a galla e cosa invece va giù per il tubo.\nOgni puntata è un bivio continuo: scelte drastiche, quiz, qualche approfondimento e tanta ironia, il tutto nel Geberit Experience Center, la location più adatta per parlare di sciacquoni.\nDal 7 Ottobre ore 12:30 è disponibile il primo episodio, su YouTube, Spotify e su tutte le piattaforme podcast.",
+      "website": "https://www.geberit.it/landingpages/per-un-bagno-migliore/?gad_source=1&gad_campaignid=24116718921&gbraid=0AAAAAqtOs84ESuZ5xogklN8xeHddrPLRM&gclid=CjwKCAjwrP3VBhBbEiwAnaqpQzXFxIP2CafoKKrLugh-SkdXzW6wt6WfcGpo3U4Z98s9P_Ok1w6X1xoCWLAQAvD_BwE#section-migliore-per-te",
+      "latest": [
+        {
+          "title": "Quanti lavabi ci sono nella casa perfetta? | con Lorenzo Magni",
+          "date": "2026-11-11",
+          "seconds": 1518,
+          "url": null
+        },
+        {
+          "title": "Pesi, cardio e sonno: quali abitudini ti fanno vivere più a lungo? | con Giacomo Spazzini",
+          "date": "2026-11-04",
+          "seconds": 1087,
+          "url": null
+        },
+        {
+          "title": "Design: bello o funzionale? | con Breccia",
+          "date": "2026-10-28",
+          "seconds": 1230,
+          "url": null
+        },
+        {
+          "title": "Hyrox, buone abitudini e allenamento: cosa funziona davvero | con Silvia Fascians",
+          "date": "2026-10-21",
+          "seconds": 1451,
+          "url": null
+        },
+        {
+          "title": "Ci serve davvero tutta questa tecnologia? Con Otto Climan",
+          "date": "2026-10-14",
+          "seconds": 1521,
+          "url": null
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-23T11:30:27.454Z"
+  },
   "podcast:focus economia": {
     "value": {
       "appleUrl": "https://podcasts.apple.com/it/podcast/focus-economia/id291685321",
@@ -1774,52 +1821,6 @@
     },
     "fetchedAt": "2026-12-20T10:10:13.781Z"
   },
-  "podcast:il volo del mattino": {
-    "value": {
-      "appleUrl": "https://podcasts.apple.com/it/podcast/il-volo-del-mattino/id716679011",
-      "genres": [
-        "News"
-      ],
-      "episodes": 2000,
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e5/5a/b5/e55ab529-17bf-df46-4cd9-a0b65f4b350b/mza_10603482787777641780.jpg/600x600bb.jpg",
-      "feedUrl": "https://www.omnycontent.com/d/playlist/60311b15-274a-4e3f-8ba9-ac3000834f37/01821ba4-b896-495c-bd4f-ae3d00a7c45d/5e153015-3c8c-423b-8593-ae3d00a7c474/podcast.rss",
-      "description": "Fabio Volo ti aspetta in diretta da lunedì a venerdì alle 9. Solo su Radio Deejay.",
-      "website": "https://www.deejay.it/programmi/il-volo-del-mattino/",
-      "latest": [
-        {
-          "title": "Puntata del 15/12/2026",
-          "date": "2026-12-15",
-          "seconds": 2660,
-          "url": "https://www.deejay.it/programmi/il-volo-del-mattino/puntate/il-volo-del-mattino-del-15-12-2026/"
-        },
-        {
-          "title": "Lettura sulle cose che diamo per scontate",
-          "date": "2026-12-15",
-          "seconds": 162,
-          "url": "https://www.deejay.it/programmi/il-volo-del-mattino/highlights/lettura-sulle-cose-che-diamo-per-scontate-2/"
-        },
-        {
-          "title": "La storia del vecchio del bambino e dell'asino",
-          "date": "2026-12-14",
-          "seconds": 190,
-          "url": "https://www.deejay.it/programmi/il-volo-del-mattino/highlights/la-storia-del-vecchio-del-bambino-e-dellasino/"
-        },
-        {
-          "title": "Puntata del 14/12/2026",
-          "date": "2026-12-14",
-          "seconds": 2646,
-          "url": "https://www.deejay.it/programmi/il-volo-del-mattino/puntate/il-volo-del-mattino-del-14-12-2026/"
-        },
-        {
-          "title": "Puntata del 11/12/2026",
-          "date": "2026-12-11",
-          "seconds": 2631,
-          "url": "https://www.deejay.it/programmi/il-volo-del-mattino/puntate/il-volo-del-mattino-del-11-12-2026/"
-        }
-      ]
-    },
-    "fetchedAt": "2026-12-16T00:24:43.659Z"
-  },
   "podcast:indagini": {
     "value": {
       "appleUrl": "https://podcasts.apple.com/it/podcast/indagini/id1616476688",
@@ -2164,7 +2165,7 @@
         {
           "title": "Ep. 42 | La bambina rapita",
           "date": "2026-12-08",
-          "seconds": 4684,
+          "seconds": 4804,
           "url": null
         },
         {
@@ -2193,7 +2194,7 @@
         }
       ]
     },
-    "fetchedAt": "2026-12-16T00:24:37.796Z"
+    "fetchedAt": "2026-12-23T11:30:24.553Z"
   },
   "podcast:lupi mannari di via massena": {
     "value": {
@@ -2385,45 +2386,45 @@
       "genres": [
         "Cultura e società"
       ],
-      "episodes": 953,
+      "episodes": 959,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/60/df/86/60df8673-646c-3f2a-f8b7-9760f600dde9/mza_14624240689900897619.jpg/600x600bb.jpg",
       "feedUrl": "https://www.omnycontent.com/d/playlist/60311b15-274a-4e3f-8ba9-ac3000834f37/79898bd7-e2b3-461d-ac48-b08c00647ce3/b231fed3-1e9e-4280-b585-b08c00647d45/podcast.rss",
       "description": "Miti da sfatare è una guida pratica per smontare le moltissime convinzioni che hanno influenzato le nostre vite sin da bambini e che, in molti casi, continuano ancora a condizionare. Il nostro obiettivo è quello di sfidare le nostre e le vostre certezze, offrendo un approccio basato su fonti autorevoli, ricerche approfondite e esperimenti concreti, al fine di promuovere una comprensione più accurata e informata della realtà. In ogni puntata analizzeremo un mito diverso: le sue origini storiche, quelle culturali, ma soprattutto la sua (spesso) totale infondatezza scientifica. Una possibile fonte per soddisfare la vostra sete di curiosità quotidiana o, se non altro, degli ottimi spunti di conversazione per ravvivare quelle cene piene di silenzi imbarazzanti che tutti odiamo.",
       "website": "https://video.repubblica.it/rss/miti-da-sfatare.rss",
       "latest": [
         {
-          "title": "Memo per palestra a gennaio | 892",
-          "date": "2026-12-15",
-          "seconds": 551,
-          "url": "https://video.onepodcast.it/audioseries/miti-da-sfatare/memo-per-palestra-a-gennaio-%7C-892/4988/4991"
+          "title": "Regali brutti fuori ma belli dentro | 898",
+          "date": "2026-12-22",
+          "seconds": 503,
+          "url": "https://video.onepodcast.it/audioseries/miti-da-sfatare/regali-brutti-fuori-ma-belli-dentro-%7C-898/5023/5026"
         },
         {
-          "title": "I nomi dei bambini nel 1379 | 891",
-          "date": "2026-12-14",
-          "seconds": 705,
-          "url": "https://video.onepodcast.it/audioseries/miti-da-sfatare/i-nomi-dei-bambini-nel-1379-%7C-891/4987/4990"
+          "title": "Fiabe brevi che finiscono malissimo |897",
+          "date": "2026-12-21",
+          "seconds": 635,
+          "url": "https://video.onepodcast.it/audioseries/miti-da-sfatare/fiabe-brevi-che-finiscono-malissimo-%7C897/5022/5025"
         },
         {
-          "title": "Modalità Aereo | 890",
-          "date": "2026-12-13",
-          "seconds": 526,
-          "url": "https://video.onepodcast.it/audioseries/miti-da-sfatare/modalita-aereo-%7C-890/4986/4989"
+          "title": "Scendo in folle che risparmio | 896",
+          "date": "2026-12-20",
+          "seconds": 589,
+          "url": "https://video.onepodcast.it/audioseries/miti-da-sfatare/scendo-in-folle-che-risparmio-%7C-896/5021/5024"
         },
         {
-          "title": "La rana bollita con Sabwayroll | 889",
-          "date": "2026-12-11",
-          "seconds": 477,
-          "url": "https://video.onepodcast.it/audioseries/miti-da-sfatare/la-rana-bollita-con-sabwayroll-%7C-889/4951/4954"
+          "title": "Cose matte fatte da Gesù con Sabwayroll | 895",
+          "date": "2026-12-18",
+          "seconds": 495,
+          "url": "https://video.onepodcast.it/audioseries/miti-da-sfatare/cose-matte-fatte-da-gesu-con-sabwayroll-%7C-895/5002/5005"
         },
         {
-          "title": "Il prigioniero a cui le hanno suonate | 888",
-          "date": "2026-12-10",
-          "seconds": 389,
-          "url": "https://video.onepodcast.it/audioseries/miti-da-sfatare/il-prigioniero-a-cui-le-hanno-suonate-%7C-888/4950/4953"
+          "title": "La bizzarra storia del Bigfoot | 894",
+          "date": "2026-12-17",
+          "seconds": 635,
+          "url": "https://video.onepodcast.it/audioseries/miti-da-sfatare/la-bizzarra-storia-del-bigfoot-%7C-894/5001/5004"
         }
       ]
     },
-    "fetchedAt": "2026-12-16T00:24:40.599Z"
+    "fetchedAt": "2026-12-23T11:30:21.635Z"
   },
   "podcast:nera": {
     "value": {
@@ -3589,6 +3590,19 @@
       ]
     },
     "fetchedAt": "2026-12-19T10:05:42.239Z"
+  },
+  "podcast:spotify wrapped": {
+    "value": {
+      "appleUrl": null,
+      "genres": [],
+      "episodes": null,
+      "cover": null,
+      "feedUrl": null,
+      "description": null,
+      "website": null,
+      "latest": []
+    },
+    "fetchedAt": "2026-12-23T11:30:18.559Z"
   },
   "podcast:start": {
     "value": {

@@ -282,6 +282,68 @@
     },
     "fetchedAt": "2026-11-17T13:30:56.099Z"
   },
+  "|siddharth anand 2026": {
+    "value": {
+      "tmdbId": 1145110,
+      "title": "किंग",
+      "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
+      "overviewLang": "en",
+      "tagline": null,
+      "originalTitle": null,
+      "genres": [
+        "Azione",
+        "Thriller"
+      ],
+      "runtime": 198,
+      "released": "2026-12-24",
+      "vote": null,
+      "votes": 0,
+      "poster": "https://image.tmdb.org/t/p/w500/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
+      "directors": [
+        {
+          "id": 35785,
+          "name": "Siddharth Anand"
+        }
+      ],
+      "cast": [
+        {
+          "name": "शाहरुख़ ख़ान",
+          "character": "King/Vijay"
+        },
+        {
+          "name": "Suhana Khan",
+          "character": "Meher"
+        },
+        {
+          "name": "Deepika Padukone",
+          "character": null
+        },
+        {
+          "name": "Abhishek Bachchan",
+          "character": null
+        },
+        {
+          "name": "रानी मुखर्जी",
+          "character": null
+        },
+        {
+          "name": "अनिल कपूर",
+          "character": null
+        },
+        {
+          "name": "Jaideep Ahlawat",
+          "character": null
+        },
+        {
+          "name": "Raghav Juyal",
+          "character": null
+        }
+      ],
+      "trailer": "6AEju7_sZxg",
+      "watch": null
+    },
+    "fetchedAt": "2026-12-23T11:29:47.754Z"
+  },
   "|taehwan yum 2026": {
     "value": {
       "tmdbId": 1688795,
@@ -4864,6 +4926,123 @@
     },
     "fetchedAt": "2026-10-30T08:47:26.698Z"
   },
+  "bentornati al sud|luca miniero 2026": {
+    "value": {
+      "tmdbId": 1493004,
+      "title": "Bentornati al Sud",
+      "overview": "Alberto Colombo (Claudio Bisio), ora in pensione, torna a Castellabate per aiutare l'amico Mattia Volpe (Alessandro Siani) ad aprire un B&B in un vecchio edificio storico, sfidando un gruppo di agguerriti investitori svedesi.",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": null,
+      "genres": [
+        "Commedia"
+      ],
+      "runtime": 105,
+      "released": "2026-12-25",
+      "vote": null,
+      "votes": 0,
+      "poster": "https://image.tmdb.org/t/p/w500/9SLszcveyXSQZoaoX0XLhd0306R.jpg",
+      "directors": [
+        {
+          "id": 223693,
+          "name": "Luca Miniero"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Claudio Bisio",
+          "character": "Alberto Colombo"
+        },
+        {
+          "name": "Alessandro Siani",
+          "character": "Mattia Volpe"
+        },
+        {
+          "name": "Angela Finocchiaro",
+          "character": "Silvia Colombo"
+        },
+        {
+          "name": "Nunzia Schiano",
+          "character": "Mamma di Mattia"
+        },
+        {
+          "name": "Nando Paone",
+          "character": "Costabile Piccolo"
+        },
+        {
+          "name": "Salvatore Misticone",
+          "character": "Scapece"
+        },
+        {
+          "name": "Enzo Casertano",
+          "character": "Don Ciccio"
+        },
+        {
+          "name": "Giuseppe Pirozzi",
+          "character": "Edinson"
+        }
+      ],
+      "trailer": "1-Wb7cnJSN8",
+      "watch": {
+        "link": "https://www.themoviedb.org/movie/1493004-bentornati-al-sud/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          },
+          {
+            "name": "Amazon Prime Video",
+            "logo": "https://image.tmdb.org/t/p/w92/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+          },
+          {
+            "name": "Disney Plus",
+            "logo": "https://image.tmdb.org/t/p/w92/5eZ872CghnHFLB1j8grszbrx0dx.png"
+          },
+          {
+            "name": "Sky Go",
+            "logo": "https://image.tmdb.org/t/p/w92/1Yvl9eP3pmktqChitnFhHJHcBtX.png"
+          },
+          {
+            "name": "Timvision",
+            "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+          },
+          {
+            "name": "Now TV",
+            "logo": "https://image.tmdb.org/t/p/w92/oFAnvlaEW2KT6J7XM0DXjlWqKu9.png"
+          },
+          {
+            "name": "Infinity Selection Amazon Channel",
+            "logo": "https://image.tmdb.org/t/p/w92/7bLI3pIxIlURo1tYrfChgtJSZQF.png"
+          },
+          {
+            "name": "Amazon Prime Video with Ads",
+            "logo": "https://image.tmdb.org/t/p/w92/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
+          }
+        ],
+        "rent": [
+          {
+            "name": "Rakuten TV",
+            "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+          },
+          {
+            "name": "Amazon Video",
+            "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+          }
+        ],
+        "buy": [
+          {
+            "name": "Rakuten TV",
+            "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+          },
+          {
+            "name": "Amazon Video",
+            "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+          }
+        ]
+      }
+    },
+    "fetchedAt": "2026-12-23T11:29:48.162Z"
+  },
   "biancaneve|marc webb 2025": {
     "value": {
       "tmdbId": 447273,
@@ -5839,6 +6018,121 @@
       }
     },
     "fetchedAt": "2026-10-18T17:56:58.322Z"
+  },
+  "captain america civil war|joe russo": {
+    "value": {
+      "tmdbId": 271110,
+      "title": "Captain America: Civil War",
+      "overview": "Steve Rogers e gli Avengers sono costretti ad affrontare i danni collaterali causati dalla loro lotta per proteggere il mondo. Dopo che la città di Laos, in Nigeria, viene colpita dall'ennesimo incidente internazionale che vede coinvolti gli Avengers, le pressioni politiche chiedono a gran voce un sistema di responsabilità e un consiglio d’amministrazione che decida quando richiedere l’intervento del team. Questa nuova dinamica divide gli Avengers che, al tempo stesso, tentano di proteggere il mondo da un nuovo e malvagio avversario.",
+      "overviewLang": "it",
+      "tagline": "Tu da che parte stai?",
+      "originalTitle": null,
+      "genres": [
+        "Avventura",
+        "Azione",
+        "Fantascienza"
+      ],
+      "runtime": 147,
+      "released": "2016-05-04",
+      "vote": 7.5,
+      "votes": 25090,
+      "poster": "https://image.tmdb.org/t/p/w500/pgHro44BXVY03C3sEj88fpLS06m.jpg",
+      "directors": [
+        {
+          "id": 19272,
+          "name": "Joe Russo"
+        },
+        {
+          "id": 19271,
+          "name": "Anthony Russo"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Chris Evans",
+          "character": "Steve Rogers / Captain America"
+        },
+        {
+          "name": "Robert Downey Jr.",
+          "character": "Tony Stark / Iron Man"
+        },
+        {
+          "name": "Scarlett Johansson",
+          "character": "Natasha Romanoff / Black Widow"
+        },
+        {
+          "name": "Sebastian Stan",
+          "character": "Bucky Barnes / Winter Soldier"
+        },
+        {
+          "name": "Anthony Mackie",
+          "character": "Sam Wilson / Falcon"
+        },
+        {
+          "name": "Don Cheadle",
+          "character": "Lieutenant James Rhodes / War Machine"
+        },
+        {
+          "name": "Jeremy Renner",
+          "character": "Clint Barton / Hawkeye"
+        },
+        {
+          "name": "Chadwick Boseman",
+          "character": "T'Challa / Black Panther"
+        }
+      ],
+      "trailer": "NneB0jFJh78",
+      "watch": {
+        "link": "https://www.themoviedb.org/movie/271110-captain-america-civil-war/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Disney Plus",
+            "logo": "https://image.tmdb.org/t/p/w92/5eZ872CghnHFLB1j8grszbrx0dx.png"
+          },
+          {
+            "name": "Timvision",
+            "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+          }
+        ],
+        "rent": [
+          {
+            "name": "Apple TV Store",
+            "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+          },
+          {
+            "name": "Timvision",
+            "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+          },
+          {
+            "name": "Rakuten TV",
+            "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+          },
+          {
+            "name": "Amazon Video",
+            "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+          }
+        ],
+        "buy": [
+          {
+            "name": "Apple TV Store",
+            "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+          },
+          {
+            "name": "Timvision",
+            "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+          },
+          {
+            "name": "Rakuten TV",
+            "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+          },
+          {
+            "name": "Amazon Video",
+            "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+          }
+        ]
+      }
+    },
+    "fetchedAt": "2026-12-23T11:29:48.482Z"
   },
   "carlo acutis il giovane santo|luca salmaso 2026": {
     "value": {
@@ -9967,6 +10261,72 @@
     },
     "fetchedAt": "2026-10-18T09:33:08.574Z"
   },
+  "eclipse|alberto nicco": {
+    "value": {
+      "tmdbId": 1783597,
+      "title": "Eclipse",
+      "overview": "Un fotografo vaga nella desolazione di un mondo distopico privato del colore, alla ricerca di una traccia della vita che l’umanità sembra aver dimenticato.",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": null,
+      "genres": [
+        "Dramma",
+        "Fantascienza"
+      ],
+      "runtime": 12,
+      "released": "2026-12-16",
+      "vote": null,
+      "votes": 0,
+      "poster": "https://image.tmdb.org/t/p/w500/vjxdRkjeESvHiJBSXqvISM0mFrz.jpg",
+      "directors": [
+        {
+          "id": 6471933,
+          "name": "Alberto Nicco"
+        },
+        {
+          "id": 4801279,
+          "name": "Andrea D'Eredità"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Isacco Salvi",
+          "character": "Photographer"
+        },
+        {
+          "name": "Adele Pisani",
+          "character": "The Girl"
+        },
+        {
+          "name": "Daniele Labanca",
+          "character": "Suicidal Man"
+        },
+        {
+          "name": "Paolo Gho",
+          "character": "Tramp"
+        },
+        {
+          "name": "Gianpiero Brugaletta",
+          "character": "Suicidal Corpse #1"
+        },
+        {
+          "name": "Monica Dogliani",
+          "character": "Suicidal Corpse #2 / Prologue Voice Over #3"
+        },
+        {
+          "name": "Leonardo Fazio",
+          "character": "Suicidal Corpse #3"
+        },
+        {
+          "name": "Francesco Milone",
+          "character": "Suicidal Corpse #4"
+        }
+      ],
+      "trailer": "ZqNZ3P0ZkU8",
+      "watch": null
+    },
+    "fetchedAt": "2026-12-23T11:29:48.076Z"
+  },
   "emilio zola|william dieterle 1937": {
     "value": {
       "tmdbId": 43278,
@@ -11899,6 +12259,77 @@
       }
     },
     "fetchedAt": "2026-10-30T08:47:26.760Z"
+  },
+  "give me some sugah|": {
+    "value": {
+      "tmdbId": 1559982,
+      "title": "Give Me Some Sugah",
+      "overview": "In Give Me Some Sugah, ispirato all'incredibile storia vera di Lenore Lindsey, una scoperta sconvolgente spinge la proprietaria di una pasticceria di Chicago a recuperare il tempo perduto, rimarginare le ferite del passato e trovare un nuovo senso alla vita attraverso miracoli inaspettati.",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": null,
+      "genres": [
+        "Dramma"
+      ],
+      "runtime": 99,
+      "released": "2026-12-16",
+      "vote": 7.7,
+      "votes": 42,
+      "poster": "https://image.tmdb.org/t/p/w500/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
+      "directors": [
+        {
+          "id": 74610,
+          "name": "Tasha Smith"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Taraji P. Henson",
+          "character": "Lenore Lindsey"
+        },
+        {
+          "name": "Joey Bada$$",
+          "character": "Vamarr Hunter"
+        },
+        {
+          "name": "Aunjanue Ellis-Taylor",
+          "character": "Angie"
+        },
+        {
+          "name": "Russell Hornsby",
+          "character": "Robert"
+        },
+        {
+          "name": "Tasha Smith",
+          "character": "Toni"
+        },
+        {
+          "name": "DeVon Franklin",
+          "character": "Eric Johnson"
+        },
+        {
+          "name": "Alexis Louder",
+          "character": "Monique"
+        },
+        {
+          "name": "Semaj Prather",
+          "character": "Mayson"
+        }
+      ],
+      "trailer": "Sl9-8c0vkkM",
+      "watch": {
+        "link": "https://www.themoviedb.org/movie/1559982-give-me-some-sugah/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          }
+        ],
+        "rent": [],
+        "buy": []
+      }
+    },
+    "fetchedAt": "2026-12-23T11:29:48.704Z"
   },
   "give me some sugah|tasha smith 2026": {
     "value": {
@@ -14451,6 +14882,134 @@
       }
     },
     "fetchedAt": "2026-11-25T14:28:00.520Z"
+  },
+  "how to train your dragon|": {
+    "value": {
+      "tmdbId": 10191,
+      "title": "Dragon Trainer",
+      "overview": "Hiccup è un giovane vichingo che vive in un villaggio sperduto nel nulla, in una landa fredda, inospitale, con poco da mangiare e soprattutto infestata dai draghi. Tuttavia i vichinghi invece che spostarsi preferiscono combattere, non a caso sono tutti grandi e grossi. Tutti tranne Hiccup, figlio del capo del villaggio, che è secco e inadatto al combattimento. Il ragazzo ha però una spiccata passione per la costruzione di macchinari con cui tenta di uccidere draghi e una conseguente inclinazione per la creazione di problemi...",
+      "overviewLang": "it",
+      "tagline": "Una avventura cambierà due mondi",
+      "originalTitle": "How to Train Your Dragon",
+      "genres": [
+        "Fantasy",
+        "Avventura",
+        "Animazione",
+        "Famiglia"
+      ],
+      "runtime": 98,
+      "released": "2010-03-26",
+      "vote": 7.9,
+      "votes": 15086,
+      "poster": "https://image.tmdb.org/t/p/w500/oM6tE3LJ1Rw5EHVJg0MVCDY7Dvi.jpg",
+      "directors": [
+        {
+          "id": 66193,
+          "name": "Chris Sanders"
+        },
+        {
+          "id": 69797,
+          "name": "Dean DeBlois"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Jay Baruchel",
+          "character": "Hiccup (voice)"
+        },
+        {
+          "name": "Gerard Butler",
+          "character": "Stoick (voice)"
+        },
+        {
+          "name": "Craig Ferguson",
+          "character": "Gobber (voice)"
+        },
+        {
+          "name": "America Ferrera",
+          "character": "Astrid (voice)"
+        },
+        {
+          "name": "Jonah Hill",
+          "character": "Snotlout (voice)"
+        },
+        {
+          "name": "Christopher Mintz-Plasse",
+          "character": "Fishlegs (voice)"
+        },
+        {
+          "name": "T.J. Miller",
+          "character": "Tuffnut (voice)"
+        },
+        {
+          "name": "Kristen Wiig",
+          "character": "Ruffnut (voice)"
+        }
+      ],
+      "trailer": "6x1Kto8w8Vg",
+      "watch": {
+        "link": "https://www.themoviedb.org/movie/10191-how-to-train-your-dragon/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          },
+          {
+            "name": "Amazon Prime Video",
+            "logo": "https://image.tmdb.org/t/p/w92/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+          },
+          {
+            "name": "Timvision",
+            "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+          },
+          {
+            "name": "Now TV",
+            "logo": "https://image.tmdb.org/t/p/w92/oFAnvlaEW2KT6J7XM0DXjlWqKu9.png"
+          },
+          {
+            "name": "Amazon Prime Video with Ads",
+            "logo": "https://image.tmdb.org/t/p/w92/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
+          }
+        ],
+        "rent": [
+          {
+            "name": "Apple TV Store",
+            "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+          },
+          {
+            "name": "Rakuten TV",
+            "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+          },
+          {
+            "name": "Amazon Video",
+            "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+          },
+          {
+            "name": "CHILI",
+            "logo": "https://image.tmdb.org/t/p/w92/xfDy4aGaOqbUqKPVQobjoJ9ZsSs.png"
+          }
+        ],
+        "buy": [
+          {
+            "name": "Apple TV Store",
+            "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+          },
+          {
+            "name": "Rakuten TV",
+            "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+          },
+          {
+            "name": "Amazon Video",
+            "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+          },
+          {
+            "name": "CHILI",
+            "logo": "https://image.tmdb.org/t/p/w92/xfDy4aGaOqbUqKPVQobjoJ9ZsSs.png"
+          }
+        ]
+      }
+    },
+    "fetchedAt": "2026-12-23T11:29:48.888Z"
   },
   "hunger games il canto della rivolta parte 1|francis lawrence 2014": {
     "value": {
@@ -18225,6 +18784,68 @@
     },
     "fetchedAt": "2026-10-18T17:56:46.968Z"
   },
+  "il mio nemico immaginario|antonia liskova 2026": {
+    "value": {
+      "tmdbId": 1632190,
+      "title": "Il mio nemico immaginario",
+      "overview": "Emma, una bambina di nove anni curiosa e fantasiosa, adora gli unicorni, le astronavi e gli alberi di Natale. Vive con la sua stravagante famiglia: la madre Sara, appassionata di gastronomia molecolare, l’arguta nonna Loredana e il severo padre Leo, insegnante di scienze preoccupato per il mondo fantastico in cui vive Emma. L’amico immaginario di Emma, Mojito, la aiuta a sfuggire alla realtà, ma suoi genitori, sul punto di separarsi, faticano a capirla. Nel frattempo, ricompare Bob, l’amico immaginario dimenticato da Leo, che cerca di riallacciare i rapporti con lui prima di scomparire per sempre. La storia esplora il viaggio di Emma per trovare un equilibrio tra i suoi sogni, la realtà e le dinamiche della sua famiglia.",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": null,
+      "genres": [
+        "Commedia",
+        "Dramma"
+      ],
+      "runtime": null,
+      "released": "2026-12-10",
+      "vote": null,
+      "votes": 0,
+      "poster": "https://image.tmdb.org/t/p/w500/oGDIz1642ocxXghdVqrXu5kkW9t.jpg",
+      "directors": [
+        {
+          "id": 35127,
+          "name": "Antónia Lišková"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Fabio Volo",
+          "character": null
+        },
+        {
+          "name": "Giulia Bevilacqua",
+          "character": null
+        },
+        {
+          "name": "Loretta Goggi",
+          "character": null
+        },
+        {
+          "name": "Elena Sophia Senise",
+          "character": "Emma"
+        },
+        {
+          "name": "Pietro Serpi",
+          "character": null
+        },
+        {
+          "name": "Christian Roberto",
+          "character": null
+        },
+        {
+          "name": "Alessandro Piccolo",
+          "character": null
+        },
+        {
+          "name": "Luigi Diberti",
+          "character": null
+        }
+      ],
+      "trailer": "jGh_vnmEx_o",
+      "watch": null
+    },
+    "fetchedAt": "2026-12-23T11:29:48.399Z"
+  },
   "il padrino parte ii|francis ford coppola 1974": {
     "value": {
       "tmdbId": 240,
@@ -21538,6 +22159,70 @@
     },
     "fetchedAt": "2026-10-18T17:56:55.105Z"
   },
+  "jumanji open world|jake kasdan 2026": {
+    "value": {
+      "tmdbId": 1260649,
+      "title": "Jumanji: Open World",
+      "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
+      "overviewLang": "en",
+      "tagline": null,
+      "originalTitle": null,
+      "genres": [
+        "Avventura",
+        "Commedia",
+        "Fantasy",
+        "Azione"
+      ],
+      "runtime": 121,
+      "released": "2026-12-25",
+      "vote": 8,
+      "votes": 13,
+      "poster": "https://image.tmdb.org/t/p/w500/bYf5PYiiN9qjuhHpj9aCU6YAv9F.jpg",
+      "directors": [
+        {
+          "id": 51851,
+          "name": "Jake Kasdan"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Dwayne Johnson",
+          "character": "Dr. Smolder Bravestone"
+        },
+        {
+          "name": "Kevin Hart",
+          "character": "Franklin 'Mouse' Finbar"
+        },
+        {
+          "name": "Jack Black",
+          "character": "Professor Sheldon 'Shelly' Oberon"
+        },
+        {
+          "name": "Karen Gillan",
+          "character": "Ruby Roundhouse"
+        },
+        {
+          "name": "Alex Wolff",
+          "character": "Spencer Gilpin"
+        },
+        {
+          "name": "Morgan Turner",
+          "character": "Martha Kaply"
+        },
+        {
+          "name": "Madison Iseman",
+          "character": "Bethany"
+        },
+        {
+          "name": "Ser'Darius Blain",
+          "character": "Anthony 'Fridge' Johnson"
+        }
+      ],
+      "trailer": "j1q8fiYrJ9c",
+      "watch": null
+    },
+    "fetchedAt": "2026-12-23T11:29:47.567Z"
+  },
   "jumbo la voce di don|ryan adriandhy 2026": {
     "value": {
       "tmdbId": 1049082,
@@ -22447,6 +23132,113 @@
       }
     },
     "fetchedAt": "2026-10-30T08:47:26.601Z"
+  },
+  "krampus|": {
+    "value": {
+      "tmdbId": 287903,
+      "title": "Krampus - Natale non è sempre Natale",
+      "overview": "Quando la sua problematica famiglia vive un momento di forte scontro durante le vacanze, il giovane Max decide di voltare definitivamente le spalle al Natale. Non sa che questa mancanza di spirito festivo scatenerà l'ira del Krampus: un'antica forza demoniaca intenzionata a punire i non credenti. Si scatena così l'inferno e le amate icone delle festività assumono una mostruosa vita propria, assediando la casa di questa famiglia divisa i cui membri saranno costretti a lottare l'uno per l'altro nella speranza di riuscire a sopravvivere.",
+      "overviewLang": "it",
+      "tagline": "Non volete essere sulla sua lista.",
+      "originalTitle": "Krampus",
+      "genres": [
+        "Horror",
+        "Commedia",
+        "Fantasy"
+      ],
+      "runtime": 98,
+      "released": "2015-12-03",
+      "vote": 6.2,
+      "votes": 2552,
+      "poster": "https://image.tmdb.org/t/p/w500/jqF4XKQzJY0G3sCe0dNv1rpOpiv.jpg",
+      "directors": [
+        {
+          "id": 11012,
+          "name": "Michael Dougherty"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Adam Scott",
+          "character": "Tom"
+        },
+        {
+          "name": "Toni Collette",
+          "character": "Sarah"
+        },
+        {
+          "name": "David Koechner",
+          "character": "Howard"
+        },
+        {
+          "name": "Allison Tolman",
+          "character": "Linda"
+        },
+        {
+          "name": "Conchata Ferrell",
+          "character": "Aunt Dorothy"
+        },
+        {
+          "name": "Emjay Anthony",
+          "character": "Max"
+        },
+        {
+          "name": "Stefania LaVie Owen",
+          "character": "Beth"
+        },
+        {
+          "name": "Krista Stadler",
+          "character": "Omi"
+        }
+      ],
+      "trailer": "XJ1Wj9D0G0w",
+      "watch": {
+        "link": "https://www.themoviedb.org/movie/287903-krampus/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          }
+        ],
+        "rent": [
+          {
+            "name": "Apple TV Store",
+            "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+          },
+          {
+            "name": "Rakuten TV",
+            "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+          },
+          {
+            "name": "Amazon Video",
+            "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+          },
+          {
+            "name": "CHILI",
+            "logo": "https://image.tmdb.org/t/p/w92/xfDy4aGaOqbUqKPVQobjoJ9ZsSs.png"
+          }
+        ],
+        "buy": [
+          {
+            "name": "Apple TV Store",
+            "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+          },
+          {
+            "name": "Rakuten TV",
+            "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+          },
+          {
+            "name": "Amazon Video",
+            "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+          },
+          {
+            "name": "CHILI",
+            "logo": "https://image.tmdb.org/t/p/w92/xfDy4aGaOqbUqKPVQobjoJ9ZsSs.png"
+          }
+        ]
+      }
+    },
+    "fetchedAt": "2026-12-23T11:29:49.103Z"
   },
   "l albero di molto lontano|ben gregor 2026": {
     "value": {
@@ -26007,6 +26799,68 @@
     },
     "fetchedAt": "2026-10-30T08:47:26.798Z"
   },
+  "la venere elettrica|pierre salvadori 2026": {
+    "value": {
+      "tmdbId": 1442669,
+      "title": "La venere elettrica",
+      "overview": "La storia è ambientata a Parigi nei ruggenti anni '20. Il protagonista è un pittore rimasto vedovo, Antoine, che non riesce più a dipingere dalla morte della moglie e fa disperare il suo gallerista, Armand. Quando incontra una sedicente medium, che con l'appoggio di Armand finge di metterlo in contatto con lo spirito della consorte, Antoine torna finalmente a essere un grande artista, ma l'amore si mette di traverso, insieme a un'esilarante serie di equivoci. Tra i maestri riconosciuti della commedia contemporanea, Salvadori riesce a divertire esplorando le dinamiche imprevedibili del desiderio e della creatività, anche grazie a un cast d'eccezione.",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": "La Vénus électrique",
+      "genres": [
+        "Dramma",
+        "Commedia"
+      ],
+      "runtime": 122,
+      "released": "2026-12-29",
+      "vote": 7.3,
+      "votes": 108,
+      "poster": "https://image.tmdb.org/t/p/w500/oEFYS5PhhD3m8htoNcxbycnUFX6.jpg",
+      "directors": [
+        {
+          "id": 51116,
+          "name": "Pierre Salvadori"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Pio Marmaï",
+          "character": "Antoine Balestro"
+        },
+        {
+          "name": "Anaïs Demoustier",
+          "character": "Suzanne"
+        },
+        {
+          "name": "Gilles Lellouche",
+          "character": "Armand"
+        },
+        {
+          "name": "Vimala Pons",
+          "character": "Irène"
+        },
+        {
+          "name": "Gustave Kervern",
+          "character": "Titus"
+        },
+        {
+          "name": "Madeleine Baudot",
+          "character": "Camille"
+        },
+        {
+          "name": "Charline Cerri",
+          "character": "Fairground Waitress"
+        },
+        {
+          "name": "Edwin Gillet",
+          "character": "Man Being Kissed"
+        }
+      ],
+      "trailer": "CxkL361RW7k",
+      "watch": null
+    },
+    "fetchedAt": "2026-12-23T11:29:47.858Z"
+  },
   "la vita e bella|roberto benigni 1997": {
     "value": {
       "tmdbId": 637,
@@ -28653,6 +29507,121 @@
     },
     "fetchedAt": "2026-10-18T09:33:07.977Z"
   },
+  "mission impossible the final reckoning|": {
+    "value": {
+      "tmdbId": 575265,
+      "title": "Mission: Impossible - The Final Reckoning",
+      "overview": "La fine del mondo è vicina ma Ethan Hunt non è lontano e riparte da dove aveva lasciato. Recuperata una preziosa chiave crociata, deve raggiungere adesso il Sevastopol, un sottomarino nucleare russo, distrutto dall'Intelligenza Artificiale, che giace sotto la calotta polare. La chiave gli permetterà di recuperare il 'codice sorgente' dell'IA e di disinnescarla. Ormai autonoma e 'cosciente', l'Entità accede a qualsiasi sistema operativo, manipola fatti, dati e persone ed è determinata a sterminare la razza umana. Mentre Hunt cerca una soluzione, l'IA prende progressivamente il controllo delle armi di distruzione di massa. Il tempo stringe, non resta che correre. Ancora e ancora.",
+      "overviewLang": "it",
+      "tagline": "La nostra vita è la somma delle nostre scelte.",
+      "originalTitle": null,
+      "genres": [
+        "Azione",
+        "Thriller",
+        "Avventura"
+      ],
+      "runtime": 170,
+      "released": "2025-05-22",
+      "vote": 7.2,
+      "votes": 3464,
+      "poster": "https://image.tmdb.org/t/p/w500/bhBHcUBEGEuEu9iVEgDlSsQIn5l.jpg",
+      "directors": [
+        {
+          "id": 9033,
+          "name": "Christopher McQuarrie"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Tom Cruise",
+          "character": "Ethan Hunt"
+        },
+        {
+          "name": "Hayley Atwell",
+          "character": "Grace"
+        },
+        {
+          "name": "Ving Rhames",
+          "character": "Luther Stickell"
+        },
+        {
+          "name": "Simon Pegg",
+          "character": "Benji Dunn"
+        },
+        {
+          "name": "Esai Morales",
+          "character": "Gabriel"
+        },
+        {
+          "name": "Pom Klementieff",
+          "character": "Paris"
+        },
+        {
+          "name": "Henry Czerny",
+          "character": "Kittridge"
+        },
+        {
+          "name": "Holt McCallany",
+          "character": "Serling"
+        }
+      ],
+      "trailer": "gTEYwKoK89A",
+      "watch": {
+        "link": "https://www.themoviedb.org/movie/575265-mission-impossible-the-final-reckoning/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          },
+          {
+            "name": "Timvision",
+            "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+          }
+        ],
+        "rent": [
+          {
+            "name": "Apple TV Store",
+            "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+          },
+          {
+            "name": "Rakuten TV",
+            "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+          },
+          {
+            "name": "Amazon Video",
+            "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+          },
+          {
+            "name": "CHILI",
+            "logo": "https://image.tmdb.org/t/p/w92/xfDy4aGaOqbUqKPVQobjoJ9ZsSs.png"
+          }
+        ],
+        "buy": [
+          {
+            "name": "Apple TV Store",
+            "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+          },
+          {
+            "name": "Timvision",
+            "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+          },
+          {
+            "name": "Rakuten TV",
+            "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+          },
+          {
+            "name": "Amazon Video",
+            "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+          },
+          {
+            "name": "CHILI",
+            "logo": "https://image.tmdb.org/t/p/w92/xfDy4aGaOqbUqKPVQobjoJ9ZsSs.png"
+          }
+        ]
+      }
+    },
+    "fetchedAt": "2026-12-23T11:29:48.790Z"
+  },
   "missione salvare il natale|adam shankman 2026": {
     "value": {
       "tmdbId": 1137888,
@@ -28983,6 +29952,43 @@
       }
     },
     "fetchedAt": "2026-10-30T08:47:26.391Z"
+  },
+  "mustang|kasia smutniak 2026": {
+    "value": {
+      "tmdbId": 1729904,
+      "title": "Mustang",
+      "overview": "Mustang è un racconto intimo e inedito che nasce dal primo viaggio compiuto nel 2003 insieme a Pietro Taricone nella remota regione del Mustang e racconta oltre vent'anni di vita. Una promessa ai confini del mondo che attraversa il tempo e le generazioni, tra amore, perdita e memoria, alla ricerca di ciò che resta quando tutto si trasforma.",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": null,
+      "genres": [
+        "Documentario"
+      ],
+      "runtime": 105,
+      "released": "2026-11-23",
+      "vote": 6.6,
+      "votes": 6,
+      "poster": "https://image.tmdb.org/t/p/w500/td0dZlkmJlXWIp8UkJPTJC39xFt.jpg",
+      "directors": [
+        {
+          "id": 120832,
+          "name": "Kasia Smutniak"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Kasia Smutniak",
+          "character": "Self"
+        },
+        {
+          "name": "Pietro Taricone",
+          "character": "Self (archive footage)"
+        }
+      ],
+      "trailer": "0wvgNljFkQg",
+      "watch": null
+    },
+    "fetchedAt": "2026-12-23T11:29:48.266Z"
   },
   "mutiny inverti la rotta|jean francois richet 2026": {
     "value": {
@@ -31470,6 +32476,78 @@
       }
     },
     "fetchedAt": "2026-11-22T12:40:48.652Z"
+  },
+  "permafrost|": {
+    "value": {
+      "tmdbId": 1625106,
+      "title": "Permafrost",
+      "overview": "Un virus letale finisce nelle mani sbagliate e due poliziotti molto diversi tra loro devono unire le forze per sventare un attentato durante la cerimonia dei Nobel a Stoccolma.",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": null,
+      "genres": [
+        "Azione",
+        "Commedia"
+      ],
+      "runtime": 105,
+      "released": "2026-12-10",
+      "vote": 6.4,
+      "votes": 56,
+      "poster": "https://image.tmdb.org/t/p/w500/mNZaZeP0CDPDPxrtfyuoAVzLltb.jpg",
+      "directors": [
+        {
+          "id": 986759,
+          "name": "Patrik Eklund"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Björn Gustafsson",
+          "character": "Marcus Tell"
+        },
+        {
+          "name": "Aliette Opheim",
+          "character": "Ann Wilding"
+        },
+        {
+          "name": "Bahador Foladi",
+          "character": "Sandor"
+        },
+        {
+          "name": "Marie Richardson",
+          "character": "Gabriella Sundin"
+        },
+        {
+          "name": "Vera Vitali",
+          "character": "Jenny Ovelius"
+        },
+        {
+          "name": "Peter Eggers",
+          "character": "Sebastian Marksman"
+        },
+        {
+          "name": "Maria Lundqvist",
+          "character": "Monika T Lindahl"
+        },
+        {
+          "name": "Jimmy Lindström",
+          "character": "Birger"
+        }
+      ],
+      "trailer": "T_JZ0pYKxl8",
+      "watch": {
+        "link": "https://www.themoviedb.org/movie/1625106-permafrost/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          }
+        ],
+        "rent": [],
+        "buy": []
+      }
+    },
+    "fetchedAt": "2026-12-23T11:29:48.984Z"
   },
   "permafrost|patrik eklund 2026": {
     "value": {
@@ -34237,6 +35315,67 @@
       }
     },
     "fetchedAt": "2026-10-24T04:44:07.733Z"
+  },
+  "salute|riccardo milani 2026": {
+    "value": {
+      "tmdbId": 1698043,
+      "title": "Salute!",
+      "overview": "Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne. Una regione che forse non esiste dove si trova l’ospedale più pazzo e umano del mondo. Il Sant’Onofrio Martire non è solo un policlinico ma un microcosmo coloratissimo popolato da infermieri che ballano lo Joropo, pazienti che fanno i medici, corsie dove si mangiano cotolette e pallotte cacio e ova.",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": null,
+      "genres": [
+        "Commedia"
+      ],
+      "runtime": 97,
+      "released": "2026-12-25",
+      "vote": null,
+      "votes": 0,
+      "poster": "https://image.tmdb.org/t/p/w500/8pyA3EYw0peYDI64l53SvRkUb4G.jpg",
+      "directors": [
+        {
+          "id": 126486,
+          "name": "Riccardo Milani"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Antonio Albanese",
+          "character": "prof. Renzo Capovilla"
+        },
+        {
+          "name": "Virginia Raffaele",
+          "character": "dott.ssa Gelsomina"
+        },
+        {
+          "name": "Francesco Paolantoni",
+          "character": "caposala Donato"
+        },
+        {
+          "name": "Biagio Izzo",
+          "character": "caposala Salvatore"
+        },
+        {
+          "name": "Emilio Solfrizzi",
+          "character": "Fred D'Argenzo"
+        },
+        {
+          "name": "Leo Gullotta",
+          "character": "Carmelo"
+        },
+        {
+          "name": "Marina Confalone",
+          "character": "Vanessa Di Sangro"
+        },
+        {
+          "name": "Nunzio Petti",
+          "character": "Elia"
+        }
+      ],
+      "trailer": "bRp3Zu8dhA4",
+      "watch": null
+    },
+    "fetchedAt": "2026-12-23T11:29:47.963Z"
   },
   "salvate il soldato ryan|steven spielberg 1998": {
     "value": {
@@ -38440,6 +39579,43 @@
       }
     },
     "fetchedAt": "2026-10-18T09:33:09.337Z"
+  },
+  "the champs|": {
+    "value": {
+      "tmdbId": 1385823,
+      "title": "The Champ of Champs",
+      "overview": "The story of how Triple Guinness World Record boxing champion Steve Ward become the oldest professional boxer in the world. A combination of determination and strength, from a man who emulates the saying 'Quitters never win and winners never quit'. Through the eyes of the iconic roadside cafe dedicated to Steve and interviews with family, friends and faces from the boxing world. An unmissable journey of hope.The miraculous man, who became 'The Champ of Champs'.",
+      "overviewLang": "en",
+      "tagline": null,
+      "originalTitle": null,
+      "genres": [
+        "Documentario"
+      ],
+      "runtime": 36,
+      "released": "2019-08-20",
+      "vote": null,
+      "votes": 0,
+      "poster": null,
+      "directors": [
+        {
+          "id": 2672337,
+          "name": "Brian Johnston"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Lauren Cornelius",
+          "character": "Self - Presenter"
+        },
+        {
+          "name": "Steve Ward",
+          "character": null
+        }
+      ],
+      "trailer": null,
+      "watch": null
+    },
+    "fetchedAt": "2026-12-23T11:29:48.683Z"
   },
   "the child|": {
     "value": {

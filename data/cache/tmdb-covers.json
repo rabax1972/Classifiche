@@ -251,6 +251,13 @@
     },
     "fetchedAt": "2026-10-12T07:25:08.759Z"
   },
+  "movie:give me some sugah": {
+    "value": {
+      "cover": "https://image.tmdb.org/t/p/w185/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
+      "url": "https://www.themoviedb.org/movie/1559982"
+    },
+    "fetchedAt": "2026-12-23T11:29:24.518Z"
+  },
   "movie:grand theft auto vi an extended look": {
     "value": {
       "cover": "https://image.tmdb.org/t/p/w185/5QRfMgept54uq06JtP1nBiR7s5s.jpg",
@@ -314,6 +321,13 @@
     },
     "fetchedAt": "2026-11-25T14:27:41.966Z"
   },
+  "movie:how to train your dragon": {
+    "value": {
+      "cover": "https://image.tmdb.org/t/p/w185/oM6tE3LJ1Rw5EHVJg0MVCDY7Dvi.jpg",
+      "url": "https://www.themoviedb.org/movie/10191"
+    },
+    "fetchedAt": "2026-12-23T11:29:24.728Z"
+  },
   "movie:ice age": {
     "value": {
       "cover": "https://image.tmdb.org/t/p/w185/dSWZ3oXT7ggTKvcD3noqYhKwTUa.jpg",
@@ -356,6 +370,13 @@
     },
     "fetchedAt": "2026-11-18T13:08:48.988Z"
   },
+  "movie:krampus": {
+    "value": {
+      "cover": "https://image.tmdb.org/t/p/w185/jqF4XKQzJY0G3sCe0dNv1rpOpiv.jpg",
+      "url": "https://www.themoviedb.org/movie/287903"
+    },
+    "fetchedAt": "2026-12-23T11:29:24.921Z"
+  },
   "movie:kraven the hunter": {
     "value": {
       "cover": "https://image.tmdb.org/t/p/w185/vQZ11oQtuapB6xYgBTkM8VFAu86.jpg",
@@ -369,6 +390,13 @@
       "url": "https://www.themoviedb.org/movie/1663996"
     },
     "fetchedAt": "2026-10-12T07:25:06.971Z"
+  },
+  "movie:mission impossible the final reckoning": {
+    "value": {
+      "cover": "https://image.tmdb.org/t/p/w185/bhBHcUBEGEuEu9iVEgDlSsQIn5l.jpg",
+      "url": "https://www.themoviedb.org/movie/575265"
+    },
+    "fetchedAt": "2026-12-23T11:29:24.621Z"
   },
   "movie:monster in law": {
     "value": {
@@ -418,6 +446,13 @@
       "url": "https://www.themoviedb.org/movie/10413"
     },
     "fetchedAt": "2026-11-04T05:13:53.046Z"
+  },
+  "movie:permafrost": {
+    "value": {
+      "cover": "https://image.tmdb.org/t/p/w185/mNZaZeP0CDPDPxrtfyuoAVzLltb.jpg",
+      "url": "https://www.themoviedb.org/movie/1625106"
+    },
+    "fetchedAt": "2026-12-23T11:29:24.820Z"
   },
   "movie:practical magic": {
     "value": {
@@ -488,6 +523,13 @@
       "url": "https://www.themoviedb.org/movie/866398"
     },
     "fetchedAt": "2026-10-12T07:25:04.592Z"
+  },
+  "movie:the champs": {
+    "value": {
+      "cover": null,
+      "url": "https://www.themoviedb.org/movie/1385823"
+    },
+    "fetchedAt": "2026-12-23T11:29:24.434Z"
   },
   "movie:the child": {
     "value": {
@@ -839,6 +881,13 @@
     },
     "fetchedAt": "2026-10-12T07:25:14.905Z"
   },
+  "tv:hide and see": {
+    "value": {
+      "cover": "https://image.tmdb.org/t/p/w185/k9SMusl7aw4yLe4n4s58c9pYmTO.jpg",
+      "url": "https://www.themoviedb.org/tv/320759"
+    },
+    "fetchedAt": "2026-12-23T11:29:25.121Z"
+  },
   "tv:i will find you": {
     "value": {
       "cover": "https://image.tmdb.org/t/p/w185/9dBe3lN3LfWyBAWGXflVEVCWrpt.jpg",
@@ -1027,6 +1076,13 @@
       "url": "https://www.themoviedb.org/tv/248226"
     },
     "fetchedAt": "2026-10-12T07:25:11.160Z"
+  },
+  "tv:the cage": {
+    "value": {
+      "cover": "https://image.tmdb.org/t/p/w185/hAcICUwR1wuP4PzGaVWlMVhD50l.jpg",
+      "url": "https://www.themoviedb.org/tv/287230"
+    },
+    "fetchedAt": "2026-12-23T11:29:25.018Z"
   },
   "tv:the cleaning lady": {
     "value": {
