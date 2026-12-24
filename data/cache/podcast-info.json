@@ -45,52 +45,6 @@
     },
     "fetchedAt": "2026-12-21T12:03:34.242Z"
   },
-  "podcast:24 mattino": {
-    "value": {
-      "appleUrl": "https://podcasts.apple.com/it/podcast/24-mattino/id308039446",
-      "genres": [
-        "News"
-      ],
-      "episodes": 32,
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/e8/46/74/e8467450-6d83-07c0-10bc-7d6c7dccc8ba/mza_2317413082050346705.jpg/600x600bb.jpg",
-      "feedUrl": "https://feeds.simplecast.com/wevmTePy",
-      "description": "Una prima lettura e analisi dei fatti e dei temi di giornata. Gli elementi di discussione e di dibattito, quello che è importante sapere e quello su cui vale la pena riflettere prima di essere travolti dalla giornata: l'economia, la politica, la cronaca, il quadro internazionale. Con il giusto grado di ironia quando serve, ma sempre con rigore. La squadra: Margherita Aina, Luca Ferrero, Giorgio De Luca, Alessandro Marcotulli, Marco Santoro.",
-      "website": "https://24-mattino.simplecast.com",
-      "latest": [
-        {
-          "title": "La giornata in 24 minuti del 17 dicembre",
-          "date": "2026-12-17",
-          "seconds": 1578,
-          "url": "https://24-mattino.simplecast.com/episodes/puntata-del-17-12-2026-s7OwmLWC"
-        },
-        {
-          "title": "La giornata in 24 minuti del 16 dicembre",
-          "date": "2026-12-16",
-          "seconds": 1502,
-          "url": "https://24-mattino.simplecast.com/episodes/puntata-del-16-12-2026-9TJzouxm"
-        },
-        {
-          "title": "La giornata in 24 minuti del 15 dicembre",
-          "date": "2026-12-15",
-          "seconds": 1655,
-          "url": "https://24-mattino.simplecast.com/episodes/puntata-del-15-12-2026-TpQXbeX0"
-        },
-        {
-          "title": "La giornata in 24 minuti del 14 dicembre",
-          "date": "2026-12-14",
-          "seconds": 1569,
-          "url": "https://24-mattino.simplecast.com/episodes/puntata-del-14-12-2026-khkLfvkG"
-        },
-        {
-          "title": "La giornata in 24 minuti del 11 dicembre",
-          "date": "2026-12-11",
-          "seconds": 1510,
-          "url": "https://24-mattino.simplecast.com/episodes/puntata-del-11-12-2026-p5mZN4xV"
-        }
-      ]
-    },
-    "fetchedAt": "2026-12-17T10:58:48.909Z"
-  },
   "podcast:actually": {
     "value": {
       "appleUrl": "https://podcasts.apple.com/it/podcast/actually/id1516817035",
@@ -1380,7 +1334,7 @@
       "website": null,
       "latest": []
     },
-    "fetchedAt": "2026-12-17T10:58:57.636Z"
+    "fetchedAt": "2026-12-24T11:29:24.888Z"
   },
   "podcast:flashover la strage di crans montana": {
     "value": {
@@ -2626,38 +2580,38 @@
       "website": "https://nessun-luogo-e-lontano.simplecast.com",
       "latest": [
         {
-          "title": "Puntata del 16/12/2026",
-          "date": "2026-12-16",
-          "seconds": 2575,
-          "url": "https://nessun-luogo-e-lontano.simplecast.com/episodes/puntata-del-16-12-2026-RUnWwYG5"
-        },
-        {
-          "title": "G20, Putin in s(collegamento)",
-          "date": "2026-12-15",
-          "seconds": 2737,
-          "url": "https://nessun-luogo-e-lontano.simplecast.com/episodes/puntata-del-15-12-2026-WcKmS6_2"
-        },
-        {
-          "title": "G20 Miami: più economia e meno politica?",
-          "date": "2026-12-14",
+          "title": "Trump e Eisenkot, strette di mano e pacche sulle spalle",
+          "date": "2026-12-23",
           "seconds": 2776,
-          "url": "https://nessun-luogo-e-lontano.simplecast.com/episodes/puntata-del-14-12-2026-OTkolHEJ"
+          "url": "https://nessun-luogo-e-lontano.simplecast.com/episodes/puntata-del-23-12-2026-N_PYYI21"
         },
         {
-          "title": "Israele: governo Eisenkot, azioni e reazioni",
-          "date": "2026-12-11",
-          "seconds": 2801,
-          "url": "https://nessun-luogo-e-lontano.simplecast.com/episodes/puntata-del-11-12-2026-1BymWAkK"
+          "title": "Israele: Eisenkot alla corte di Trump",
+          "date": "2026-12-22",
+          "seconds": 2818,
+          "url": "https://nessun-luogo-e-lontano.simplecast.com/episodes/puntata-del-22-12-2026-lNIEIy71"
         },
         {
-          "title": "Russia-Ucraina, Occidente e Kaliningrad: così parlò Putin",
-          "date": "2026-12-10",
-          "seconds": 2787,
-          "url": "https://nessun-luogo-e-lontano.simplecast.com/episodes/puntata-del-10-12-2026-9_1e80gx"
+          "title": "Cuba nel mirino degli americani: un nuovo Venezuela?",
+          "date": "2026-12-21",
+          "seconds": 2845,
+          "url": "https://nessun-luogo-e-lontano.simplecast.com/episodes/puntata-del-21-12-2026-eGVcL7xP"
+        },
+        {
+          "title": "Stati Uniti, è guerra tra Congresso e Trump",
+          "date": "2026-12-18",
+          "seconds": 2768,
+          "url": "https://nessun-luogo-e-lontano.simplecast.com/episodes/puntata-del-18-12-2026-A8jCtzlL"
+        },
+        {
+          "title": "Gran Bretagna: Burnham lancia il piano decennale, \"Abolirò la Camera dei Lord\"",
+          "date": "2026-12-17",
+          "seconds": 2744,
+          "url": "https://nessun-luogo-e-lontano.simplecast.com/episodes/puntata-del-17-12-2026-cQH1_nZi"
         }
       ]
     },
-    "fetchedAt": "2026-12-17T10:58:51.684Z"
+    "fetchedAt": "2026-12-24T11:29:19.094Z"
   },
   "podcast:noir italiano": {
     "value": {
@@ -2666,14 +2620,14 @@
         "True crime",
         "Storia"
       ],
-      "episodes": 76,
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/cd/c4/50/cdc45026-8185-00d0-bfb4-4b9404fa2525/mza_5174099905959982804.jpeg/600x600bb.jpg",
+      "episodes": 85,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/PodcastContent211/v4/2e/b3/03/2eb303eb-a53f-7d4a-39b6-cf1b8536cd09/AIS_15917230721207499013.jpg/600x600bb.jpg",
       "feedUrl": null,
       "description": null,
       "website": null,
       "latest": []
     },
-    "fetchedAt": "2026-12-17T10:58:54.709Z"
+    "fetchedAt": "2026-12-24T11:29:21.914Z"
   },
   "podcast:non aprite quella podcast": {
     "value": {
