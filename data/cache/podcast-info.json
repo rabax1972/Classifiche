@@ -1322,6 +1322,53 @@
     },
     "fetchedAt": "2026-12-19T10:04:27.256Z"
   },
+  "podcast:est radio": {
+    "value": {
+      "appleUrl": "https://podcasts.apple.com/it/podcast/facciamolo-est-radio/id1617830413",
+      "genres": [
+        "Sessualità",
+        "Salute e benessere"
+      ],
+      "episodes": 86,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/f1/01/2c/f1012c29-a08c-6f75-b9ef-a1ba13e5807b/mza_9681645653323218393.jpg/600x600bb.jpg",
+      "feedUrl": "https://anchor.fm/s/8702e1a8/podcast/rss",
+      "description": "Un podcast di Est Radio e Livio Ricciardi.\nFACCIAMOLO è incentrato sulla divulgazione e il trattamento di tematiche legate a psicologia e sessuologia. L'intenzione principale è quella di sfatare tabù, analizzare aspetti psico-sociali e farsi un paio di risate.",
+      "website": "https://www.estclothing.eu/pages/podcast?fbclid=PAZXh0bgNhZW0CMTEAAadwVnEDyIvAU1d5OTvth1DJA89Xme79c1ZegfCHw5e1UK_9Mn9LBg0r9r7LDQ_aem_65e2nHoiKeWuc9_wUs1MqA",
+      "latest": [
+        {
+          "title": "FACCIAMOLO SBAGLIATO - Insensibilità",
+          "date": "2026-12-14",
+          "seconds": 1670,
+          "url": "https://podcasters.spotify.com/pod/show/estradiofacciamolo/episodes/FACCIAMOLO-SBAGLIATO---Insensibilit-e3u74vp"
+        },
+        {
+          "title": "FACCIAMOLO SBAGLIATO - Dolori a letto",
+          "date": "2026-12-07",
+          "seconds": 1650,
+          "url": "https://podcasters.spotify.com/pod/show/estradiofacciamolo/episodes/FACCIAMOLO-SBAGLIATO---Dolori-a-letto-e3tner3"
+        },
+        {
+          "title": "FACCIAMOLO SBAGLIATO - Anorg4smia",
+          "date": "2026-11-30",
+          "seconds": 1738,
+          "url": "https://podcasters.spotify.com/pod/show/estradiofacciamolo/episodes/FACCIAMOLO-SBAGLIATO---Anorg4smia-e3t8uct"
+        },
+        {
+          "title": "FACCIAMOLO SBAGLIATO - Erez1one",
+          "date": "2026-11-23",
+          "seconds": 1823,
+          "url": "https://podcasters.spotify.com/pod/show/estradiofacciamolo/episodes/FACCIAMOLO-SBAGLIATO---Erez1one-e3sqnkv"
+        },
+        {
+          "title": "FACCIAMOLO // Ep. 65 PSICHEDELICI con Tommaso Barba",
+          "date": "2026-06-08",
+          "seconds": 3306,
+          "url": "https://podcasters.spotify.com/pod/show/estradiofacciamolo/episodes/FACCIAMOLO--Ep--65-PSICHEDELICI-con-Tommaso-Barba-e3kdtb9"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-24T08:19:43.966Z"
+  },
   "podcast:fantacycling": {
     "value": {
       "appleUrl": null,
@@ -1727,6 +1774,54 @@
       ]
     },
     "fetchedAt": "2026-12-20T10:10:28.732Z"
+  },
+  "podcast:gurulandia": {
+    "value": {
+      "appleUrl": "https://podcasts.apple.com/it/podcast/gurulandia/id1658343376",
+      "genres": [
+        "Imprenditorialità",
+        "Economia",
+        "Marketing"
+      ],
+      "episodes": 146,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/dc/4a/6a/dc4a6aab-660b-f7d2-7531-3c8a8f80b220/mza_5413545339081014451.jpeg/600x600bb.jpg",
+      "feedUrl": "https://feeds.megaphone.fm/MCA5782672802",
+      "description": "Intervistiamo il Guru di ogni settore 🎪🤹",
+      "website": "https://gurulandia.buzzsprout.com",
+      "latest": [
+        {
+          "title": "“FABRIZIO CORONA È DI NUOVO A CASA” - Christmas Edition",
+          "date": "2026-12-22",
+          "seconds": 4599,
+          "url": null
+        },
+        {
+          "title": "IL PADRE DI ELON MUSK - ESCLUSIVA GURULANDIA",
+          "date": "2026-12-15",
+          "seconds": 2813,
+          "url": null
+        },
+        {
+          "title": "“RANUCCI, CONTE, VANNACCI E I PARADOSSI DELLA SINISTRA” - Con Daniele Capezzone",
+          "date": "2026-12-08",
+          "seconds": 4615,
+          "url": null
+        },
+        {
+          "title": "\"C'ERA UNA VOLTA LA SERIE A\" - Con Radja Nainggolan e Leonardo Pavoletti",
+          "date": "2026-12-02",
+          "seconds": 4634,
+          "url": null
+        },
+        {
+          "title": "“DAL CARCERE AL FUTURO NAZIONALE” - Con Gianni Alemanno",
+          "date": "2026-11-24",
+          "seconds": 4140,
+          "url": null
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-24T08:19:47.014Z"
   },
   "podcast:il mondo": {
     "value": {
@@ -2379,6 +2474,52 @@
       ]
     },
     "fetchedAt": "2026-12-20T10:10:55.946Z"
+  },
+  "podcast:melog": {
+    "value": {
+      "appleUrl": "https://podcasts.apple.com/it/podcast/melog/id290928166",
+      "genres": [
+        "News"
+      ],
+      "episodes": 32,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/93/02/14/9302143e-51f4-c470-44c9-a0ecd2b57359/mza_15228182894998775603.jpg/600x600bb.jpg",
+      "feedUrl": "https://feeds.simplecast.com/x2vX50AK",
+      "description": "Il focus di questa nuova edizione di Melog è il dubbio: se quella che stiamo vivendo è l'epoca della post verità, delle idee urlate, delle certezze \"contro\", delle controverità alternative, dei verdetti inappellabili, è anche l'epoca della scomparsa del dubbio. Melog proverà a scardinare tutti i giorni i postulati più ferrei del \"flusso\" social-mediatico con le sue domande e le sue provocazioni che porremo ogni volta agli italiani in ascolto.",
+      "website": "https://melog.simplecast.com",
+      "latest": [
+        {
+          "title": "Natali da incubo",
+          "date": "2026-12-23",
+          "seconds": 2355,
+          "url": "https://melog.simplecast.com/episodes/puntata-del-23-12-2026-S_qqmWJN"
+        },
+        {
+          "title": "Animalisti contro i botti di Capodanno",
+          "date": "2026-12-22",
+          "seconds": 2309,
+          "url": "https://melog.simplecast.com/episodes/puntata-del-22-12-2026-NiU0Vb7K"
+        },
+        {
+          "title": "L'Italia golpista",
+          "date": "2026-12-21",
+          "seconds": 2349,
+          "url": "https://melog.simplecast.com/episodes/puntata-del-21-12-2026-3ZFrSDff"
+        },
+        {
+          "title": "I favolosi anni '80: per chi?",
+          "date": "2026-12-18",
+          "seconds": 2168,
+          "url": "https://melog.simplecast.com/episodes/puntata-del-18-12-2026-7BmQdK24"
+        },
+        {
+          "title": "La fine del \"debito coniugale\"",
+          "date": "2026-12-17",
+          "seconds": 2317,
+          "url": "https://melog.simplecast.com/episodes/puntata-del-17-12-2026-rR82YpuW"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-24T08:19:49.738Z"
   },
   "podcast:miti da sfatare": {
     "value": {
@@ -4306,5 +4447,51 @@
       "latest": []
     },
     "fetchedAt": "2026-12-20T10:11:16.815Z"
+  },
+  "podcast:uno nessuno 100milan": {
+    "value": {
+      "appleUrl": "https://podcasts.apple.com/it/podcast/uno-nessuno-100milan/id1435052305",
+      "genres": [
+        "News"
+      ],
+      "episodes": 34,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/51/00/ed/5100edc3-93ff-6481-9edc-d647960ec4ec/mza_1543386558601952445.jpg/600x600bb.jpg",
+      "feedUrl": "https://feeds.simplecast.com/RZO2CfSP",
+      "description": "Un morning show sui fatti e i temi dell’attualità, letti con uno sguardo molto personale, quello di Alessandro Milan . Tra i molti avvenimenti, il conduttore sceglie quelli che lo interessano, creando una sua personale prima pagina , raccontando la giornata secondo il suo punto di vista, con le notizie e gli avvenimenti di maggior impatto sulla nostra vita quotidiana. Anche quest’anno Milan è accompagnato dallo sguardo disincantato e ironico di Leonardo Manera . A dare concretezza ai temi ci sono le storie, quelle dei personaggi famosi e delle persone comuni , imprenditori, insegnanti, studenti, pensionati che concorrono con le loro esperienze e le loro emozioni a raccontare le molte sfaccettature della realtà. Ci sono gli ospiti e ci sono i personaggi a cui dà vita Leonardo Manera, che rappresentano le esasperazioni della realtà e spesso sono più veri del reale. E poi le rubriche Il funambolo del giorno e a grande richiesta tornano La carta costa , ossia l’articolo di giornale più inutile del giorno a insindacabile giudizio del conduttore, e Mani sul volante , cioè la notizia che fa arrabbiare di più.",
+      "website": "https://uno-nessuno-100milan.simplecast.com",
+      "latest": [
+        {
+          "title": "Verso il primo anniversario di Crans-Montana",
+          "date": "2026-12-23",
+          "seconds": 5748,
+          "url": "https://uno-nessuno-100milan.simplecast.com/episodes/puntata-del-23-12-2026-6id23hIe"
+        },
+        {
+          "title": "Il Governo valuta un centro di rimpatrio in Ruanda",
+          "date": "2026-12-22",
+          "seconds": 5575,
+          "url": "https://uno-nessuno-100milan.simplecast.com/episodes/puntata-del-22-12-2026-7HOkBo3z"
+        },
+        {
+          "title": "A Ginevra somministrazione farmaceutica di cocaina ai dipendenti da crack",
+          "date": "2026-12-21",
+          "seconds": 5716,
+          "url": "https://uno-nessuno-100milan.simplecast.com/episodes/puntata-del-21-12-2026-P9gUGzHf"
+        },
+        {
+          "title": "Riflessioni sul G20 e le posizioni emerse sui conflitti",
+          "date": "2026-12-18",
+          "seconds": 5441,
+          "url": "https://uno-nessuno-100milan.simplecast.com/episodes/puntata-del-18-12-2026-IKTe_K7e"
+        },
+        {
+          "title": "L'Ucraina spacca maggioranza e opposizione",
+          "date": "2026-12-17",
+          "seconds": 5396,
+          "url": "https://uno-nessuno-100milan.simplecast.com/episodes/puntata-del-17-12-2026-GsfHtOP8"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-24T08:19:52.557Z"
   }
 }

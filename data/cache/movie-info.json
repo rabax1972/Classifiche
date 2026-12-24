@@ -27847,6 +27847,113 @@
     },
     "fetchedAt": "2026-11-30T15:33:10.220Z"
   },
+  "love actually l amore davvero|richard curtis 2003": {
+    "value": {
+      "tmdbId": 508,
+      "title": "Love Actually - L'amore davvero",
+      "overview": "Ambientato nella Londra contemporanea, il film racconta una storia nella quale si intrecciano un numero spettacolare di storie d'amore, alcune romantiche, alcune pazze, alcune stupide ma tutte divertenti nel loro modo di essere.",
+      "overviewLang": "it",
+      "tagline": "L'amore in realtà è ovunque.",
+      "originalTitle": "Love Actually",
+      "genres": [
+        "Commedia",
+        "Romance",
+        "Dramma"
+      ],
+      "runtime": 135,
+      "released": "2003-11-14",
+      "vote": 7.1,
+      "votes": 7833,
+      "poster": "https://image.tmdb.org/t/p/w500/hSxpj6dqDlzoDWNWP3yfSU6nxp.jpg",
+      "directors": [
+        {
+          "id": 7018,
+          "name": "Richard Curtis"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Hugh Grant",
+          "character": "The Prime Minister"
+        },
+        {
+          "name": "Alan Rickman",
+          "character": "Harry"
+        },
+        {
+          "name": "Emma Thompson",
+          "character": "Karen"
+        },
+        {
+          "name": "Liam Neeson",
+          "character": "Daniel"
+        },
+        {
+          "name": "Martine McCutcheon",
+          "character": "Natalie"
+        },
+        {
+          "name": "Colin Firth",
+          "character": "Jamie Bennett"
+        },
+        {
+          "name": "Bill Nighy",
+          "character": "Billy Mack"
+        },
+        {
+          "name": "Laura Linney",
+          "character": "Sarah"
+        }
+      ],
+      "trailer": "MWEzk61iMd8",
+      "watch": {
+        "link": "https://www.themoviedb.org/movie/508-love-actually/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Amazon Prime Video",
+            "logo": "https://image.tmdb.org/t/p/w92/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+          },
+          {
+            "name": "Timvision",
+            "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+          },
+          {
+            "name": "Amazon Prime Video with Ads",
+            "logo": "https://image.tmdb.org/t/p/w92/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
+          }
+        ],
+        "rent": [
+          {
+            "name": "Apple TV Store",
+            "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+          },
+          {
+            "name": "Rakuten TV",
+            "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+          },
+          {
+            "name": "Amazon Video",
+            "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+          }
+        ],
+        "buy": [
+          {
+            "name": "Apple TV Store",
+            "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+          },
+          {
+            "name": "Rakuten TV",
+            "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+          },
+          {
+            "name": "Amazon Video",
+            "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+          }
+        ]
+      }
+    },
+    "fetchedAt": "2026-12-24T08:19:32.727Z"
+  },
   "luci della citta|charlie chaplin 1931": {
     "value": {
       "tmdbId": 901,
@@ -32912,6 +33019,134 @@
       }
     },
     "fetchedAt": "2026-10-30T08:47:26.566Z"
+  },
+  "polar express|robert zemeckis 2004": {
+    "value": {
+      "tmdbId": 5255,
+      "title": "Polar Express",
+      "overview": "La notte della Vigilia, un bimbo che dubita all'esistenza di Babbo Natale, nota un misterioso treno a vapore proprio davanti alla finestra della sua stanza. Il conducente del treno lo invita a salire a bordo per intraprendere una fantastica avventura al Polo Nord insieme ad altri bimbi 'miscredenti' come lui...",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": "The Polar Express",
+      "genres": [
+        "Avventura",
+        "Animazione",
+        "Famiglia",
+        "Fantasy"
+      ],
+      "runtime": 100,
+      "released": "2004-12-03",
+      "vote": 6.7,
+      "votes": 7279,
+      "poster": "https://image.tmdb.org/t/p/w500/pjbpInddfbe0TvcJvpHmRQSucdV.jpg",
+      "directors": [
+        {
+          "id": 24,
+          "name": "Robert Zemeckis"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Tom Hanks",
+          "character": "Hero Boy (Adult)/ Father / Conductor / Hobo / Scrooge / Santa Claus"
+        },
+        {
+          "name": "Leslie Zemeckis",
+          "character": "Sister Sarah / Mother"
+        },
+        {
+          "name": "Eddie Deezen",
+          "character": "Know-It-All"
+        },
+        {
+          "name": "Nona Gaye",
+          "character": "Hero Girl (voice)"
+        },
+        {
+          "name": "Peter Scolari",
+          "character": "Billy / Lonely Boy"
+        },
+        {
+          "name": "Michael Jeter",
+          "character": "Smokey / Steamer"
+        },
+        {
+          "name": "Josh Hutcherson",
+          "character": "Hero Boy (motion capture)"
+        },
+        {
+          "name": "Daryl Sabara",
+          "character": "Hero Boy (voice)"
+        }
+      ],
+      "trailer": "x8-rXZEEvSY",
+      "watch": {
+        "link": "https://www.themoviedb.org/movie/5255-the-polar-express/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          },
+          {
+            "name": "Amazon Prime Video",
+            "logo": "https://image.tmdb.org/t/p/w92/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+          },
+          {
+            "name": "Disney Plus",
+            "logo": "https://image.tmdb.org/t/p/w92/5eZ872CghnHFLB1j8grszbrx0dx.png"
+          },
+          {
+            "name": "Timvision",
+            "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+          },
+          {
+            "name": "Amazon Prime Video with Ads",
+            "logo": "https://image.tmdb.org/t/p/w92/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
+          }
+        ],
+        "rent": [
+          {
+            "name": "Apple TV Store",
+            "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+          },
+          {
+            "name": "Timvision",
+            "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+          },
+          {
+            "name": "Rakuten TV",
+            "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+          },
+          {
+            "name": "Amazon Video",
+            "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+          },
+          {
+            "name": "CHILI",
+            "logo": "https://image.tmdb.org/t/p/w92/xfDy4aGaOqbUqKPVQobjoJ9ZsSs.png"
+          }
+        ],
+        "buy": [
+          {
+            "name": "Apple TV Store",
+            "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+          },
+          {
+            "name": "Timvision",
+            "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+          },
+          {
+            "name": "Rakuten TV",
+            "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+          },
+          {
+            "name": "CHILI",
+            "logo": "https://image.tmdb.org/t/p/w92/xfDy4aGaOqbUqKPVQobjoJ9ZsSs.png"
+          }
+        ]
+      }
+    },
+    "fetchedAt": "2026-12-24T08:19:32.776Z"
   },
   "possible love|lee chang dong 2026": {
     "value": {

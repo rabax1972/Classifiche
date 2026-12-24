@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "films": {
     "11": {
       "imdbId": "tt0076759",
@@ -599,6 +599,18 @@
         "score": 78,
         "date": "2026-01-16",
         "url": "https://www.rottentomatoes.com/m/green_mile"
+      }
+    },
+    "508": {
+      "imdbId": "tt0314331",
+      "imdb": {
+        "value": 7.5,
+        "votes": 592569
+      },
+      "rt": {
+        "score": 64,
+        "date": "2024-11-22",
+        "url": "https://www.rottentomatoes.com/m/love_actually"
       }
     },
     "510": {
@@ -1487,6 +1499,18 @@
         "score": 88,
         "date": "2025-01-19",
         "url": "https://www.rottentomatoes.com/m/howls_moving_castle"
+      }
+    },
+    "5255": {
+      "imdbId": "tt0338348",
+      "imdb": {
+        "value": 6.6,
+        "votes": 279753
+      },
+      "rt": {
+        "score": 56,
+        "date": "2024-10-10",
+        "url": "https://www.rottentomatoes.com/m/polar_express"
       }
     },
     "5769": {

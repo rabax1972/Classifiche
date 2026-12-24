@@ -22462,6 +22462,54 @@
     },
     "fetchedAt": "2026-10-30T08:47:27.368Z"
   },
+  "richard curtis": {
+    "value": {
+      "tmdbId": 7018,
+      "wiki": {
+        "lang": "it",
+        "title": "Richard Curtis",
+        "url": "https://it.wikipedia.org/wiki/Richard_Curtis",
+        "extract": "Richard Whalley Anthony Curtis (Wellington, 8 novembre 1956) è uno sceneggiatore, produttore televisivo, produttore cinematografico e regista britannico, noto soprattutto per aver creato insieme all'attore Rowan Atkinson il personaggio di Mr. Bean e per averne sceneggiato le avventure."
+      },
+      "bio": null,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Richard_Curtis_%2826657630142%29.jpg/500px-Richard_Curtis_%2826657630142%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Richard_Curtis_(26657630142).jpg",
+        "author": "Montclair Film",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      },
+      "tmdbPhoto": null,
+      "films": [
+        {
+          "id": 746542,
+          "title": "Nations United: Urgent Solutions for Urgent Times",
+          "year": "2020"
+        },
+        {
+          "id": 447061,
+          "title": "Red Nose Day Actually",
+          "year": "2017"
+        },
+        {
+          "id": 122906,
+          "title": "Questione di tempo",
+          "year": "2013"
+        },
+        {
+          "id": 18947,
+          "title": "I Love Radio Rock",
+          "year": "2009"
+        },
+        {
+          "id": 508,
+          "title": "Love Actually - L'amore davvero",
+          "year": "2003"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-24T08:19:33.190Z"
+  },
   "richard marquand": {
     "value": {
       "tmdbId": 19800,
