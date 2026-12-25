@@ -2454,6 +2454,26 @@
     },
     "fetchedAt": "2026-10-21T04:48:51.364Z"
   },
+  "chris whitaker": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Chris Whitaker (scrittore)",
+        "url": "https://it.wikipedia.org/wiki/Chris_Whitaker_(scrittore)",
+        "extract": "Chris Whitaker (Londra, ...) è uno scrittore britannico."
+      },
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Chris_Whitaker_author.jpg/500px-Chris_Whitaker_author.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Chris_Whitaker_author.jpg",
+        "author": "Frankieisswell",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "appleUrl": "https://books.apple.com/it/artist/chris-whitaker/1084655977",
+      "died": null
+    },
+    "fetchedAt": "2026-12-25T11:31:48.791Z"
+  },
   "christina lauren": {
     "value": {
       "wiki": {
@@ -2926,6 +2946,20 @@
       "died": null
     },
     "fetchedAt": "2026-11-09T05:19:22.880Z"
+  },
+  "dario ferrari": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Dario Ferrari",
+        "url": "https://it.wikipedia.org/wiki/Dario_Ferrari",
+        "extract": "Dario Ferrari (Viareggio, 30 aprile 1982) è uno scrittore italiano."
+      },
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/dario-ferrari/1178920256",
+      "died": null
+    },
+    "fetchedAt": "2026-12-25T11:31:48.791Z"
   },
   "david baldacci": {
     "value": {
@@ -11264,6 +11298,26 @@
       "died": null
     },
     "fetchedAt": "2026-12-13T19:08:23.486Z"
+  },
+  "tito maccio plauto": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Tito Maccio Plauto",
+        "url": "https://it.wikipedia.org/wiki/Tito_Maccio_Plauto",
+        "extract": "Tito Maccio Plauto (in latino Titus Maccius Plautus o Titus Maccus Plautus; Sarsina, tra il 255 e il 250 a.C. – Roma, 184 a.C.) è stato un commediografo romano.\n\nPlauto fu uno dei più prolifici e importanti autori della letteratura latina e l'autore teatrale che più influenzò il teatro occidentale. Fu esponente del genere teatrale della palliata, ideato dall'innovatore della letteratura latina Livio Andronico. Il termine plautino, che deriva appunto da Plauto, si riferisce sia alle sue opere sia ad opere simili o influenzate da quelle di Plauto."
+      },
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Plautus_18th_century_engraving_%28cropped%29.jpg/500px-Plautus_18th_century_engraving_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Plautus_18th_century_engraving_(cropped).jpg",
+        "author": "Pierre François Barrois",
+        "license": "Public domain",
+        "licenseUrl": null
+      },
+      "appleUrl": "https://books.apple.com/it/artist/tito-maccio-plauto/1117735719",
+      "died": -184
+    },
+    "fetchedAt": "2026-12-25T11:31:48.791Z"
   },
   "tiziano bonini": {
     "value": {

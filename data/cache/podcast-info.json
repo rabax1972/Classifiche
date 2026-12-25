@@ -252,12 +252,18 @@
       "genres": [
         "Cultura e società"
       ],
-      "episodes": 321,
+      "episodes": 322,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/7a/70/55/7a705582-d7c2-98c0-2402-7e5593a499cb/mza_5407313341553441524.jpg/600x600bb.jpg",
       "feedUrl": "https://anchor.fm/s/dde6124c/podcast/rss",
       "description": "Esperimenti mistici, imprenditoria eroica, neuroscienze, body & mind hacking, arte, natura selvaggia, supercibi, survivalism, magia, geopolitica e altre deflagrazioni. Interviste condotte da Davide Francesco Sada.\n•\n🎟️ Abbonati al BAZAR CLUB: https://members.spotify.com/to/bazar-atomico\nContatti: info@bazaratomico.com Instagram: @ilbazaratomico",
       "website": "https://ilbazaratomico.com/",
       "latest": [
+        {
+          "title": "SABRINE EL MAYEL | Un quadro può guarirti? | Bazar Atomico Ep. 257",
+          "date": "2026-12-20",
+          "seconds": 5477,
+          "url": "https://podcasters.spotify.com/pod/show/il-bazar-atomico/episodes/SABRINE-EL-MAYEL--Un-quadro-pu-guarirti---Bazar-Atomico-Ep--257-e3uia4s"
+        },
         {
           "title": "SIMONE REGAZZONI | Filosofia, combattimento e superare i propri limiti | Bazar Atomico Ep. 256",
           "date": "2026-12-13",
@@ -281,16 +287,10 @@
           "date": "2026-11-22",
           "seconds": 6531,
           "url": "https://podcasters.spotify.com/pod/show/il-bazar-atomico/episodes/FABIANA-SPAGNUOLO-liberarsi-dai-genitori-per-trovare-la-propria-strada--Bazar-Atomico-Ep--253-e3som9b"
-        },
-        {
-          "title": "GIANLUCA MARLETTA: chi governa davvero il mondo? Poteri occulti e intelligenze non umane | Bazar Atomico Ep. 252",
-          "date": "2026-11-15",
-          "seconds": 6413,
-          "url": "https://podcasters.spotify.com/pod/show/il-bazar-atomico/episodes/GIANLUCA-MARLETTA-chi-governa-davvero-il-mondo--Poteri-occulti-e-intelligenze-non-umane--Bazar-Atomico-Ep--252-e3s955s"
         }
       ]
     },
-    "fetchedAt": "2026-12-18T10:34:37.927Z"
+    "fetchedAt": "2026-12-25T11:32:14.686Z"
   },
   "podcast:behind the stories": {
     "value": {
@@ -723,12 +723,18 @@
       "genres": [
         "Istruzione"
       ],
-      "episodes": 8,
+      "episodes": 9,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/84/4a/c9/844ac9ef-5322-5963-1b5c-3fd7fdbece86/mza_17197939684205953792.jpg/600x600bb.jpg",
       "feedUrl": "https://feeds.megaphone.fm/SIS6074934384",
       "description": "Le relazioni, i sentimenti, le fragilità e i desideri non si rivelano mai tutti\ninsieme.\nCome una cipolla, si scoprono strato dopo strato. In ogni episodio, la\npsicoterapeuta e scrittrice Stefania Andreoli parte da storie vere e domande universali per esplorare ciò che ci muove davvero: l'amore, la famiglia, la crescita, il dolore, il cambiamento.\nUn video podcast che aiuta a guardarsi\ndentro con sincerità, senza giudizio e senza scorciatoie.\nCon la partecipazione della giornalista di SkyTG24 Federica De Lillis.",
       "website": null,
       "latest": [
+        {
+          "title": "Ep. 8 - Depressione post-partum",
+          "date": "2026-12-21",
+          "seconds": 1943,
+          "url": null
+        },
         {
           "title": "Ep. 7 - Bullismo",
           "date": "2026-12-14",
@@ -752,16 +758,10 @@
           "date": "2026-11-23",
           "seconds": 1831,
           "url": null
-        },
-        {
-          "title": "Ep. 3 - Malattie ed effetti sulla psiche",
-          "date": "2026-11-16",
-          "seconds": 1769,
-          "url": null
         }
       ]
     },
-    "fetchedAt": "2026-12-18T10:34:32.292Z"
+    "fetchedAt": "2026-12-25T11:32:02.831Z"
   },
   "podcast:cose molto umane di gianpiero kesten": {
     "value": {
@@ -1498,12 +1498,18 @@
         "Automiglioramento",
         "Istruzione"
       ],
-      "episodes": 39,
+      "episodes": 40,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/a6/c5/ed/a6c5edd4-045e-3ee2-2e66-cdb5b37e765e/mza_17752716226410775507.jpg/600x600bb.jpg",
       "feedUrl": "https://feeds.megaphone.fm/AMCS8077634226",
       "description": "Torna Fuori dal Buio.\nPer questa seconda stagione Luca Casadei, ideatore del format, affida la conduzione alla psicoterapeuta Daniela Uslenghi. Al suo fianco ci saranno Giulia Boverio, già presente nella scorsa stagione, e Sarah Borruso.\nSarà un viaggio attraverso le dipendenze e i disturbi che condizionano e segnano le vite di tanti. Conosceremo le storie di trenta persone comuni: non solo di chi ha attraversato un buio, ma anche di chi ha accompagnato da vicino il percorso di una persona cara.\nUna nuova puntata ogni mercoledì.",
       "website": null,
       "latest": [
+        {
+          "title": "Simone, anoressia",
+          "date": "2026-12-22",
+          "seconds": 3006,
+          "url": null
+        },
         {
           "title": "Cecilia, dipendenza dai farmaci",
           "date": "2026-12-15",
@@ -1513,30 +1519,24 @@
         {
           "title": "Patrick, eroina",
           "date": "2026-12-08",
-          "seconds": 5091,
+          "seconds": 5156,
           "url": null
         },
         {
           "title": "Camilla, madre di un ragazzo con ADHD",
           "date": "2026-12-01",
-          "seconds": 3010,
+          "seconds": 3073,
           "url": null
         },
         {
           "title": "Francesca, sorella di un ragazzo con psicosi",
           "date": "2026-11-24",
-          "seconds": 4574,
-          "url": null
-        },
-        {
-          "title": "Luca, scommesse sportive",
-          "date": "2026-11-17",
-          "seconds": 3469,
+          "seconds": 4651,
           "url": null
         }
       ]
     },
-    "fetchedAt": "2026-12-18T10:34:34.911Z"
+    "fetchedAt": "2026-12-25T11:31:59.844Z"
   },
   "podcast:geopop": {
     "value": {
@@ -1641,45 +1641,45 @@
         "Notizie del giorno",
         "News"
       ],
-      "episodes": 3127,
+      "episodes": 3141,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f1/4f/d1/f14fd1cf-7b5c-0bb7-683d-325c83bb089e/mza_17540730169954302156.jpg/600x600bb.jpg",
       "feedUrl": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
       "description": "The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight. Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment. Get in touch: globalpodcast@bbc.co.uk",
       "website": "http://www.bbc.co.uk/programmes/p02nq0gn",
       "latest": [
         {
-          "title": "Intelligence failures not to blame for Bondi Beach shootings",
-          "date": "2026-12-18",
-          "seconds": 1841,
-          "url": "http://www.bbc.co.uk/programmes/p0ptxtrv"
+          "title": "Netherlands bans Meta smart glasses",
+          "date": "2026-12-25",
+          "seconds": 1659,
+          "url": "http://www.bbc.co.uk/programmes/p0pw246q"
         },
         {
-          "title": "US Congress defies Trump veto on Epstein files",
-          "date": "2026-12-17",
-          "seconds": 1615,
-          "url": "http://www.bbc.co.uk/programmes/p0pttr5p"
+          "title": "Ukraine and Russia accuse each other of ceasefire violations",
+          "date": "2026-12-24",
+          "seconds": 1579,
+          "url": "http://www.bbc.co.uk/programmes/p0pw06ky"
         },
         {
-          "title": "UN peacekeepers killed by Israeli artillery in Syria",
-          "date": "2026-12-17",
-          "seconds": 1761,
-          "url": "http://www.bbc.co.uk/programmes/p0ptp7xg"
+          "title": "Ukraine-Russia Christmas ceasefire begins",
+          "date": "2026-12-24",
+          "seconds": 1722,
+          "url": "http://www.bbc.co.uk/programmes/p0pvxkjz"
         },
         {
-          "title": "Hopes fade for Indian miners missing after blast",
-          "date": "2026-12-16",
-          "seconds": 1749,
-          "url": "http://www.bbc.co.uk/programmes/p0ptlgym"
+          "title": "Hezbollah attempts to shut down Lebanon's capital",
+          "date": "2026-12-23",
+          "seconds": 1670,
+          "url": "http://www.bbc.co.uk/programmes/p0pvtzzg"
         },
         {
-          "title": "G20 wraps but AI and Ukraine divisions remain",
-          "date": "2026-12-16",
-          "seconds": 1779,
-          "url": "http://www.bbc.co.uk/programmes/p0pth197"
+          "title": "Clint Eastwood dies aged 96",
+          "date": "2026-12-23",
+          "seconds": 1598,
+          "url": "http://www.bbc.co.uk/programmes/p0pvrdtr"
         }
       ]
     },
-    "fetchedAt": "2026-12-18T10:34:43.908Z"
+    "fetchedAt": "2026-12-25T11:32:08.746Z"
   },
   "podcast:globally": {
     "value": {
@@ -2383,52 +2383,6 @@
     },
     "fetchedAt": "2026-12-20T10:11:01.943Z"
   },
-  "podcast:maradona una storia politica": {
-    "value": {
-      "appleUrl": "https://podcasts.apple.com/it/podcast/maradona-una-storia-politica-chora-storie/id1795670148",
-      "genres": [
-        "Cultura e società"
-      ],
-      "episodes": 58,
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/08/d2/3b/08d23be8-8692-d01a-8f79-b4dd970b1d7d/mza_9215679152161370528.png/600x600bb.jpg",
-      "feedUrl": "https://feeds.megaphone.fm/BCS5917680046",
-      "description": "Questo non è un podcast che parla di calcio. Per capire perché Diego Armando Maradona divida così tanto tra chi lo considera una divinità e chi un fuorilegge, perché sia considerato il più forte di tutti i tempi pur avendo vinto meno di altri, parlare di calcio non basta.\nDall’Argentina del peronismo e delle dittature militari a Napoli, dalla Cuba di Fidel Castro al resto del Sud America, la sua storia attraversa lotta di classe, colonialismo, criminalità e persino religione.\nUn intreccio continuo di calcio e politica, di storia personale e storia collettiva, di ribellione e di potere. E dietro il mito, un uomo con tutte le sue contraddizioni.\n\"Maradona, una storia politica\" è una serie podcast di Chora News, prodotta da Chora Media, raccontata e scritta da Lorenzo Baravalle in collaborazione con Fabrizio Gabrielli ed Emanuele Monterotti.\nCREDITS\nMaradona, una storia politica è una serie podcast di Chora News, prodotta da Chora Media.\nRaccontata e scritta da Lorenzo Baravalle in collaborazione con Fabrizio Gabrielli ed Emanuele Monterotti.",
-      "website": null,
-      "latest": [
-        {
-          "title": "Ep.4: Specchi rotti | Maradona, una storia politica",
-          "date": "2026-12-16",
-          "seconds": 3199,
-          "url": null
-        },
-        {
-          "title": "Ep.3: Mi hanno tagliato le gambe | Maradona, una storia politica",
-          "date": "2026-12-09",
-          "seconds": 3068,
-          "url": null
-        },
-        {
-          "title": "Ep.2: L’aquilone cosmico | Maradona, una storia politica",
-          "date": "2026-12-02",
-          "seconds": 3232,
-          "url": null
-        },
-        {
-          "title": "Ascolta in anteprima su App MyTIM",
-          "date": "2026-11-26",
-          "seconds": 11,
-          "url": null
-        },
-        {
-          "title": "Ep.1: Siamo gente di calcio, non di politica | Maradona, una storia politica",
-          "date": "2026-11-25",
-          "seconds": 3118,
-          "url": null
-        }
-      ]
-    },
-    "fetchedAt": "2026-12-18T10:34:46.923Z"
-  },
   "podcast:market mover": {
     "value": {
       "appleUrl": "https://podcasts.apple.com/it/podcast/market-mover/id1540796758",
@@ -2861,6 +2815,53 @@
       ]
     },
     "fetchedAt": "2026-12-19T10:05:12.608Z"
+  },
+  "podcast:non spegnere la luce": {
+    "value": {
+      "appleUrl": "https://podcasts.apple.com/it/podcast/non-spegnere-la-luce/id1615616960",
+      "genres": [
+        "True crime",
+        "Storia"
+      ],
+      "episodes": 214,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/e7/ad/8d/e7ad8da0-cfd4-488c-0e44-390525f965e6/mza_15534059736221650931.jpg/600x600bb.jpg",
+      "feedUrl": "https://www.spreaker.com/show/6165187/episodes/feed",
+      "description": "Un viaggio verso le profondità più oscure della mente criminale, in compagnia delle voci di Michele D’Innella e di Giacomo Giaquinto, che ogni settimana proveranno a far luce sui misteri irrisolti della cronaca nera moderna. Iscriviti al canale Telegram per non perderti nessuno degli approfondimenti e delle novità in anteprima sulle prossime puntate: https://t.me/LucePodcast",
+      "website": "https://www.spreaker.com/podcast/non-spegnere-la-luce--6165187",
+      "latest": [
+        {
+          "title": "Il delitto irrisolto di Clusone - Chi uccise davvero Laura Bigoni?",
+          "date": "2026-12-23",
+          "seconds": 4122,
+          "url": "https://www.spreaker.com/episode/il-delitto-irrisolto-di-clusone-chi-uccise-davvero-laura-bigoni--77203845"
+        },
+        {
+          "title": "Il caso Alessia Pifferi - La madre che lasció morire di stenti la figlia di 18 mesi",
+          "date": "2026-12-16",
+          "seconds": 4659,
+          "url": "https://www.spreaker.com/episode/il-caso-alessia-pifferi-la-madre-che-lascio-morire-di-stenti-la-figlia-di-18-mesi--77087956"
+        },
+        {
+          "title": "Il caso di Kris e Lisanne - Le turiste olandesi scomparse a Panama",
+          "date": "2026-12-09",
+          "seconds": 5426,
+          "url": "https://www.spreaker.com/episode/il-caso-di-kris-e-lisanne-le-turiste-olandesi-scomparse-a-panama--76938297"
+        },
+        {
+          "title": "Il mostro di Modena é esistito davvero? - Otto donne uccise da una sola mano",
+          "date": "2026-12-02",
+          "seconds": 4064,
+          "url": "https://www.spreaker.com/episode/il-mostro-di-modena-e-esistito-davvero-otto-donne-uccise-da-una-sola-mano--76751997"
+        },
+        {
+          "title": "Il vampiro di Düsseldorf - Dentro la mente del serial killer Peter Kürten",
+          "date": "2026-11-25",
+          "seconds": 5699,
+          "url": "https://www.spreaker.com/episode/il-vampiro-di-dusseldorf-dentro-la-mente-del-serial-killer-peter-kurten--76575612"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-25T11:32:11.602Z"
   },
   "podcast:now what": {
     "value": {
@@ -4293,51 +4294,38 @@
       "website": "https://tutti-convocati.simplecast.com",
       "latest": [
         {
-          "title": "Nervi tesi a Napoli",
-          "date": "2026-12-17",
-          "seconds": 2781,
-          "url": "https://tutti-convocati.simplecast.com/episodes/puntata-del-17-12-2026-1bJ56JRT"
+          "title": "Un Natale da Mister",
+          "date": "2026-12-24",
+          "seconds": 3132,
+          "url": "https://tutti-convocati.simplecast.com/episodes/puntata-del-24-12-2026-J6k3pQzp"
         },
         {
-          "title": "La Juve non c'è più",
-          "date": "2026-12-16",
-          "seconds": 2726,
-          "url": "https://tutti-convocati.simplecast.com/episodes/puntata-del-16-12-2026-uzMHuy0g"
+          "title": "Lazio, è il tuo momento",
+          "date": "2026-12-23",
+          "seconds": 2902,
+          "url": "https://tutti-convocati.simplecast.com/episodes/puntata-del-23-12-2026-x_BAc9Vt"
         },
         {
-          "title": "Buio su Juve e Ferrari",
-          "date": "2026-12-15",
-          "seconds": 2883,
-          "url": "https://tutti-convocati.simplecast.com/episodes/puntata-del-15-12-2026-FQw5fpA_"
+          "title": "Coppe e Supercoppe",
+          "date": "2026-12-22",
+          "seconds": 2967,
+          "url": "https://tutti-convocati.simplecast.com/episodes/puntata-del-22-12-2026-I2r57rni"
         },
         {
-          "title": "Il calcio sceglie Galliani",
-          "date": "2026-12-14",
-          "seconds": 2758,
-          "url": "https://tutti-convocati.simplecast.com/episodes/puntata-del-14-12-2026-KWwbC3Z7"
+          "title": "Natale con Allegri",
+          "date": "2026-12-21",
+          "seconds": 2991,
+          "url": "https://tutti-convocati.simplecast.com/episodes/puntata-del-21-12-2026-Hx1O_Z4i"
         },
         {
-          "title": "La Lazio vince il derby, l’Inter frena ancora!",
-          "date": "2026-12-13",
-          "seconds": 5711,
-          "url": "https://tutti-convocati.simplecast.com/episodes/puntata-del-13-12-2026-kNy94im4"
+          "title": "Crollo Roma, risorge la Juve!",
+          "date": "2026-12-20",
+          "seconds": 5896,
+          "url": "https://tutti-convocati.simplecast.com/episodes/puntata-del-20-12-2026-GWAAMMQI"
         }
       ]
     },
-    "fetchedAt": "2026-12-18T10:34:40.781Z"
-  },
-  "podcast:two humans in the loop": {
-    "value": {
-      "appleUrl": null,
-      "genres": [],
-      "episodes": null,
-      "cover": null,
-      "feedUrl": null,
-      "description": null,
-      "website": null,
-      "latest": []
-    },
-    "fetchedAt": "2026-12-18T10:34:49.948Z"
+    "fetchedAt": "2026-12-25T11:32:05.729Z"
   },
   "podcast:ultimi attimi": {
     "value": {
