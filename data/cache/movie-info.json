@@ -34622,6 +34622,77 @@
     },
     "fetchedAt": "2026-10-30T08:47:26.773Z"
   },
+  "recep ivedik 8 part one on tab|togan gokbakar 2026": {
+    "value": {
+      "tmdbId": 1584720,
+      "title": "Recep Ivedik 8 - Part One: On Tab",
+      "overview": "Il bar di Nurullah rischia di chiudere a causa dei conti insoluti che si accumulano. Quando Recep viene a sapere che uno dei suoi maggiori debitori, Hulusi, è stato licenziato e gli è stata negata la liquidazione, decide di intervenire. Subentrato a Hulusi, Recep diventa guardia giurata per la prima volta nella vita. Il suo nuovo lavoro lo trascina ben presto in una serie di avventure divertenti, inaspettate e sempre più complicate a ogni nuovo incarico che ricopre.",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": "Recep İvedik 8 - Bölüm 1: Veresiye",
+      "genres": [
+        "Commedia"
+      ],
+      "runtime": 88,
+      "released": "2026-12-11",
+      "vote": 5.2,
+      "votes": 23,
+      "poster": "https://image.tmdb.org/t/p/w500/tQEHVqpeAW0n5pkCnFkfBgHQ2kZ.jpg",
+      "directors": [
+        {
+          "id": 144194,
+          "name": "Togan Gökbakar"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Şahan Gökbakar",
+          "character": "Recep İvedik"
+        },
+        {
+          "name": "Nurullah Çelebi",
+          "character": "Nurullah"
+        },
+        {
+          "name": "İrfan Kangı",
+          "character": "Vedat Amir"
+        },
+        {
+          "name": "Kerem Poyraz Kayaalp",
+          "character": "Serkan"
+        },
+        {
+          "name": "Eray Türk",
+          "character": "Sinan"
+        },
+        {
+          "name": "Bülent Özgen",
+          "character": "İbrahim"
+        },
+        {
+          "name": "Fatma Tezcan",
+          "character": "Zeynep"
+        },
+        {
+          "name": "Sonat Tokuç",
+          "character": null
+        }
+      ],
+      "trailer": null,
+      "watch": {
+        "link": "https://www.themoviedb.org/movie/1584720-recep-ivedik-8-bolum-1-veresiye/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Timvision",
+            "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+          }
+        ],
+        "rent": [],
+        "buy": []
+      }
+    },
+    "fetchedAt": "2026-12-25T08:12:35.082Z"
+  },
   "requiem for a dream|darren aronofsky 2000": {
     "value": {
       "tmdbId": 641,
@@ -40056,6 +40127,69 @@
       }
     },
     "fetchedAt": "2026-11-16T12:49:50.684Z"
+  },
+  "the debut la grande occasione|jesse eisenberg 2026": {
+    "value": {
+      "tmdbId": 1391239,
+      "title": "The Debut - La grande occasione",
+      "overview": "Mona Friedman è una donna timida e riservata, abituata a una vita tranquilla. Tutto cambia quando viene scelta per entrare in una compagnia teatrale amatoriale. Spinta da un regista deciso a far emergere il suo talento, Mona scoprirà una passione inaspettata per la recitazione, trasformandosi in un'attrice determinata a difendere il proprio ruolo e la propria visione artistica.",
+      "overviewLang": "it",
+      "tagline": "Certe cose succedono quando meno te lo aspetti",
+      "originalTitle": "The Debut",
+      "genres": [
+        "Musica",
+        "Commedia",
+        "Dramma"
+      ],
+      "runtime": 105,
+      "released": "2026-12-29",
+      "vote": 6.7,
+      "votes": 14,
+      "poster": "https://image.tmdb.org/t/p/w500/cLCM5GuwOigbMdLrapDriCht2Ye.jpg",
+      "directors": [
+        {
+          "id": 44735,
+          "name": "Jesse Eisenberg"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Julianne Moore",
+          "character": "Mona Friedman"
+        },
+        {
+          "name": "Paul Giamatti",
+          "character": "Jerry Blankenbuehler"
+        },
+        {
+          "name": "Halle Bailey",
+          "character": "Stef Mercer"
+        },
+        {
+          "name": "Colton Ryan",
+          "character": "Zachary Feldman"
+        },
+        {
+          "name": "Eldar İsgəndərov",
+          "character": "Piotr"
+        },
+        {
+          "name": "K. Todd Freeman",
+          "character": "Martin Reed"
+        },
+        {
+          "name": "Susan Blommaert",
+          "character": "Sybil Hart"
+        },
+        {
+          "name": "Jesse Eisenberg",
+          "character": "Todd Brennan"
+        }
+      ],
+      "trailer": "UpLX64oyWqU",
+      "watch": null
+    },
+    "fetchedAt": "2026-12-25T08:12:34.996Z"
   },
   "the departed il bene e il male|martin scorsese 2006": {
     "value": {

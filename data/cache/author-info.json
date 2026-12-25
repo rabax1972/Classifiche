@@ -89,6 +89,26 @@
     },
     "fetchedAt": "2026-12-06T13:32:37.991Z"
   },
+  "abby jimenez": {
+    "value": {
+      "wiki": {
+        "lang": "en",
+        "title": "Abby Jimenez",
+        "url": "https://en.wikipedia.org/wiki/Abby_Jimenez",
+        "extract": "Abigail Jimenez (née Hales; born 1979 or 1980) is an American romance novelist and baker. She is author of three series of romance novels: The Friend Zone (2019–2021), Part of Your World (2022–2024), and Say You'll Remember Me (2025–). She is the owner of a bake shop, Nadia Cakes, with locations in California and Minnesota, and she won the 2013 iteration of the Food Network competition show Cupcake Wars."
+      },
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Abby_Jimenez_at_the_2024_Library_of_Congress_National_Book_Festival_on_August_24%2C_2024_%28cropped%29.jpg/500px-Abby_Jimenez_at_the_2024_Library_of_Congress_National_Book_Festival_on_August_24%2C_2024_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Abby_Jimenez_at_the_2024_Library_of_Congress_National_Book_Festival_on_August_24,_2024_(cropped).jpg",
+        "author": "Library of Congress Life",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      },
+      "appleUrl": "https://books.apple.com/it/artist/abby-jimenez/1441285567",
+      "died": null
+    },
+    "fetchedAt": "2026-12-25T08:12:34.468Z"
+  },
   "abigail blackman": {
     "value": {
       "wiki": null,
@@ -2760,6 +2780,20 @@
     },
     "fetchedAt": "2026-10-17T09:03:31.748Z"
   },
+  "dan simmons": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Dan Simmons",
+        "url": "https://it.wikipedia.org/wiki/Dan_Simmons",
+        "extract": "Dan Simmons (Peoria, 4 aprile 1948 – Longmont, 21 febbraio 2026) è stato uno scrittore e autore di fantascienza statunitense.\n\nNoto soprattutto per la saga di fantascienza conosciuta come i Canti di Hyperion, Simmons ha sconfinato in diversi altri generi quali l'horror, il giallo e il fantasy, a volte nello stesso romanzo."
+      },
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/dan-simmons/210554875",
+      "died": 2026
+    },
+    "fetchedAt": "2026-12-25T08:12:34.468Z"
+  },
   "daniel g miller": {
     "value": {
       "wiki": null,
@@ -5069,6 +5103,26 @@
     },
     "fetchedAt": "2026-11-01T05:00:39.462Z"
   },
+  "haruki murakami": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Haruki Murakami",
+        "url": "https://it.wikipedia.org/wiki/Haruki_Murakami",
+        "extract": "Haruki Murakami (村上 春樹?, Murakami Haruki; Kyoto, 12 gennaio 1949) è uno scrittore e traduttore giapponese.\n\nÈ stato tradotto in circa cinquanta lingue e i suoi best seller hanno venduto milioni di copie. Le sue opere di narrativa si sono guadagnate il consenso della critica e numerosi premi, sia in Giappone che a livello internazionale, come il premio World Fantasy (2006), il Frank O'Connor International Short Story Award (2006), il Premio Franz Kafka (2006) e il Jerusalem Prize (2009).\n\nFra i suoi titoli più celebri si ricordano Nel segno della pecora (1982), Norwegian Wood (1987), L'uccello che girava le viti del mondo (1994-1995), Kafka sulla spiaggia (2002) e 1Q84 (2009–2010). Ha inoltre tradotto un cospicuo numero di opere dall'inglese al giapponese, spaziando da Raymond Carver a J. D. Salinger."
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/5/51/Conversatorio_Haruki_Murakami_%2812_de_12%29_%2845747009452%29_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File:Conversatorio_Haruki_Murakami_(12_de_12)_(45747009452)_(cropped).jpg",
+        "author": "Ministerio Cultura y Patrimonio from Quito, Ecuador",
+        "license": "Public domain",
+        "licenseUrl": null
+      },
+      "appleUrl": "https://books.apple.com/it/artist/haruki-murakami/31469590",
+      "died": null
+    },
+    "fetchedAt": "2026-12-25T08:12:34.468Z"
+  },
   "heidi rice": {
     "value": {
       "wiki": null,
@@ -5226,6 +5280,15 @@
       "died": 1962
     },
     "fetchedAt": "2026-10-17T09:03:31.748Z"
+  },
+  "hope atkins": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/hope-atkins/1761616171",
+      "died": null
+    },
+    "fetchedAt": "2026-12-25T08:12:34.468Z"
   },
   "hugo pratt": {
     "value": {
@@ -6701,6 +6764,15 @@
       "died": null
     },
     "fetchedAt": "2026-12-07T15:24:15.667Z"
+  },
+  "kristen callihan": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/kristen-callihan/436864544",
+      "died": null
+    },
+    "fetchedAt": "2026-12-25T08:12:34.468Z"
   },
   "kye hojo": {
     "value": {
@@ -9251,6 +9323,26 @@
       "died": 2022
     },
     "fetchedAt": "2026-10-25T04:47:00.737Z"
+  },
+  "petros markaris": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Petros Markarīs",
+        "url": "https://it.wikipedia.org/wiki/Petros_Markar%C4%ABs",
+        "extract": "Pétros Márkarīs  (in greco: Πέτρος Μάρκαρης), nato Bedros Markarian (in armeno: Պետրոս Մարգարեան; Istanbul, 1º gennaio 1937) è uno scrittore, drammaturgo, sceneggiatore e traduttore armeno naturalizzato greco."
+      },
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Petros_Markaris_800px_jn.jpg/500px-Petros_Markaris_800px_jn.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Petros_Markaris_800px_jn.jpg",
+        "author": "Justus Nussbaum",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "appleUrl": "https://books.apple.com/it/artist/petros-markaris/303056690",
+      "died": null
+    },
+    "fetchedAt": "2026-12-25T08:12:34.468Z"
   },
   "philip kerr": {
     "value": {

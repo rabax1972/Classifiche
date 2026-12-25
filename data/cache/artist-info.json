@@ -388,6 +388,25 @@
     },
     "fetchedAt": "2026-10-17T07:59:08.410Z"
   },
+  "bing crosby": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Bing Crosby",
+        "url": "https://it.wikipedia.org/wiki/Bing_Crosby",
+        "extract": "Harry Lillis Crosby, Jr., detto Bing (Tacoma, 3 maggio 1903 – Madrid, 14 ottobre 1977), è stato un cantante, attore e comico statunitense.\n\nUna delle voci più amate del XX secolo, Crosby fu tra i primi cantanti a prestare il volto per il cinema, ottenendo enorme successo in musical e commedie tra gli anni trenta, quaranta e cinquanta mantenendo un'ottima carriera anche negli anni successivi. La sua incisione di White Christmas, la canzone scritta da Irving Berlin, è il singolo più venduto di tutti i tempi, con oltre 50 milioni di copie vendute in tutto il mondo."
+      },
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Bing_Crosby_1942.jpg/500px-Bing_Crosby_1942.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Bing_Crosby_1942.jpg",
+        "author": "from Franklin D. Roosevelt Library, Public Domain Photographs",
+        "license": "Public domain",
+        "licenseUrl": null
+      },
+      "appleUrl": "https://music.apple.com/it/artist/bing-crosby/25687"
+    },
+    "fetchedAt": "2026-12-25T08:11:23.914Z"
+  },
   "blanco": {
     "value": {
       "wiki": {
@@ -588,6 +607,25 @@
     },
     "fetchedAt": "2026-10-31T04:55:15.391Z"
   },
+  "darlene love": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Darlene Love",
+        "url": "https://it.wikipedia.org/wiki/Darlene_Love",
+        "extract": "Darlene Love, all'anagrafe Darlene Wright (Los Angeles, 26 luglio 1941), è una cantante e attrice statunitense.\n\nCantante in attività dalla fine degli anni cinquanta, è dedita principalmente ai generi R&B, pop e rock: tra i suoi brani più famosi da solista, figurano Christmas (Baby Please Come Home), (Today I Met) The Boy I'm Gonna Marry, Lord, If You're a Woman, All Alone on Christmas, ecc.. Prima di intraprendere la carriera di cantante solista, è stata la voce di gruppi quali The Blossoms, The Crystals e Bob B. Soxx & the Blue Jeans.\n\nSul grande schermo, ha interpretato il ruolo di Trish Murtaugh nei film del ciclo Arma letale.\n\nDefinita dalla rivista Rolling Stone, \"una delle più grandi cantanti di tutti i tempi\", è tra gli artisti inclusi nella Rock and Roll Hall of Fame.\n\nLa cantante Whitney Houston era sua figlioccia."
+      },
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Darlene_Love_2013.jpg/500px-Darlene_Love_2013.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Darlene_Love_2013.jpg",
+        "author": "Montclair Film Festival",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      },
+      "appleUrl": "https://music.apple.com/it/artist/darlene-love/16326345"
+    },
+    "fetchedAt": "2026-12-25T08:11:44.834Z"
+  },
   "dean martin": {
     "value": {
       "wiki": {
@@ -607,6 +645,25 @@
     },
     "fetchedAt": "2026-12-07T15:23:28.510Z"
   },
+  "ditonellapiaga": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Ditonellapiaga",
+        "url": "https://it.wikipedia.org/wiki/Ditonellapiaga",
+        "extract": "Ditonellapiaga, pseudonimo di Margherita Carducci (Roma, 5 febbraio 1997), è una cantautrice italiana.\n\nHa partecipato due volte al Festival di Sanremo, posizionandosi al terzo posto con il brano Che fastidio! nell'edizione del 2026. Nella stessa edizione ha vinto il Premio \"Giancarlo Bigazzi\" per il miglior componimento musicale. Nel corso della carriera è stata inoltre premiata con una Targa Tenco, un Premio MEI e un Premio Roma Videoclip, e candidata al Nastro d'argento alla migliore canzone originale per il film Notte prima degli esami 3.0."
+      },
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Ditonellapiaga_Sanremo_2026.jpg/500px-Ditonellapiaga_Sanremo_2026.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Ditonellapiaga_Sanremo_2026.jpg",
+        "author": "Kaspo",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "appleUrl": "https://music.apple.com/it/artist/ditonellapiaga/1472085805"
+    },
+    "fetchedAt": "2026-12-25T08:11:14.914Z"
+  },
   "don toliver": {
     "value": {
       "wiki": {
@@ -625,6 +682,19 @@
       "appleUrl": "https://music.apple.com/it/artist/don-toliver/1237012992"
     },
     "fetchedAt": "2026-12-05T13:23:36.713Z"
+  },
+  "donny hathaway": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Donny Hathaway",
+        "url": "https://it.wikipedia.org/wiki/Donny_Hathaway",
+        "extract": "Donny Edward Hathaway (Chicago, 1º ottobre 1945 – New York, 13 gennaio 1979) è stato un cantante e pianista statunitense."
+      },
+      "photo": null,
+      "appleUrl": "https://music.apple.com/it/artist/donny-hathaway/259459"
+    },
+    "fetchedAt": "2026-12-25T08:11:32.939Z"
   },
   "dua lipa": {
     "value": {
@@ -663,6 +733,25 @@
       "appleUrl": "https://music.apple.com/it/artist/dystinct/1140248754"
     },
     "fetchedAt": "2026-10-17T07:57:25.892Z"
+  },
+  "eartha kitt": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Eartha Kitt",
+        "url": "https://it.wikipedia.org/wiki/Eartha_Kitt",
+        "extract": "Eartha Kitt, pseudonimo di Eartha Mae Keith (North, 17 gennaio 1927 – Weston, 25 dicembre 2008), è stata una cantautrice, attrice e ballerina statunitense, conosciuta anche per le sue performance nel teatro di cabaret.\n\nStar di valore mondiale, è ricordata per essere stata interprete della canzone natalizia del 1953 Santa Baby e per il ruolo di Catwoman ricoperto nella terza e ultima stagione della serie televisiva Batman.\n\nIn Italia pubblicò negli anni cinquanta alcuni 33 giri per la RCA Italiana, partecipando al Festival di Sanremo 1968 con il brano Che vale per me (scritta da Carlo Alberto Rossi su testo della moglie Marisa Terzi), cantata in coppia con Peppino Gagliardi.\n\nMostrando una notevole vis autoironica, nel 1992 entrò nel cast del film di Eddie Murphy Il principe delle donne, nel ruolo di Lady Eloise."
+      },
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Eartha_Kitt_Allan_Warren_copy.jpg/500px-Eartha_Kitt_Allan_Warren_copy.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Eartha_Kitt_Allan_Warren_copy.jpg",
+        "author": "Allan Warren",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "appleUrl": "https://music.apple.com/it/artist/eartha-kitt/2321181"
+    },
+    "fetchedAt": "2026-12-25T08:11:26.914Z"
   },
   "ed sheeran": {
     "value": {
@@ -947,6 +1036,25 @@
     },
     "fetchedAt": "2026-12-11T20:54:56.300Z"
   },
+  "frank sinatra": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Frank Sinatra",
+        "url": "https://it.wikipedia.org/wiki/Frank_Sinatra",
+        "extract": "Francis Albert Sinatra, detto Frank (Hoboken, 12 dicembre 1915 – Los Angeles, 14 maggio 1998), è stato un cantante e attore statunitense.\n\nPrima grande celebrità nella storia della musica popolare, Sinatra viene considerato da molti critici musicali uno dei maggiori cantanti del XX secolo.\n\nNoto in Italia soprattutto come The Voice, negli Stati Uniti d'America e in altri paesi era conosciuto anche con soprannomi quali Ol' Blue Eyes, Frankie, Swoonatra. Personaggio importante e carismatico del mondo dell'intrattenimento statunitense e internazionale, riuscì a imporsi nel panorama musicale dal periodo della grande depressione americana e a consolidare una fama assai più longeva della sua stessa vita, grazie a un'intensa attività discografica e concertistica durata oltre sessant’anni, dai primi anni trenta fino al 1995, anno in cui tenne il suo ultimo concerto dal vivo."
+      },
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Frank_Sinatra_%281957_studio_portrait_close-up%29.jpg/500px-Frank_Sinatra_%281957_studio_portrait_close-up%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Frank_Sinatra_(1957_studio_portrait_close-up).jpg",
+        "author": "Photograph by Capitol Records, per a credit found in the 1959 edition of the In…",
+        "license": "Public domain",
+        "licenseUrl": null
+      },
+      "appleUrl": "https://music.apple.com/it/artist/frank-sinatra/171366"
+    },
+    "fetchedAt": "2026-12-25T08:11:50.949Z"
+  },
   "fred de palma": {
     "value": {
       "wiki": {
@@ -1179,6 +1287,25 @@
     },
     "fetchedAt": "2026-10-17T07:57:07.289Z"
   },
+  "israel kamakawiwo ole": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Israel Kamakawiwoʻole",
+        "url": "https://it.wikipedia.org/wiki/Israel_Kamakawiwo%CA%BBole",
+        "extract": "Israel Kaʻanoʻi Kamakawiwoʻole (Honolulu, 20 maggio 1959 – Honolulu, 26 giugno 1997) è stato un cantante e musicista statunitense nativo delle Hawaii. È conosciuto anche con gli pseudonimi di Bruddah Iz o Bradda IZ oppure, semplicemente, IZ.\n\nÈ divenuto famoso nel 1993 con la pubblicazione dell'album discografico Facing Future contenente il medley delle canzoni Over the Rainbow (che fu scritta nel 1939 da Harold Arlen con testi di E.Y. Harburg, interpretata da Judy Garland per la colonna sonora del film Il mago di Oz) e What a Wonderful World (standard portato al successo da Louis Armstrong) eseguito in una versione con accompagnamento all'ukulele.\n\nIl brano Hawaii '78, invece, fa parte della colonna sonora del film di surf In God's Hands del 1998."
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Israel_Kamakawiwo%CA%BBole_%281977_advertisement%29_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File:Israel_Kamakawiwo%CA%BBole_(1977_advertisement)_(cropped).jpg",
+        "author": "Unknown authorUnknown author",
+        "license": "Public domain",
+        "licenseUrl": null
+      },
+      "appleUrl": "https://music.apple.com/it/artist/israel-kamakawiwoole/4218340"
+    },
+    "fetchedAt": "2026-12-25T08:11:35.923Z"
+  },
   "jake la furia": {
     "value": {
       "wiki": {
@@ -1197,6 +1324,25 @@
       "appleUrl": "https://music.apple.com/it/artist/jake-la-furia/281305116"
     },
     "fetchedAt": "2026-12-11T20:54:47.212Z"
+  },
+  "john lennon": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "John Lennon",
+        "url": "https://it.wikipedia.org/wiki/John_Lennon",
+        "extract": "John Winston Ono Lennon (Liverpool, 9 ottobre 1940 – New York, 8 dicembre 1980) è stato un cantautore, polistrumentista, artista e attivista britannico.\n\nDal 1960 al 1970 fu compositore e cantante del gruppo musicale dei Beatles, dei quali compose anche la maggior parte delle canzoni in coppia con Paul McCartney. Con quest'ultimo formò uno dei più rilevanti e acclamati sodalizi musicali della storia della musica del ventesimo secolo. È il cantautore di maggior successo nella storia delle classifiche inglesi, seguito da McCartney. Nel 2002, in un sondaggio della BBC sulle 100 personalità britanniche più importanti di tutti i tempi, si è classificato settimo."
+      },
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/John_Lennon_and_Yoko_Ono_in_1973_%28cropped%29.png/500px-John_Lennon_and_Yoko_Ono_in_1973_%28cropped%29.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:John_Lennon_and_Yoko_Ono_in_1973_(cropped).png",
+        "author": "Bernard Gotfryd",
+        "license": "Public domain",
+        "licenseUrl": null
+      },
+      "appleUrl": "https://music.apple.com/it/artist/john-lennon/4416594"
+    },
+    "fetchedAt": "2026-12-25T08:11:03.068Z"
   },
   "jose feliciano": {
     "value": {
@@ -1742,6 +1888,25 @@
     },
     "fetchedAt": "2026-11-01T05:00:07.934Z"
   },
+  "nat king cole": {
+    "value": {
+      "wiki": {
+        "lang": "en",
+        "title": "Nat King Cole",
+        "url": "https://en.wikipedia.org/wiki/Nat_King_Cole",
+        "extract": "Nathaniel Adams Coles (March 17, 1919 – February 15, 1965), known professionally as Nat King Cole, was an American singer, jazz pianist, and actor. His career as a jazz and pop vocalist began in the late 1930s and spanned almost three decades, during which he found success and recorded over 100 songs that became hits on the pop charts."
+      },
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Nat_King_Cole_1947.jpg/500px-Nat_King_Cole_1947.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Nat_King_Cole_1947.jpg",
+        "author": "General Artists Corporation (management)",
+        "license": "Public domain",
+        "licenseUrl": null
+      },
+      "appleUrl": "https://music.apple.com/it/artist/nat-king-cole/42616562"
+    },
+    "fetchedAt": "2026-12-25T08:11:20.835Z"
+  },
   "nerissima serpe": {
     "value": {
       "wiki": {
@@ -1890,6 +2055,25 @@
       "appleUrl": "https://music.apple.com/it/artist/papa-v/1504609837"
     },
     "fetchedAt": "2026-12-11T20:54:59.210Z"
+  },
+  "perry como": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Perry Como",
+        "url": "https://it.wikipedia.org/wiki/Perry_Como",
+        "extract": "Perry Como, pseudonimo di Pierino Ronald Como (Canonsburg, 18 maggio 1912 – Jupiter Inlet Colony, 12 maggio 2001), è stato un cantante, showman e attore statunitense, molto popolare negli Stati Uniti a partire dagli anni trenta fino agli anni novanta."
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Como_fox_publicity_photo.JPG?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File:Como_fox_publicity_photo.JPG",
+        "author": "Twentieth Century-Fox, as marked",
+        "license": "Public domain",
+        "licenseUrl": null
+      },
+      "appleUrl": "https://music.apple.com/it/artist/perry-como/182223"
+    },
+    "fetchedAt": "2026-12-25T08:11:38.873Z"
   },
   "pinguini tattici nucleari": {
     "value": {
@@ -2293,6 +2477,25 @@
     },
     "fetchedAt": "2026-12-11T20:55:23.201Z"
   },
+  "stevie wonder": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Stevie Wonder",
+        "url": "https://it.wikipedia.org/wiki/Stevie_Wonder",
+        "extract": "Stevie Wonder, noto anche come Stevland Hardaway Morris, pseudonimo di Stevland Hardaway Judkins (Saginaw, 13 maggio 1950), è un cantautore, polistrumentista, compositore e produttore discografico statunitense.\n\nViene considerato uno dei musicisti più innovativi e influenti della musica pop. Fondamentale, in particolare, il suo contributo all'evoluzione del soul e del R&B, grazie alle prolifiche contaminazioni con pop, jazz, funk e reggae. Rinnovò in modo profondo il linguaggio della musica afroamericana, usando i sintetizzatori per creare intrecci contrappuntistici e melodici come se si trattasse di archi o fiati; queste, insieme alla sovraincisione della sua stessa voce al fine di creare multiple voci soliste, sono alcune delle innovazioni stilistiche ascrivibili a Stevie Wonder, diventate oggetto di culto e studio."
+      },
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Stevie_Wonder_1973.JPG/500px-Stevie_Wonder_1973.JPG?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Stevie_Wonder_1973.JPG",
+        "author": "Motown Records",
+        "license": "Public domain",
+        "licenseUrl": null
+      },
+      "appleUrl": "https://music.apple.com/it/artist/stevie-wonder/46726"
+    },
+    "fetchedAt": "2026-12-25T08:11:47.903Z"
+  },
   "sza": {
     "value": {
       "wiki": {
@@ -2369,6 +2572,22 @@
     },
     "fetchedAt": "2026-10-24T04:43:27.597Z"
   },
+  "the fontane sisters": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": "https://music.apple.com/it/artist/the-fontane-sisters/200745937"
+    },
+    "fetchedAt": "2026-12-25T08:11:41.867Z"
+  },
+  "the harlem community choir": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": "https://music.apple.com/it/artist/the-harlem-community-choir/264558523"
+    },
+    "fetchedAt": "2026-12-25T08:11:11.857Z"
+  },
   "the kolors": {
     "value": {
       "wiki": {
@@ -2407,6 +2626,25 @@
     },
     "fetchedAt": "2026-11-17T13:29:57.876Z"
   },
+  "the plastic ono band": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Plastic Ono Band",
+        "url": "https://it.wikipedia.org/wiki/Plastic_Ono_Band",
+        "extract": "Plastic Ono Band è stato un gruppo musicale fondato da John Lennon e Yōko Ono, poco prima dello scioglimento ufficiale dei Beatles. Più che uno specifico gruppo di musicisti, la Plastic Ono Band era una sorta di \"gruppo musicale virtuale\", formato da John Lennon e Yoko Ono e da chiunque si trovasse, di volta in volta, a suonare con loro, ad eccezione del bassista Klaus Voormann, membro fisso della band."
+      },
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/John_Lennon_performing_Give_Peace_a_Chance_1969.jpg/500px-John_Lennon_performing_Give_Peace_a_Chance_1969.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:John_Lennon_performing_Give_Peace_a_Chance_1969.jpg",
+        "author": "Roy Kerwood",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
+      },
+      "appleUrl": "https://music.apple.com/it/artist/the-plastic-ono-band/204731327"
+    },
+    "fetchedAt": "2026-12-25T08:11:05.918Z"
+  },
   "the ronettes": {
     "value": {
       "wiki": {
@@ -2426,6 +2664,25 @@
     },
     "fetchedAt": "2026-12-24T08:19:01.404Z"
   },
+  "tony bennett": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Tony Bennett",
+        "url": "https://it.wikipedia.org/wiki/Tony_Bennett",
+        "extract": "Tony Bennett, pseudonimo di Anthony Dominick Benedetto (New York, 3 agosto 1926 – New York, 21 luglio 2023), è stato un cantante statunitense, considerato uno dei grandi crooner americani insieme a Dean Martin, Frank Sinatra e Perry Como.\n\nBennett vanta una carriera di oltre settanta anni ed è vincitore, tra gli altri, di 20 Grammy Awards (di cui uno alla carriera nel 2001) e di 2 Emmy Awards. Con oltre 100 album all'attivo, è stato nominato NEA Jazz Master ed è entrato a far parte del Kennedy Center Honors."
+      },
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Tony_Bennett_2002.jpg/500px-Tony_Bennett_2002.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Tony_Bennett_2002.jpg",
+        "author": "John Mathew Smith & www.celebrity-photos.com from Laurel Maryland, USA",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "appleUrl": "https://music.apple.com/it/artist/tony-bennett/484980"
+    },
+    "fetchedAt": "2026-12-25T08:11:29.831Z"
+  },
   "tony boy": {
     "value": {
       "wiki": {
@@ -2438,6 +2695,25 @@
       "appleUrl": "https://music.apple.com/it/artist/tony-boy/1674144987"
     },
     "fetchedAt": "2026-10-31T04:55:38.380Z"
+  },
+  "tonypitony": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "TonyPitony",
+        "url": "https://it.wikipedia.org/wiki/TonyPitony",
+        "extract": "TonyPitony (Siracusa, 1996) è un cantante italiano.\n\nAttivo nel mondo della musica dal 2020, ha ottenuto successo a livello nazionale nel 2025, attraverso brani caratterizzati da sonorità pop e testi di natura demenziale e provocatoria."
+      },
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Tony_Pitony_working_on_Sessonline_2025.jpg/500px-Tony_Pitony_working_on_Sessonline_2025.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Tony_Pitony_working_on_Sessonline_2025.jpg",
+        "author": "Alberto Sapia",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "appleUrl": "https://music.apple.com/it/artist/tonypitony/1525122136"
+    },
+    "fetchedAt": "2026-12-25T08:11:17.996Z"
   },
   "tormento": {
     "value": {
@@ -2589,6 +2865,25 @@
       "appleUrl": "https://music.apple.com/it/artist/wham/548421"
     },
     "fetchedAt": "2026-11-23T14:42:41.711Z"
+  },
+  "yoko ono": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Yōko Ono",
+        "url": "https://it.wikipedia.org/wiki/Y%C5%8Dko_Ono",
+        "extract": "Yōko Ono (小野 洋子?, Ono Yōko; Tokyo, 18 febbraio 1933) è un'artista e musicista giapponese naturalizzata statunitense.\n\nGià conosciuta nel mondo dell'arte, raggiunse la fama internazionale con il matrimonio e la successiva carriera artistica con John Lennon dei Beatles."
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/a/a0/MEX_TV_YOKO_ONO_ZOCALO111.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File:MEX_TV_YOKO_ONO_ZOCALO111.jpg",
+        "author": "Secretaría de Cultura de la Ciudad de México",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "appleUrl": "https://music.apple.com/it/artist/yoko-ono/321559"
+    },
+    "fetchedAt": "2026-12-25T08:11:08.822Z"
   },
   "yorghaki": {
     "value": {

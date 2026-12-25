@@ -1916,6 +1916,52 @@
     },
     "fetchedAt": "2026-12-19T10:04:51.106Z"
   },
+  "podcast:jeantoneria": {
+    "value": {
+      "appleUrl": "https://podcasts.apple.com/it/podcast/jeantoneria/id1609066518",
+      "genres": [
+        "Cultura e società"
+      ],
+      "episodes": 103,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/7d/75/58/7d7558e7-e81d-3540-c90f-9042b2c6d055/mza_1235540526804850270.jpeg/600x600bb.jpg",
+      "feedUrl": "https://feeds.megaphone.fm/CSRL5747921680",
+      "description": "Un ospite e 2 gin tonic. Questo è Jeantoneria. Un podcast tutto d'un sorso.\nProdotto in collaborazione con Chora Media",
+      "website": null,
+      "latest": [
+        {
+          "title": "ITALIA CRIMINALE con Stefano Nazzi - EP.92 Jeantoneria",
+          "date": "2026-12-22",
+          "seconds": 6302,
+          "url": null
+        },
+        {
+          "title": "LA VERSIONE di SCANZI - EP.91 Jeantoneria Podcast",
+          "date": "2026-12-16",
+          "seconds": 5652,
+          "url": null
+        },
+        {
+          "title": "LA VERITÀ SULLA STRAGE DI USTICA - Ep.90 Jeantoneria Podcast",
+          "date": "2026-12-08",
+          "seconds": 6890,
+          "url": null
+        },
+        {
+          "title": "LA STORIA DI UMBERTO SMAILA - Ep.89 Jeantoneria Podcast",
+          "date": "2026-12-01",
+          "seconds": 5254,
+          "url": null
+        },
+        {
+          "title": "I SEGRETI DEGLI STATI UNITI con UN LOBBISTA ITALIANO IN AMERICA - Ep.88 Jeantoneria Podcast",
+          "date": "2026-11-19",
+          "seconds": 6871,
+          "url": null
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-25T08:12:49.182Z"
+  },
   "podcast:katia": {
     "value": {
       "appleUrl": "https://podcasts.apple.com/it/podcast/katia/id1603246523",

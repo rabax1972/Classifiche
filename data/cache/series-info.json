@@ -3309,6 +3309,112 @@
     },
     "fetchedAt": "2026-12-12T19:41:30.275Z"
   },
+  "carl hiaasen s bad monkey|bill lawrence 2024": {
+    "value": {
+      "tmdbId": 130853,
+      "title": "Carl Hiaasen’s Bad Monkey",
+      "overview": "Un detective diventato ispettore di ristoranti nel sud della Florida viene trascinato in un mondo di avidità e corruzione dopo che un turista trova un braccio mozzato mentre pesca. E sì, c’è anche una scimmia.",
+      "overviewLang": "it",
+      "tagline": "Problemi in paradiso.",
+      "originalTitle": "Bad Monkey",
+      "genres": [
+        "Commedia",
+        "Crime"
+      ],
+      "episodeRuntime": 48,
+      "firstAired": "2024-08-13",
+      "lastAired": "2026-12-08",
+      "status": "Returning Series",
+      "seasons": 2,
+      "episodes": 20,
+      "seasonList": [
+        {
+          "n": 1,
+          "name": "Stagione 1",
+          "date": "2024-08-13",
+          "episodes": 10
+        },
+        {
+          "n": 2,
+          "name": "Stagione 2",
+          "date": "2026-12-01",
+          "episodes": 10
+        }
+      ],
+      "nextEpisode": {
+        "date": "2026-12-29",
+        "season": 2,
+        "episode": 5
+      },
+      "networks": [
+        "Apple TV"
+      ],
+      "vote": 7.2,
+      "votes": 257,
+      "poster": "https://image.tmdb.org/t/p/w500/6M74FnsJEB2cl6w5tUMKgxvmUSm.jpg",
+      "creators": [
+        {
+          "id": 1216859,
+          "name": "Bill Lawrence"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Vince Vaughn",
+          "character": "Andrew Yancy"
+        },
+        {
+          "name": "L. Scott Caldwell",
+          "character": "Ya-Ya"
+        },
+        {
+          "name": "Rob Delaney",
+          "character": "Christopher"
+        },
+        {
+          "name": "Meredith Hagner",
+          "character": "Eve Stripling"
+        },
+        {
+          "name": "Natalie Martinez",
+          "character": "Dr. Rosa Campensino"
+        },
+        {
+          "name": "Alex Moffat",
+          "character": "Evan Shook"
+        },
+        {
+          "name": "Michelle Monaghan",
+          "character": "Bonnie Witt"
+        },
+        {
+          "name": "Ronald Peet",
+          "character": "Neville Stafford"
+        }
+      ],
+      "trailer": "RokJ4M2UjNc",
+      "watch": {
+        "link": "https://www.themoviedb.org/tv/130853-bad-monkey/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Apple TV",
+            "logo": "https://image.tmdb.org/t/p/w92/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png"
+          },
+          {
+            "name": "Timvision",
+            "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+          },
+          {
+            "name": "Apple TV Amazon Channel",
+            "logo": "https://image.tmdb.org/t/p/w92/giKLP7saeUA0WykEPRyZUcOVv92.png"
+          }
+        ],
+        "rent": [],
+        "buy": []
+      }
+    },
+    "fetchedAt": "2026-12-25T08:12:46.780Z"
+  },
   "carrie|mike flanagan 2026": {
     "value": {
       "tmdbId": 288673,
@@ -9874,6 +9980,110 @@
       }
     },
     "fetchedAt": "2026-12-17T10:58:45.355Z"
+  },
+  "il monologo della speziale|2023": {
+    "value": {
+      "tmdbId": 220542,
+      "title": "Il monologo della Speziale",
+      "overview": "Rapita dal quartiere a luci rosse, la giovane Maomao viene venduta come inserviente al Palazzo Imperiale. Figlia di un esperto farmacista, la ragazza possiede uno sconfinato talento medico e un'ossessione per i veleni che catturano subito l'attenzione dell'affascinante eunuco Jinshi. Nominata assaggiatrice ufficiale della concubina preferita dell'Imperatore, Maomao si ritroverà a risolvere complessi enigmi e intrighi di corte.",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": "薬屋のひとりごと",
+      "genres": [
+        "Animazione",
+        "Mistero",
+        "Dramma"
+      ],
+      "episodeRuntime": 23,
+      "firstAired": "2023-10-22",
+      "lastAired": "2026-12-18",
+      "status": "Returning Series",
+      "seasons": 1,
+      "episodes": 72,
+      "seasonList": [
+        {
+          "n": 1,
+          "name": "Stagione 1",
+          "date": "2023-10-22",
+          "episodes": 72
+        },
+        {
+          "n": 0,
+          "name": "Speciali",
+          "date": "2023-10-23",
+          "episodes": 63
+        }
+      ],
+      "nextEpisode": {
+        "date": "2027-04-02",
+        "season": 1,
+        "episode": 61
+      },
+      "networks": [
+        "Nippon TV",
+        "RAB",
+        "TVI"
+      ],
+      "vote": 8.7,
+      "votes": 741,
+      "poster": "https://image.tmdb.org/t/p/w500/xwmAzaKHI8jxikuCGCja8gNIqpz.jpg",
+      "creators": [],
+      "cast": [
+        {
+          "name": "Aoi Yuuki",
+          "character": "Maomao (voice)"
+        },
+        {
+          "name": "大塚剛央",
+          "character": "Jinshi (voice)"
+        },
+        {
+          "name": "Katsuyuki Konishi",
+          "character": "Gaoshun (voice)"
+        },
+        {
+          "name": "豊口めぐみ",
+          "character": "Hongniang (voice)"
+        },
+        {
+          "name": "木下紗華",
+          "character": "Shin (voice)"
+        },
+        {
+          "name": "梶川翔平",
+          "character": "Eunuch (voice)"
+        },
+        {
+          "name": "Sumi Shimamoto",
+          "character": "Narration (voice)"
+        },
+        {
+          "name": "遠藤大智",
+          "character": "Emperor (voice)"
+        }
+      ],
+      "trailer": "dNwlMivWDfg",
+      "watch": {
+        "link": "https://www.themoviedb.org/tv/220542-yao-wu-nohitorigoto/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          },
+          {
+            "name": "Crunchyroll",
+            "logo": "https://image.tmdb.org/t/p/w92/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+          },
+          {
+            "name": "Crunchyroll Amazon Channel",
+            "logo": "https://image.tmdb.org/t/p/w92/qHLLmKo7udRgiSnIASVTwP2IxfJ.png"
+          }
+        ],
+        "rent": [],
+        "buy": []
+      }
+    },
+    "fetchedAt": "2026-12-25T08:12:46.861Z"
   },
   "il signore degli anelli gli anelli del potere|patrick mckay": {
     "value": {
@@ -18245,6 +18455,7 @@
   "prison break|paul t scheuring 2005": {
     "value": {
       "tmdbId": 2288,
+      "title": "Prison Break",
       "overview": "Condannato a morte per l'omicidio di un potente uomo di Washington, Lincoln Burrows si dice vittima di un complotto. L'unico a credere in lui è il fratello Michael Scofield, ingegnere edile, che ha architettato un piano per farlo evadere, ma per metterlo in pratica deve farsi rinchiudere nello stesso carcere. Da qui inizia una lunga, rocambolesca fuga per la libertà per Michael, suo fratello e gli altri che si uniranno a loro.",
       "overviewLang": "it",
       "tagline": null,
@@ -18303,7 +18514,7 @@
         "FOX"
       ],
       "vote": 8.1,
-      "votes": 6213,
+      "votes": 6351,
       "poster": "https://image.tmdb.org/t/p/w500/wnmNPaLvhnMeOqnWlhNkYCZxtda.jpg",
       "creators": [
         {
@@ -18352,13 +18563,17 @@
           {
             "name": "Disney Plus",
             "logo": "https://image.tmdb.org/t/p/w92/5eZ872CghnHFLB1j8grszbrx0dx.png"
+          },
+          {
+            "name": "Timvision",
+            "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
           }
         ],
         "rent": [],
         "buy": []
       }
     },
-    "fetchedAt": "2026-10-17T14:26:28.526Z"
+    "fetchedAt": "2026-12-25T08:12:46.965Z"
   },
   "raw|vince mcmahon 1993": {
     "value": {

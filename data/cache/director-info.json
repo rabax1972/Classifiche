@@ -12724,6 +12724,49 @@
     },
     "fetchedAt": "2026-10-30T08:47:27.565Z"
   },
+  "jesse eisenberg": {
+    "value": {
+      "tmdbId": 44735,
+      "wiki": {
+        "lang": "it",
+        "title": "Jesse Eisenberg",
+        "url": "https://it.wikipedia.org/wiki/Jesse_Eisenberg",
+        "extract": "Jesse Adam Eisenberg (New York, 5 ottobre 1983) è un attore e regista statunitense con cittadinanza polacca.\n\nInizia la sua carriera nel 1996 come sostituto a Broadway, ma il suo debutto come attore avviene nel 1999 in un telefilm della Fox, Get Real. Appare successivamente in veste di personaggio minore o secondario in film come Roger Dodger (2002), Il club degli imperatori (2002), Il calamaro e la balena (2005) e The Education of Charlie Banks (2007), ma è specialmente ricordato per i suoi ruoli da protagonista di James Brennan in Adventureland (2009), Columbus in Benvenuti a Zombieland (2009) e Zombieland - Doppio colpo (2019), Mark Zuckerberg, cofondatore e amministratore delegato di Facebook, in The Social Network (2010) e Mike Howell in American Ultra (2015)."
+      },
+      "bio": null,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/JesseEisenberg-byPhilipRomano2.jpg/500px-JesseEisenberg-byPhilipRomano2.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:JesseEisenberg-byPhilipRomano2.jpg",
+        "author": "PhilipRomano",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "tmdbPhoto": null,
+      "films": [
+        {
+          "id": 1391239,
+          "title": "The Debut - La grande occasione",
+          "year": "2026"
+        },
+        {
+          "id": 1013850,
+          "title": "A Real Pain",
+          "year": "2024"
+        },
+        {
+          "id": 691422,
+          "title": "Quando avrai finito di salvare il mondo",
+          "year": "2023"
+        },
+        {
+          "id": 1079508,
+          "title": "Becoming a Werewolf",
+          "year": "2005"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-25T08:12:36.479Z"
+  },
   "jesus colmenar": {
     "value": {
       "tmdbId": 1608537,
@@ -27095,6 +27138,83 @@
       ]
     },
     "fetchedAt": "2026-11-08T05:03:52.185Z"
+  },
+  "togan gokbakar": {
+    "value": {
+      "tmdbId": 144194,
+      "wiki": {
+        "lang": "en",
+        "title": "Togan Gökbakar",
+        "url": "https://en.wikipedia.org/wiki/Togan_G%C3%B6kbakar",
+        "extract": "Togan Gökbakar (born 29 May 1984) is a Turkish film director."
+      },
+      "bio": null,
+      "photo": null,
+      "tmdbPhoto": "https://image.tmdb.org/t/p/w300/rHg9F5QkQwuKAJsljZJ6OibQ8vP.jpg",
+      "films": [
+        {
+          "id": 1875708,
+          "title": "Recep İvedik 8 - Bölüm 2: Köstebek",
+          "year": null
+        },
+        {
+          "id": 1584720,
+          "title": "Recep Ivedik 8 - Part One: On Tab",
+          "year": "2026"
+        },
+        {
+          "id": 1392911,
+          "title": "Erdal ile Ece 2",
+          "year": "2024"
+        },
+        {
+          "id": 952063,
+          "title": "Erdal ile Ece",
+          "year": "2024"
+        },
+        {
+          "id": 952062,
+          "title": "Recep İvedik 7",
+          "year": "2022"
+        },
+        {
+          "id": 625489,
+          "title": "Recep İvedik 6",
+          "year": "2019"
+        },
+        {
+          "id": 499639,
+          "title": "Kayhan",
+          "year": "2018"
+        },
+        {
+          "id": 438703,
+          "title": "Recep İvedik 5",
+          "year": "2017"
+        },
+        {
+          "id": 386376,
+          "title": "Osman Pazarlama",
+          "year": "2016"
+        },
+        {
+          "id": 257343,
+          "title": "Recep İvedik 4",
+          "year": "2014"
+        },
+        {
+          "id": 161808,
+          "title": "Celal e Ceren",
+          "year": "2013"
+        },
+        {
+          "id": 32926,
+          "title": "Recep İvedik 3",
+          "year": "2010"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-25T08:12:36.831Z"
   },
   "tom hooper": {
     "value": {
