@@ -3157,6 +3157,28 @@
     },
     "fetchedAt": "2026-11-04T05:19:33.688Z"
   },
+  "francesca gardiner": {
+    "value": {
+      "tmdbId": 1649389,
+      "wiki": {
+        "lang": "en",
+        "title": "Francesca Gardiner",
+        "url": "https://en.wikipedia.org/wiki/Francesca_Gardiner",
+        "extract": "Francesca Gardiner (born November 1983) is a British television writer.\n\nGardiner is best known as the showrunner of the HBO adaptation of Harry Potter. She has also written for His Dark Materials, The Rook and The Man in the High Castle. She was also credited as a consulting producer on Succession and a co-executive producer on Killing Eve."
+      },
+      "bio": null,
+      "photo": null,
+      "tmdbPhoto": "https://image.tmdb.org/t/p/w300/sOE0B1yqtAlnx8zfs3qFQr8ieem.jpg",
+      "series": [
+        {
+          "id": 224377,
+          "title": "Harry Potter",
+          "year": "2026"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-26T11:03:12.514Z"
+  },
   "francesco arlanch": {
     "value": {
       "tmdbId": 209807,

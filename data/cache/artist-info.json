@@ -664,6 +664,25 @@
     },
     "fetchedAt": "2026-12-25T08:11:14.914Z"
   },
+  "dolly parton": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Dolly Parton",
+        "url": "https://it.wikipedia.org/wiki/Dolly_Parton",
+        "extract": "Dolly Rebecca Parton Dean (Pittman Center, 19 gennaio 1946 – Nashville, 25 agosto 2026) è stata una cantautrice, polistrumentista, attrice, paroliera, imprenditrice e filantropa statunitense, celebre soprattutto per il suo contributo al genere country.\n\nDurante la sua lunga carriera si è guadagnata l’appellativo di «regina della musica country»; in oltre 60 anni di attività musicale, Dolly Parton ha avuto venticinque singoli in vetta alle classifiche di musica country, 9 album piazzatisi al primo posto nelle classifiche dello stesso genere e ha venduto oltre 100 milioni di dischi in tutto il mondo. Risulta essere inoltre l'unica artista country ad aver raggiunto la prima posizione nella Billboard Hot 100 almeno una volta per quattro decenni consecutivi."
+      },
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Young-Dolly-Parton.jpg/500px-Young-Dolly-Parton.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Young-Dolly-Parton.jpg",
+        "author": "David Gahr",
+        "license": "Public domain",
+        "licenseUrl": null
+      },
+      "appleUrl": "https://music.apple.com/it/artist/dolly-parton/535066"
+    },
+    "fetchedAt": "2026-12-26T10:59:33.930Z"
+  },
   "don toliver": {
     "value": {
       "wiki": {
@@ -1504,6 +1523,25 @@
     },
     "fetchedAt": "2026-10-17T07:57:02.971Z"
   },
+  "katy perry": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Katy Perry",
+        "url": "https://it.wikipedia.org/wiki/Katy_Perry",
+        "extract": "Katy Perry, pseudonimo di Katheryn Elizabeth Hudson (Santa Barbara, 25 ottobre 1984), è una cantautrice e personaggio televisivo statunitense.\n\nCon oltre 151 milioni di vendite (di cui 70 milioni di album) e 125 miliardi di ascolti in tutto il mondo, Katy Perry è una delle artiste musicali più vendute di sempre. Billboard l'ha definita una delle più grandi pop star del ventunesimo secolo, inserendola al quinto posto tra le artiste che lo hanno dominato e al primo tra le pop star che hanno definito il 2010."
+      },
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Katy_Perry_2026_Tribeca_Film_Festival_%28cropped_1%29.jpg/500px-Katy_Perry_2026_Tribeca_Film_Festival_%28cropped_1%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Katy_Perry_2026_Tribeca_Film_Festival_(cropped_1).jpg",
+        "author": "Colleen Sturtevant",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "appleUrl": "https://music.apple.com/it/artist/katy-perry/64387566"
+    },
+    "fetchedAt": "2026-12-26T10:59:42.897Z"
+  },
   "kelly clarkson": {
     "value": {
       "wiki": {
@@ -2115,6 +2153,25 @@
     },
     "fetchedAt": "2026-11-24T14:56:16.906Z"
   },
+  "queen": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Queen",
+        "url": "https://it.wikipedia.org/wiki/Queen",
+        "extract": "I Queen sono un gruppo musicale rock britannico, fondato a Londra nel 1970 dal cantante e pianista Freddie Mercury, il chitarrista Brian May e il batterista Roger Taylor. Dopo aver suonato con tre bassisti differenti (Mike Grose, Barry Mitchell, Doug Bogie), la formazione storica si completò nel 1971, con l'ingresso del bassista John Deacon."
+      },
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Queen_A_Night_At_The_Opera_%281975_Elektra_publicity_photo_02%29.jpg/500px-Queen_A_Night_At_The_Opera_%281975_Elektra_publicity_photo_02%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Queen_A_Night_At_The_Opera_(1975_Elektra_publicity_photo_02).jpg",
+        "author": "Koh Hasebe; Distributed by Elektra Records",
+        "license": "Public domain",
+        "licenseUrl": null
+      },
+      "appleUrl": "https://music.apple.com/it/artist/queen/3296287"
+    },
+    "fetchedAt": "2026-12-26T10:59:36.958Z"
+  },
   "quevedo": {
     "value": {
       "wiki": {
@@ -2133,6 +2190,25 @@
       "appleUrl": "https://music.apple.com/it/artist/quevedo/377761784"
     },
     "fetchedAt": "2026-10-17T07:57:11.253Z"
+  },
+  "robbie williams": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Robbie Williams",
+        "url": "https://it.wikipedia.org/wiki/Robbie_Williams",
+        "extract": "Robert Peter Williams, detto Robbie (Stoke-on-Trent, 13 febbraio 1974), è un cantautore e showman britannico."
+      },
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Robbie_Williams_at_the_2024_Toronto_International_Film_Festival_%28cropped%29.jpg/500px-Robbie_Williams_at_the_2024_Toronto_International_Film_Festival_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Robbie_Williams_at_the_2024_Toronto_International_Film_Festival_(cropped).jpg",
+        "author": "Kevin Payravi",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "appleUrl": "https://music.apple.com/it/artist/robbie-williams/17973"
+    },
+    "fetchedAt": "2026-12-26T10:59:30.928Z"
   },
   "rose": {
     "value": {
@@ -2830,6 +2906,14 @@
       "appleUrl": "https://music.apple.com/it/artist/ultra-nat%C3%A9/3692442"
     },
     "fetchedAt": "2026-10-17T07:57:08.156Z"
+  },
+  "usa for africa": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": "https://music.apple.com/it/artist/usa-for-africa/41737861"
+    },
+    "fetchedAt": "2026-12-26T10:59:39.867Z"
   },
   "vito salamanca": {
     "value": {

@@ -792,6 +792,26 @@
     },
     "fetchedAt": "2026-11-24T14:57:30.697Z"
   },
+  "andre aciman": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "André Aciman",
+        "url": "https://it.wikipedia.org/wiki/Andr%C3%A9_Aciman",
+        "extract": "André Aciman (Alessandria d'Egitto, 2 gennaio 1951) è uno scrittore egiziano naturalizzato statunitense, autore di romanzi e saggi, nonché grande esperto a livello accademico delle opere di Marcel Proust."
+      },
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Andr%C3%A9_Aciman_Call_Me_By_Your_Name_Press_Conference_Berlinale_2017_%28cropped%29.jpg/500px-Andr%C3%A9_Aciman_Call_Me_By_Your_Name_Press_Conference_Berlinale_2017_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Andr%C3%A9_Aciman_Call_Me_By_Your_Name_Press_Conference_Berlinale_2017_(cropped).jpg",
+        "author": "Maximilian Bühn",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "appleUrl": "https://books.apple.com/it/artist/andr%C3%A9-aciman/356303258",
+      "died": null
+    },
+    "fetchedAt": "2026-12-26T11:00:12.500Z"
+  },
   "andre breton": {
     "value": {
       "wiki": {
@@ -1642,6 +1662,26 @@
       "died": null
     },
     "fetchedAt": "2026-12-08T15:32:32.919Z"
+  },
+  "beppe fenoglio": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Beppe Fenoglio",
+        "url": "https://it.wikipedia.org/wiki/Beppe_Fenoglio",
+        "extract": "Giuseppe Fenoglio, detto Beppe (Alba, 1º marzo 1922 – Torino, 18 febbraio 1963) è stato un partigiano, scrittore e traduttore italiano.\n\nLe sue opere presentano due direttrici principali: il mondo rurale delle Langhe e il movimento di resistenza italiana, entrambi ampiamente ispirati dalle proprie esperienze personali; allo stesso modo, Fenoglio si espresse in due stili: la cronaca e l'epos."
+      },
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Beppe_Fenoglio_cropped.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File:Beppe_Fenoglio_cropped.jpg",
+        "author": "Unknown authorUnknown author",
+        "license": "Public domain",
+        "licenseUrl": null
+      },
+      "appleUrl": "https://books.apple.com/it/artist/beppe-fenoglio/468039456",
+      "died": 1963
+    },
+    "fetchedAt": "2026-12-26T11:00:12.500Z"
   },
   "bertolt brecht": {
     "value": {
@@ -8821,6 +8861,26 @@
       "died": 1999
     },
     "fetchedAt": "2026-10-17T09:03:31.749Z"
+  },
+  "nathan hill": {
+    "value": {
+      "wiki": {
+        "lang": "en",
+        "title": "Nathan Hill (writer)",
+        "url": "https://en.wikipedia.org/wiki/Nathan_Hill_(writer)",
+        "extract": "Nathan Hill (born 1975) is an American fiction writer and journalist. He won the 2016 Art Seidenbaum Award for First Fiction of the Los Angeles Times Book Prize for his novel The Nix.\n\nIn September 2023, Hill's novel Wellness was selected by Oprah Winfrey as a selection for her Oprah's Book Club 2.0."
+      },
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Nathan_Hill_%282018%29.jpg/500px-Nathan_Hill_%282018%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Nathan_Hill_(2018).jpg",
+        "author": "librairie mollat",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      },
+      "appleUrl": "https://books.apple.com/it/artist/nathan-hill/1614255012",
+      "died": null
+    },
+    "fetchedAt": "2026-12-26T11:00:12.500Z"
   },
   "neil richards": {
     "value": {

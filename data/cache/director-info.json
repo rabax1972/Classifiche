@@ -12604,6 +12604,58 @@
     },
     "fetchedAt": "2026-10-17T09:33:15.692Z"
   },
+  "jeremiah s chechik": {
+    "value": {
+      "tmdbId": 34682,
+      "wiki": {
+        "lang": "it",
+        "title": "Jeremiah S. Chechik",
+        "url": "https://it.wikipedia.org/wiki/Jeremiah_S._Chechik",
+        "extract": "Jeremiah S. Chechik (Montréal, 1955) è un regista canadese, che lavora nel campo cinematografico e televisivo."
+      },
+      "bio": null,
+      "photo": null,
+      "tmdbPhoto": "https://image.tmdb.org/t/p/w300/jZybpmnl3Tc9wbkcSDWxaMvxfjX.jpg",
+      "films": [
+        {
+          "id": 209406,
+          "title": "L'errore perfetto",
+          "year": "2013"
+        },
+        {
+          "id": 82940,
+          "title": "Amerika - Un paese sotto scacco",
+          "year": "2004"
+        },
+        {
+          "id": 9320,
+          "title": "The Avengers - Agenti speciali",
+          "year": "1998"
+        },
+        {
+          "id": 10988,
+          "title": "Diabolique",
+          "year": "1996"
+        },
+        {
+          "id": 41841,
+          "title": "Pecos Bill - Una leggenda per amico",
+          "year": "1995"
+        },
+        {
+          "id": 4104,
+          "title": "Benny & Joon",
+          "year": "1993"
+        },
+        {
+          "id": 5825,
+          "title": "National Lampoon's Christmas Vacation - Un Natale esplosivo!",
+          "year": "1989"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-26T11:00:13.975Z"
+  },
   "jerome bonnell": {
     "value": {
       "tmdbId": 239637,

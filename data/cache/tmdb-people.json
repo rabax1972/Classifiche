@@ -411,6 +411,10 @@
     "value": "Peter Jackson",
     "fetchedAt": "2026-10-12T07:24:42.319Z"
   },
+  "movie:1202167": {
+    "value": "Rahul Shanklya",
+    "fetchedAt": "2026-12-26T10:59:06.182Z"
+  },
   "movie:1204680": {
     "value": "Dave Green",
     "fetchedAt": "2026-10-12T07:24:27.410Z"
@@ -1026,6 +1030,10 @@
   "movie:1395215": {
     "value": "Jason Sanjay",
     "fetchedAt": "2026-10-30T04:58:37.446Z"
+  },
+  "movie:1395627": {
+    "value": "Karthik Varma Dandu",
+    "fetchedAt": "2026-12-26T10:59:06.080Z"
   },
   "movie:1395907": {
     "value": "Danish Aslam",
@@ -3783,6 +3791,10 @@
     "value": "耳根",
     "fetchedAt": "2026-10-21T04:46:17.918Z"
   },
+  "tv:108255": {
+    "value": "Colin Callender",
+    "fetchedAt": "2026-12-26T10:59:06.782Z"
+  },
   "tv:108545": {
     "value": "David Benioff, D.B. Weiss",
     "fetchedAt": "2026-11-18T13:08:43.355Z"
@@ -4067,6 +4079,10 @@
     "value": "Aaron Spelling, Darren Star",
     "fetchedAt": "2026-10-31T04:54:25.086Z"
   },
+  "tv:202555": {
+    "value": "Dario Scardapane, Chris Ord",
+    "fetchedAt": "2026-12-26T10:59:07.182Z"
+  },
   "tv:203483": {
     "value": "Ma Boyong",
     "fetchedAt": "2026-11-19T13:09:47.607Z"
@@ -4210,6 +4226,10 @@
   "tv:225385": {
     "value": "Joe Barton",
     "fetchedAt": "2026-11-03T05:05:20.278Z"
+  },
+  "tv:226045": {
+    "value": null,
+    "fetchedAt": "2026-12-26T10:59:06.984Z"
   },
   "tv:226102": {
     "value": "박준우",
@@ -4414,6 +4434,10 @@
   "tv:254492": {
     "value": null,
     "fetchedAt": "2026-10-23T04:45:48.526Z"
+  },
+  "tv:254514": {
+    "value": null,
+    "fetchedAt": "2026-12-26T10:59:07.082Z"
   },
   "tv:254630": {
     "value": "Dudi Appleton, Jim Keeble",
@@ -5463,6 +5487,10 @@
     "value": "Robert Murphy",
     "fetchedAt": "2026-10-12T07:24:58.079Z"
   },
+  "tv:333482": {
+    "value": null,
+    "fetchedAt": "2026-12-26T10:59:06.881Z"
+  },
   "tv:333533": {
     "value": null,
     "fetchedAt": "2026-10-28T05:02:25.736Z"
@@ -5498,6 +5526,10 @@
   "tv:334887": {
     "value": null,
     "fetchedAt": "2026-10-28T05:02:25.835Z"
+  },
+  "tv:334919": {
+    "value": "Heidi Thomas",
+    "fetchedAt": "2026-12-26T10:59:06.581Z"
   },
   "tv:335194": {
     "value": null,
@@ -5830,6 +5862,10 @@
   "tv:346619": {
     "value": null,
     "fetchedAt": "2026-12-23T11:29:19.509Z"
+  },
+  "tv:346893": {
+    "value": "Atsushi Nishigori",
+    "fetchedAt": "2026-12-26T10:59:06.681Z"
   },
   "tv:37606": {
     "value": "Ben Bocquelet",

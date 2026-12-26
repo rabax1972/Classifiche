@@ -8772,6 +8772,98 @@
     },
     "fetchedAt": "2026-10-18T14:25:24.527Z"
   },
+  "harry potter|2026": {
+    "value": {
+      "tmdbId": 224377,
+      "title": "Harry Potter",
+      "overview": "Non c'è niente di speciale in Harry Potter - almeno questo è quello che dice sempre sua zia Petunia. Nel giorno del suo undicesimo compleanno, una lettera di ammissione alla Scuola di Magia e Stregoneria di Hogwarts apre un mondo nascosto per Harry: un mondo di divertimento, amicizia e magia. Ma questa nuova avventura comporta grandi rischi, poiché Harry è costretto ad affrontare un pericoloso nemico del suo passato.",
+      "overviewLang": "it",
+      "tagline": "Il bambino che è sopravvissuto.",
+      "originalTitle": null,
+      "genres": [
+        "Sci-Fi & Fantasy",
+        "Action & Adventure"
+      ],
+      "episodeRuntime": 63,
+      "firstAired": "2026-12-25",
+      "lastAired": "2026-12-25",
+      "status": "Returning Series",
+      "seasons": 1,
+      "episodes": 8,
+      "seasonList": [
+        {
+          "n": 1,
+          "name": "Harry Potter e la Pietra Filosofale",
+          "date": "2026-12-25",
+          "episodes": 8
+        }
+      ],
+      "nextEpisode": {
+        "date": "2027-01-03",
+        "season": 1,
+        "episode": 3
+      },
+      "networks": [
+        "HBO"
+      ],
+      "vote": 7.6,
+      "votes": 138,
+      "poster": "https://image.tmdb.org/t/p/w500/dwDn8l9U9mmJJPSQUqRRw3WceKz.jpg",
+      "creators": [
+        {
+          "id": 1649389,
+          "name": "Francesca Gardiner"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Dominic McLaughlin",
+          "character": "Harry Potter"
+        },
+        {
+          "name": "Arabella Stanton",
+          "character": "Hermione Granger"
+        },
+        {
+          "name": "Alastair Stout",
+          "character": "Ron Weasley"
+        },
+        {
+          "name": "Paapa Essiedu",
+          "character": "Severus Snape"
+        },
+        {
+          "name": "Nick Frost",
+          "character": "Rubeus Hagrid"
+        },
+        {
+          "name": "John Lithgow",
+          "character": "Albus Dumbledore"
+        },
+        {
+          "name": "Janet McTeer",
+          "character": "Minerva McGonagall"
+        },
+        {
+          "name": "Daniel Rigby",
+          "character": "Vernon Dursley"
+        }
+      ],
+      "trailer": "6ttY6VCZPvI",
+      "watch": {
+        "link": "https://www.themoviedb.org/tv/224377-harry-potter/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Timvision",
+            "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+          }
+        ],
+        "rent": [],
+        "buy": []
+      }
+    },
+    "fetchedAt": "2026-12-26T11:03:12.143Z"
+  },
   "hawaii five 0|roberto orci": {
     "value": {
       "tmdbId": 32798,
