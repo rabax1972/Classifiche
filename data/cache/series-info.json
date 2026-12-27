@@ -304,6 +304,166 @@
     },
     "fetchedAt": "2026-10-18T14:25:23.142Z"
   },
+  "9 1 1|ryan murphy": {
+    "value": {
+      "tmdbId": 75219,
+      "title": "9-1-1",
+      "overview": "Le esperienze ad alta tensione di un gruppo di professionisti che operano nell'ambito dei servizi di emergenza - poliziotti, paramedici, vigili del fuoco. Uomini e donne chiamati nelle situazioni più scioccanti, imprevedibili, intense ed emozionanti, i quali mettono le proprie vite in pericolo per salvare il prossimo. Mentre lo fanno, il sergente Athena Grant, il capitano dei vigili del fuoco Bobby Nash, l'operatrice del 911 Abby Clark e i loro colleghi devono cercare inoltre di bilanciare gli impegni e le difficoltà della loro professione con le rispettive vite private.",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": null,
+      "genres": [
+        "Dramma",
+        "Crime",
+        "Action & Adventure"
+      ],
+      "episodeRuntime": 42,
+      "firstAired": "2018-01-03",
+      "lastAired": "2026-11-19",
+      "status": "Returning Series",
+      "seasons": 10,
+      "episodes": 151,
+      "seasonList": [
+        {
+          "n": 1,
+          "name": "Stagione 1",
+          "date": "2018-01-03",
+          "episodes": 10
+        },
+        {
+          "n": 2,
+          "name": "Stagione 2",
+          "date": "2018-09-23",
+          "episodes": 18
+        },
+        {
+          "n": 3,
+          "name": "Stagione 3",
+          "date": "2019-09-23",
+          "episodes": 18
+        },
+        {
+          "n": 4,
+          "name": "Stagione 4",
+          "date": "2021-01-18",
+          "episodes": 14
+        },
+        {
+          "n": 5,
+          "name": "Stagione 5",
+          "date": "2021-09-20",
+          "episodes": 18
+        },
+        {
+          "n": 6,
+          "name": "Stagione 6",
+          "date": "2022-09-19",
+          "episodes": 18
+        },
+        {
+          "n": 7,
+          "name": "Stagione 7",
+          "date": "2024-03-14",
+          "episodes": 10
+        },
+        {
+          "n": 8,
+          "name": "Stagione 8",
+          "date": "2024-09-26",
+          "episodes": 18
+        },
+        {
+          "n": 9,
+          "name": "Stagione 9",
+          "date": "2025-10-09",
+          "episodes": 18
+        },
+        {
+          "n": 10,
+          "name": "Stagione 10",
+          "date": "2026-10-15",
+          "episodes": 9
+        }
+      ],
+      "nextEpisode": {
+        "date": "2027-01-07",
+        "season": 10,
+        "episode": 7
+      },
+      "networks": [
+        "ABC",
+        "FOX"
+      ],
+      "vote": 8.2,
+      "votes": 2910,
+      "poster": "https://image.tmdb.org/t/p/w500/u6HuWWohheyzAj5PUn4rBd0eH92.jpg",
+      "creators": [
+        {
+          "id": 52779,
+          "name": "Ryan Murphy"
+        },
+        {
+          "id": 1224030,
+          "name": "Brad Falchuk"
+        },
+        {
+          "id": 202100,
+          "name": "Tim Minear"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Angela Bassett",
+          "character": "Athena Grant"
+        },
+        {
+          "name": "Peter Krause",
+          "character": "Bobby Nash"
+        },
+        {
+          "name": "Jennifer Love Hewitt",
+          "character": "Maddie Buckley"
+        },
+        {
+          "name": "Oliver Stark",
+          "character": "Evan 'Buck' Buckley"
+        },
+        {
+          "name": "Aisha Hinds",
+          "character": "Henrietta 'Hen' Wilson"
+        },
+        {
+          "name": "Kenneth Choi",
+          "character": "Howard 'Chimney' Han"
+        },
+        {
+          "name": "Connie Britton",
+          "character": "Abby Clark"
+        },
+        {
+          "name": "Ryan Guzman",
+          "character": "Eddie Diaz"
+        }
+      ],
+      "trailer": "_8MHJfUMqPA",
+      "watch": {
+        "link": "https://www.themoviedb.org/tv/75219-9-1-1/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Disney Plus",
+            "logo": "https://image.tmdb.org/t/p/w92/5eZ872CghnHFLB1j8grszbrx0dx.png"
+          },
+          {
+            "name": "Timvision",
+            "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+          }
+        ],
+        "rent": [],
+        "buy": []
+      }
+    },
+    "fetchedAt": "2026-12-27T11:10:58.390Z"
+  },
   "a couple of lies|miniserie": {
     "value": {
       "tmdbId": 336240,
@@ -6946,6 +7106,124 @@
     },
     "fetchedAt": "2026-11-04T05:19:26.995Z"
   },
+  "emily in paris|darren star 2020": {
+    "value": {
+      "tmdbId": 82596,
+      "title": "Emily in Paris",
+      "overview": "Nuove passioni. Nuove mode. E una nuova Emily? Una coraggiosa professionista del marketing americana spiega le ali nella vita e nell'amore quando ottiene il lavoro dei sogni a Parigi.",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": null,
+      "genres": [
+        "Dramma",
+        "Commedia"
+      ],
+      "episodeRuntime": 47,
+      "firstAired": "2020-10-02",
+      "lastAired": "2026-12-24",
+      "status": "Ended",
+      "seasons": 6,
+      "episodes": 60,
+      "seasonList": [
+        {
+          "n": 1,
+          "name": "Stagione 1",
+          "date": "2020-10-02",
+          "episodes": 10
+        },
+        {
+          "n": 2,
+          "name": "Stagione 2",
+          "date": "2021-12-22",
+          "episodes": 10
+        },
+        {
+          "n": 3,
+          "name": "Stagione 3",
+          "date": "2022-12-21",
+          "episodes": 10
+        },
+        {
+          "n": 4,
+          "name": "Stagione 4",
+          "date": "2024-08-15",
+          "episodes": 10
+        },
+        {
+          "n": 5,
+          "name": "Stagione 5",
+          "date": "2025-12-18",
+          "episodes": 10
+        },
+        {
+          "n": 6,
+          "name": "Stagione 6",
+          "date": "2026-12-24",
+          "episodes": 10
+        }
+      ],
+      "nextEpisode": null,
+      "networks": [
+        "Netflix"
+      ],
+      "vote": 7.5,
+      "votes": 1636,
+      "poster": "https://image.tmdb.org/t/p/w500/wPfMtuCyACsDMMSw4YACpmVWhC0.jpg",
+      "creators": [
+        {
+          "id": 47915,
+          "name": "Darren Star"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Lily Collins",
+          "character": "Emily Cooper"
+        },
+        {
+          "name": "Philippine Leroy-Beaulieu",
+          "character": "Sylvie Grateau"
+        },
+        {
+          "name": "Ashley Park",
+          "character": "Mindy Chen"
+        },
+        {
+          "name": "Lucas Bravo",
+          "character": "Gabriel"
+        },
+        {
+          "name": "Camille Razat",
+          "character": "Camille de Lalisse"
+        },
+        {
+          "name": "Samuel Arnold",
+          "character": "Julien"
+        },
+        {
+          "name": "Bruno Gouery",
+          "character": "Luc"
+        },
+        {
+          "name": "William Abadie",
+          "character": "Antoine Lambert"
+        }
+      ],
+      "trailer": "lptctjAT-Mk",
+      "watch": {
+        "link": "https://www.themoviedb.org/tv/82596-emily-in-paris/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          }
+        ],
+        "rent": [],
+        "buy": []
+      }
+    },
+    "fetchedAt": "2026-12-27T11:10:58.343Z"
+  },
   "fbi|dick wolf": {
     "value": {
       "tmdbId": 80748,
@@ -8075,6 +8353,124 @@
       }
     },
     "fetchedAt": "2026-10-21T04:53:24.692Z"
+  },
+  "golia|david e kelley": {
+    "value": {
+      "tmdbId": 67384,
+      "title": "Golia",
+      "overview": "Un tempo valente avvocato, Billy McBride è ora esaurito e depresso e passa più tempo al bar che in tribunale. Accettando di intentare una causa per omicidio colposo contro il più importante cliente dell'imponente studio legale che ha contribuito a creare, Billy e il suo improvvisato staff scoprono una vasta cospirazione che li porterà a scontrarsi con un odierno Golia.",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": "Goliath",
+      "genres": [
+        "Crime",
+        "Dramma"
+      ],
+      "episodeRuntime": 54,
+      "firstAired": "2016-10-13",
+      "lastAired": "2021-09-23",
+      "status": "Ended",
+      "seasons": 4,
+      "episodes": 32,
+      "seasonList": [
+        {
+          "n": 1,
+          "name": "Stagione 1",
+          "date": "2016-10-13",
+          "episodes": 8
+        },
+        {
+          "n": 2,
+          "name": "Stagione 2",
+          "date": "2018-06-14",
+          "episodes": 8
+        },
+        {
+          "n": 3,
+          "name": "Stagione 3",
+          "date": "2019-10-03",
+          "episodes": 8
+        },
+        {
+          "n": 4,
+          "name": "Stagione 4",
+          "date": "2021-09-23",
+          "episodes": 8
+        }
+      ],
+      "nextEpisode": null,
+      "networks": [
+        "Prime Video"
+      ],
+      "vote": 7.6,
+      "votes": 530,
+      "poster": "https://image.tmdb.org/t/p/w500/b7ygC3GRaq4xc0nkWdGnydtMfvD.jpg",
+      "creators": [
+        {
+          "id": 59650,
+          "name": "David E. Kelley"
+        },
+        {
+          "id": 202694,
+          "name": "Jonathan Shapiro"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Billy Bob Thornton",
+          "character": "Billy McBride"
+        },
+        {
+          "name": "Maria Bello",
+          "character": "Michelle McBride"
+        },
+        {
+          "name": "Nina Arianda",
+          "character": "Patty Solis-Papagian"
+        },
+        {
+          "name": "Tania Raymonde",
+          "character": "Brittany Gold"
+        },
+        {
+          "name": "Olivia Thirlby",
+          "character": "Lucy Kittridge"
+        },
+        {
+          "name": "Ana de la Reguera",
+          "character": "Marisol Silva"
+        },
+        {
+          "name": "Diana Hopper",
+          "character": "Denise McBride"
+        },
+        {
+          "name": "Molly Parker",
+          "character": "Callie Senate"
+        }
+      ],
+      "trailer": "3rhynm3kk18",
+      "watch": {
+        "link": "https://www.themoviedb.org/tv/67384-goliath/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Amazon Prime Video",
+            "logo": "https://image.tmdb.org/t/p/w92/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+          },
+          {
+            "name": "Timvision",
+            "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+          },
+          {
+            "name": "Amazon Prime Video with Ads",
+            "logo": "https://image.tmdb.org/t/p/w92/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
+          }
+        ],
+        "rent": [],
+        "buy": []
+      }
+    },
+    "fetchedAt": "2026-12-27T11:10:58.340Z"
   },
   "good mythical morning|rhett mclaughlin": {
     "value": {
@@ -27672,5 +28068,108 @@
       }
     },
     "fetchedAt": "2026-10-31T05:00:26.769Z"
+  },
+  "yu gi oh duel monsters|2000": {
+    "value": {
+      "tmdbId": 902,
+      "title": "Yu-Gi-Oh-Duel Monsters",
+      "overview": "Yugi Muto, un ragazzo timido, risolve l'antico Puzzle del Millennio e risveglia lo spirito di un faraone senza memoria. Insieme affrontano avversari sempre più temibili nel gioco di carte Duel Monsters, tra tornei, rivalità e misteri legati al passato, mentre Yugi impara il valore dell'amicizia e della fiducia in sé stesso.",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": "遊☆戯☆王デュエルモンスターズ",
+      "genres": [
+        "Animazione",
+        "Action & Adventure"
+      ],
+      "episodeRuntime": 24,
+      "firstAired": "2000-04-18",
+      "lastAired": "2004-09-29",
+      "status": "Ended",
+      "seasons": 1,
+      "episodes": 224,
+      "seasonList": [
+        {
+          "n": 1,
+          "name": "Stagione 1",
+          "date": "2000-04-18",
+          "episodes": 224
+        },
+        {
+          "n": 0,
+          "name": "Speciali",
+          "date": "2002-01-01",
+          "episodes": 4
+        }
+      ],
+      "nextEpisode": null,
+      "networks": [
+        "TV Tokyo",
+        "TV Osaka",
+        "TVh"
+      ],
+      "vote": 8.3,
+      "votes": 1072,
+      "poster": "https://image.tmdb.org/t/p/w500/dJas6Y7lXzgPHgr4ro0qCOTgNiM.jpg",
+      "creators": [],
+      "cast": [
+        {
+          "name": "Kenjirō Tsuda",
+          "character": "Seto Kaiba (voice)"
+        },
+        {
+          "name": "高橋広樹",
+          "character": "Katsuya Jonouchi / Joey Wheeler (voice)"
+        },
+        {
+          "name": "風間俊介",
+          "character": "Yugi Muto / Yami Yugi (voice)"
+        },
+        {
+          "name": "齊藤真紀",
+          "character": "Anzu Mazaki / Téa Gardner (voice)"
+        },
+        {
+          "name": "近藤孝行",
+          "character": "Hiroto Honda / Tristan Taylor (voice)"
+        },
+        {
+          "name": "松本梨香",
+          "character": "Ryo Bakura / Yami Bakura (voice)"
+        },
+        {
+          "name": "Junko Takeuchi",
+          "character": "Mokuba Kaiba (voice)"
+        },
+        {
+          "name": "岩永哲哉",
+          "character": "Marik Ishtar (voice)"
+        }
+      ],
+      "trailer": null,
+      "watch": {
+        "link": "https://www.themoviedb.org/tv/902-you-hu-wang-deyuerumonsutazu/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Disney Plus",
+            "logo": "https://image.tmdb.org/t/p/w92/5eZ872CghnHFLB1j8grszbrx0dx.png"
+          },
+          {
+            "name": "Timvision",
+            "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+          },
+          {
+            "name": "Crunchyroll Amazon Channel",
+            "logo": "https://image.tmdb.org/t/p/w92/qHLLmKo7udRgiSnIASVTwP2IxfJ.png"
+          },
+          {
+            "name": "dAnime Amazon Channel",
+            "logo": "https://image.tmdb.org/t/p/w92/znUEdjHzuxK2WrNDkKS2Xgv1ooW.png"
+          }
+        ],
+        "rent": [],
+        "buy": []
+      }
+    },
+    "fetchedAt": "2026-12-27T11:10:58.481Z"
   }
 }

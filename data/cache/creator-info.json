@@ -2375,6 +2375,89 @@
     },
     "fetchedAt": "2026-10-27T04:51:37.554Z"
   },
+  "david e kelley": {
+    "value": {
+      "tmdbId": 59650,
+      "wiki": {
+        "lang": "it",
+        "title": "David E. Kelley",
+        "url": "https://it.wikipedia.org/wiki/David_E._Kelley",
+        "extract": "David Edward Kelley (Waterville, 4 aprile 1956) è un produttore televisivo, produttore cinematografico e sceneggiatore statunitense."
+      },
+      "bio": null,
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/f/f6/David_Kelley.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File:David_Kelley.jpg",
+        "author": "Twilight100",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "tmdbPhoto": null,
+      "series": [
+        {
+          "id": 16391,
+          "title": "Legally Mad",
+          "year": null
+        },
+        {
+          "id": 41246,
+          "title": "Wonder Woman",
+          "year": null
+        },
+        {
+          "id": 345450,
+          "title": "We Begin at the End",
+          "year": null
+        },
+        {
+          "id": 245318,
+          "title": "Margo ha problemi di soldi",
+          "year": "2026"
+        },
+        {
+          "id": 156933,
+          "title": "Presunto innocente",
+          "year": "2024"
+        },
+        {
+          "id": 225120,
+          "title": "Un uomo vero",
+          "year": "2024"
+        },
+        {
+          "id": 124800,
+          "title": "Love & Death",
+          "year": "2023"
+        },
+        {
+          "id": 156473,
+          "title": "The Calling",
+          "year": "2022"
+        },
+        {
+          "id": 116799,
+          "title": "Avvocato di difesa - The Lincoln Lawyer",
+          "year": "2022"
+        },
+        {
+          "id": 113984,
+          "title": "Anatomia di uno scandalo",
+          "year": "2022"
+        },
+        {
+          "id": 88989,
+          "title": "Nine Perfect Strangers",
+          "year": "2021"
+        },
+        {
+          "id": 96716,
+          "title": "Cambio di direzione",
+          "year": "2021"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-27T11:10:58.747Z"
+  },
   "david orea": {
     "value": {
       "tmdbId": 2747679,
@@ -4869,6 +4952,39 @@
       ]
     },
     "fetchedAt": "2026-10-24T04:47:58.912Z"
+  },
+  "jonathan shapiro": {
+    "value": {
+      "tmdbId": 202694,
+      "wiki": {
+        "lang": "en",
+        "title": "Zapiro",
+        "url": "https://en.wikipedia.org/wiki/Zapiro",
+        "extract": "Jonathan Shapiro (born 27 October 1958), known professionally as Zapiro, is a South African political cartoonist whose work has appeared in numerous South African publications and has been exhibited internationally. He is the nephew of British magician David Berglas and cousin to Marvin Berglas, the director of Marvin's Magic."
+      },
+      "bio": null,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Jonathan_Shapiro_01.JPG/500px-Jonathan_Shapiro_01.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Jonathan_Shapiro_01.JPG",
+        "author": "Boberger. Photo: Bengt Oberger",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      },
+      "tmdbPhoto": null,
+      "series": [
+        {
+          "id": 67384,
+          "title": "Golia",
+          "year": "2016"
+        },
+        {
+          "id": 3284,
+          "title": "Just Legal",
+          "year": "2005"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-27T11:10:59.784Z"
   },
   "jonathan tropper": {
     "value": {

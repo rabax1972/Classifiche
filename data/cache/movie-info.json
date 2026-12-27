@@ -29513,6 +29513,112 @@
     },
     "fetchedAt": "2026-10-18T17:56:51.738Z"
   },
+  "michael|antoine fuqua 2026": {
+    "value": {
+      "tmdbId": 936075,
+      "title": "Michael",
+      "overview": "La storia di Michael Jackson oltre la musica, il suo viaggio dalla scoperta del suo straordinario talento come protagonista dei Jackson Five all'artista precursore la cui ambizione creativa ha alimentato un'incessante ricerca per diventare il più grande intrattenitore del mondo. Seguendo la sua vita fuori dal palco e alcune delle performance più iconiche degli inizi della sua carriera da solista, il film offre al pubblico un posto in prima fila a Michael Jackson come mai prima d'ora.",
+      "overviewLang": "it",
+      "tagline": "Scopri come nasce un re",
+      "originalTitle": null,
+      "genres": [
+        "Musica",
+        "Dramma"
+      ],
+      "runtime": 127,
+      "released": "2026-04-23",
+      "vote": 8.5,
+      "votes": 4968,
+      "poster": "https://image.tmdb.org/t/p/w500/xUjMqG7GH6md8qX5e3MyLAzAYSZ.jpg",
+      "directors": [
+        {
+          "id": 20907,
+          "name": "Antoine Fuqua"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Jaafar Jackson",
+          "character": "Michael"
+        },
+        {
+          "name": "Colman Domingo",
+          "character": "Joseph Jackson"
+        },
+        {
+          "name": "Nia Long",
+          "character": "Katherine Jackson"
+        },
+        {
+          "name": "Juliano Valdi",
+          "character": "Young Michael"
+        },
+        {
+          "name": "KeiLyn Durrel Jones",
+          "character": "Bill Bray"
+        },
+        {
+          "name": "Miles Teller",
+          "character": "John Branca"
+        },
+        {
+          "name": "Larenz Tate",
+          "character": "Berry Gordy"
+        },
+        {
+          "name": "Laura Harrier",
+          "character": "Suzanne de Passe"
+        }
+      ],
+      "trailer": "MDfdC2ubOek",
+      "watch": {
+        "link": "https://www.themoviedb.org/movie/936075-michael/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Sky Go",
+            "logo": "https://image.tmdb.org/t/p/w92/1Yvl9eP3pmktqChitnFhHJHcBtX.png"
+          },
+          {
+            "name": "Now TV",
+            "logo": "https://image.tmdb.org/t/p/w92/oFAnvlaEW2KT6J7XM0DXjlWqKu9.png"
+          }
+        ],
+        "rent": [
+          {
+            "name": "Apple TV Store",
+            "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+          },
+          {
+            "name": "Rakuten TV",
+            "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+          },
+          {
+            "name": "CHILI",
+            "logo": "https://image.tmdb.org/t/p/w92/xfDy4aGaOqbUqKPVQobjoJ9ZsSs.png"
+          }
+        ],
+        "buy": [
+          {
+            "name": "Apple TV Store",
+            "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+          },
+          {
+            "name": "Rakuten TV",
+            "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+          },
+          {
+            "name": "Amazon Video",
+            "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+          },
+          {
+            "name": "CHILI",
+            "logo": "https://image.tmdb.org/t/p/w92/xfDy4aGaOqbUqKPVQobjoJ9ZsSs.png"
+          }
+        ]
+      }
+    },
+    "fetchedAt": "2026-12-27T11:10:47.221Z"
+  },
   "million dollar baby|clint eastwood 2004": {
     "value": {
       "tmdbId": 70,

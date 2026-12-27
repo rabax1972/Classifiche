@@ -2494,6 +2494,26 @@
     },
     "fetchedAt": "2026-10-21T04:48:51.364Z"
   },
+  "chris pavone": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Chris Pavone",
+        "url": "https://it.wikipedia.org/wiki/Chris_Pavone",
+        "extract": "Chris Pavone (23 luglio 1968) è uno scrittore statunitense."
+      },
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Chris_pavone_5212884.jpg/500px-Chris_pavone_5212884.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Chris_pavone_5212884.jpg",
+        "author": "Frypie",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "appleUrl": "https://books.apple.com/it/artist/chris-pavone/464669724",
+      "died": null
+    },
+    "fetchedAt": "2026-12-27T11:10:46.604Z"
+  },
   "chris whitaker": {
     "value": {
       "wiki": {
@@ -6933,6 +6953,15 @@
     },
     "fetchedAt": "2026-11-17T13:30:55.455Z"
   },
+  "lauren asher": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/lauren-asher/1490795064",
+      "died": null
+    },
+    "fetchedAt": "2026-12-27T11:10:46.604Z"
+  },
   "laurie gilmore": {
     "value": {
       "wiki": {
@@ -7548,6 +7577,15 @@
       "died": 1936
     },
     "fetchedAt": "2026-10-17T09:03:31.748Z"
+  },
+  "luna sharp": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/luna-sharp/1877844373",
+      "died": null
+    },
+    "fetchedAt": "2026-12-27T11:10:46.604Z"
   },
   "lydia flem": {
     "value": {
@@ -8286,6 +8324,15 @@
       "died": null
     },
     "fetchedAt": "2026-11-02T05:13:11.244Z"
+  },
+  "meghan quinn": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/meghan-quinn/975042306",
+      "died": null
+    },
+    "fetchedAt": "2026-12-27T11:10:46.604Z"
   },
   "mel robbins": {
     "value": {
