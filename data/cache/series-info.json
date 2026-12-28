@@ -6545,6 +6545,157 @@
     },
     "fetchedAt": "2026-10-20T04:57:32.751Z"
   },
+  "dragon ball z|1989": {
+    "value": {
+      "tmdbId": 12971,
+      "title": "Dragon Ball Z",
+      "overview": "Sono passati cinque anni dal 23° torneo Tenkaichi e Goku vive pacificamente in montagna con Chichi e suo figlio Gohan. Un giorno, un'astronave sospetta arriva sulla Terra alla ricerca di un certo Kaarot.",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": "ドラゴンボールゼット",
+      "genres": [
+        "Animazione",
+        "Sci-Fi & Fantasy",
+        "Action & Adventure"
+      ],
+      "episodeRuntime": 26,
+      "firstAired": "1989-04-26",
+      "lastAired": "1996-01-31",
+      "status": "Ended",
+      "seasons": 9,
+      "episodes": 291,
+      "seasonList": [
+        {
+          "n": 1,
+          "name": "Saga dei Saiyan",
+          "date": "1989-04-26",
+          "episodes": 39
+        },
+        {
+          "n": 2,
+          "name": "Saga Di Namek",
+          "date": "1990-03-14",
+          "episodes": 35
+        },
+        {
+          "n": 3,
+          "name": "Saga di Freezer",
+          "date": "1991-01-30",
+          "episodes": 33
+        },
+        {
+          "n": 4,
+          "name": "Saga degli Androidi",
+          "date": "1991-09-18",
+          "episodes": 32
+        },
+        {
+          "n": 5,
+          "name": "Saga di Cell",
+          "date": "1992-05-20",
+          "episodes": 26
+        },
+        {
+          "n": 6,
+          "name": "Saga del Cell Game",
+          "date": "1992-11-25",
+          "episodes": 29
+        },
+        {
+          "n": 7,
+          "name": "Saga del Torneo Mondiale",
+          "date": "1993-07-28",
+          "episodes": 25
+        },
+        {
+          "n": 8,
+          "name": "Saga di Majin Buu",
+          "date": "1994-03-09",
+          "episodes": 34
+        },
+        {
+          "n": 9,
+          "name": "Saga di Kid Buu",
+          "date": "1995-02-01",
+          "episodes": 38
+        },
+        {
+          "n": 0,
+          "name": "Speciali",
+          "date": "1990-10-17",
+          "episodes": 10
+        }
+      ],
+      "nextEpisode": null,
+      "networks": [
+        "Fuji TV"
+      ],
+      "vote": 8.4,
+      "votes": 5108,
+      "poster": "https://image.tmdb.org/t/p/w500/b5JAc3LgLLO4KPivkQa6v2haDIg.jpg",
+      "creators": [],
+      "cast": [
+        {
+          "name": "Masako Nozawa",
+          "character": "Son Goku / Son Gohan / Son Goten (voice)"
+        },
+        {
+          "name": "Ryou Horikawa",
+          "character": "Vegeta (voice)"
+        },
+        {
+          "name": "Toshio Furukawa",
+          "character": "Piccolo (voice)"
+        },
+        {
+          "name": "Mayumi Tanaka",
+          "character": "Krillin / Uranai Baba (voice)"
+        },
+        {
+          "name": "Hiromi Tsuru",
+          "character": "Bulma / Bulla"
+        },
+        {
+          "name": "Naoki Tatsuta",
+          "character": "Oolong / Karin (voice)"
+        },
+        {
+          "name": "Ryūsei Nakao",
+          "character": "Freeza (voice)"
+        },
+        {
+          "name": "Jōji Yanami",
+          "character": "Dr. Briefs (voice)"
+        }
+      ],
+      "trailer": "z_pKjQitI8o",
+      "watch": {
+        "link": "https://www.themoviedb.org/tv/12971-doragonboruzetto/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Amazon Prime Video",
+            "logo": "https://image.tmdb.org/t/p/w92/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
+          },
+          {
+            "name": "Timvision",
+            "logo": "https://image.tmdb.org/t/p/w92/pMJUOa4EsdXjcVhwiWrMpEJDOxw.png"
+          },
+          {
+            "name": "Amazon Prime Video with Ads",
+            "logo": "https://image.tmdb.org/t/p/w92/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png"
+          }
+        ],
+        "rent": [],
+        "buy": [
+          {
+            "name": "Amazon Video",
+            "logo": "https://image.tmdb.org/t/p/w92/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
+          }
+        ]
+      }
+    },
+    "fetchedAt": "2026-12-28T13:07:55.821Z"
+  },
   "due uomini e mezzo|lee aronsohn": {
     "value": {
       "tmdbId": 2691,
@@ -13336,6 +13487,140 @@
       }
     },
     "fetchedAt": "2026-10-18T14:25:22.959Z"
+  },
+  "le bizzarre avventure di jojo|2012": {
+    "value": {
+      "tmdbId": 45790,
+      "title": "Le bizzarre avventure di JoJo",
+      "overview": "La secolare ed epica saga della famiglia Joestar si snoda attraverso generazioni e diverse epoche storiche, seguendo i discendenti del casato contrassegnati dal soprannome \"JoJo\". Dagli scontri contro minacce vampiresche condotti tramite l'energia dell'Onde Magnetica fino alle battaglie tra manifestazioni spirituali note come Stand, ogni membro della stirpe affronterà forze oscure per proteggere il destino del mondo.",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": "ジョジョの奇妙な冒険",
+      "genres": [
+        "Animazione",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "episodeRuntime": 24,
+      "firstAired": "2012-10-06",
+      "lastAired": "2026-12-04",
+      "status": "Returning Series",
+      "seasons": 6,
+      "episodes": 214,
+      "seasonList": [
+        {
+          "n": 1,
+          "name": "Phantom Blood & Battle Tendency",
+          "date": "2012-10-06",
+          "episodes": 26
+        },
+        {
+          "n": 2,
+          "name": "Stardust Crusaders",
+          "date": "2014-04-05",
+          "episodes": 48
+        },
+        {
+          "n": 3,
+          "name": "Diamond is Unbreakable",
+          "date": "2016-04-02",
+          "episodes": 39
+        },
+        {
+          "n": 4,
+          "name": "Vento Aureo",
+          "date": "2018-10-06",
+          "episodes": 39
+        },
+        {
+          "n": 5,
+          "name": "Stone Ocean",
+          "date": "2022-01-08",
+          "episodes": 38
+        },
+        {
+          "n": 6,
+          "name": "Steel Ball Run",
+          "date": "2026-03-19",
+          "episodes": 24
+        },
+        {
+          "n": 0,
+          "name": "Speciali",
+          "date": "2017-09-20",
+          "episodes": 7
+        }
+      ],
+      "nextEpisode": {
+        "date": "2027-06-25",
+        "season": 6,
+        "episode": 13
+      },
+      "networks": [
+        "Netflix",
+        "TOKYO MX",
+        "BS11"
+      ],
+      "vote": 8.5,
+      "votes": 1739,
+      "poster": "https://image.tmdb.org/t/p/w500/saqAUkE10gq9HYczLy5P4EDETfR.jpg",
+      "creators": [],
+      "cast": [
+        {
+          "name": "Fairouz Ai",
+          "character": "Jolyne Cujoh (voice)"
+        },
+        {
+          "name": "Shogo Sakata",
+          "character": "Johnny Joestar (voice)"
+        },
+        {
+          "name": "Kazuyuki Okitsu",
+          "character": "Jonathan Joestar (voice)"
+        },
+        {
+          "name": "阿座上洋平",
+          "character": "Gyro Zeppeli (voice)"
+        },
+        {
+          "name": "小野友樹",
+          "character": "Josuke Higashikata (voice)"
+        },
+        {
+          "name": "小野賢章",
+          "character": "Giorno Giovanna (voice)"
+        },
+        {
+          "name": "Tomokazu Sugita",
+          "character": "Joseph Joestar (voice)"
+        },
+        {
+          "name": "Atsumi Tanezaki",
+          "character": "Emporio Alniño (voice)"
+        }
+      ],
+      "trailer": "fOvrr5izejw",
+      "watch": {
+        "link": "https://www.themoviedb.org/tv/45790-jiyojiyono-qi-miao-na-mao-xian/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/w92/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
+          },
+          {
+            "name": "Crunchyroll",
+            "logo": "https://image.tmdb.org/t/p/w92/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
+          },
+          {
+            "name": "Crunchyroll Amazon Channel",
+            "logo": "https://image.tmdb.org/t/p/w92/gvP8rDAjZuScR8KGlsSMgax3uFJ.png"
+          }
+        ],
+        "rent": [],
+        "buy": []
+      }
+    },
+    "fetchedAt": "2026-12-28T13:07:55.978Z"
   },
   "lego one piece|stagione 1": {
     "value": {
@@ -22293,6 +22578,254 @@
       }
     },
     "fetchedAt": "2026-11-17T13:34:51.548Z"
+  },
+  "super wings|2014": {
+    "value": {
+      "tmdbId": 71026,
+      "title": "Super Wings",
+      "overview": "Un allegro jet e i suoi amici cercano soluzioni pacifiche ai problemi che incontrano, mentre consegnano pacchi a bambini di tutto il mondo.",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": "출동! 슈퍼윙스",
+      "genres": [
+        "Animazione",
+        "Kids"
+      ],
+      "episodeRuntime": 12,
+      "firstAired": "2014-09-01",
+      "lastAired": "2026-12-18",
+      "status": "Returning Series",
+      "seasons": 24,
+      "episodes": 699,
+      "seasonList": [
+        {
+          "n": 1,
+          "name": "Stagione 1",
+          "date": "2014-09-01",
+          "episodes": 52
+        },
+        {
+          "n": 2,
+          "name": "Stagione 2",
+          "date": "2017-04-03",
+          "episodes": 52
+        },
+        {
+          "n": 3,
+          "name": "Stagione 3",
+          "date": "2018-09-01",
+          "episodes": 40
+        },
+        {
+          "n": 4,
+          "name": "Stagione 4",
+          "date": "2019-08-03",
+          "episodes": 40
+        },
+        {
+          "n": 5,
+          "name": "Stagione 5",
+          "date": "2020-11-02",
+          "episodes": 40
+        },
+        {
+          "n": 6,
+          "name": "Stagione 6",
+          "date": "2019-05-17",
+          "episodes": 40
+        },
+        {
+          "n": 7,
+          "name": "Stagione 7",
+          "date": "2019-11-08",
+          "episodes": 40
+        },
+        {
+          "n": 8,
+          "name": "Stagione 8",
+          "date": "2023-12-01",
+          "episodes": 40
+        },
+        {
+          "n": 9,
+          "name": "Stagione 9",
+          "date": "2025-02-24",
+          "episodes": 40
+        },
+        {
+          "n": 10,
+          "name": "Stagione 10",
+          "date": "2026-03-02",
+          "episodes": 40
+        },
+        {
+          "n": 11,
+          "name": "Stagione 11",
+          "date": "2021-12-10",
+          "episodes": 20
+        },
+        {
+          "n": 12,
+          "name": "Stagione 12",
+          "date": "2022-05-26",
+          "episodes": 20
+        },
+        {
+          "n": 13,
+          "name": "Stagione 13",
+          "date": "2022-11-25",
+          "episodes": 20
+        },
+        {
+          "n": 14,
+          "name": "Stagione 14",
+          "date": "2023-05-11",
+          "episodes": 20
+        },
+        {
+          "n": 15,
+          "name": "Stagione 15",
+          "date": "2023-12-01",
+          "episodes": 20
+        },
+        {
+          "n": 16,
+          "name": "Stagione 16",
+          "date": "2024-04-29",
+          "episodes": 20
+        },
+        {
+          "n": 17,
+          "name": "Stagione 17",
+          "date": "2024-11-28",
+          "episodes": 20
+        },
+        {
+          "n": 18,
+          "name": "Stagione 18",
+          "date": "2025-05-16",
+          "episodes": 20
+        },
+        {
+          "n": 19,
+          "name": "Stagione 19",
+          "date": "2025-12-05",
+          "episodes": 20
+        },
+        {
+          "n": 20,
+          "name": "Stagione 20",
+          "date": "2026-04-29",
+          "episodes": 20
+        },
+        {
+          "n": 21,
+          "name": "Stagione 21",
+          "date": "2026-08-21",
+          "episodes": 20
+        },
+        {
+          "n": 22,
+          "name": "Stagione 22",
+          "date": "2026-10-23",
+          "episodes": 20
+        },
+        {
+          "n": 23,
+          "name": "Stagione 23",
+          "date": "2026-12-18",
+          "episodes": 20
+        },
+        {
+          "n": 24,
+          "name": "Stagione 24",
+          "date": "2026-12-28",
+          "episodes": 20
+        }
+      ],
+      "nextEpisode": {
+        "date": "2026-12-28",
+        "season": 24,
+        "episode": 1
+      },
+      "networks": [
+        "iQiyi",
+        "Youku",
+        "EBS 1"
+      ],
+      "vote": 6.3,
+      "votes": 21,
+      "poster": "https://image.tmdb.org/t/p/w500/gvHwUZOivDtwCUB48Wdnx5BO2Vp.jpg",
+      "creators": [
+        {
+          "id": 2570772,
+          "name": "정길훈"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Colin Critchley",
+          "character": "Donnie"
+        },
+        {
+          "name": "문남숙",
+          "character": "Jett (voice)"
+        },
+        {
+          "name": "장은숙",
+          "character": "Dizzy (voice)"
+        },
+        {
+          "name": "홍소영",
+          "character": "Donnie (voice)"
+        },
+        {
+          "name": "전태열",
+          "character": "Jerome (voice)"
+        },
+        {
+          "name": "Jeong Yeong-wung",
+          "character": "Paul (voice)"
+        },
+        {
+          "name": "Lim Chae-heon",
+          "character": "Grand Albert (voice)"
+        },
+        {
+          "name": "Jeon Mi-ra",
+          "character": "Mira (voice)"
+        }
+      ],
+      "trailer": null,
+      "watch": {
+        "link": "https://www.themoviedb.org/tv/71026-chuldong-syupeowingseu/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Amazon Prime Video",
+            "logo": "https://image.tmdb.org/t/p/w92/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
+          },
+          {
+            "name": "Timvision",
+            "logo": "https://image.tmdb.org/t/p/w92/pMJUOa4EsdXjcVhwiWrMpEJDOxw.png"
+          },
+          {
+            "name": "Discovery+",
+            "logo": "https://image.tmdb.org/t/p/w92/g5LGVHqZBKlVuJ5lq43ddIZH3JV.png"
+          },
+          {
+            "name": "Discovery+ Amazon Channel",
+            "logo": "https://image.tmdb.org/t/p/w92/7kVnKOe6z99ih5QLCG5JZ5rXdd8.png"
+          },
+          {
+            "name": "Amazon Prime Video with Ads",
+            "logo": "https://image.tmdb.org/t/p/w92/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png"
+          }
+        ],
+        "rent": [],
+        "buy": []
+      }
+    },
+    "fetchedAt": "2026-12-28T13:07:55.735Z"
   },
   "supernatural|eric kripke 2005": {
     "value": {

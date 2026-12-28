@@ -5686,6 +5686,133 @@
     },
     "fetchedAt": "2026-12-05T13:24:15.193Z"
   },
+  "c era una volta a hollywood|quentin tarantino 2019": {
+    "value": {
+      "tmdbId": 466272,
+      "title": "C'era una volta a… Hollywood",
+      "overview": "Rick Dalton, un attore televisivo, e Cliff Booth, la sua controfigura, intraprendono una personalissima odissea per affermarsi nell'industria cinematografica nella Los Angeles del 1969, segnata dagli omicidi di Charles Manson.",
+      "overviewLang": "it",
+      "tagline": "In questa città può cambiare tutto all'improvviso.",
+      "originalTitle": "Once Upon a Time in... Hollywood",
+      "genres": [
+        "Commedia",
+        "Dramma",
+        "Thriller"
+      ],
+      "runtime": 162,
+      "released": "2019-09-18",
+      "vote": 7.4,
+      "votes": 15825,
+      "poster": "https://image.tmdb.org/t/p/w500/wW5t1FNg3ZHQu5sXeShyaN3oU9Z.jpg",
+      "directors": [
+        {
+          "id": 138,
+          "name": "Quentin Tarantino"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Leonardo DiCaprio",
+          "character": "Rick Dalton"
+        },
+        {
+          "name": "Brad Pitt",
+          "character": "Cliff Booth"
+        },
+        {
+          "name": "Margot Robbie",
+          "character": "Sharon Tate"
+        },
+        {
+          "name": "Emile Hirsch",
+          "character": "Jay Sebring"
+        },
+        {
+          "name": "Margaret Qualley",
+          "character": "'Pussycat'"
+        },
+        {
+          "name": "Timothy Olyphant",
+          "character": "Jim Stacy"
+        },
+        {
+          "name": "Julia Butters",
+          "character": "Trudi Fraser"
+        },
+        {
+          "name": "Austin Butler",
+          "character": "'Tex'"
+        }
+      ],
+      "trailer": "0TYqkNljFSg",
+      "watch": {
+        "link": "https://www.themoviedb.org/movie/466272-once-upon-a-time-in-hollywood/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/w92/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
+          },
+          {
+            "name": "Amazon Prime Video",
+            "logo": "https://image.tmdb.org/t/p/w92/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
+          },
+          {
+            "name": "Sky Go",
+            "logo": "https://image.tmdb.org/t/p/w92/7L69AJEV6705lUXM3ZtJdkTlo3N.png"
+          },
+          {
+            "name": "Timvision",
+            "logo": "https://image.tmdb.org/t/p/w92/pMJUOa4EsdXjcVhwiWrMpEJDOxw.png"
+          },
+          {
+            "name": "Now TV",
+            "logo": "https://image.tmdb.org/t/p/w92/uAc0OladNSOVvnzB6KsHEWU7XOs.png"
+          },
+          {
+            "name": "HBO Max Amazon Channel",
+            "logo": "https://image.tmdb.org/t/p/w92/m7cewZTFp8XPc8srBKeEwdnOQCv.png"
+          },
+          {
+            "name": "HBO Max",
+            "logo": "https://image.tmdb.org/t/p/w92/726xnvmkuvv7jkz1byAdffROEX4.png"
+          },
+          {
+            "name": "Amazon Prime Video with Ads",
+            "logo": "https://image.tmdb.org/t/p/w92/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png"
+          }
+        ],
+        "rent": [
+          {
+            "name": "Apple TV Store",
+            "logo": "https://image.tmdb.org/t/p/w92/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
+          },
+          {
+            "name": "Rakuten TV",
+            "logo": "https://image.tmdb.org/t/p/w92/t0q9c8oABop8dkiTlDUI75hEsVq.png"
+          },
+          {
+            "name": "Amazon Video",
+            "logo": "https://image.tmdb.org/t/p/w92/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
+          }
+        ],
+        "buy": [
+          {
+            "name": "Apple TV Store",
+            "logo": "https://image.tmdb.org/t/p/w92/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
+          },
+          {
+            "name": "Rakuten TV",
+            "logo": "https://image.tmdb.org/t/p/w92/t0q9c8oABop8dkiTlDUI75hEsVq.png"
+          },
+          {
+            "name": "Amazon Video",
+            "logo": "https://image.tmdb.org/t/p/w92/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
+          }
+        ]
+      }
+    },
+    "fetchedAt": "2026-12-28T13:07:46.075Z"
+  },
   "c era una volta il west|sergio leone 1968": {
     "value": {
       "tmdbId": 335,

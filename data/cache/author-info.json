@@ -487,6 +487,26 @@
     },
     "fetchedAt": "2026-12-08T15:32:32.919Z"
   },
+  "alessandro baricco": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Alessandro Baricco",
+        "url": "https://it.wikipedia.org/wiki/Alessandro_Baricco",
+        "extract": "Alessandro Baricco (Torino, 25 gennaio 1958) è uno scrittore, drammaturgo, sceneggiatore, autore televisivo, critico musicale, conduttore televisivo e conduttore radiofonico italiano, vincitore del Premio Viareggio nel 1993."
+      },
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Alessandro_Baricco.jpg/500px-Alessandro_Baricco.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Alessandro_Baricco.jpg",
+        "author": "Niccolò Caranti",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "appleUrl": "https://books.apple.com/it/artist/alessandro-baricco/261593796",
+      "died": null
+    },
+    "fetchedAt": "2026-12-28T13:07:45.457Z"
+  },
   "alessandro d avenia": {
     "value": {
       "wiki": {
@@ -753,6 +773,26 @@
       "died": null
     },
     "fetchedAt": "2026-10-21T04:48:51.364Z"
+  },
+  "amor towles": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Amor Towles",
+        "url": "https://it.wikipedia.org/wiki/Amor_Towles",
+        "extract": "Amor Towles (Boston, 24 ottobre 1964) è uno scrittore statunitense."
+      },
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Amor_Towles_%282018%29.jpg/500px-Amor_Towles_%282018%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Amor_Towles_(2018).jpg",
+        "author": "librairie mollat",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      },
+      "appleUrl": "https://books.apple.com/it/artist/amor-towles/449892834",
+      "died": null
+    },
+    "fetchedAt": "2026-12-28T13:07:45.457Z"
   },
   "ana huang": {
     "value": {
