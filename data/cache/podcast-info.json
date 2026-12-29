@@ -861,12 +861,18 @@
       "genres": [
         "True crime"
       ],
-      "episodes": 64,
+      "episodes": 65,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/09/15/66/091566b3-a67b-fb93-74ae-bab3ff18a5ee/mza_11987938713312787833.jpg/600x600bb.jpg",
       "feedUrl": "https://www.spreaker.com/show/6737553/episodes/feed",
       "description": "Crime Scene è il podcast che racconta storie vere di crimini, sparizioni e misteri irrisolti. Ogni episodio è un’indagine narrativa che ricostruisce i fatti, analizza i dettagli e dà voce alle domande che spesso restano senza risposta.",
       "website": "https://www.spreaker.com/podcast/crime-scene-podcast--6737553",
       "latest": [
+        {
+          "title": "65 La Storia di Maria Teresa Novara",
+          "date": "2026-12-28",
+          "seconds": 2103,
+          "url": "https://www.spreaker.com/episode/65-la-storia-di-maria-teresa-novara--77275465"
+        },
         {
           "title": "64 La Storia di Teresa Buonocore",
           "date": "2026-12-21",
@@ -890,16 +896,10 @@
           "date": "2026-11-23",
           "seconds": 2149,
           "url": "https://www.spreaker.com/episode/61-la-storia-di-gisella-orru--76534712"
-        },
-        {
-          "title": "60 La Storia di Luigi Criscuolo",
-          "date": "2026-11-16",
-          "seconds": 2192,
-          "url": "https://www.spreaker.com/episode/60-la-storia-di-luigi-criscuolo--76393643"
         }
       ]
     },
-    "fetchedAt": "2026-12-22T11:39:21.150Z"
+    "fetchedAt": "2026-12-29T12:34:32.423Z"
   },
   "podcast:de core": {
     "value": {
@@ -1281,12 +1281,18 @@
       "genres": [
         "True crime"
       ],
-      "episodes": 361,
+      "episodes": 362,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/71/85/85/7185856b-37a5-60ca-4c71-22f3ea5cb0d8/mza_16422115957732542298.jpg/600x600bb.jpg",
       "feedUrl": "https://anchor.fm/s/11b97f768/podcast/rss",
       "description": "Misteri irrisolti e omicidi efferati sono i temi principali di Direful Tales.\nSEGUI SU INSTAGRAM: @direfultales\nSOSTIENICI SU PATREON: patreon.com/ladireful\n📩 Per Collaborazioni o Sponsorship: valentina@direfulstudio.com",
       "website": "https://www.direfultales.com/",
       "latest": [
+        {
+          "title": "(09X18) L'ultimo brindisi di Ana",
+          "date": "2026-12-28",
+          "seconds": 1993,
+          "url": "https://podcasters.spotify.com/pod/show/spookylemon2/episodes/09X18-Lultimo-brindisi-di-Ana-e3v6e1b"
+        },
         {
           "title": "(S9X17) Rapido 904 - La strage di Natale",
           "date": "2026-12-21",
@@ -1310,16 +1316,57 @@
           "date": "2026-11-30",
           "seconds": 2253,
           "url": "https://podcasters.spotify.com/pod/show/spookylemon2/episodes/9X14-Il-massacro-del-Ticino-e3ugu90"
-        },
-        {
-          "title": "(9X13) Sto tornando a casa - Giulia Tramontano SECONDA PARTE",
-          "date": "2026-11-27",
-          "seconds": 3116,
-          "url": "https://podcasters.spotify.com/pod/show/spookylemon2/episodes/9X13-Sto-tornando-a-casa---Giulia-Tramontano-SECONDA-PARTE-e3ugugf"
         }
       ]
     },
-    "fetchedAt": "2026-12-22T11:39:15.053Z"
+    "fetchedAt": "2026-12-29T12:34:38.453Z"
+  },
+  "podcast:disastri": {
+    "value": {
+      "appleUrl": "https://podcasts.apple.com/it/podcast/disastri/id1707532682",
+      "genres": [
+        "Storia",
+        "True crime"
+      ],
+      "episodes": 55,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/aa/ec/c9/aaecc97e-1552-b893-7d8c-3304129d0fea/mza_1537037090047233629.jpg/600x600bb.jpg",
+      "feedUrl": "https://feeds.megaphone.fm/disastriit",
+      "description": "In questo podcast vi racconterò le storie dei maggiori disastri della storia del nostro Paese.\nVicende che hanno segnato la memoria collettiva, ma anche il destino di chi vi si è trovato coinvolto. Racconterò le loro storie private, i loro nomi, le loro vite. E proverò a rispondere a due domande fondamentali: perché è successo? E soprattutto, si poteva evitare?\nDisastri è un’indagine narrativa tra i grandi eventi tragici della nostra storia: naufragi, incidenti, stragi, misteri rimasti senza risposta.\nUn racconto tra documenti, testimonianze, colpe e silenzi.\n🎙️ Un nuovo episodio ogni 45 giorni.\n🌐 Scopri di più su www.disastripodcast.it\n📩 Per contatti e collaborazioni: info@disastripodcast.it\nQuesto podcast fa parte dell'universo di VOIS. Per scoprire di più, segui @vois.fm su Instagram o visita il sito https://vois.fm/ — 📩 Per Collaborazioni o Sponsorship: sales@vois.fm",
+      "website": "https://disastripodcast.it/",
+      "latest": [
+        {
+          "title": "6 dicembre 1990 - Salvemini - Seconda Parte",
+          "date": "2026-12-29",
+          "seconds": 3847,
+          "url": null
+        },
+        {
+          "title": "6 dicembre 1990 - Salvemini - Prima Parte",
+          "date": "2026-12-29",
+          "seconds": 3669,
+          "url": null
+        },
+        {
+          "title": "13 febbraio 1983 - Cinema Statuto - Seconda Parte",
+          "date": "2026-11-26",
+          "seconds": 3152,
+          "url": null
+        },
+        {
+          "title": "13 febbraio 1983 - Cinema Statuto - Prima Parte",
+          "date": "2026-11-26",
+          "seconds": 2652,
+          "url": null
+        },
+        {
+          "title": "14 agosto 2018 - Ponte Morandi - Seconda Parte",
+          "date": "2026-10-12",
+          "seconds": 3644,
+          "url": null
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-29T12:34:41.384Z"
   },
   "podcast:don chisciotte": {
     "value": {
@@ -1578,7 +1625,7 @@
         }
       ]
     },
-    "fetchedAt": "2026-12-22T11:39:27.148Z"
+    "fetchedAt": "2026-12-29T12:34:29.416Z"
   },
   "podcast:flush it con turbopaolo": {
     "value": {
@@ -2213,12 +2260,24 @@
       "genres": [
         "Cultura e società"
       ],
-      "episodes": 58,
+      "episodes": 60,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/51/b8/b6/51b8b6de-ab7a-bf44-7b92-b86357a351a4/mza_15167902544982581511.png/600x600bb.jpg",
       "feedUrl": "https://feeds.megaphone.fm/BCS5917680046",
       "description": "Ci sono sogni che si realizzano, altri che falliscono, alcuni che cambiano solo forma. La storia di Alain Ngaleu ne è un esempio.\nAlain ha 14 anni quando lascia il Camerun per inseguire il sogno di diventare un calciatore professionista. A credere nel suo talento non è soltanto lui, ma un intero quartiere. Quando arriva in Italia, però, le promesse di una carriera nel calcio europeo lasciano presto spazio alla solitudine e allo sfruttamento.\nA cambiare il corso della sua vita è l’incontro con Don Claudio Burgio, un giovane sacerdote della periferia milanese. Da quel momento, Alain comincia a costruirsi un futuro diverso, fatto di nuove famiglie, amicizie e opportunità, senza mai abbandonare la sua passione per il calcio.\nDouala, Camerun, metà anni Novanta. Un ragazzino di quattordici anni sale su un aereo per l’Europa. In valigia ha un paio di scarpe da calcio comprate di nascosto con i soldi di sua madre. A Bafang, il suo quartiere, ne sono tutti sicuri: diventerà una stella. In Italia lo aspetta un procuratore sportivo. Poi alberghi, provini senza risposta, una casa vuota a Milano. E il silenzio. È la storia di Alain Ngaleu. Del suo sogno, che qualcuno prova a vendere.",
       "website": null,
       "latest": [
+        {
+          "title": "Ascolta in anteprima su App MyTIM",
+          "date": "2026-12-26",
+          "seconds": 20,
+          "url": null
+        },
+        {
+          "title": "Ep.1: Il sogno in valigia | La buona e la cattiva stella",
+          "date": "2026-12-23",
+          "seconds": 1824,
+          "url": null
+        },
         {
           "title": "La buona e la cattiva stella | TRAILER - Da mercoledì 23 dicembre",
           "date": "2026-12-21",
@@ -2236,22 +2295,10 @@
           "date": "2026-12-09",
           "seconds": 3068,
           "url": null
-        },
-        {
-          "title": "Ep.2: L’aquilone cosmico | Maradona, una storia politica",
-          "date": "2026-12-02",
-          "seconds": 3232,
-          "url": null
-        },
-        {
-          "title": "Ep.1: Siamo gente di calcio, non di politica | Maradona, una storia politica",
-          "date": "2026-11-25",
-          "seconds": 3118,
-          "url": null
         }
       ]
     },
-    "fetchedAt": "2026-12-22T11:39:24.146Z"
+    "fetchedAt": "2026-12-29T12:34:50.445Z"
   },
   "podcast:la caduta": {
     "value": {
@@ -2809,7 +2856,7 @@
         }
       ]
     },
-    "fetchedAt": "2026-12-22T11:39:12.135Z"
+    "fetchedAt": "2026-12-29T12:34:35.547Z"
   },
   "podcast:nessun luogo e lontano": {
     "value": {
@@ -3107,6 +3154,53 @@
     },
     "fetchedAt": "2026-12-25T11:32:11.602Z"
   },
+  "podcast:notizie a colazione": {
+    "value": {
+      "appleUrl": "https://podcasts.apple.com/it/podcast/notizie-a-colazione/id1495593341",
+      "genres": [
+        "Notizie del giorno",
+        "News"
+      ],
+      "episodes": 1161,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/3d/c7/e3/3dc7e3e2-9b29-8aaf-c24e-3490b39a65c0/mza_2724821252901239478.jpeg/600x600bb.jpg",
+      "feedUrl": "https://feeds.megaphone.fm/CPSP4042702198",
+      "description": "Notizie e analisi, dati e opinioni, raccontati dal lunedì al venerdì da Pasquale Ancona, Emanuele Bonora, Anna Di Rocco e Antonino D'Anna. Un podcast d'informazione, per offrirti tutti i giorni \"quello di cui hai bisogno per iniziare informato e preparato la tua giornata\".\nMusica: https://www.bensound.com.",
+      "website": "http://www.notizieacolazione.it",
+      "latest": [
+        {
+          "title": "Mar. 29 Dic | Dopo Cuba trema Taiwan, Giustizia per Crans Montana, Pronti per i saldi?",
+          "date": "2026-12-29",
+          "seconds": 939,
+          "url": null
+        },
+        {
+          "title": "Lun. 28 Dic. | Perché Trump vuole Cuba, Quando entra in vigore la manovra, Le nuove parole del 2026",
+          "date": "2026-12-28",
+          "seconds": 992,
+          "url": null
+        },
+        {
+          "title": "Gio 24 Dic | Economia: cibo, casa ed energia danneggiati dall'inflazione; Automotive europeo, cinesi all'arrembaggio; Natale 2026 tra cenone a casa e regali vintage: le tendenze",
+          "date": "2026-12-24",
+          "seconds": 602,
+          "url": null
+        },
+        {
+          "title": "Mer 23 Dic | Manovra, scontro su conti cointestati e condono Campania; Campo largo, quadra sull'Ucraina: sostegno alla popolazione civile ma niente armi; Bebe Vio, niente laurea Honoris Causa all'Unisalento",
+          "date": "2026-12-23",
+          "seconds": 601,
+          "url": null
+        },
+        {
+          "title": "Mar 22 Dic | Carceri, La Russa chiede la liberazione anticipata per Natale di chi ha ancora due mesi da scontare; Giappone, il governo punta ad un pesante riarmo; Altroconsumo contro la legge di Bilancio",
+          "date": "2026-12-22",
+          "seconds": 585,
+          "url": null
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-29T12:34:44.389Z"
+  },
   "podcast:nova lectio": {
     "value": {
       "appleUrl": "https://podcasts.apple.com/it/podcast/nova-lectio-storie-di-geopolitica/id1537596607",
@@ -3229,7 +3323,7 @@
         }
       ]
     },
-    "fetchedAt": "2026-12-22T11:39:06.200Z"
+    "fetchedAt": "2026-12-29T12:34:47.473Z"
   },
   "podcast:one more time di luca casadei": {
     "value": {
@@ -3323,54 +3417,6 @@
       ]
     },
     "fetchedAt": "2026-12-27T11:12:24.619Z"
-  },
-  "podcast:pallone d oro": {
-    "value": {
-      "appleUrl": "https://podcasts.apple.com/it/podcast/pallone-doro/id1704837386",
-      "genres": [
-        "Notizie sportive",
-        "News",
-        "Economia"
-      ],
-      "episodes": 72,
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/6a/32/c9/6a32c9fc-33bc-befe-4e98-342103589093/mza_17181082185860396649.jpeg/600x600bb.jpg",
-      "feedUrl": "https://feeds.megaphone.fm/pallonedoro",
-      "description": "Il calcio in Italia genera oltre 12,4 miliardi di euro di PIL. Ma quali sono gli aspetti dietro il business del pallone?\nCosa è, per esempio, l’ammortamento a bilancio che i club devono elaborare quando stipulano il contratto di un calciatore? Cosa tiene conto l’enterprise value di una società sportiva che ha milioni di debiti? Perché le squadre inglesi guadagnano di più dai diritti televisivi?\nIl calcio è infatti un’industria che si sviluppa da un gioco, quello del pallone e che riguarda 22 giocatori che inseguono una sfera su un terreno di gioco, ma che appena si mette piede fuori dal rettangolo verde si riempie di aspetti economici e finanziari. Dalla questione dei finanziamenti di Exor alla Juventus alle oscillazioni in borsa della Lazio, passando per il business dei diritti televisivi dei mondiali fino all’applicazione dell’AI nei centri medici dei club, il pallone è solo un settore che, come tutti gli altri, vive di dinamiche finanziarie.\nIn altre parole, il calcio dentro il campo si costruisce con il business fuori dal campo. E rispecchia le leggi dell’economia e dei mercati.",
-      "website": "https://www.milanofinanza.it/",
-      "latest": [
-        {
-          "title": "Galliani eletto presidente della F.IG.C. Per Malagò futuro in politica?",
-          "date": "2026-12-17",
-          "seconds": 2110,
-          "url": null
-        },
-        {
-          "title": "Perché gli arabi vogliono comprare il Manchester United?",
-          "date": "2026-12-10",
-          "seconds": 2173,
-          "url": null
-        },
-        {
-          "title": "Cosa fa Cardinale con Krösche?",
-          "date": "2026-12-03",
-          "seconds": 2501,
-          "url": null
-        },
-        {
-          "title": "Quanto costa guardare il calcio in tv?",
-          "date": "2026-11-26",
-          "seconds": 2456,
-          "url": null
-        },
-        {
-          "title": "Un like può costare caro? Parla l’avvocato dei calciatori",
-          "date": "2026-11-19",
-          "seconds": 2678,
-          "url": null
-        }
-      ]
-    },
-    "fetchedAt": "2026-12-22T11:39:09.160Z"
   },
   "podcast:parlarne tra amici": {
     "value": {
@@ -4296,45 +4342,45 @@
         "Cultura e società",
         "Musica"
       ],
-      "episodes": 773,
+      "episodes": 779,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/d2/2e/95/d22e956e-e431-3c28-9b60-cead705abb95/mza_813790897856106938.jpg/600x600bb.jpg",
       "feedUrl": "https://feeds.megaphone.fm/BSMT6291075949",
       "description": "BSMT è un progetto nato per raccontare storie di ispirazione, punti di vista originali e conversazioni che lasciano il segno. Diversi format, un’unica visione: creare connessioni vere, attraverso le parole e i luoghi.\nPassa Dal BSMT è il cuore di tutto: una chiacchierata tra amici, nel Basement di Gianluca Gazzoli. Un luogo creativo dove si incontrano personaggi incredibili, legati da un solo filo conduttore: qualcosa di speciale da condividere. Attualità, sport, musica, spettacolo, scienza, imprenditoria… ogni episodio è un frammento di mondo raccontato a occhi negli occhi. Due nuove puntate ogni settimana, il lunedì e il giovedì.\nParliamone al BSMT prevede due ospiti che, accomunati da un tema filo conduttore dell’intera puntata, si siedono al tavolo insieme a Gianluca Gazzoli. Al centro, l’argomento di discussione dà vita a un dialogo autentico e stimolante arricchito da esperienze, racconti e visioni differenti.\nBSMT On The Map è la sua naturale evoluzione: usciamo dal Basement e andiamo noi a incontrare le persone nei luoghi che le hanno ispirate, formate, definite. Un nuovo modo di ascoltare e guardare le storie, a partire da chi le ha vissute davvero.",
       "website": "https://podcasters.spotify.com/pod/show/gianluca-gazzoli",
       "latest": [
         {
-          "title": "Ferzan Özpetek | L'OMOSESSUALITÀ NEL CINEMA | Passa dal BSMT S06E25 Highlights",
-          "date": "2026-12-22",
-          "seconds": 172,
-          "url": "https://open.spotify.com/episode/256DRYQrqcbBd0LCbIXHto?si=uBL8CnCuS1GGVe6AaecPVA&utm_source=copy-link"
+          "title": "Cecilia Zandalasini | LA LIBERTÀ DI ESSERE SE STESSI | Passa dal BSMT S06E26 Highlights",
+          "date": "2026-12-29",
+          "seconds": 158,
+          "url": "https://open.spotify.com/episode/6XXeG2qJPGMdmsR498ApzA?si=-DHyt7-JQDGObNT_q0lOng&utm_source=copy-link"
         },
         {
-          "title": "FERZAN ÖZPETEK | Nessuno voleva il mio primo FILM | Passa dal BSMT S06E24",
-          "date": "2026-12-21",
-          "seconds": 6616,
+          "title": "CECILIA ZANDALASINI | Era l'UNICA bambina tra i MASCHI, oggi è CAMPIONESSA WNBA! | Passa dal BSMT S06E26",
+          "date": "2026-12-28",
+          "seconds": 6398,
           "url": null
         },
         {
-          "title": "Manuel Locatelli | IL PRIMO GIORNO ALLA JUVENTUS | Passa dal BSMT S06E24 Highlights",
-          "date": "2026-12-19",
-          "seconds": 192,
-          "url": "https://open.spotify.com/episode/3tyYmURhdCVEaJYBgbi5wy?si=juKQ4C0bQ5al7VOm7L7Q9g&utm_source=copy-link"
+          "title": "Carolina Benvenga | I PAPÀ CHE CI PROVANO | Passa dal BSMT S06E26 Highlights",
+          "date": "2026-12-26",
+          "seconds": 176,
+          "url": "https://open.spotify.com/episode/4UNG3FqjYjPq0MH4I97huD?si=HbVZMaIBSH-ahe1rZy1Vtg&utm_source=copy-link"
         },
         {
-          "title": "Manuel Locatelli | CAPIRE I PROPRI ERRORI | Passa dal BSMT S06E24 Highlights",
-          "date": "2026-12-18",
-          "seconds": 195,
-          "url": "https://open.spotify.com/episode/3tyYmURhdCVEaJYBgbi5wy?si=juKQ4C0bQ5al7VOm7L7Q9g&utm_source=copy-link"
+          "title": "Carolina Benvenga | IL CERCHIO DELLA VITA | Passa dal BSMT S06E26 Highlights",
+          "date": "2026-12-25",
+          "seconds": 181,
+          "url": "https://open.spotify.com/episode/4UNG3FqjYjPq0MH4I97huD?si=HbVZMaIBSH-ahe1rZy1Vtg&utm_source=copy-link"
         },
         {
-          "title": "MANUEL LOCATELLI | Sono dovuto crollare per diventare CAPITANO della JUVE ! Passa dal BSMT S06E24",
-          "date": "2026-12-17",
-          "seconds": 6456,
+          "title": "CAROLINA BENVENGA | È in TUTTE le case d'ITALIA, ma chi è davvero? | Passa dal BSMT S06E25",
+          "date": "2026-12-24",
+          "seconds": 7186,
           "url": null
         }
       ]
     },
-    "fetchedAt": "2026-12-22T11:39:03.615Z"
+    "fetchedAt": "2026-12-29T12:34:26.501Z"
   },
   "podcast:the bull": {
     "value": {
@@ -4523,54 +4569,6 @@
       ]
     },
     "fetchedAt": "2026-12-25T11:32:05.729Z"
-  },
-  "podcast:ultimi attimi": {
-    "value": {
-      "appleUrl": "https://podcasts.apple.com/it/podcast/ultimi-attimi/id1524361166",
-      "genres": [
-        "Storia",
-        "Tempo libero",
-        "Aviazione"
-      ],
-      "episodes": 106,
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/92/37/fb/9237fb9e-d6dd-c550-4414-92fa64244ade/mza_1172533726683726672.jpeg/600x600bb.jpg",
-      "feedUrl": "https://feeds.megaphone.fm/ultimiattimi",
-      "description": "Le storie degli incidenti aerei che hanno colpito l'opinione pubblica, e cambiato la storia dell'aviazione. Gli ultimi attimi di voli maledetti, tra eroismi estremi ed errori evitabili.\nSupporta il podcast qui: www.patreon.com/ultimiattimi\nTutti i link qui: https://linktr.ee/ultimiattimi\nQuesto podcast fa parte dell'universo di VOIS. Per scoprire di più, segui @vois.fm su Instagram o visita il sito https://vois.fm/ — 📩 Per Collaborazioni o Sponsorship: sales@vois.fm",
-      "website": "http://www.ultimiattimi.it",
-      "latest": [
-        {
-          "title": "Miracolo di Natale - volo Lansa 508 PARTE I",
-          "date": "2026-12-21",
-          "seconds": 2430,
-          "url": null
-        },
-        {
-          "title": "Miracolo di Natale - volo Lansa 508 PARTE II",
-          "date": "2026-12-21",
-          "seconds": 2361,
-          "url": null
-        },
-        {
-          "title": "Un atto di Dio - La tragedia di Nettuno PARTE I",
-          "date": "2026-12-14",
-          "seconds": 2498,
-          "url": null
-        },
-        {
-          "title": "Un atto di Dio - La tragedia di Nettuno PARTE II",
-          "date": "2026-12-14",
-          "seconds": 2336,
-          "url": null
-        },
-        {
-          "title": "The Italian Marine - Il più lungo dirottamento della storia PARTE I",
-          "date": "2026-11-30",
-          "seconds": 2930,
-          "url": null
-        }
-      ]
-    },
-    "fetchedAt": "2026-12-22T11:39:18.234Z"
   },
   "podcast:un avvertimento prima di iniziare": {
     "value": {

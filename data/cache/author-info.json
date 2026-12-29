@@ -7722,6 +7722,26 @@
     },
     "fetchedAt": "2026-11-15T12:01:33.429Z"
   },
+  "madeline miller": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Madeline Miller",
+        "url": "https://it.wikipedia.org/wiki/Madeline_Miller",
+        "extract": "Madeline Miller (Boston, 24 luglio 1978) è una scrittrice statunitense, vincitrice dell'Orange Prize con il libro La canzone di Achille."
+      },
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Madeline_Miller_-_Kolkata_2013-02-03_4377_Cropped.JPG/500px-Madeline_Miller_-_Kolkata_2013-02-03_4377_Cropped.JPG?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Madeline_Miller_-_Kolkata_2013-02-03_4377_Cropped.JPG",
+        "author": "Biswarup Ganguly",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      },
+      "appleUrl": "https://books.apple.com/it/artist/madeline-miller/482772883",
+      "died": null
+    },
+    "fetchedAt": "2026-12-29T12:34:11.481Z"
+  },
   "maggie allswell": {
     "value": {
       "wiki": null,
@@ -11693,10 +11713,10 @@
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
       },
-      "appleUrl": null,
+      "appleUrl": "https://books.apple.com/it/artist/vi-keeland/639401764",
       "died": null
     },
-    "fetchedAt": "2026-12-16T00:24:06.133Z"
+    "fetchedAt": "2026-12-29T12:34:10.477Z"
   },
   "victor diamandis": {
     "value": {

@@ -4723,6 +4723,64 @@
     },
     "fetchedAt": "2026-10-27T04:51:33.144Z"
   },
+  "joel surnow": {
+    "value": {
+      "tmdbId": 1211991,
+      "wiki": {
+        "lang": "it",
+        "title": "Joel Surnow",
+        "url": "https://it.wikipedia.org/wiki/Joel_Surnow",
+        "extract": "Joel Surnow (Michigan, 18 dicembre 1955) è uno sceneggiatore e produttore cinematografico statunitense.\n\nÈ conosciuto come creatore delle serie TV Nikita e 24.  Surnow è inoltre produttore di The 1/2 hour new hour in Fox News Channel."
+      },
+      "bio": null,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Cinequest_24_San_Jose_California_%2813405669535%29_%28Joel_Surnow_cropped%29.jpg/500px-Cinequest_24_San_Jose_California_%2813405669535%29_%28Joel_Surnow_cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Cinequest_24_San_Jose_California_(13405669535)_(Joel_Surnow_cropped).jpg",
+        "author": "Cynthia Pyun from CA, USA",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      },
+      "tmdbPhoto": null,
+      "series": [
+        {
+          "id": 110641,
+          "title": "24 JAPAN",
+          "year": "2020"
+        },
+        {
+          "id": 47343,
+          "title": "24: India",
+          "year": "2013"
+        },
+        {
+          "id": 34531,
+          "title": "The Kennedys - La storia di una famiglia",
+          "year": "2011"
+        },
+        {
+          "id": 4216,
+          "title": "The ½ Hour News Hour",
+          "year": "2007"
+        },
+        {
+          "id": 1973,
+          "title": "24",
+          "year": "2001"
+        },
+        {
+          "id": 167,
+          "title": "Nikita",
+          "year": "1997"
+        },
+        {
+          "id": 1379,
+          "title": "Pointman",
+          "year": "1994"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-29T12:34:23.197Z"
+  },
   "john d payne": {
     "value": {
       "tmdbId": 1276959,
@@ -7566,6 +7624,43 @@
       ]
     },
     "fetchedAt": "2026-11-27T13:59:16.597Z"
+  },
+  "robert cochran": {
+    "value": {
+      "tmdbId": 25778,
+      "wiki": {
+        "lang": "it",
+        "title": "Robert Cochran",
+        "url": "https://it.wikipedia.org/wiki/Robert_Cochran",
+        "extract": "Robert Cochran, conosciuto anche come Bob Cochran (...), è uno sceneggiatore e produttore televisivo statunitense, noto per aver creato le serie televisive Nikita e 24."
+      },
+      "bio": null,
+      "photo": null,
+      "tmdbPhoto": "https://image.tmdb.org/t/p/w300/5nuQ4ZdAeKCy5BB0LzmvzWxQDXE.jpg",
+      "series": [
+        {
+          "id": 110641,
+          "title": "24 JAPAN",
+          "year": "2020"
+        },
+        {
+          "id": 47343,
+          "title": "24: India",
+          "year": "2013"
+        },
+        {
+          "id": 1973,
+          "title": "24",
+          "year": "2001"
+        },
+        {
+          "id": 167,
+          "title": "Nikita",
+          "year": "1997"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-29T12:34:22.149Z"
   },
   "robert tapert": {
     "value": {

@@ -2395,6 +2395,10 @@
     "value": "Leo McCarey",
     "fetchedAt": "2026-11-29T13:27:59.237Z"
   },
+  "movie:1766439": {
+    "value": "Barny Revill",
+    "fetchedAt": "2026-12-29T12:33:32.999Z"
+  },
   "movie:1766496": {
     "value": "Edoardo Saccone",
     "fetchedAt": "2026-10-12T07:24:33.340Z"
@@ -4675,6 +4679,10 @@
     "value": null,
     "fetchedAt": "2026-10-15T04:42:55.428Z"
   },
+  "tv:282894": {
+    "value": null,
+    "fetchedAt": "2026-12-29T12:33:33.999Z"
+  },
   "tv:283012": {
     "value": null,
     "fetchedAt": "2026-10-16T04:44:18.007Z"
@@ -4754,6 +4762,10 @@
   "tv:285899": {
     "value": null,
     "fetchedAt": "2026-10-25T04:46:06.802Z"
+  },
+  "tv:286160": {
+    "value": null,
+    "fetchedAt": "2026-12-29T12:33:33.399Z"
   },
   "tv:286171": {
     "value": null,
@@ -4878,6 +4890,10 @@
   "tv:293610": {
     "value": "편성근",
     "fetchedAt": "2026-10-12T07:24:58.710Z"
+  },
+  "tv:293691": {
+    "value": null,
+    "fetchedAt": "2026-12-29T12:33:33.801Z"
   },
   "tv:294446": {
     "value": null,
@@ -5266,6 +5282,10 @@
   "tv:314939": {
     "value": "유수지",
     "fetchedAt": "2026-10-12T07:25:01.163Z"
+  },
+  "tv:31572": {
+    "value": null,
+    "fetchedAt": "2026-12-29T12:33:32.600Z"
   },
   "tv:316197": {
     "value": null,
@@ -5863,9 +5883,17 @@
     "value": "Naglaa Al Hedeny",
     "fetchedAt": "2026-12-04T05:14:58.812Z"
   },
+  "tv:344317": {
+    "value": "Won Hye-young, Park Mi-so",
+    "fetchedAt": "2026-12-29T12:33:33.600Z"
+  },
   "tv:344510": {
     "value": null,
     "fetchedAt": "2026-12-19T10:03:08.284Z"
+  },
+  "tv:345097": {
+    "value": null,
+    "fetchedAt": "2026-12-29T12:33:33.899Z"
   },
   "tv:345187": {
     "value": "Yunus Ozan Korkut",
@@ -5911,9 +5939,17 @@
     "value": null,
     "fetchedAt": "2026-12-23T11:29:19.509Z"
   },
+  "tv:346891": {
+    "value": null,
+    "fetchedAt": "2026-12-29T12:33:33.702Z"
+  },
   "tv:346893": {
     "value": "Atsushi Nishigori",
     "fetchedAt": "2026-12-26T10:59:06.681Z"
+  },
+  "tv:347135": {
+    "value": "Yinji Jin",
+    "fetchedAt": "2026-12-29T12:33:33.501Z"
   },
   "tv:37606": {
     "value": "Ben Bocquelet",

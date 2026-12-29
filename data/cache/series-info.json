@@ -125,6 +125,104 @@
     },
     "fetchedAt": "2026-10-18T14:25:23.063Z"
   },
+  "|2019": {
+    "value": {
+      "tmdbId": 91121,
+      "title": "놀면 뭐하니?",
+      "overview": "Yoo Jae-suk reunites the producing team of Infinite Challenge and presents you How Do You Play? The Indefinitely expanding YOONIVERSE, based on Yoo's blood, sweat, and tears, will entertain viewers at home. Let's follow Yoo and his friends' new projects every week.",
+      "overviewLang": "en",
+      "tagline": null,
+      "originalTitle": null,
+      "genres": [
+        "Reality",
+        "Commedia"
+      ],
+      "episodeRuntime": 80,
+      "firstAired": "2019-07-27",
+      "lastAired": "2026-12-19",
+      "status": "Returning Series",
+      "seasons": 1,
+      "episodes": 361,
+      "seasonList": [
+        {
+          "n": 1,
+          "name": "Stagione 1",
+          "date": "2019-07-27",
+          "episodes": 362
+        },
+        {
+          "n": 0,
+          "name": "Speciali",
+          "date": "2019-07-20",
+          "episodes": 22
+        }
+      ],
+      "nextEpisode": {
+        "date": "2027-01-02",
+        "season": 1,
+        "episode": 359
+      },
+      "networks": [
+        "MBC"
+      ],
+      "vote": 7.2,
+      "votes": 23,
+      "poster": "https://image.tmdb.org/t/p/w500/10dL6iCqPIaAoDq1CTBOrOmbsmo.jpg",
+      "creators": [
+        {
+          "id": 1992780,
+          "name": "김태호"
+        }
+      ],
+      "cast": [
+        {
+          "name": "유재석",
+          "character": "Self"
+        },
+        {
+          "name": "별",
+          "character": "Self"
+        },
+        {
+          "name": "박정민",
+          "character": "Self"
+        },
+        {
+          "name": "Ryu Seung-ryong",
+          "character": "Self"
+        },
+        {
+          "name": "이하늬",
+          "character": "Self"
+        },
+        {
+          "name": "이병헌",
+          "character": "Self"
+        },
+        {
+          "name": "공명",
+          "character": "Self"
+        },
+        {
+          "name": "안영미",
+          "character": "Self"
+        }
+      ],
+      "trailer": null,
+      "watch": {
+        "link": "https://www.themoviedb.org/tv/91121-nolmyeon-mwohani/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Kocowa",
+            "logo": "https://image.tmdb.org/t/p/w92/4Dk5102Kofb7WHODCpOXycfR9zx.png"
+          }
+        ],
+        "rent": [],
+        "buy": []
+      }
+    },
+    "fetchedAt": "2026-12-29T12:34:21.650Z"
+  },
   "|2026": {
     "value": {
       "tmdbId": 254492,
@@ -303,6 +401,157 @@
       }
     },
     "fetchedAt": "2026-10-18T14:25:23.142Z"
+  },
+  "24|robert cochran": {
+    "value": {
+      "tmdbId": 1973,
+      "title": "24",
+      "overview": "24 è incentrata su una giornata dell'agente federale Jack Bauer del CTU (una fittizia agenzia governativa anti-terrorismo) di Los Angeles. Bauer è un agente dai metodi decisamente discutibili, che spesso si trova ad operare al di sopra delle regole, ma è sempre pronto a sacrificarsi e ad agire in prima persona per il bene della nazione.\n\nOgni stagione della serie è caratterizzata da una minaccia per la sicurezza degli Stati Uniti d'America, che può essere di diversa forma (un attentato, un ordigno nucleare, un'epidemia batteriologica...), che il protagonista deve cercare di sventare, il tutto in 24 ore.",
+      "overviewLang": "it",
+      "tagline": "In un giorno possono succedere molte cose.",
+      "originalTitle": null,
+      "genres": [
+        "Action & Adventure",
+        "Dramma",
+        "Crime"
+      ],
+      "episodeRuntime": 45,
+      "firstAired": "2001-11-06",
+      "lastAired": "2014-07-14",
+      "status": "Ended",
+      "seasons": 9,
+      "episodes": 204,
+      "seasonList": [
+        {
+          "n": 1,
+          "name": "Stagione 1",
+          "date": "2001-11-06",
+          "episodes": 24
+        },
+        {
+          "n": 2,
+          "name": "Stagione 2",
+          "date": "2002-10-29",
+          "episodes": 24
+        },
+        {
+          "n": 3,
+          "name": "Stagione 3",
+          "date": "2003-10-28",
+          "episodes": 24
+        },
+        {
+          "n": 4,
+          "name": "Stagione 4",
+          "date": "2005-01-09",
+          "episodes": 24
+        },
+        {
+          "n": 5,
+          "name": "Stagione 5",
+          "date": "2006-01-15",
+          "episodes": 24
+        },
+        {
+          "n": 6,
+          "name": "Stagione 6",
+          "date": "2007-01-14",
+          "episodes": 24
+        },
+        {
+          "n": 7,
+          "name": "Stagione 7",
+          "date": "2009-01-11",
+          "episodes": 24
+        },
+        {
+          "n": 8,
+          "name": "Stagione 8",
+          "date": "2010-01-17",
+          "episodes": 24
+        },
+        {
+          "n": 9,
+          "name": "Stagione 9: 24 - Live Another Day",
+          "date": "2014-05-05",
+          "episodes": 12
+        },
+        {
+          "n": 0,
+          "name": "Speciali",
+          "date": "2002-09-17",
+          "episodes": 7
+        }
+      ],
+      "nextEpisode": null,
+      "networks": [
+        "FOX"
+      ],
+      "vote": 7.8,
+      "votes": 1962,
+      "poster": "https://image.tmdb.org/t/p/w500/iq6yrZ5LEDXf1ArCOYLq8PIUBpV.jpg",
+      "creators": [
+        {
+          "id": 25778,
+          "name": "Robert Cochran"
+        },
+        {
+          "id": 1211991,
+          "name": "Joel Surnow"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Kiefer Sutherland",
+          "character": "Jack Bauer"
+        },
+        {
+          "name": "Mary Lynn Rajskub",
+          "character": "Chloe O'Brian"
+        },
+        {
+          "name": "Kim Raver",
+          "character": "Audrey Raines"
+        },
+        {
+          "name": "Dennis Haysbert",
+          "character": "David Palmer"
+        },
+        {
+          "name": "Yvonne Strahovski",
+          "character": "Kate Morgan"
+        },
+        {
+          "name": "Sarah Clarke",
+          "character": "Nina Myers"
+        },
+        {
+          "name": "Tate Donovan",
+          "character": "Mark Boudreau"
+        },
+        {
+          "name": "William Devane",
+          "character": "James Heller"
+        }
+      ],
+      "trailer": "kyWafhzs6zw",
+      "watch": {
+        "link": "https://www.themoviedb.org/tv/1973-24/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Disney Plus",
+            "logo": "https://image.tmdb.org/t/p/w92/iLCmLLMD70OxdD9URgc9pHUpwV.png"
+          },
+          {
+            "name": "Timvision",
+            "logo": "https://image.tmdb.org/t/p/w92/pMJUOa4EsdXjcVhwiWrMpEJDOxw.png"
+          }
+        ],
+        "rent": [],
+        "buy": []
+      }
+    },
+    "fetchedAt": "2026-12-29T12:34:21.767Z"
   },
   "9 1 1|ryan murphy": {
     "value": {
@@ -13951,6 +14200,143 @@
     },
     "fetchedAt": "2026-12-04T05:20:05.951Z"
   },
+  "lupin iii|1971": {
+    "value": {
+      "tmdbId": 31572,
+      "title": "Lupin III",
+      "overview": "Arsenio Lupin III è il protagonista della serie, un ladro dalle innumerevoli e incredibili abilità, ricercato dalla polizia di tutto il mondo.\n\nAgile, fisico asciutto, maestro nei travestimenti, trasmette un'impressione di stupidità a chi non lo conosce, mentre è capace di ideare furti geniali. Il suo punto debole sono le belle donne: non può resistere al loro fascino, perdendo completamente la testa.\n\nNipote del celebre ladro francese Arsenio Lupin, ideatore del premio più ambito dai ladri del globo, il Lupin d'oro, Lupin III sembra nato in Giappone e avrebbe avuto tra i suoi antenati un umile contadino. Afferma però di «aver ricevuto il primo bagno nelle acque gelide della Senna»: questo lascia supporre che, almeno per quanto concerne la serie animata, Lupin sia francese.",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": "ルパン三世",
+      "genres": [
+        "Animazione",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "episodeRuntime": 25,
+      "firstAired": "1971-10-24",
+      "lastAired": "2022-03-27",
+      "status": "Ended",
+      "seasons": 6,
+      "episodes": 300,
+      "seasonList": [
+        {
+          "n": 1,
+          "name": "Lupin III - S01 - Le avventure di Lupin III",
+          "date": "1971-10-24",
+          "episodes": 23
+        },
+        {
+          "n": 2,
+          "name": "Lupin III - S02 - Le nuove avventure di Lupin III",
+          "date": "1977-10-03",
+          "episodes": 155
+        },
+        {
+          "n": 3,
+          "name": "Lupin III - S03 - Lupin, l'incorreggibile Lupin",
+          "date": "1984-03-03",
+          "episodes": 50
+        },
+        {
+          "n": 4,
+          "name": "Lupin III - S04 - L'avventura italiana",
+          "date": "2015-10-01",
+          "episodes": 24
+        },
+        {
+          "n": 5,
+          "name": "Lupin III - S05 - Ritorno alle origini",
+          "date": "2018-04-04",
+          "episodes": 24
+        },
+        {
+          "n": 6,
+          "name": "Lupin III - S06 - Una storia senza fine",
+          "date": "2021-10-17",
+          "episodes": 24
+        },
+        {
+          "n": 0,
+          "name": "Speciali",
+          "date": "2016-03-23",
+          "episodes": 3
+        }
+      ],
+      "nextEpisode": null,
+      "networks": [
+        "YTV"
+      ],
+      "vote": 8,
+      "votes": 141,
+      "poster": "https://image.tmdb.org/t/p/w500/5LQLw0xUQtZUNg6cTk9gVR50CAB.jpg",
+      "creators": [],
+      "cast": [
+        {
+          "name": "Yasuo Yamada",
+          "character": "Arsène Lupin III (voice)"
+        },
+        {
+          "name": "栗田貫一",
+          "character": "Arsène Lupin III (voice)"
+        },
+        {
+          "name": "Akio Ōtsuka",
+          "character": "Daisuke Jigen (voice)"
+        },
+        {
+          "name": "小林清志",
+          "character": "Daisuke Jigen (voice)"
+        },
+        {
+          "name": "Miyuki Sawashiro",
+          "character": "Fujiko Mine (voice)"
+        },
+        {
+          "name": "Daisuke Namikawa",
+          "character": "Goemon Ishikawa XIII (voice)"
+        },
+        {
+          "name": "Kōichi Yamadera",
+          "character": "Inspector Kōichi Zenigata (voice)"
+        },
+        {
+          "name": "Eiko Masuyama",
+          "character": "Fujiko Mine (voice)"
+        }
+      ],
+      "trailer": "Q3JMW4AtnJQ",
+      "watch": {
+        "link": "https://www.themoviedb.org/tv/31572-rupan-san-shi/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Amazon Prime Video",
+            "logo": "https://image.tmdb.org/t/p/w92/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
+          },
+          {
+            "name": "Timvision",
+            "logo": "https://image.tmdb.org/t/p/w92/pMJUOa4EsdXjcVhwiWrMpEJDOxw.png"
+          },
+          {
+            "name": "Anime Generation Amazon Channel",
+            "logo": "https://image.tmdb.org/t/p/w92/mePdYoJud1RdCgi9kaH5oaoDOYB.png"
+          },
+          {
+            "name": "Amazon Prime Video with Ads",
+            "logo": "https://image.tmdb.org/t/p/w92/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png"
+          }
+        ],
+        "rent": [],
+        "buy": [
+          {
+            "name": "Amazon Video",
+            "logo": "https://image.tmdb.org/t/p/w92/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
+          }
+        ]
+      }
+    },
+    "fetchedAt": "2026-12-29T12:34:21.858Z"
+  },
   "lupin|george kay": {
     "value": {
       "tmdbId": 96677,
@@ -23077,6 +23463,97 @@
       }
     },
     "fetchedAt": "2026-11-11T05:24:39.989Z"
+  },
+  "tantara|": {
+    "value": {
+      "tmdbId": 256726,
+      "title": "Tantara",
+      "overview": "Amici di umili origini colgono l'occasione di farsi strada nello sfavillante mondo dello spettacolo coreano degli anni '70, lottando per trasformare la propria ambizione in gloria.",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": "천천히 강렬하게",
+      "genres": [
+        "Dramma"
+      ],
+      "episodeRuntime": 50,
+      "firstAired": "2026-12-11",
+      "lastAired": "2026-12-25",
+      "status": "Ended",
+      "seasons": 1,
+      "episodes": 22,
+      "seasonList": [
+        {
+          "n": 1,
+          "name": "Stagione 1",
+          "date": "2026-12-11",
+          "episodes": 22
+        }
+      ],
+      "nextEpisode": null,
+      "networks": [
+        "Netflix"
+      ],
+      "vote": 8.1,
+      "votes": 30,
+      "poster": "https://image.tmdb.org/t/p/w500/foT1eLEACnanxo9qM7DK0GlCSnP.jpg",
+      "creators": [
+        {
+          "id": 2279387,
+          "name": "노희경"
+        },
+        {
+          "id": 1803427,
+          "name": "이윤정"
+        }
+      ],
+      "cast": [
+        {
+          "name": "송혜교",
+          "character": "Bang Min-ja"
+        },
+        {
+          "name": "공유",
+          "character": "Park Dong-gu"
+        },
+        {
+          "name": "김설현",
+          "character": "Kim Min-hui"
+        },
+        {
+          "name": "차승원",
+          "character": "Seok Gil-yeo"
+        },
+        {
+          "name": "이하늬",
+          "character": "Bang Yang-ja"
+        },
+        {
+          "name": "나문희",
+          "character": "Choi Mal-sun"
+        },
+        {
+          "name": "김정우",
+          "character": "Son Jae-gwan"
+        },
+        {
+          "name": "정서연",
+          "character": "Bang Min-ja [Young]"
+        }
+      ],
+      "trailer": "_Yj2suvwm_8",
+      "watch": {
+        "link": "https://www.themoviedb.org/tv/256726-cheoncheonhi-ganglyeolhage/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/w92/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
+          }
+        ],
+        "rent": [],
+        "buy": []
+      }
+    },
+    "fetchedAt": "2026-12-29T12:34:21.955Z"
   },
   "ted lasso|bill lawrence": {
     "value": {
