@@ -658,6 +658,36 @@
     },
     "fetchedAt": "2026-10-22T04:45:47.491Z"
   },
+  "alexandre heboyan": {
+    "value": {
+      "tmdbId": 1423326,
+      "wiki": null,
+      "bio": {
+        "text": "Alexandre Heboyan graduated in 2004 from Gobelins film school. His short student film, Bigoudenn Migration, won many awards in international festivals and notably the jury honors in SIGGRAPH 2005.\n\nAfter school Alexandre moved to California to work for DreamWorks Animation. He notably animated characters on Kung Fu-Panda (2008). After a three year experience in the US, he moved back to France to direct his first Cg movie. Mune, the moon guardian, with Benoit Philippon. Produced by On Entertainment, the movie was created in Paris, and Cg production in Canada with Mikros Montréal.",
+        "lang": "en"
+      },
+      "photo": null,
+      "tmdbPhoto": "https://image.tmdb.org/t/p/w300/oL7m8nLnt49npbOpv7Y7syqzaRw.jpg",
+      "films": [
+        {
+          "id": 1084728,
+          "title": "Asterix e il Regno di Nubia",
+          "year": "2026"
+        },
+        {
+          "id": 323661,
+          "title": "Mune - Il guardiano della luna",
+          "year": "2015"
+        },
+        {
+          "id": 692460,
+          "title": "La Migration bigoudenn",
+          "year": "2004"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-30T11:55:12.128Z"
+  },
   "alfonso cuaron": {
     "value": {
       "tmdbId": 11218,
@@ -9770,6 +9800,84 @@
     },
     "fetchedAt": "2026-10-18T17:58:24.096Z"
   },
+  "gennaro nunziante": {
+    "value": {
+      "tmdbId": 120127,
+      "wiki": {
+        "lang": "it",
+        "title": "Gennaro Nunziante",
+        "url": "https://it.wikipedia.org/wiki/Gennaro_Nunziante",
+        "extract": "Gennaro Nunziante (Bari, 30 ottobre 1963) è un regista, sceneggiatore e montatore italiano."
+      },
+      "bio": null,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Gennaro_Nunziante.jpg/500px-Gennaro_Nunziante.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Gennaro_Nunziante.jpg",
+        "author": "Manemada",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "tmdbPhoto": null,
+      "films": [
+        {
+          "id": 1793631,
+          "title": "Angelo Duro",
+          "year": "2027"
+        },
+        {
+          "id": 1882441,
+          "title": "Vietato ai minorati",
+          "year": "2027"
+        },
+        {
+          "id": 1472638,
+          "title": "Buen Camino",
+          "year": "2025"
+        },
+        {
+          "id": 1386877,
+          "title": "Io sono la fine del mondo",
+          "year": "2025"
+        },
+        {
+          "id": 1122517,
+          "title": "Come può uno scoglio",
+          "year": "2023"
+        },
+        {
+          "id": 773820,
+          "title": "Belli ciao",
+          "year": "2022"
+        },
+        {
+          "id": 486078,
+          "title": "Il vegetale",
+          "year": "2018"
+        },
+        {
+          "id": 374416,
+          "title": "Quo vado?",
+          "year": "2016"
+        },
+        {
+          "id": 231176,
+          "title": "Sole a catinelle",
+          "year": "2013"
+        },
+        {
+          "id": 53319,
+          "title": "Che bella giornata",
+          "year": "2011"
+        },
+        {
+          "id": 35554,
+          "title": "Cado dalle nubi",
+          "year": "2009"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-30T11:55:14.131Z"
+  },
   "george cukor": {
     "value": {
       "tmdbId": 14674,
@@ -12383,6 +12491,89 @@
       ]
     },
     "fetchedAt": "2026-10-17T09:31:05.292Z"
+  },
+  "jean pierre jeunet": {
+    "value": {
+      "tmdbId": 2419,
+      "wiki": {
+        "lang": "it",
+        "title": "Jean-Pierre Jeunet",
+        "url": "https://it.wikipedia.org/wiki/Jean-Pierre_Jeunet",
+        "extract": "Jean-Pierre Jeunet (Roanne, 3 settembre 1953) è un regista, sceneggiatore e produttore cinematografico francese.\n\nNel 2002 ha ricevuto una candidatura ai Premi Oscar per la miglior sceneggiatura originale per Il favoloso mondo di Amélie."
+      },
+      "bio": null,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Jean-Pierre_Jeunet_M%C3%BCnchen_2014_%28cropped%29.JPG/500px-Jean-Pierre_Jeunet_M%C3%BCnchen_2014_%28cropped%29.JPG?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Jean-Pierre_Jeunet_M%C3%BCnchen_2014_(cropped).JPG",
+        "author": "Kalligraf",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "tmdbPhoto": null,
+      "films": [
+        {
+          "id": 1478958,
+          "title": "Des diables et des saints",
+          "year": null
+        },
+        {
+          "id": 1421967,
+          "title": "Cambiare l'acqua ai fiori",
+          "year": "2026"
+        },
+        {
+          "id": 1076411,
+          "title": "La véritable histoire d'Amélie Poulain",
+          "year": "2023"
+        },
+        {
+          "id": 665828,
+          "title": "Bigbug",
+          "year": "2022"
+        },
+        {
+          "id": 521110,
+          "title": "Two Snails Set Off",
+          "year": "2017"
+        },
+        {
+          "id": 376780,
+          "title": "Casanova",
+          "year": "2015"
+        },
+        {
+          "id": 157841,
+          "title": "Lo straordinario viaggio di T.S. Spivet",
+          "year": "2013"
+        },
+        {
+          "id": 27936,
+          "title": "L'esplosivo piano di Bazil",
+          "year": "2009"
+        },
+        {
+          "id": 2841,
+          "title": "Una lunga domenica di passioni",
+          "year": "2004"
+        },
+        {
+          "id": 194,
+          "title": "Il favoloso mondo di Amélie",
+          "year": "2001"
+        },
+        {
+          "id": 1602539,
+          "title": "Inside the Making of - Amélie",
+          "year": "2001"
+        },
+        {
+          "id": 8078,
+          "title": "Alien - La clonazione",
+          "year": "1997"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-30T11:55:13.131Z"
   },
   "jeffrey walker": {
     "value": {
@@ -16844,6 +17035,74 @@
       ]
     },
     "fetchedAt": "2026-10-17T09:32:09.451Z"
+  },
+  "lukas dhont": {
+    "value": {
+      "tmdbId": 1274468,
+      "wiki": {
+        "lang": "it",
+        "title": "Lukas Dhont",
+        "url": "https://it.wikipedia.org/wiki/Lukas_Dhont",
+        "extract": "Lukas Dhont (Gand, 14 maggio 1991) è un regista e sceneggiatore belga."
+      },
+      "bio": null,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Lukas_Dhont_at_the_2026_Cannes_Film_Festival_winners_press_conference_02.jpg/500px-Lukas_Dhont_at_the_2026_Cannes_Film_Festival_winners_press_conference_02.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Lukas_Dhont_at_the_2026_Cannes_Film_Festival_winners_press_conference_02.jpg",
+        "author": "Kevin Payravi",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "tmdbPhoto": null,
+      "films": [
+        {
+          "id": 1862990,
+          "title": "Untitled Lukas Dhont Film",
+          "year": null
+        },
+        {
+          "id": 1437981,
+          "title": "Les Braves",
+          "year": "2026"
+        },
+        {
+          "id": 901563,
+          "title": "Close",
+          "year": "2022"
+        },
+        {
+          "id": 824037,
+          "title": "Our Nature",
+          "year": "2021"
+        },
+        {
+          "id": 515916,
+          "title": "Girl",
+          "year": "2018"
+        },
+        {
+          "id": 363454,
+          "title": "L'infini",
+          "year": "2014"
+        },
+        {
+          "id": 357439,
+          "title": "Boys On Film X",
+          "year": "2013"
+        },
+        {
+          "id": 239545,
+          "title": "A capo fitto",
+          "year": "2012"
+        },
+        {
+          "id": 977085,
+          "title": "Huid van Glas",
+          "year": "2012"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-30T11:55:11.303Z"
   },
   "malcon pierce": {
     "value": {
@@ -23273,6 +23532,79 @@
       ]
     },
     "fetchedAt": "2026-10-30T08:47:27.388Z"
+  },
+  "robert eggers": {
+    "value": {
+      "tmdbId": 138781,
+      "wiki": {
+        "lang": "it",
+        "title": "Robert Eggers",
+        "url": "https://it.wikipedia.org/wiki/Robert_Eggers",
+        "extract": "Robert Eggers (New York, 7 luglio 1983) è un regista, sceneggiatore, produttore cinematografico e scenografo statunitense.\n\nRaggiunse la notorietà nel 2015 grazie al suo film d'esordio, l'horror The Witch. In seguito ha diretto The Lighthouse (2019), The Northman (2022), film epico sul personaggio di Amleto, Nosferatu (2024), trasposizione del romanzo Dracula di Bram Stoker e Werwulf (2026), l'adattamento cinematografico del mito del lupo mannaro."
+      },
+      "bio": null,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Robert_Eggers_-_The_Witch%2CFantastic_Fest_2015-1667_%2828894993650%29_%28cropped%29.jpg/500px-Robert_Eggers_-_The_Witch%2CFantastic_Fest_2015-1667_%2828894993650%29_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Robert_Eggers_-_The_Witch,Fantastic_Fest_2015-1667_(28894993650)_(cropped).jpg",
+        "author": "Anna Hanks from Austin, Texas, USA",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      },
+      "tmdbPhoto": null,
+      "films": [
+        {
+          "id": 452381,
+          "title": "Untitled Labyrinth Sequel",
+          "year": null
+        },
+        {
+          "id": 1776733,
+          "title": "The Tragedy of Romeo and Juliet",
+          "year": null
+        },
+        {
+          "id": 1421903,
+          "title": "Werwulf",
+          "year": "2026"
+        },
+        {
+          "id": 426063,
+          "title": "Nosferatu",
+          "year": "2024"
+        },
+        {
+          "id": 639933,
+          "title": "The Northman",
+          "year": "2022"
+        },
+        {
+          "id": 503919,
+          "title": "The Lighthouse",
+          "year": "2019"
+        },
+        {
+          "id": 310131,
+          "title": "The Witch",
+          "year": "2016"
+        },
+        {
+          "id": 397805,
+          "title": "Brothers",
+          "year": "2015"
+        },
+        {
+          "id": 383802,
+          "title": "The Tell-Tale Heart",
+          "year": "2009"
+        },
+        {
+          "id": 527634,
+          "title": "Hansel and Gretel",
+          "year": "2007"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-30T11:55:10.110Z"
   },
   "robert harmon": {
     "value": {

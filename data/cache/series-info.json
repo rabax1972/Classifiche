@@ -7624,6 +7624,124 @@
     },
     "fetchedAt": "2026-12-27T11:10:58.343Z"
   },
+  "emily in paris|stagione 6": {
+    "value": {
+      "tmdbId": 82596,
+      "title": "Emily in Paris",
+      "overview": "Nuove passioni. Nuove mode. E una nuova Emily? Una coraggiosa professionista del marketing americana spiega le ali nella vita e nell'amore quando ottiene il lavoro dei sogni a Parigi.",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": null,
+      "genres": [
+        "Dramma",
+        "Commedia"
+      ],
+      "episodeRuntime": 47,
+      "firstAired": "2020-10-02",
+      "lastAired": "2026-12-24",
+      "status": "Ended",
+      "seasons": 6,
+      "episodes": 60,
+      "seasonList": [
+        {
+          "n": 1,
+          "name": "Stagione 1",
+          "date": "2020-10-02",
+          "episodes": 10
+        },
+        {
+          "n": 2,
+          "name": "Stagione 2",
+          "date": "2021-12-22",
+          "episodes": 10
+        },
+        {
+          "n": 3,
+          "name": "Stagione 3",
+          "date": "2022-12-21",
+          "episodes": 10
+        },
+        {
+          "n": 4,
+          "name": "Stagione 4",
+          "date": "2024-08-15",
+          "episodes": 10
+        },
+        {
+          "n": 5,
+          "name": "Stagione 5",
+          "date": "2025-12-18",
+          "episodes": 10
+        },
+        {
+          "n": 6,
+          "name": "Stagione 6",
+          "date": "2026-12-24",
+          "episodes": 10
+        }
+      ],
+      "nextEpisode": null,
+      "networks": [
+        "Netflix"
+      ],
+      "vote": 7.5,
+      "votes": 1636,
+      "poster": "https://image.tmdb.org/t/p/w500/wPfMtuCyACsDMMSw4YACpmVWhC0.jpg",
+      "creators": [
+        {
+          "id": 47915,
+          "name": "Darren Star"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Lily Collins",
+          "character": "Emily Cooper"
+        },
+        {
+          "name": "Philippine Leroy-Beaulieu",
+          "character": "Sylvie Grateau"
+        },
+        {
+          "name": "Ashley Park",
+          "character": "Mindy Chen"
+        },
+        {
+          "name": "Lucas Bravo",
+          "character": "Gabriel"
+        },
+        {
+          "name": "Camille Razat",
+          "character": "Camille de Lalisse"
+        },
+        {
+          "name": "Samuel Arnold",
+          "character": "Julien"
+        },
+        {
+          "name": "Bruno Gouery",
+          "character": "Luc"
+        },
+        {
+          "name": "William Abadie",
+          "character": "Antoine Lambert"
+        }
+      ],
+      "trailer": "lptctjAT-Mk",
+      "watch": {
+        "link": "https://www.themoviedb.org/tv/82596-emily-in-paris/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          }
+        ],
+        "rent": [],
+        "buy": []
+      }
+    },
+    "fetchedAt": "2026-12-30T11:55:24.443Z"
+  },
   "fbi|dick wolf": {
     "value": {
       "tmdbId": 80748,
@@ -21770,6 +21888,65 @@
       }
     },
     "fetchedAt": "2026-10-31T05:00:27.029Z"
+  },
+  "six kings slam|stagione 2": {
+    "value": {
+      "tmdbId": 303214,
+      "title": "بطولة الملوك الستة للتنس",
+      "overview": "Sei Re. Una Corona. I migliori tennisti del mondo scendono in campo a Riyadh, in Arabia Saudita, per uno spettacolo di tennis dal vivo ricco di stelle.",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": null,
+      "genres": [
+        "Reality"
+      ],
+      "episodeRuntime": 255,
+      "firstAired": "2025-10-15",
+      "lastAired": "2026-12-28",
+      "status": "Returning Series",
+      "seasons": 2,
+      "episodes": 6,
+      "seasonList": [
+        {
+          "n": 1,
+          "name": "Stagione 1",
+          "date": "2025-10-15",
+          "episodes": 3
+        },
+        {
+          "n": 2,
+          "name": "Stagione 2",
+          "date": "2026-12-27",
+          "episodes": 3
+        }
+      ],
+      "nextEpisode": {
+        "date": "2026-12-30",
+        "season": 2,
+        "episode": 3
+      },
+      "networks": [
+        "Netflix"
+      ],
+      "vote": 10,
+      "votes": 2,
+      "poster": "https://image.tmdb.org/t/p/w500/fv4ukkn6AxNfceNSoKexBw4b6xc.jpg",
+      "creators": [],
+      "cast": [],
+      "trailer": "_r-DdCwUsW0",
+      "watch": {
+        "link": "https://www.themoviedb.org/tv/303214-btwlh-lmlwk-lsth-lltns/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/w92/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
+          }
+        ],
+        "rent": [],
+        "buy": []
+      }
+    },
+    "fetchedAt": "2026-12-30T11:55:24.611Z"
   },
   "slow horses|2022": {
     "value": {

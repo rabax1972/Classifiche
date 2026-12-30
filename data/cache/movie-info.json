@@ -2446,6 +2446,39 @@
     },
     "fetchedAt": "2026-10-18T09:33:07.602Z"
   },
+  "angelo duro|gennaro nunziante 2027": {
+    "value": {
+      "tmdbId": 1793631,
+      "title": "Angelo Duro",
+      "overview": "Nuovo film con Angelo Duro.",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": null,
+      "genres": [
+        "Commedia"
+      ],
+      "runtime": null,
+      "released": "2027-01-06",
+      "vote": null,
+      "votes": 0,
+      "poster": null,
+      "directors": [
+        {
+          "id": 120127,
+          "name": "Gennaro Nunziante"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Angelo Duro",
+          "character": null
+        }
+      ],
+      "trailer": "JaV2pek9i5g",
+      "watch": null
+    },
+    "fetchedAt": "2026-12-30T11:55:09.118Z"
+  },
   "angry birds 3 terremoto in famiglia|john rice 2026": {
     "value": {
       "tmdbId": 1300926,
@@ -2510,6 +2543,71 @@
       "watch": null
     },
     "fetchedAt": "2026-12-16T15:25:09.712Z"
+  },
+  "angry birds 3 terremoto in famiglia|john rice 2027": {
+    "value": {
+      "tmdbId": 1300926,
+      "title": "Angry Birds 3 - Terremoto in famiglia",
+      "overview": "Red affronta la sua sfida più grande: sopravvivere alla paternità… salvando al contempo il mondo.",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": "The Angry Birds Movie 3",
+      "genres": [
+        "Avventura",
+        "Animazione",
+        "Commedia",
+        "Famiglia",
+        "Fantascienza"
+      ],
+      "runtime": 96,
+      "released": "2027-01-01",
+      "vote": 6.9,
+      "votes": 17,
+      "poster": "https://image.tmdb.org/t/p/w500/qGJ3SUy7XYrgidCrfTCttbMlPn6.jpg",
+      "directors": [
+        {
+          "id": 93883,
+          "name": "John Rice"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Jason Sudeikis",
+          "character": "Red (voice)"
+        },
+        {
+          "name": "Josh Gad",
+          "character": "Chuck (voice)"
+        },
+        {
+          "name": "Rachel Bloom",
+          "character": "Silver (voice)"
+        },
+        {
+          "name": "Emma Myers",
+          "character": "June (voice)"
+        },
+        {
+          "name": "Walker Scobell",
+          "character": "Glider (voice)"
+        },
+        {
+          "name": "Danny McBride",
+          "character": "Bomb (voice)"
+        },
+        {
+          "name": "Marcello Hernández",
+          "character": "Kurt (voice)"
+        },
+        {
+          "name": "Tim Robinson",
+          "character": "Porkchop (voice)"
+        }
+      ],
+      "trailer": "qxgWThuCrU8",
+      "watch": null
+    },
+    "fetchedAt": "2026-12-30T11:55:08.619Z"
   },
   "angry birds il film|clay kaytis": {
     "value": {
@@ -3315,6 +3413,71 @@
       "watch": null
     },
     "fetchedAt": "2026-10-18T09:33:07.762Z"
+  },
+  "asterix e il regno di nubia|alexandre heboyan 2027": {
+    "value": {
+      "tmdbId": 1084728,
+      "title": "Asterix e il Regno di Nubia",
+      "overview": "Quando un elisir di giovinezza finisce nella pozione magica, nel mitico villaggio dei Galli tornano tutti improvvisamente bambini, perfino Asterix! Rimasto il solo adulto oltre al saggio Panoramix, Obelix parte insieme ad Asterix per il lontano e misterioso Regno di Nubia alla ricerca dei semi di baobab, l’unico antidoto capace di riportare il villaggio alla normalità. Ma con l’insperabile amico che alle zuffe con i romani preferisce ormai l’ora della nanna, Obelix scoprirà che avere a che fare con un bambino può essere più difficile che affrontare un’intera legione di Romani.",
+      "overviewLang": "it",
+      "tagline": "Finalmente un cinghiale di taglia normale!",
+      "originalTitle": "Astérix - Le Royaume de Nubie",
+      "genres": [
+        "Animazione",
+        "Avventura",
+        "Commedia",
+        "Famiglia",
+        "Fantasy"
+      ],
+      "runtime": 86,
+      "released": "2027-01-06",
+      "vote": 6,
+      "votes": 36,
+      "poster": "https://image.tmdb.org/t/p/w500/wYlslVIdHrXV83GXxYSUAGGbrw7.jpg",
+      "directors": [
+        {
+          "id": 1423326,
+          "name": "Alexandre Heboyan"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Christian Clavier",
+          "character": "Astérix (voice)"
+        },
+        {
+          "name": "François-Xavier Demaison",
+          "character": "Obélix (voice)"
+        },
+        {
+          "name": "Bernard Alane",
+          "character": "Panoramix (voice)"
+        },
+        {
+          "name": "Issa Doumbia",
+          "character": "Duplicatha (voice)"
+        },
+        {
+          "name": "Eye Haïdara",
+          "character": "Reine Cétépamaguer (voice)"
+        },
+        {
+          "name": "Élie Semoun",
+          "character": "Cubitus (voice)"
+        },
+        {
+          "name": "François de Brauer",
+          "character": "Marchéopus (voice)"
+        },
+        {
+          "name": "Claudia Tagbo",
+          "character": "Mainenlair (voice)"
+        }
+      ],
+      "trailer": "lnk6ignKzI4",
+      "watch": null
+    },
+    "fetchedAt": "2026-12-30T11:55:08.914Z"
   },
   "avatar aang l ultimo dominatore dell aria|lauren montgomery 2026": {
     "value": {
@@ -6032,6 +6195,67 @@
       }
     },
     "fetchedAt": "2026-10-18T17:56:57.839Z"
+  },
+  "cambiare l acqua ai fiori|jean pierre jeunet 2027": {
+    "value": {
+      "tmdbId": 1421967,
+      "title": "Cambiare l'acqua ai fiori",
+      "overview": "Violette Toussaint è la guardiana di un cimitero. Passanti e clienti abituali vanno a riscaldarsi nella sua casa, dove risate e lacrime si mescolano tra una tazza di caffè e l'altra. La sua routine quotidiana è scandita dalle loro confidenze. Un giorno, un uomo bussa alla sua porta. Si chiama Julien Seul ed è un commissario di polizia che ha delle domande su una coppia che riposa nel cimitero. La sua indagine ha inizio e i legami tra i vivi e i morti vengono alla luce, e alcune anime che si pensavano oscure si rivelano luminose.",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": "Changer l'Eau des Fleurs",
+      "genres": [
+        "Dramma"
+      ],
+      "runtime": 132,
+      "released": "2027-01-05",
+      "vote": 6.8,
+      "votes": 101,
+      "poster": "https://image.tmdb.org/t/p/w500/25eenKeAqHEMwwrvigDUfgnMqko.jpg",
+      "directors": [
+        {
+          "id": 2419,
+          "name": "Jean-Pierre Jeunet"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Leïla Bekhti",
+          "character": "Violette Toussaint"
+        },
+        {
+          "name": "Matthias Schoenaerts",
+          "character": "Philippe Toussaint"
+        },
+        {
+          "name": "Melvil Poupaud",
+          "character": "Julien Seul"
+        },
+        {
+          "name": "Anouk Grinberg",
+          "character": "Célia"
+        },
+        {
+          "name": "Sergio Castellitto",
+          "character": "Sasha"
+        },
+        {
+          "name": "Alban Lenoir",
+          "character": "Swan Letellier"
+        },
+        {
+          "name": "Philippe Uchan",
+          "character": "Père Toussaint"
+        },
+        {
+          "name": "Natacha Lindinger",
+          "character": "Françoise Pelletier"
+        }
+      ],
+      "trailer": "4iSUarMy61c",
+      "watch": null
+    },
+    "fetchedAt": "2026-12-30T11:55:09.028Z"
   },
   "cantando sotto la pioggia|stanley donen": {
     "value": {
@@ -10127,6 +10351,132 @@
       "watch": null
     },
     "fetchedAt": "2026-12-09T17:57:49.712Z"
+  },
+  "dune|": {
+    "value": {
+      "tmdbId": 438631,
+      "title": "Dune",
+      "overview": "Paul Atreides, un brillante e dotato giovane nato per un grande destino oltre la sua comprensione, deve viaggiare sul pianeta più pericoloso dell'universo per garantire il futuro della sua famiglia e del suo popolo. Mentre forze malevole esplodono in conflitti per la riserva esclusiva del pianeta della risorsa più preziosa esistente, \"la spezia\", una merce capace di sbloccare il massimo potenziale dell'umanità, soltanto chi riesce a superare la propria paura sopravvivrà.",
+      "overviewLang": "it",
+      "tagline": "L'inizio di un viaggio straordinario",
+      "originalTitle": null,
+      "genres": [
+        "Fantascienza",
+        "Avventura"
+      ],
+      "runtime": 156,
+      "released": "2021-09-16",
+      "vote": 7.8,
+      "votes": 16543,
+      "poster": "https://image.tmdb.org/t/p/w500/zolKD2yscZd86GviNa6pBPc6N9o.jpg",
+      "directors": [
+        {
+          "id": 137427,
+          "name": "Denis Villeneuve"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Timothée Chalamet",
+          "character": "Paul Atreides"
+        },
+        {
+          "name": "Rebecca Ferguson",
+          "character": "Lady Jessica Atreides"
+        },
+        {
+          "name": "Oscar Isaac",
+          "character": "Duke Leto Atreides"
+        },
+        {
+          "name": "Jason Momoa",
+          "character": "Duncan Idaho"
+        },
+        {
+          "name": "Stellan Skarsgård",
+          "character": "Baron Vladimir Harkonnen"
+        },
+        {
+          "name": "Stephen McKinley Henderson",
+          "character": "Thufir Hawat"
+        },
+        {
+          "name": "Josh Brolin",
+          "character": "Gurney Halleck"
+        },
+        {
+          "name": "Javier Bardem",
+          "character": "Stilgar"
+        }
+      ],
+      "trailer": "tVbbaQDN5zs",
+      "watch": {
+        "link": "https://www.themoviedb.org/movie/438631-dune/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/w92/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
+          },
+          {
+            "name": "Amazon Prime Video",
+            "logo": "https://image.tmdb.org/t/p/w92/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
+          },
+          {
+            "name": "Timvision",
+            "logo": "https://image.tmdb.org/t/p/w92/pMJUOa4EsdXjcVhwiWrMpEJDOxw.png"
+          },
+          {
+            "name": "HBO Max Amazon Channel",
+            "logo": "https://image.tmdb.org/t/p/w92/m7cewZTFp8XPc8srBKeEwdnOQCv.png"
+          },
+          {
+            "name": "HBO Max",
+            "logo": "https://image.tmdb.org/t/p/w92/726xnvmkuvv7jkz1byAdffROEX4.png"
+          },
+          {
+            "name": "Amazon Prime Video with Ads",
+            "logo": "https://image.tmdb.org/t/p/w92/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png"
+          }
+        ],
+        "rent": [
+          {
+            "name": "Apple TV Store",
+            "logo": "https://image.tmdb.org/t/p/w92/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
+          },
+          {
+            "name": "Rakuten TV",
+            "logo": "https://image.tmdb.org/t/p/w92/t0q9c8oABop8dkiTlDUI75hEsVq.png"
+          },
+          {
+            "name": "Amazon Video",
+            "logo": "https://image.tmdb.org/t/p/w92/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
+          },
+          {
+            "name": "CHILI",
+            "logo": "https://image.tmdb.org/t/p/w92/6UojVKgTejHk2lw6lzG5KYLaIKD.png"
+          }
+        ],
+        "buy": [
+          {
+            "name": "Apple TV Store",
+            "logo": "https://image.tmdb.org/t/p/w92/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
+          },
+          {
+            "name": "Rakuten TV",
+            "logo": "https://image.tmdb.org/t/p/w92/t0q9c8oABop8dkiTlDUI75hEsVq.png"
+          },
+          {
+            "name": "Amazon Video",
+            "logo": "https://image.tmdb.org/t/p/w92/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
+          },
+          {
+            "name": "CHILI",
+            "logo": "https://image.tmdb.org/t/p/w92/6UojVKgTejHk2lw6lzG5KYLaIKD.png"
+          }
+        ]
+      }
+    },
+    "fetchedAt": "2026-12-30T11:55:09.663Z"
   },
   "dune|denis villeneuve 2021": {
     "value": {
@@ -27708,6 +28058,69 @@
     },
     "fetchedAt": "2026-10-18T17:56:48.986Z"
   },
+  "les braves|lukas dhont 2027": {
+    "value": {
+      "tmdbId": 1437981,
+      "title": "Les Braves",
+      "overview": "Surrounded by brutality but bound by a tender intimacy, two World War I soldiers find a fragile sanctuary of love and art amid the shadows of the Belgian trenches.",
+      "overviewLang": "en",
+      "tagline": null,
+      "originalTitle": null,
+      "genres": [
+        "Dramma",
+        "Romance",
+        "Guerra"
+      ],
+      "runtime": 127,
+      "released": "2027-01-05",
+      "vote": 7.4,
+      "votes": 50,
+      "poster": "https://image.tmdb.org/t/p/w500/qy5ytiCeyR9uW5HsLDOFaOQ8yEr.jpg",
+      "directors": [
+        {
+          "id": 1274468,
+          "name": "Lukas Dhont"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Emmanuel Macchia",
+          "character": "Pierre"
+        },
+        {
+          "name": "Valentin Campagne",
+          "character": "Francis"
+        },
+        {
+          "name": "Jef Jacobs",
+          "character": "Jozef Stevens"
+        },
+        {
+          "name": "Willem De Schryver",
+          "character": "Jacobs"
+        },
+        {
+          "name": "Liam Jacqmin",
+          "character": "Blanckaert"
+        },
+        {
+          "name": "Mistral Guidotti",
+          "character": "Gustaaf Cooreman"
+        },
+        {
+          "name": "Jonas Wertz",
+          "character": "Jozef"
+        },
+        {
+          "name": "Boris Bouchat",
+          "character": "Thomas"
+        }
+      ],
+      "trailer": "J8SRHXrQSb8",
+      "watch": null
+    },
+    "fetchedAt": "2026-12-30T11:55:08.809Z"
+  },
   "libri proibiti the librarians|kim a snyder 2026": {
     "value": {
       "tmdbId": 1400379,
@@ -29965,6 +30378,78 @@
       "watch": null
     },
     "fetchedAt": "2026-10-18T09:33:07.977Z"
+  },
+  "mission cross 2|2026": {
+    "value": {
+      "tmdbId": 1579433,
+      "title": "Mission-Cross 2",
+      "overview": "La vita sembra tornata alla normalità quando un ex agente diventato casalingo e la moglie detective ricevono una missione segreta: ritrovare un tesoro reale dell'epoca Joseon.",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": "크로스 2",
+      "genres": [
+        "Azione",
+        "Commedia"
+      ],
+      "runtime": 113,
+      "released": "2026-12-25",
+      "vote": 7.1,
+      "votes": 23,
+      "poster": "https://image.tmdb.org/t/p/w500/mevwIpVwD7DrPyfRZAGgCxSzaaa.jpg",
+      "directors": [
+        {
+          "id": 3630923,
+          "name": "이명훈"
+        }
+      ],
+      "cast": [
+        {
+          "name": "황정민",
+          "character": "Kang-mu"
+        },
+        {
+          "name": "염정아",
+          "character": "Mi-seon"
+        },
+        {
+          "name": "정만식",
+          "character": "Sang-ung"
+        },
+        {
+          "name": "윤경호",
+          "character": "In-hak"
+        },
+        {
+          "name": "임성재",
+          "character": "Du-chil"
+        },
+        {
+          "name": "차인표",
+          "character": "President"
+        },
+        {
+          "name": "김국희",
+          "character": "Chief secretary"
+        },
+        {
+          "name": "차래형",
+          "character": "Hun-ki"
+        }
+      ],
+      "trailer": "j_jSdA1gZPA",
+      "watch": {
+        "link": "https://www.themoviedb.org/movie/1579433-keuloseu-2/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/w92/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
+          }
+        ],
+        "rent": [],
+        "buy": []
+      }
+    },
+    "fetchedAt": "2026-12-30T11:55:09.234Z"
   },
   "mission impossible the final reckoning|": {
     "value": {
@@ -34946,6 +35431,80 @@
     },
     "fetchedAt": "2026-11-18T13:09:39.208Z"
   },
+  "ray gunn|": {
+    "value": {
+      "tmdbId": 940009,
+      "title": "Ray Gunn",
+      "overview": "Nella retrofuturistica città di Metropia, l'investigatore privato Raymond Gunn è trascinato in un caso che coinvolge alieni, omicidi e una star multimediale di nome Venus Nova.",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": null,
+      "genres": [
+        "Animazione",
+        "Fantascienza",
+        "Crime",
+        "Mistero"
+      ],
+      "runtime": 120,
+      "released": "2026-12-02",
+      "vote": 7.9,
+      "votes": 529,
+      "poster": "https://image.tmdb.org/t/p/w500/ykRu6dOIVxJSfKqsHOG0ongVedI.jpg",
+      "directors": [
+        {
+          "id": 7087,
+          "name": "Brad Bird"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Sam Rockwell",
+          "character": "Ray Gunn (voice)"
+        },
+        {
+          "name": "Scarlett Johansson",
+          "character": "Venus Nova (voice)"
+        },
+        {
+          "name": "Tom Waits",
+          "character": "Eye-Ra Kadok (voice)"
+        },
+        {
+          "name": "Bobby Cannavale",
+          "character": "Arnold Dom (voice)"
+        },
+        {
+          "name": "Alan Tudyk",
+          "character": "Barry Vogel (voice)"
+        },
+        {
+          "name": "Matt Berry",
+          "character": "Francis Xavier (voice)"
+        },
+        {
+          "name": "Michelle Rodriguez",
+          "character": "Roz Dexler (voice)"
+        },
+        {
+          "name": "Michael Chernus",
+          "character": "Sam Stelfreeze (voice)"
+        }
+      ],
+      "trailer": "JqMGVVAVYsk",
+      "watch": {
+        "link": "https://www.themoviedb.org/movie/940009-ray-gunn/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/w92/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
+          }
+        ],
+        "rent": [],
+        "buy": []
+      }
+    },
+    "fetchedAt": "2026-12-30T11:55:09.444Z"
+  },
   "ray gunn|brad bird 2026": {
     "value": {
       "tmdbId": 940009,
@@ -35786,6 +36345,68 @@
       }
     },
     "fetchedAt": "2026-10-18T09:33:08.950Z"
+  },
+  "rocky sono io|peter farrelly 2026": {
+    "value": {
+      "tmdbId": 1286656,
+      "title": "Rocky sono io",
+      "overview": "La vera e appassionante storia di un attore sconosciuto, Sylvester Stallone, convinto di non essere destinato solo a scrivere Rocky, ma a interpretare Rocky Balboa. Dopo aver ricevuto rifiuti a ogni passo, scommette tutto su se stesso e non cede sul desiderio di interpretare il protagonista, contro ogni previsione.",
+      "overviewLang": "it",
+      "tagline": "Nessuno ci credeva. Tranne lui",
+      "originalTitle": "I Play Rocky",
+      "genres": [
+        "Dramma",
+        "Storia"
+      ],
+      "runtime": 128,
+      "released": "2026-12-31",
+      "vote": 8.2,
+      "votes": 385,
+      "poster": "https://image.tmdb.org/t/p/w500/vNWV3Oanv7m44d6WDwGxC0JvY7v.jpg",
+      "directors": [
+        {
+          "id": 7396,
+          "name": "Peter Farrelly"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Anthony Ippolito",
+          "character": "Sylvester Stallone"
+        },
+        {
+          "name": "AnnaSophia Robb",
+          "character": "Sasha Czack"
+        },
+        {
+          "name": "P.J. Byrne",
+          "character": "Irwin Winkler"
+        },
+        {
+          "name": "Toby Kebbell",
+          "character": "Robert Chartoff"
+        },
+        {
+          "name": "Jay Duplass",
+          "character": "John Avildsen"
+        },
+        {
+          "name": "Tracy Letts",
+          "character": "Sandy Maddox"
+        },
+        {
+          "name": "Matt Dillon",
+          "character": "Frank Stallone Sr."
+        },
+        {
+          "name": "Stephan James",
+          "character": "Carl Weathers"
+        }
+      ],
+      "trailer": "Z9LyVOPt9iM",
+      "watch": null
+    },
+    "fetchedAt": "2026-12-30T11:55:08.487Z"
   },
   "rocky|john g avildsen 1976": {
     "value": {
@@ -40906,6 +41527,78 @@
     },
     "fetchedAt": "2026-12-16T00:24:07.523Z"
   },
+  "the further mis adventures of cliff booth|": {
+    "value": {
+      "tmdbId": 1457866,
+      "title": "Le nuove disavventure di Cliff Booth",
+      "overview": "Otto anni dopo gli eventi di C'era una volta a... Hollywood, Cliff Booth torna in una Los Angeles in trasformazione. Ora lavora come risolutore di problemi nell'ombra del sistema degli studi di Hollywood e si ritrova invischiato in una pericolosa rete di segreti, crimini e tradimenti che metterà alla prova tutto ciò che sa sulla lealtà e sulla sopravvivenza.",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "genres": [
+        "Commedia",
+        "Crime"
+      ],
+      "runtime": 143,
+      "released": "2026-11-26",
+      "vote": 7.3,
+      "votes": 508,
+      "poster": "https://image.tmdb.org/t/p/w500/fyVW1LKytl3xWo9T6sz6fXZKC9K.jpg",
+      "directors": [
+        {
+          "id": 7467,
+          "name": "David Fincher"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Brad Pitt",
+          "character": "Cliff Booth"
+        },
+        {
+          "name": "Elizabeth Debicki",
+          "character": "Karen Crosby"
+        },
+        {
+          "name": "Scott Caan",
+          "character": "Charlie Peters"
+        },
+        {
+          "name": "Yahya Abdul-Mateen II",
+          "character": "Hot Rod Harrison"
+        },
+        {
+          "name": "Carla Gugino",
+          "character": "Toni Becka"
+        },
+        {
+          "name": "Peter Weller",
+          "character": "Gus Booth"
+        },
+        {
+          "name": "Matt Groove",
+          "character": "Eddie Verdusco"
+        },
+        {
+          "name": "JB Tadena",
+          "character": "Fernando Verdusco"
+        }
+      ],
+      "trailer": "WQQUOwOJ4z8",
+      "watch": {
+        "link": "https://www.themoviedb.org/movie/1457866-the-further-mis-adventures-of-cliff-booth/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/w92/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
+          }
+        ],
+        "rent": [],
+        "buy": []
+      }
+    },
+    "fetchedAt": "2026-12-30T11:55:09.330Z"
+  },
   "the gallerist|cathy yan 2026": {
     "value": {
       "tmdbId": 1379537,
@@ -43125,6 +43818,140 @@
       "watch": null
     },
     "fetchedAt": "2026-10-30T08:47:26.673Z"
+  },
+  "top gun maverick|": {
+    "value": {
+      "tmdbId": 361743,
+      "title": "Top Gun: Maverick",
+      "overview": "Dopo più di trent’anni di servizio nella Marina, il capitano Pete “Maverick” Mitchell si ritrova a essere quello che sognava, un pilota collaudatore che può spingersi oltre ogni limite, schivando l’avanzamento di carriera che metterebbe un freno alla sua libertà. Quando viene richiamato a addestrare i migliori allievi Top Gun per una missione di altissima specializzazione, Maverick incontra il tenente Bradley Bradshaw, nome in codice “Rooster”, figlio del compianto “Goose”. Alle prese con un futuro incerto e con i fantasmi del passato, Maverick deve confrontarsi con le sue paure più profonde, fino alla missione che richiederà il sacrificio ultimo di quelli che sceglieranno di parteciparvi.",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": null,
+      "genres": [
+        "Azione",
+        "Dramma"
+      ],
+      "runtime": 131,
+      "released": "2022-05-25",
+      "vote": 8.1,
+      "votes": 12144,
+      "poster": "https://image.tmdb.org/t/p/w500/ygjXVgEALlUA5U8Ov5DhSJqJjUe.jpg",
+      "directors": [
+        {
+          "id": 86270,
+          "name": "Joseph Kosinski"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Tom Cruise",
+          "character": "Capt. Pete 'Maverick' Mitchell"
+        },
+        {
+          "name": "Miles Teller",
+          "character": "Lt. Bradley 'Rooster' Bradshaw"
+        },
+        {
+          "name": "Jennifer Connelly",
+          "character": "Penny Benjamin"
+        },
+        {
+          "name": "Bashir Salahuddin",
+          "character": "Wo-1. Bernie 'Hondo' Coleman"
+        },
+        {
+          "name": "Jon Hamm",
+          "character": "Adm. Beau 'Cyclone' Simpson"
+        },
+        {
+          "name": "Charles Parnell",
+          "character": "Adm. Solomon 'Warlock' Bates"
+        },
+        {
+          "name": "Monica Barbaro",
+          "character": "Lt. Natasha 'Phoenix' Trace"
+        },
+        {
+          "name": "Lewis Pullman",
+          "character": "Lt. Robert 'Bob' Floyd"
+        }
+      ],
+      "trailer": "95j_EVjYI_M",
+      "watch": {
+        "link": "https://www.themoviedb.org/movie/361743-top-gun-maverick/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/w92/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
+          },
+          {
+            "name": "Paramount Plus",
+            "logo": "https://image.tmdb.org/t/p/w92/vwr41qF1boRccLUnglH9c5tO12R.png"
+          },
+          {
+            "name": "Timvision",
+            "logo": "https://image.tmdb.org/t/p/w92/pMJUOa4EsdXjcVhwiWrMpEJDOxw.png"
+          },
+          {
+            "name": "Infinity Selection Amazon Channel",
+            "logo": "https://image.tmdb.org/t/p/w92/3xjn6oBgdhdG5ZzGxBRIbW3YtDn.png"
+          },
+          {
+            "name": "Paramount+ Amazon Channel",
+            "logo": "https://image.tmdb.org/t/p/w92/lWi7AEUEPDkLKcUatGUPRGCZlv3.png"
+          }
+        ],
+        "rent": [
+          {
+            "name": "Apple TV Store",
+            "logo": "https://image.tmdb.org/t/p/w92/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
+          },
+          {
+            "name": "JustWatch TV Store",
+            "logo": "https://image.tmdb.org/t/p/w92/yaG1B5qWFg0ieYuX7MJIpOLnWjq.png"
+          },
+          {
+            "name": "Timvision",
+            "logo": "https://image.tmdb.org/t/p/w92/pMJUOa4EsdXjcVhwiWrMpEJDOxw.png"
+          },
+          {
+            "name": "Rakuten TV",
+            "logo": "https://image.tmdb.org/t/p/w92/t0q9c8oABop8dkiTlDUI75hEsVq.png"
+          },
+          {
+            "name": "Amazon Video",
+            "logo": "https://image.tmdb.org/t/p/w92/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
+          },
+          {
+            "name": "CHILI",
+            "logo": "https://image.tmdb.org/t/p/w92/6UojVKgTejHk2lw6lzG5KYLaIKD.png"
+          }
+        ],
+        "buy": [
+          {
+            "name": "Apple TV Store",
+            "logo": "https://image.tmdb.org/t/p/w92/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
+          },
+          {
+            "name": "Timvision",
+            "logo": "https://image.tmdb.org/t/p/w92/pMJUOa4EsdXjcVhwiWrMpEJDOxw.png"
+          },
+          {
+            "name": "Rakuten TV",
+            "logo": "https://image.tmdb.org/t/p/w92/t0q9c8oABop8dkiTlDUI75hEsVq.png"
+          },
+          {
+            "name": "Amazon Video",
+            "logo": "https://image.tmdb.org/t/p/w92/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
+          },
+          {
+            "name": "CHILI",
+            "logo": "https://image.tmdb.org/t/p/w92/6UojVKgTejHk2lw6lzG5KYLaIKD.png"
+          }
+        ]
+      }
+    },
+    "fetchedAt": "2026-12-30T11:55:09.566Z"
   },
   "top gun maverick|joseph kosinski 2022": {
     "value": {
@@ -46935,6 +47762,67 @@
       }
     },
     "fetchedAt": "2026-11-11T05:20:30.380Z"
+  },
+  "werwulf|robert eggers 2027": {
+    "value": {
+      "tmdbId": 1421903,
+      "title": "Werwulf",
+      "overview": "Nella Gran Bretagna medievale, una creatura misteriosa si aggira per la campagna nebbiosa, trasformando il folklore locale in una realtà terrificante mentre gli abitanti del villaggio affrontano un'antica minaccia soprannaturale.",
+      "overviewLang": "it",
+      "tagline": "Colui che degli uomini si nutre.",
+      "originalTitle": null,
+      "genres": [
+        "Horror"
+      ],
+      "runtime": 120,
+      "released": "2027-01-01",
+      "vote": 7.7,
+      "votes": 52,
+      "poster": "https://image.tmdb.org/t/p/w500/u7qY5rIgQ3tsrD2MLksgbiqs4Ym.jpg",
+      "directors": [
+        {
+          "id": 138781,
+          "name": "Robert Eggers"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Aaron Taylor-Johnson",
+          "character": "Man"
+        },
+        {
+          "name": "Willem Dafoe",
+          "character": "Old Hunter"
+        },
+        {
+          "name": "Lily-Rose Depp",
+          "character": "Woman"
+        },
+        {
+          "name": "Vidal Arzoni",
+          "character": "Young Man"
+        },
+        {
+          "name": "Ralph Ineson",
+          "character": "Tall Hunter"
+        },
+        {
+          "name": "Ned Dennehy",
+          "character": "Cave-Dwelling Friar"
+        },
+        {
+          "name": "Jack Morris",
+          "character": "Young Hunter"
+        },
+        {
+          "name": "Bodhi Rae Breathnach",
+          "character": "Girl"
+        }
+      ],
+      "trailer": "fjmWhgB4ZFk",
+      "watch": null
+    },
+    "fetchedAt": "2026-12-30T11:55:08.392Z"
   },
   "west side story|jerome robbins": {
     "value": {

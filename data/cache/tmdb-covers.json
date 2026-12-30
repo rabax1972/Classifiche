@@ -202,6 +202,13 @@
     },
     "fetchedAt": "2026-10-12T07:25:10.291Z"
   },
+  "movie:dune": {
+    "value": {
+      "cover": "https://image.tmdb.org/t/p/w185/zolKD2yscZd86GviNa6pBPc6N9o.jpg",
+      "url": "https://www.themoviedb.org/movie/438631"
+    },
+    "fetchedAt": "2026-12-30T11:54:08.508Z"
+  },
   "movie:edge of tomorrow": {
     "value": {
       "cover": "https://image.tmdb.org/t/p/w185/AbzpU4ookiyWFmiq1bTZwjNl7Y1.jpg",
@@ -475,6 +482,13 @@
     },
     "fetchedAt": "2026-10-12T07:25:08.627Z"
   },
+  "movie:ray gunn": {
+    "value": {
+      "cover": "https://image.tmdb.org/t/p/w185/ykRu6dOIVxJSfKqsHOG0ongVedI.jpg",
+      "url": "https://www.themoviedb.org/movie/940009"
+    },
+    "fetchedAt": "2026-12-30T11:54:08.310Z"
+  },
   "movie:return to christmas creek": {
     "value": {
       "cover": "https://image.tmdb.org/t/p/w185/gCdjZCWM9x9vAbtkvZiIIYL7tOB.jpg",
@@ -551,6 +565,13 @@
       "url": "https://www.themoviedb.org/movie/1186563"
     },
     "fetchedAt": "2026-12-16T00:23:22.443Z"
+  },
+  "movie:the further mis adventures of cliff booth": {
+    "value": {
+      "cover": "https://image.tmdb.org/t/p/w185/fyVW1LKytl3xWo9T6sz6fXZKC9K.jpg",
+      "url": "https://www.themoviedb.org/movie/1457866"
+    },
+    "fetchedAt": "2026-12-30T11:54:08.220Z"
   },
   "movie:the good lawyer": {
     "value": {
@@ -642,6 +663,13 @@
       "url": "https://www.themoviedb.org/movie/1487317"
     },
     "fetchedAt": "2026-11-04T05:13:52.427Z"
+  },
+  "movie:top gun maverick": {
+    "value": {
+      "cover": "https://image.tmdb.org/t/p/w185/ygjXVgEALlUA5U8Ov5DhSJqJjUe.jpg",
+      "url": "https://www.themoviedb.org/movie/361743"
+    },
+    "fetchedAt": "2026-12-30T11:54:08.420Z"
   },
   "movie:tower heist": {
     "value": {
@@ -845,6 +873,13 @@
       "url": "https://www.themoviedb.org/tv/258165"
     },
     "fetchedAt": "2026-10-12T07:25:14.637Z"
+  },
+  "tv:emily in paris": {
+    "value": {
+      "cover": "https://image.tmdb.org/t/p/w185/wPfMtuCyACsDMMSw4YACpmVWhC0.jpg",
+      "url": "https://www.themoviedb.org/tv/82596"
+    },
+    "fetchedAt": "2026-12-30T11:54:08.612Z"
   },
   "tv:fauda": {
     "value": {
@@ -1055,6 +1090,13 @@
       "url": "https://www.themoviedb.org/tv/71789"
     },
     "fetchedAt": "2026-10-12T07:25:12.249Z"
+  },
+  "tv:six kings slam": {
+    "value": {
+      "cover": "https://image.tmdb.org/t/p/w185/fv4ukkn6AxNfceNSoKexBw4b6xc.jpg",
+      "url": "https://www.themoviedb.org/tv/303214"
+    },
+    "fetchedAt": "2026-12-30T11:54:08.710Z"
   },
   "tv:taken natalee holloway": {
     "value": {

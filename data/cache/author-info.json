@@ -633,6 +633,20 @@
     },
     "fetchedAt": "2026-10-17T09:03:31.748Z"
   },
+  "alexandrea weis": {
+    "value": {
+      "wiki": {
+        "lang": "en",
+        "title": "Alexandrea Weis",
+        "url": "https://en.wikipedia.org/wiki/Alexandrea_Weis",
+        "extract": "Alexandrea Weis (born in New Orleans) is an American novelist.\n\nShe was educated as a nurse. She has written a number of novels about New Orleans.\n\nHer unique style and ability to exquisitely define characters, makes her one of a growing number of popular writers from the region. She uses her experiences with the people and culture of the area to bring a new approach to New Orleans fiction. She has received national recognition and won several writing awards for her work.\n\nShe is married; they live in New Orleans."
+      },
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/alexandrea-weis/481789071",
+      "died": null
+    },
+    "fetchedAt": "2026-12-30T11:55:07.571Z"
+  },
   "ali hazelwood": {
     "value": {
       "wiki": {
@@ -1693,6 +1707,15 @@
       "died": null
     },
     "fetchedAt": "2026-10-31T04:56:24.181Z"
+  },
+  "belle aurora": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/belle-aurora/636928873",
+      "died": null
+    },
+    "fetchedAt": "2026-12-30T11:55:07.571Z"
   },
   "benedict brown": {
     "value": {
@@ -4413,6 +4436,26 @@
     },
     "fetchedAt": "2026-12-23T11:29:46.806Z"
   },
+  "fred uhlman": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Fred Uhlman",
+        "url": "https://it.wikipedia.org/wiki/Fred_Uhlman",
+        "extract": "Fred Uhlman, noto anche come Manfred Uhlmann (Stoccarda, 19 gennaio 1901 – Londra, 11 aprile 1985), è stato uno scrittore e avvocato tedesco naturalizzato britannico."
+      },
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Kurt_Schwitters_Fred_Uhlman_1940.jpg/500px-Kurt_Schwitters_Fred_Uhlman_1940.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Kurt_Schwitters_Fred_Uhlman_1940.jpg",
+        "author": "Kurt Schwitters",
+        "license": "Public domain",
+        "licenseUrl": null
+      },
+      "appleUrl": "https://books.apple.com/it/artist/fred-uhlman/359552671",
+      "died": 1985
+    },
+    "fetchedAt": "2026-12-30T11:55:07.571Z"
+  },
   "freida mcfadden": {
     "value": {
       "wiki": {
@@ -4456,6 +4499,26 @@
     },
     "fetchedAt": "2026-10-20T04:53:34.429Z"
   },
+  "friedrich nietzsche": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Friedrich Nietzsche",
+        "url": "https://it.wikipedia.org/wiki/Friedrich_Nietzsche",
+        "extract": "Friedrich Wilhelm Nietzsche (AFI: [ˈfʁiːtʁɪç ˈniːt͡ʃə]; Röcken, 15 ottobre 1844 – Weimar, 25 agosto 1900) è stato un filosofo, filologo e scrittore tedesco.\n\nPensatore originale e innovativo, la sua produzione filosofica ha influenzato il mondo culturale occidentale dal ventesimo secolo in poi: la sua filosofia rappresenta un punto di rottura nei confronti del passato e una conseguente apertura a nuovi temi, marcata in modo particolare anche da una conversione stilistica a favore dell'utilizzo degli aforismi. Tale pratica, legata a stati di salute sempre più debilitanti, si evidenzia soprattutto in una fase produttiva indipendente, priva delle influenze che invece avevano caratterizzato La nascita della tragedia."
+      },
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Nietzsche1882.jpg/500px-Nietzsche1882.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Nietzsche1882.jpg",
+        "author": "Gustav-Adolf Schultze (d. 1897)",
+        "license": "Public domain",
+        "licenseUrl": null
+      },
+      "appleUrl": "https://books.apple.com/it/artist/friedrich-nietzsche/31470939",
+      "died": 1900
+    },
+    "fetchedAt": "2026-12-30T11:55:07.571Z"
+  },
   "gabriel garcia marquez": {
     "value": {
       "wiki": {
@@ -4484,6 +4547,15 @@
       "died": null
     },
     "fetchedAt": "2026-11-20T12:56:22.767Z"
+  },
+  "gabriele proglio": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/gabriele-proglio/1156362195",
+      "died": null
+    },
+    "fetchedAt": "2026-12-30T11:55:07.571Z"
   },
   "gabriella genisi": {
     "value": {
@@ -7042,6 +7114,15 @@
     },
     "fetchedAt": "2026-10-18T04:45:57.229Z"
   },
+  "leigh rivers": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/leigh-rivers/1728741102",
+      "died": null
+    },
+    "fetchedAt": "2026-12-30T11:55:07.571Z"
+  },
   "lela may wight": {
     "value": {
       "wiki": null,
@@ -8797,6 +8878,15 @@
     },
     "fetchedAt": "2026-12-07T15:24:15.667Z"
   },
+  "miss black": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/miss-black/676467099",
+      "died": null
+    },
+    "fetchedAt": "2026-12-30T11:55:07.571Z"
+  },
   "mokumokuren": {
     "value": {
       "wiki": null,
@@ -9432,6 +9522,26 @@
       "died": null
     },
     "fetchedAt": "2026-10-22T04:45:41.954Z"
+  },
+  "patrick radden keefe": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Patrick Radden Keefe",
+        "url": "https://it.wikipedia.org/wiki/Patrick_Radden_Keefe",
+        "extract": "Patrick Radden Keefe (Dorchester, 1976) è uno scrittore e giornalista statunitense."
+      },
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Patrick_Radden_Keefe.jpg/500px-Patrick_Radden_Keefe.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Patrick_Radden_Keefe.jpg",
+        "author": "New America",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      },
+      "appleUrl": "https://books.apple.com/it/artist/patrick-radden-keefe/46650349",
+      "died": null
+    },
+    "fetchedAt": "2026-12-30T11:55:07.571Z"
   },
   "paul claudel": {
     "value": {
@@ -10474,6 +10584,15 @@
     },
     "fetchedAt": "2026-11-14T08:01:31.146Z"
   },
+  "ruth kvarnstrom jones": {
+    "value": {
+      "wiki": null,
+      "photo": null,
+      "appleUrl": "https://books.apple.com/it/artist/ruth-kvarnstr%C3%B6m-jones/1648890924",
+      "died": null
+    },
+    "fetchedAt": "2026-12-30T11:55:07.571Z"
+  },
   "ryan cahill": {
     "value": {
       "wiki": null,
@@ -11066,6 +11185,26 @@
       "died": 1942
     },
     "fetchedAt": "2026-10-17T09:03:31.749Z"
+  },
+  "stefania auci": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Stefania Auci",
+        "url": "https://it.wikipedia.org/wiki/Stefania_Auci",
+        "extract": "Stefania Auci (Trapani, 21 novembre 1974) è una scrittrice italiana."
+      },
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Stefania_Auci_%282022%29.jpg/500px-Stefania_Auci_%282022%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Stefania_Auci_(2022).jpg",
+        "author": "Jindřich Nosek (NoJin)",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "appleUrl": "https://books.apple.com/it/artist/stefania-auci/529792703",
+      "died": null
+    },
+    "fetchedAt": "2026-12-30T11:55:07.571Z"
   },
   "stefania s": {
     "value": {

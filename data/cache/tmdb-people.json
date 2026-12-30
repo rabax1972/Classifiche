@@ -143,6 +143,10 @@
     "value": "Anton Corbijn",
     "fetchedAt": "2026-11-17T13:29:32.822Z"
   },
+  "movie:1084728": {
+    "value": "Alexandre Heboyan",
+    "fetchedAt": "2026-12-30T11:53:50.950Z"
+  },
   "movie:1086037": {
     "value": "Jonathan Kent",
     "fetchedAt": "2026-12-06T13:31:19.442Z"
@@ -1155,6 +1159,10 @@
     "value": "Robert Eggers",
     "fetchedAt": "2026-11-24T14:56:06.901Z"
   },
+  "movie:1421967": {
+    "value": "Jean-Pierre Jeunet",
+    "fetchedAt": "2026-12-30T11:53:51.052Z"
+  },
   "movie:1422": {
     "value": "Martin Scorsese",
     "fetchedAt": "2026-10-18T17:54:28.998Z"
@@ -1211,6 +1219,10 @@
     "value": "Will Gluck",
     "fetchedAt": "2026-10-12T07:24:53.855Z"
   },
+  "movie:1433568": {
+    "value": "廖士涵",
+    "fetchedAt": "2026-12-30T11:53:52.546Z"
+  },
   "movie:1433583": {
     "value": "Padraic McKinley",
     "fetchedAt": "2026-10-21T04:46:16.810Z"
@@ -1230,6 +1242,10 @@
   "movie:1437696": {
     "value": "Paweł Pawlikowski",
     "fetchedAt": "2026-10-14T04:45:57.623Z"
+  },
+  "movie:1437981": {
+    "value": "Lukas Dhont",
+    "fetchedAt": "2026-12-30T11:53:50.860Z"
   },
   "movie:1438963": {
     "value": "Joe Juanne Piras",
@@ -2511,6 +2527,10 @@
     "value": "Francesca Zen",
     "fetchedAt": "2026-10-23T04:45:47.230Z"
   },
+  "movie:1793631": {
+    "value": "Gennaro Nunziante",
+    "fetchedAt": "2026-12-30T11:53:51.148Z"
+  },
   "movie:1794569": {
     "value": null,
     "fetchedAt": "2026-11-07T05:03:33.318Z"
@@ -2703,6 +2723,14 @@
     "value": "Garth Jennings",
     "fetchedAt": "2026-12-10T19:42:48.276Z"
   },
+  "movie:1868553": {
+    "value": "Mathias Barnabé, Inès Dolivet",
+    "fetchedAt": "2026-12-30T11:53:51.252Z"
+  },
+  "movie:1869792": {
+    "value": "Agostino Di Cio",
+    "fetchedAt": "2026-12-30T11:53:51.357Z"
+  },
   "movie:1870711": {
     "value": null,
     "fetchedAt": "2026-12-10T19:42:48.570Z"
@@ -2710,6 +2738,10 @@
   "movie:1876373": {
     "value": null,
     "fetchedAt": "2026-12-13T19:07:44.913Z"
+  },
+  "movie:1882441": {
+    "value": "Gennaro Nunziante",
+    "fetchedAt": "2026-12-30T11:53:51.450Z"
   },
   "movie:1884240": {
     "value": "Michael Su",
@@ -3839,6 +3871,10 @@
     "value": "Taylor Sheridan",
     "fetchedAt": "2026-10-12T07:24:47.304Z"
   },
+  "tv:114461": {
+    "value": "Dave Filoni",
+    "fetchedAt": "2026-12-30T11:53:53.284Z"
+  },
   "tv:117061": {
     "value": null,
     "fetchedAt": "2026-10-29T04:57:38.893Z"
@@ -4603,6 +4639,10 @@
     "value": "Dick Wolf",
     "fetchedAt": "2026-10-12T07:24:44.347Z"
   },
+  "tv:273866": {
+    "value": "Janice Hadlow",
+    "fetchedAt": "2026-12-30T11:53:53.424Z"
+  },
   "tv:274660": {
     "value": null,
     "fetchedAt": "2026-11-25T14:27:37.061Z"
@@ -5311,6 +5351,10 @@
     "value": null,
     "fetchedAt": "2026-10-14T04:46:01.484Z"
   },
+  "tv:317311": {
+    "value": null,
+    "fetchedAt": "2026-12-30T11:53:53.181Z"
+  },
   "tv:317326": {
     "value": null,
     "fetchedAt": "2026-12-10T19:42:49.373Z"
@@ -5407,9 +5451,17 @@
     "value": "Gail Lerner, Jamie Lee Curtis",
     "fetchedAt": "2026-10-26T04:48:35.507Z"
   },
+  "tv:322407": {
+    "value": null,
+    "fetchedAt": "2026-12-30T11:53:52.983Z"
+  },
   "tv:323937": {
     "value": null,
     "fetchedAt": "2026-12-24T08:18:55.065Z"
+  },
+  "tv:324290": {
+    "value": null,
+    "fetchedAt": "2026-12-30T11:53:53.082Z"
   },
   "tv:324502": {
     "value": null,
