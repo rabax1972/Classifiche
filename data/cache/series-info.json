@@ -16362,6 +16362,127 @@
     },
     "fetchedAt": "2026-10-18T14:25:23.409Z"
   },
+  "monogatari|2009": {
+    "value": {
+      "tmdbId": 46195,
+      "title": "Monogatari",
+      "overview": "Sebbene ci siano ancora tracce del breve periodo in cui divenne un vampiro, lo studente del terzo anno delle superiori Koyomi Araragi è di nuovo umano. Si imbatte in altri con i loro problemi soprannaturali e scopre di poter entrare in empatia. Koyomi viene coinvolto nelle loro vite, cercando di aiutarli e di tanto in tanto chiedendo consiglio a Meme Oshino, il senzatetto che lo ha aiutato a diventare di nuovo umano.",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": "化物語",
+      "genres": [
+        "Animazione",
+        "Commedia",
+        "Dramma",
+        "Mistero"
+      ],
+      "episodeRuntime": 24,
+      "firstAired": "2009-07-03",
+      "lastAired": "2024-10-19",
+      "status": "Returning Series",
+      "seasons": 5,
+      "episodes": 73,
+      "seasonList": [
+        {
+          "n": 1,
+          "name": "Bakemonogatari",
+          "date": "2009-07-03",
+          "episodes": 12
+        },
+        {
+          "n": 2,
+          "name": "Stagione 2",
+          "date": "2012-01-08",
+          "episodes": 11
+        },
+        {
+          "n": 3,
+          "name": "Stagione 3",
+          "date": "2013-07-07",
+          "episodes": 23
+        },
+        {
+          "n": 4,
+          "name": "Stagione 4",
+          "date": "2015-10-04",
+          "episodes": 12
+        },
+        {
+          "n": 5,
+          "name": "Stagione 5",
+          "date": "2024-07-06",
+          "episodes": 15
+        },
+        {
+          "n": 0,
+          "name": "Speciali",
+          "date": "2009-08-07",
+          "episodes": 49
+        }
+      ],
+      "nextEpisode": {
+        "date": "2026-12-31",
+        "season": 5,
+        "episode": 15
+      },
+      "networks": [
+        "BS11",
+        "Gunma TV",
+        "TOKYO MX"
+      ],
+      "vote": 8.1,
+      "votes": 545,
+      "poster": "https://image.tmdb.org/t/p/w500/f7rhm0NuroxwC8OTVgmNJlsoc4W.jpg",
+      "creators": [],
+      "cast": [
+        {
+          "name": "Hiroshi Kamiya",
+          "character": "Koyomi Araragi (voice)"
+        },
+        {
+          "name": "Chiwa Saitō",
+          "character": "Hitagi Senjougahara (voice)"
+        },
+        {
+          "name": "Maaya Sakamoto",
+          "character": "Shinobu Oshino / Kiss-shot Acerola-orion Heart-under-blade (voice)"
+        },
+        {
+          "name": "Shin-ichiro Miki",
+          "character": "Deishuu Kaiki (voice)"
+        },
+        {
+          "name": "Fumihiko Tachiki",
+          "character": "Senjougahara's Father (voice)"
+        },
+        {
+          "name": "Satsuki Yukino",
+          "character": "Izuko Gaen (voice)"
+        },
+        {
+          "name": "白石涼子",
+          "character": "Yozuru Kagenui (voice)"
+        },
+        {
+          "name": "Takahiro Sakurai",
+          "character": "Meme Oshino (voice)"
+        }
+      ],
+      "trailer": "PugZi9QKL64",
+      "watch": {
+        "link": "https://www.themoviedb.org/tv/46195-hua-wu-yu/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Crunchyroll",
+            "logo": "https://image.tmdb.org/t/p/w92/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
+          }
+        ],
+        "rent": [],
+        "buy": []
+      }
+    },
+    "fetchedAt": "2026-12-31T12:21:04.391Z"
+  },
   "monster the lizzie borden story|stagione 1": {
     "value": {
       "tmdbId": 299939,

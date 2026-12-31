@@ -45,6 +45,53 @@
     },
     "fetchedAt": "2026-12-28T13:08:54.270Z"
   },
+  "podcast:acquario": {
+    "value": {
+      "appleUrl": "https://podcasts.apple.com/it/podcast/acquario-podcast/id6788684551",
+      "genres": [
+        "Notizie: approfondimenti",
+        "News"
+      ],
+      "episodes": 27,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/50/d0/16/50d01698-1588-e49f-b1a9-250f5aa6f303/mza_16428312913573260778.jpg/600x600bb.jpg",
+      "feedUrl": "https://anchor.fm/s/113340e90/podcast/rss",
+      "description": "Ogni settimana, Isidoro e Fortunato si scambiano pareri su tutto quello che succede nel mondo. Una conversazione tra due amici aperti al confronto, pronti ad andare a fondo delle questioni più importanti, senza tralasciare notizie e particolari che spesso possono sfuggire.\nTutti i giovedì, in videochiamata, per capire cosa fluttua nel grande acquario. Dietro al vetro ti senti più osservatore o osservato?",
+      "website": "https://podcasters.spotify.com/pod/show/acquario-podcast",
+      "latest": [
+        {
+          "title": "Cosa resterà del 2026, parole dell'anno, Punch e buoni propositi: Buon anno nell'Acquario | Ep. 26",
+          "date": "2026-12-31",
+          "seconds": 1597,
+          "url": "https://podcasters.spotify.com/pod/show/acquario-podcast/episodes/Cosa-rester-del-2026--parole-dellanno--Punch-e-buoni-propositi-Buon-anno-nellAcquario--Ep--26-e3ve21i"
+        },
+        {
+          "title": "Natale, tombola, regali e nuove fonti sulla nascita di Gesù: Buone feste nell'Acquario | Ep. 25",
+          "date": "2026-12-24",
+          "seconds": 1358,
+          "url": "https://podcasters.spotify.com/pod/show/acquario-podcast/episodes/Natale--tombola--regali-e-nuove-fonti-sulla-nascita-di-Ges-Buone-feste-nellAcquario--Ep--25-e3utkrt"
+        },
+        {
+          "title": "Cosa migliora la vita in città, il trend delle cartoline e regali disattesi: Classificati nell'Acquario | Ep. 24",
+          "date": "2026-12-17",
+          "seconds": 1550,
+          "url": "https://podcasters.spotify.com/pod/show/acquario-podcast/episodes/Cosa-migliora-la-vita-in-citt--il-trend-delle-cartoline-e-regali-disattesi-Classificati-nellAcquario--Ep--24-e3uchtf"
+        },
+        {
+          "title": "Thomas Ceccon, società della performance e albero di Natale a scuola: Indaffarati nell'Acquario | Ep. 23",
+          "date": "2026-12-10",
+          "seconds": 1667,
+          "url": "https://podcasters.spotify.com/pod/show/acquario-podcast/episodes/Thomas-Ceccon--societ-della-performance-e-albero-di-Natale-a-scuola-Indaffarati-nellAcquario--Ep--23-e3ttj78"
+        },
+        {
+          "title": "Infezioni sessualmente trasmissibili, il funerale del cane Yago e una strana richiesta finale: Consapevoli nell'Acquario | Ep. 22",
+          "date": "2026-12-03",
+          "seconds": 1561,
+          "url": "https://podcasters.spotify.com/pod/show/acquario-podcast/episodes/Infezioni-sessualmente-trasmissibili--il-funerale-del-cane-Yago-e-una-strana-richiesta-finale-Consapevoli-nellAcquario--Ep--22-e3tduhb"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-31T12:21:17.090Z"
+  },
   "podcast:actually": {
     "value": {
       "appleUrl": "https://podcasts.apple.com/it/podcast/actually/id1516817035",
@@ -435,6 +482,52 @@
     },
     "fetchedAt": "2026-12-28T13:09:06.241Z"
   },
+  "podcast:casa pagani": {
+    "value": {
+      "appleUrl": "https://podcasts.apple.com/it/podcast/casa-pagani/id1896766956",
+      "genres": [
+        "Cultura e società"
+      ],
+      "episodes": 17,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/29/a6/d7/29a6d705-4be2-4568-cb71-2977caf01af4/mza_7603530582761856737.png/600x600bb.jpg",
+      "feedUrl": "https://feeds.megaphone.fm/CSRL9835718355",
+      "description": "Bentornati a Casa Pagani!\nNel salotto di Ludovica tornano nuovi ospiti, nuove rubriche e tanto divertimento.\nTra aneddoti, domande e confidenze Casa Pagani apre le porte a personaggi che raccontano il loro lato più autentico.\nUna produzione Corax.",
+      "website": null,
+      "latest": [
+        {
+          "title": "Sespo e Emma Galeotti a Casa Pagani",
+          "date": "2026-12-17",
+          "seconds": 4398,
+          "url": null
+        },
+        {
+          "title": "Mr. Marra e Il Musazzi a Casa Pagani",
+          "date": "2026-12-10",
+          "seconds": 4082,
+          "url": null
+        },
+        {
+          "title": "Bentornati a Casa Pagani!",
+          "date": "2026-12-03",
+          "seconds": 101,
+          "url": null
+        },
+        {
+          "title": "EP.5 | Il giorno più bello della nostra vita | Casa Pagani - Speciale Matrimonio",
+          "date": "2026-07-09",
+          "seconds": 1853,
+          "url": null
+        },
+        {
+          "title": "Ce l’abbiamo fatta! - Episodio Speciale | Il trailer",
+          "date": "2026-07-06",
+          "seconds": 90,
+          "url": null
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-31T12:21:35.170Z"
+  },
   "podcast:casa perfetta": {
     "value": {
       "appleUrl": "https://podcasts.apple.com/it/podcast/casa-perfetta/id1786398287",
@@ -669,6 +762,55 @@
     },
     "fetchedAt": "2026-12-27T11:11:12.630Z"
   },
+  "podcast:che segno che fa": {
+    "value": {
+      "appleUrl": "https://podcasts.apple.com/it/podcast/che-segno-che-fa/id1896796682",
+      "genres": [
+        "Relazioni interpersonali",
+        "Cultura e società",
+        "News",
+        "News dal mondo dello spettacolo"
+      ],
+      "episodes": 37,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/1c/4a/fb/1c4afb75-1bf8-2f06-9338-d197593a875c/mza_10709889852446052394.jpeg/600x600bb.jpg",
+      "feedUrl": "https://feeds.megaphone.fm/chesegnochefa",
+      "description": "Un telegiornale astrologico settimanale con Irene Lumpa Rossi e Claudia Elda Gurzì che racconta l’attualità attraverso i movimenti degli astri.\nPolitica, cronaca, gossip, potere, amori pubblici e scivoloni vengono analizzati con ironia e lucidità.\nLe puntate seguono una scaletta di fatti e avvenimenti, non il classico schema per segno, ma ogni analisi coinvolge tutti i 12 segni e i loro destini individuali.\nInformativo, irriverente, sorprendentemente serio\nFuori ogni Domenica!\nQuesto podcast fa parte dell'universo di VOIS. Per scoprire di più, segui @vois.fm su Instagram o visita il sito https://vois.fm/\ninfo&collab: chesegnochefa@gmail.com\nSeguici su i nostri social: https://linktr.ee/chesegnochefapodcast",
+      "website": null,
+      "latest": [
+        {
+          "title": "OROSCOPO 2027: COSA CI ASPETTA? UN ANNO CHE CHIEDE CORAGGIO, SEGNO PER SEGNO - EP.37",
+          "date": "2026-12-20",
+          "seconds": 6243,
+          "url": null
+        },
+        {
+          "title": "OROSCOPO 6-13 DICEMBRE: LUNA NUOVA IN SAGITTARIO E URANO SEMPRE TRA LE PALLE - EP.36",
+          "date": "2026-12-06",
+          "seconds": 5200,
+          "url": null
+        },
+        {
+          "title": "OROSCOPO DI INIZIO DICEMBRE: MARTE IN VERGINE E VENERE IN SCORPIONE 🔮 EP.35",
+          "date": "2026-11-30",
+          "seconds": 6318,
+          "url": null
+        },
+        {
+          "title": "OROSCOPO 22-29 NOVEMBRE, LUNA PIENA IN GEMELLI E URANO: COLPI DI SCENA PER TUTTI 🌕⚡EP.34",
+          "date": "2026-11-22",
+          "seconds": 5384,
+          "url": null
+        },
+        {
+          "title": "OROSCOPO RECAP 2026: SATURNO, ECLISSI, GIOVE E URANO… E CHE ARIA TIRA PER IL 2027 🪐 - EP.33",
+          "date": "2026-11-15",
+          "seconds": 5044,
+          "url": null
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-31T12:21:26.272Z"
+  },
   "podcast:chiedilo alla storia": {
     "value": {
       "appleUrl": "https://podcasts.apple.com/it/podcast/chiedilo-alla-storia-intesa-sanpaolo-on-air/id1688392438",
@@ -900,6 +1042,22 @@
       ]
     },
     "fetchedAt": "2026-12-29T12:34:32.423Z"
+  },
+  "podcast:criminal archives": {
+    "value": {
+      "appleUrl": "https://podcasts.apple.com/it/podcast/criminal-archives/id1641319873",
+      "genres": [
+        "True crime",
+        "News"
+      ],
+      "episodes": 245,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/bb/69/b1/bb69b138-32c2-1829-0787-4d30fa31ab1c/mza_10243242991331957743.jpg/600x600bb.jpg",
+      "feedUrl": "https://www.omnycontent.com/d/playlist/4dc4c11a-5a07-47d5-a5d5-b3b50010fd77/5151a779-2326-4fbf-9b4f-b3bc00edeb60/e3f96be8-faa6-4d64-bc81-b3bc00edeb74/podcast.rss",
+      "description": null,
+      "website": null,
+      "latest": []
+    },
+    "fetchedAt": "2026-12-31T12:21:29.247Z"
   },
   "podcast:de core": {
     "value": {
@@ -1528,12 +1686,18 @@
         "Sessualità",
         "Salute e benessere"
       ],
-      "episodes": 86,
+      "episodes": 87,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/f1/01/2c/f1012c29-a08c-6f75-b9ef-a1ba13e5807b/mza_9681645653323218393.jpg/600x600bb.jpg",
       "feedUrl": "https://anchor.fm/s/8702e1a8/podcast/rss",
       "description": "Un podcast di Est Radio e Livio Ricciardi.\nFACCIAMOLO è incentrato sulla divulgazione e il trattamento di tematiche legate a psicologia e sessuologia. L'intenzione principale è quella di sfatare tabù, analizzare aspetti psico-sociali e farsi un paio di risate.",
       "website": "https://www.estclothing.eu/pages/podcast?fbclid=PAZXh0bgNhZW0CMTEAAadwVnEDyIvAU1d5OTvth1DJA89Xme79c1ZegfCHw5e1UK_9Mn9LBg0r9r7LDQ_aem_65e2nHoiKeWuc9_wUs1MqA",
       "latest": [
+        {
+          "title": "FACCIAMOLO DIPENDENTE - Cos’è la dipendenza affettiva?",
+          "date": "2026-12-29",
+          "seconds": 1782,
+          "url": "https://podcasters.spotify.com/pod/show/estradiofacciamolo/episodes/FACCIAMOLO-DIPENDENTE---Cos-la-dipendenza-affettiva-e3v8n5n"
+        },
         {
           "title": "FACCIAMOLO SBAGLIATO - Insensibilità",
           "date": "2026-12-14",
@@ -1557,29 +1721,10 @@
           "date": "2026-11-23",
           "seconds": 1823,
           "url": "https://podcasters.spotify.com/pod/show/estradiofacciamolo/episodes/FACCIAMOLO-SBAGLIATO---Erez1one-e3sqnkv"
-        },
-        {
-          "title": "FACCIAMOLO // Ep. 65 PSICHEDELICI con Tommaso Barba",
-          "date": "2026-06-08",
-          "seconds": 3306,
-          "url": "https://podcasters.spotify.com/pod/show/estradiofacciamolo/episodes/FACCIAMOLO--Ep--65-PSICHEDELICI-con-Tommaso-Barba-e3kdtb9"
         }
       ]
     },
-    "fetchedAt": "2026-12-24T08:19:43.966Z"
-  },
-  "podcast:fantacycling": {
-    "value": {
-      "appleUrl": null,
-      "genres": [],
-      "episodes": null,
-      "cover": null,
-      "feedUrl": null,
-      "description": null,
-      "website": null,
-      "latest": []
-    },
-    "fetchedAt": "2026-12-24T11:29:24.888Z"
+    "fetchedAt": "2026-12-31T12:21:08.282Z"
   },
   "podcast:flashover la strage di crans montana": {
     "value": {
@@ -1973,7 +2118,7 @@
         }
       ]
     },
-    "fetchedAt": "2026-12-24T08:19:47.014Z"
+    "fetchedAt": "2026-12-31T12:21:14.267Z"
   },
   "podcast:il mondo": {
     "value": {
@@ -2578,52 +2723,6 @@
     },
     "fetchedAt": "2026-12-27T11:12:06.523Z"
   },
-  "podcast:melog": {
-    "value": {
-      "appleUrl": "https://podcasts.apple.com/it/podcast/melog/id290928166",
-      "genres": [
-        "News"
-      ],
-      "episodes": 32,
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/93/02/14/9302143e-51f4-c470-44c9-a0ecd2b57359/mza_15228182894998775603.jpg/600x600bb.jpg",
-      "feedUrl": "https://feeds.simplecast.com/x2vX50AK",
-      "description": "Il focus di questa nuova edizione di Melog è il dubbio: se quella che stiamo vivendo è l'epoca della post verità, delle idee urlate, delle certezze \"contro\", delle controverità alternative, dei verdetti inappellabili, è anche l'epoca della scomparsa del dubbio. Melog proverà a scardinare tutti i giorni i postulati più ferrei del \"flusso\" social-mediatico con le sue domande e le sue provocazioni che porremo ogni volta agli italiani in ascolto.",
-      "website": "https://melog.simplecast.com",
-      "latest": [
-        {
-          "title": "Natali da incubo",
-          "date": "2026-12-23",
-          "seconds": 2355,
-          "url": "https://melog.simplecast.com/episodes/puntata-del-23-12-2026-S_qqmWJN"
-        },
-        {
-          "title": "Animalisti contro i botti di Capodanno",
-          "date": "2026-12-22",
-          "seconds": 2309,
-          "url": "https://melog.simplecast.com/episodes/puntata-del-22-12-2026-NiU0Vb7K"
-        },
-        {
-          "title": "L'Italia golpista",
-          "date": "2026-12-21",
-          "seconds": 2349,
-          "url": "https://melog.simplecast.com/episodes/puntata-del-21-12-2026-3ZFrSDff"
-        },
-        {
-          "title": "I favolosi anni '80: per chi?",
-          "date": "2026-12-18",
-          "seconds": 2168,
-          "url": "https://melog.simplecast.com/episodes/puntata-del-18-12-2026-7BmQdK24"
-        },
-        {
-          "title": "La fine del \"debito coniugale\"",
-          "date": "2026-12-17",
-          "seconds": 2317,
-          "url": "https://melog.simplecast.com/episodes/puntata-del-17-12-2026-rR82YpuW"
-        }
-      ]
-    },
-    "fetchedAt": "2026-12-24T08:19:49.738Z"
-  },
   "podcast:miti da sfatare": {
     "value": {
       "appleUrl": "https://podcasts.apple.com/it/podcast/miti-da-sfatare/id1711012571",
@@ -2761,68 +2860,6 @@
       ]
     },
     "fetchedAt": "2026-12-29T12:34:35.547Z"
-  },
-  "podcast:nessun luogo e lontano": {
-    "value": {
-      "appleUrl": "https://podcasts.apple.com/it/podcast/nessun-luogo-%C3%A8-lontano/id673961966",
-      "genres": [
-        "News"
-      ],
-      "episodes": 35,
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/5e/64/63/5e6463e6-27b5-e35a-cfa9-db7d32283059/mza_5692829752186862966.jpg/600x600bb.jpg",
-      "feedUrl": "https://feeds.simplecast.com/jpdGB8Qk",
-      "description": "Storie, notizie, analisi, per raccontare ogni giorno tutto ciò che accade fuori dai confini italiani. Fatti apparentemente lontani che ci riguardano sempre di più, quotidianamente. Dopo un anno di reportage, Giampaolo Musumeci posa lo zaino, accende il microfono e accoglie reporter, fotografi, analisti, i più autorevoli a livello internazionale.",
-      "website": "https://nessun-luogo-e-lontano.simplecast.com",
-      "latest": [
-        {
-          "title": "Trump e Eisenkot, strette di mano e pacche sulle spalle",
-          "date": "2026-12-23",
-          "seconds": 2776,
-          "url": "https://nessun-luogo-e-lontano.simplecast.com/episodes/puntata-del-23-12-2026-N_PYYI21"
-        },
-        {
-          "title": "Israele: Eisenkot alla corte di Trump",
-          "date": "2026-12-22",
-          "seconds": 2818,
-          "url": "https://nessun-luogo-e-lontano.simplecast.com/episodes/puntata-del-22-12-2026-lNIEIy71"
-        },
-        {
-          "title": "Cuba nel mirino degli americani: un nuovo Venezuela?",
-          "date": "2026-12-21",
-          "seconds": 2845,
-          "url": "https://nessun-luogo-e-lontano.simplecast.com/episodes/puntata-del-21-12-2026-eGVcL7xP"
-        },
-        {
-          "title": "Stati Uniti, è guerra tra Congresso e Trump",
-          "date": "2026-12-18",
-          "seconds": 2768,
-          "url": "https://nessun-luogo-e-lontano.simplecast.com/episodes/puntata-del-18-12-2026-A8jCtzlL"
-        },
-        {
-          "title": "Gran Bretagna: Burnham lancia il piano decennale, \"Abolirò la Camera dei Lord\"",
-          "date": "2026-12-17",
-          "seconds": 2744,
-          "url": "https://nessun-luogo-e-lontano.simplecast.com/episodes/puntata-del-17-12-2026-cQH1_nZi"
-        }
-      ]
-    },
-    "fetchedAt": "2026-12-24T11:29:19.094Z"
-  },
-  "podcast:noir italiano": {
-    "value": {
-      "appleUrl": "https://podcasts.apple.com/it/podcast/noir-italiano/id6813530494",
-      "genres": [
-        "True crime",
-        "Storia"
-      ],
-      "episodes": 85,
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/PodcastContent211/v4/2e/b3/03/2eb303eb-a53f-7d4a-39b6-cf1b8536cd09/AIS_15917230721207499013.jpg/600x600bb.jpg",
-      "feedUrl": null,
-      "description": null,
-      "website": null,
-      "latest": []
-    },
-    "fetchedAt": "2026-12-24T11:29:21.914Z"
   },
   "podcast:non aprite quella podcast": {
     "value": {
@@ -3553,6 +3590,55 @@
     },
     "fetchedAt": "2026-12-27T11:11:09.558Z"
   },
+  "podcast:psicologia e meditazione uno spazio per ritrovarsi di goffredo bordese": {
+    "value": {
+      "appleUrl": "https://podcasts.apple.com/it/podcast/psicologia-e-meditazione-uno-spazio-per-ritrovarsi/id1652064244",
+      "genres": [
+        "Automiglioramento",
+        "Istruzione",
+        "Salute e benessere",
+        "Medicina"
+      ],
+      "episodes": 319,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/80/4c/05/804c05ee-30c4-a20f-1b5e-5b8b840e7804/mza_5927387201609629319.jpeg/600x600bb.jpg",
+      "feedUrl": "https://feeds.megaphone.fm/HYPE9135903841",
+      "description": "Ciao e grazie per essere qui sul mio podcast!\nQuesto è un diario aperto, uno spazio dove cerco di accompagnare le persone ad ascoltarsi, a farsi domande, a cercare e trovare risposte...le tue risposte. Troverai riflessioni, meditazioni e pratiche di benessere semplici e alla portata di tutti, per aiutare chiunque ad uscire da momenti di ansia, angoscia, somatizzazioni. stress, insonnia e qualsiasi problema emotivo. Se vuoi contattarmi: goffredobordese@gmail.com Un abbraccio\nQuesto podcast fa parte di Hypercast Network — 📧 Per proposte commerciali scrivi a: r.verren@hypercast.studiogia",
+      "website": "https://www.youtube.com/@goffredobordesepsicologo",
+      "latest": [
+        {
+          "title": "I guaritori silenziosi",
+          "date": "2026-12-28",
+          "seconds": 366,
+          "url": null
+        },
+        {
+          "title": "Che cosa stai delegando che ti distrugge lentamente?",
+          "date": "2026-12-28",
+          "seconds": 626,
+          "url": null
+        },
+        {
+          "title": "Che domande ti stai facendo?",
+          "date": "2026-12-27",
+          "seconds": 395,
+          "url": null
+        },
+        {
+          "title": "SAI PER COSA VIVI?",
+          "date": "2026-12-23",
+          "seconds": 1809,
+          "url": null
+        },
+        {
+          "title": "Questo momento non ti crea le ferite, te le mostra...",
+          "date": "2026-12-18",
+          "seconds": 1545,
+          "url": null
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-31T12:21:23.227Z"
+  },
   "podcast:pulp podcast": {
     "value": {
       "appleUrl": "https://podcasts.apple.com/it/podcast/pulp-podcast/id1781213268",
@@ -4036,6 +4122,53 @@
     },
     "fetchedAt": "2026-12-26T11:03:30.127Z"
   },
+  "podcast:streetsmart": {
+    "value": {
+      "appleUrl": "https://podcasts.apple.com/it/podcast/streetsmart-gainesville/id1872445745",
+      "genres": [
+        "Notizie: approfondimenti",
+        "News"
+      ],
+      "episodes": 52,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f4/7e/53/f47e53ea-6b77-f3d5-cb56-c88bd6399a70/mza_12922421107374324208.jpg/600x600bb.jpg",
+      "feedUrl": "https://feeds.transistor.fm/street-smart-gainesville",
+      "description": "A weekly, local news podcast for Gainesville, FL and Alachua County, covering business, government, education and events. StreetSmart is produced by Mainstreet Daily News, the source for local news that matters to you.",
+      "website": "https://podcast.mainstreetdailynews.com",
+      "latest": [
+        {
+          "title": "Not a regular rundown—community report with Derrick",
+          "date": "2026-12-28",
+          "seconds": 1193,
+          "url": "https://share.transistor.fm/s/c9a94278"
+        },
+        {
+          "title": "Steve Spurrier Airport? How the story happened.",
+          "date": "2026-12-21",
+          "seconds": 821,
+          "url": "https://share.transistor.fm/s/a52a4841"
+        },
+        {
+          "title": "GRU reigns, inclusionary zoning subsidies",
+          "date": "2026-12-14",
+          "seconds": 949,
+          "url": "https://share.transistor.fm/s/495c61c1"
+        },
+        {
+          "title": "Newberry water loss, theft costs citizens",
+          "date": "2026-12-07",
+          "seconds": 870,
+          "url": "https://share.transistor.fm/s/9a9e91f8"
+        },
+        {
+          "title": "Bonus—30 years of Gainesville's poinsettia sale",
+          "date": "2026-11-30",
+          "seconds": 975,
+          "url": "https://share.transistor.fm/s/e81dfa11"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-31T12:21:20.081Z"
+  },
   "podcast:supernova": {
     "value": {
       "appleUrl": "https://podcasts.apple.com/it/podcast/supernova/id1775666184",
@@ -4321,6 +4454,23 @@
     },
     "fetchedAt": "2026-12-26T11:04:08.953Z"
   },
+  "podcast:the crime": {
+    "value": {
+      "appleUrl": "https://podcasts.apple.com/it/podcast/the-crime-la-scena-del-crimine/id1759532516",
+      "genres": [
+        "True crime",
+        "Cultura e società",
+        "Documentari"
+      ],
+      "episodes": 243,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d5/13/f1/d513f107-45b8-b8f6-73d7-041888435c0a/mza_11049554848817892559.jpg/600x600bb.jpg",
+      "feedUrl": null,
+      "description": null,
+      "website": null,
+      "latest": []
+    },
+    "fetchedAt": "2026-12-31T12:21:11.054Z"
+  },
   "podcast:the essential": {
     "value": {
       "appleUrl": "https://podcasts.apple.com/it/podcast/the-essential/id1705847056",
@@ -4509,52 +4659,6 @@
     },
     "fetchedAt": "2026-12-26T11:03:44.884Z"
   },
-  "podcast:uno nessuno 100milan": {
-    "value": {
-      "appleUrl": "https://podcasts.apple.com/it/podcast/uno-nessuno-100milan/id1435052305",
-      "genres": [
-        "News"
-      ],
-      "episodes": 34,
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/51/00/ed/5100edc3-93ff-6481-9edc-d647960ec4ec/mza_1543386558601952445.jpg/600x600bb.jpg",
-      "feedUrl": "https://feeds.simplecast.com/RZO2CfSP",
-      "description": "Un morning show sui fatti e i temi dell’attualità, letti con uno sguardo molto personale, quello di Alessandro Milan . Tra i molti avvenimenti, il conduttore sceglie quelli che lo interessano, creando una sua personale prima pagina , raccontando la giornata secondo il suo punto di vista, con le notizie e gli avvenimenti di maggior impatto sulla nostra vita quotidiana. Anche quest’anno Milan è accompagnato dallo sguardo disincantato e ironico di Leonardo Manera . A dare concretezza ai temi ci sono le storie, quelle dei personaggi famosi e delle persone comuni , imprenditori, insegnanti, studenti, pensionati che concorrono con le loro esperienze e le loro emozioni a raccontare le molte sfaccettature della realtà. Ci sono gli ospiti e ci sono i personaggi a cui dà vita Leonardo Manera, che rappresentano le esasperazioni della realtà e spesso sono più veri del reale. E poi le rubriche Il funambolo del giorno e a grande richiesta tornano La carta costa , ossia l’articolo di giornale più inutile del giorno a insindacabile giudizio del conduttore, e Mani sul volante , cioè la notizia che fa arrabbiare di più.",
-      "website": "https://uno-nessuno-100milan.simplecast.com",
-      "latest": [
-        {
-          "title": "Verso il primo anniversario di Crans-Montana",
-          "date": "2026-12-23",
-          "seconds": 5748,
-          "url": "https://uno-nessuno-100milan.simplecast.com/episodes/puntata-del-23-12-2026-6id23hIe"
-        },
-        {
-          "title": "Il Governo valuta un centro di rimpatrio in Ruanda",
-          "date": "2026-12-22",
-          "seconds": 5575,
-          "url": "https://uno-nessuno-100milan.simplecast.com/episodes/puntata-del-22-12-2026-7HOkBo3z"
-        },
-        {
-          "title": "A Ginevra somministrazione farmaceutica di cocaina ai dipendenti da crack",
-          "date": "2026-12-21",
-          "seconds": 5716,
-          "url": "https://uno-nessuno-100milan.simplecast.com/episodes/puntata-del-21-12-2026-P9gUGzHf"
-        },
-        {
-          "title": "Riflessioni sul G20 e le posizioni emerse sui conflitti",
-          "date": "2026-12-18",
-          "seconds": 5441,
-          "url": "https://uno-nessuno-100milan.simplecast.com/episodes/puntata-del-18-12-2026-IKTe_K7e"
-        },
-        {
-          "title": "L'Ucraina spacca maggioranza e opposizione",
-          "date": "2026-12-17",
-          "seconds": 5396,
-          "url": "https://uno-nessuno-100milan.simplecast.com/episodes/puntata-del-17-12-2026-GsfHtOP8"
-        }
-      ]
-    },
-    "fetchedAt": "2026-12-24T08:19:52.557Z"
-  },
   "podcast:visto da vicino": {
     "value": {
       "appleUrl": null,
@@ -4567,5 +4671,51 @@
       "latest": []
     },
     "fetchedAt": "2026-12-27T11:11:21.680Z"
+  },
+  "podcast:weekly news": {
+    "value": {
+      "appleUrl": "https://podcasts.apple.com/it/podcast/weekly-news-marketing-espresso/id1513342799",
+      "genres": [
+        "Economia"
+      ],
+      "episodes": 327,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/41/32/51/413251b4-cff8-59bc-fd10-3472af4be98e/mza_9859318991374077566.jpg/600x600bb.jpg",
+      "feedUrl": "https://anchor.fm/s/1c8f2a98/podcast/rss",
+      "description": "Ciao, siamo il team di Marketing Espresso e questo è Weekly News, il podcast in cui ogni martedì ti raccontiamo in meno di 30 le ultimissime dal mondo digital e marketing 🔥\nIn elenco Agcom ✨",
+      "website": "https://www.marketing-espresso.com/?gad_source=1&gbraid=0AAAAACwSyBEPAkgk40kZDJQl-Px7Xh7z5&gclid=Cj0KCQjwqv2_BhC0ARIsAFb5Ac-JDoTcBPBUfYhwcRjemlrHk_vQk-lfAJI1nGeDy6Bek_nmUwbUqo4aAuXhEALw_wcB",
+      "latest": [
+        {
+          "title": "MRBEAST affitta al COLOSSEO ed è subito POLEMICA",
+          "date": "2026-12-15",
+          "seconds": 2085,
+          "url": "https://podcasters.spotify.com/pod/show/marketing-espresso/episodes/MRBEAST-affitta-al-COLOSSEO-ed--subito-POLEMICA-e3u7tp3"
+        },
+        {
+          "title": "In Italia arriva Muse: l’AI di Meta che prenota e paga al posto tuo",
+          "date": "2026-12-10",
+          "seconds": 1900,
+          "url": "https://podcasters.spotify.com/pod/show/marketing-espresso/episodes/In-Italia-arriva-Muse-lAI-di-Meta-che-prenota-e-paga-al-posto-tuo-e3tt19v"
+        },
+        {
+          "title": "IKEA trasforma la polpetta in un dado",
+          "date": "2026-12-01",
+          "seconds": 2079,
+          "url": "https://podcasters.spotify.com/pod/show/marketing-espresso/episodes/IKEA-trasforma-la-polpetta-in-un-dado-e3t9k1b"
+        },
+        {
+          "title": "Come NETFLIX rende ITALIANE le sue campagne GLOBALI",
+          "date": "2026-11-27",
+          "seconds": 3243,
+          "url": "https://podcasters.spotify.com/pod/show/marketing-espresso/episodes/Come-NETFLIX-rende-ITALIANE-le-sue-campagne-GLOBALI-e3t2sa3"
+        },
+        {
+          "title": "\"CHIARA\" è un altro errore di comunicazione?",
+          "date": "2026-11-24",
+          "seconds": 1886,
+          "url": "https://podcasters.spotify.com/pod/show/marketing-espresso/episodes/CHIARA--un-altro-errore-di-comunicazione-e3sso08"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-31T12:21:32.288Z"
   }
 }

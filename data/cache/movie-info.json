@@ -47291,6 +47291,52 @@
     },
     "fetchedAt": "2026-10-30T08:47:26.790Z"
   },
+  "via dolorosa|marc antoine kelertas 2027": {
+    "value": {
+      "tmdbId": 1889065,
+      "title": "Via Dolorosa",
+      "overview": "When Clara fights back against her abusive boyfriend for the first time, she knocks him unconscious, then calls her two best friends for help. One begs for an ambulance; the other wants him left to die. As he bleeds on the floor, Clara struggles to separate the man she loves from the man who hits her.",
+      "overviewLang": "en",
+      "tagline": null,
+      "originalTitle": null,
+      "genres": [
+        "Dramma",
+        "Thriller"
+      ],
+      "runtime": 18,
+      "released": "2027-01-01",
+      "vote": null,
+      "votes": 0,
+      "poster": "https://image.tmdb.org/t/p/w500/lUhaDTDBVxkbQvAeVL37uEHU4NE.jpg",
+      "directors": [
+        {
+          "id": 2464669,
+          "name": "Marc-Antoine Kelertas"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Marcella Faraci",
+          "character": "Sofia"
+        },
+        {
+          "name": "Chiara Mercurio",
+          "character": "Clara"
+        },
+        {
+          "name": "Chiara Tomei",
+          "character": "Flavia"
+        },
+        {
+          "name": "Edoardo Coen",
+          "character": "Luca"
+        }
+      ],
+      "trailer": "QnNwEO0c0mA",
+      "watch": null
+    },
+    "fetchedAt": "2026-12-31T12:20:54.306Z"
+  },
   "viale del tramonto|billy wilder 1950": {
     "value": {
       "tmdbId": 599,

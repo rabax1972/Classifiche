@@ -17148,6 +17148,26 @@
     },
     "fetchedAt": "2026-10-17T09:32:10.438Z"
   },
+  "marc antoine kelertas": {
+    "value": {
+      "tmdbId": 2464669,
+      "wiki": null,
+      "bio": {
+        "text": "Marc-Antoine Kelertas is a French-Canadian filmmaker & actor from Montreal who works between Europe and Canada.",
+        "lang": "en"
+      },
+      "photo": null,
+      "tmdbPhoto": "https://image.tmdb.org/t/p/w300/haiZSuImCvMNPCV5FKMNcTSSQ5k.jpg",
+      "films": [
+        {
+          "id": 1889065,
+          "title": "Via Dolorosa",
+          "year": "2027"
+        }
+      ]
+    },
+    "fetchedAt": "2026-12-31T12:20:54.859Z"
+  },
   "marc webb": {
     "value": {
       "tmdbId": 87742,
