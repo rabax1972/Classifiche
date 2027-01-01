@@ -4836,6 +4836,133 @@
     },
     "fetchedAt": "2026-10-18T17:56:51.583Z"
   },
+  "batman begins|christopher nolan 2005": {
+    "value": {
+      "tmdbId": 272,
+      "title": "Batman Begins",
+      "overview": "Bruce Wayne, figlio di un illuminato filantropo di Gotham City, vede i suoi genitori assassinati da un rapinatore. Incapace di liberarsi del senso di colpa, inizia un vagabondaggio che lo porta fin sulle vette dell'Himalaya, dove Ra's Al Ghul e il suo fido Ducard lo iniziano alla lotta contro il male. Wayne è deciso a servire la giustizia, e una volta tornato a Gotham trova in Falcone, potente trafficante di droga, e in Crane, altrettanto corrotto psichiatra, due acerrimi nemici, dietro ai quali però pare celarsi qualcuno di ancor più potente. L'unico modo per combatterli è diventare Batman, un simbolo che dia forza e speranza alla gente.",
+      "overviewLang": "it",
+      "tagline": "Il male teme il cavaliere.",
+      "originalTitle": null,
+      "genres": [
+        "Dramma",
+        "Crime",
+        "Azione"
+      ],
+      "runtime": 140,
+      "released": "2005-06-17",
+      "vote": 7.7,
+      "votes": 23830,
+      "poster": "https://image.tmdb.org/t/p/w500/2eNeMwCncDvcJZ4AqKndWX71wDc.jpg",
+      "directors": [
+        {
+          "id": 525,
+          "name": "Christopher Nolan"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Christian Bale",
+          "character": "Bruce Wayne / Batman"
+        },
+        {
+          "name": "Michael Caine",
+          "character": "Alfred"
+        },
+        {
+          "name": "Liam Neeson",
+          "character": "Ducard"
+        },
+        {
+          "name": "Katie Holmes",
+          "character": "Rachel Dawes"
+        },
+        {
+          "name": "Gary Oldman",
+          "character": "Jim Gordon"
+        },
+        {
+          "name": "Cillian Murphy",
+          "character": "Dr. Jonathan Crane"
+        },
+        {
+          "name": "Tom Wilkinson",
+          "character": "Carmine Falcone"
+        },
+        {
+          "name": "Rutger Hauer",
+          "character": "Earle"
+        }
+      ],
+      "trailer": "kOrgt0Jq4YU",
+      "watch": {
+        "link": "https://www.themoviedb.org/movie/272-batman-begins/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/w92/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
+          },
+          {
+            "name": "Amazon Prime Video",
+            "logo": "https://image.tmdb.org/t/p/w92/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
+          },
+          {
+            "name": "Timvision",
+            "logo": "https://image.tmdb.org/t/p/w92/pMJUOa4EsdXjcVhwiWrMpEJDOxw.png"
+          },
+          {
+            "name": "HBO Max Amazon Channel",
+            "logo": "https://image.tmdb.org/t/p/w92/m7cewZTFp8XPc8srBKeEwdnOQCv.png"
+          },
+          {
+            "name": "HBO Max",
+            "logo": "https://image.tmdb.org/t/p/w92/726xnvmkuvv7jkz1byAdffROEX4.png"
+          },
+          {
+            "name": "Amazon Prime Video with Ads",
+            "logo": "https://image.tmdb.org/t/p/w92/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png"
+          }
+        ],
+        "rent": [
+          {
+            "name": "Apple TV Store",
+            "logo": "https://image.tmdb.org/t/p/w92/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
+          },
+          {
+            "name": "Rakuten TV",
+            "logo": "https://image.tmdb.org/t/p/w92/t0q9c8oABop8dkiTlDUI75hEsVq.png"
+          },
+          {
+            "name": "Amazon Video",
+            "logo": "https://image.tmdb.org/t/p/w92/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
+          },
+          {
+            "name": "CHILI",
+            "logo": "https://image.tmdb.org/t/p/w92/6UojVKgTejHk2lw6lzG5KYLaIKD.png"
+          }
+        ],
+        "buy": [
+          {
+            "name": "Apple TV Store",
+            "logo": "https://image.tmdb.org/t/p/w92/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
+          },
+          {
+            "name": "Rakuten TV",
+            "logo": "https://image.tmdb.org/t/p/w92/t0q9c8oABop8dkiTlDUI75hEsVq.png"
+          },
+          {
+            "name": "Amazon Video",
+            "logo": "https://image.tmdb.org/t/p/w92/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
+          },
+          {
+            "name": "CHILI",
+            "logo": "https://image.tmdb.org/t/p/w92/6UojVKgTejHk2lw6lzG5KYLaIKD.png"
+          }
+        ]
+      }
+    },
+    "fetchedAt": "2027-01-01T12:50:43.887Z"
+  },
   "beast|tyler atkins 2026": {
     "value": {
       "tmdbId": 1292415,
@@ -8313,6 +8440,69 @@
       }
     },
     "fetchedAt": "2026-11-04T05:15:10.411Z"
+  },
+  "coward|lukas dhont 2027": {
+    "value": {
+      "tmdbId": 1437981,
+      "title": "Les Braves",
+      "overview": "Surrounded by brutality but bound by a tender intimacy, two World War I soldiers find a fragile sanctuary of love and art amid the shadows of the Belgian trenches.",
+      "overviewLang": "en",
+      "tagline": null,
+      "originalTitle": null,
+      "genres": [
+        "Dramma",
+        "Romance",
+        "Guerra"
+      ],
+      "runtime": 127,
+      "released": "2027-01-05",
+      "vote": 7.4,
+      "votes": 50,
+      "poster": "https://image.tmdb.org/t/p/w500/qy5ytiCeyR9uW5HsLDOFaOQ8yEr.jpg",
+      "directors": [
+        {
+          "id": 1274468,
+          "name": "Lukas Dhont"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Emmanuel Macchia",
+          "character": "Pierre"
+        },
+        {
+          "name": "Valentin Campagne",
+          "character": "Francis"
+        },
+        {
+          "name": "Jef Jacobs",
+          "character": "Jozef Stevens"
+        },
+        {
+          "name": "Willem De Schryver",
+          "character": "Jacobs"
+        },
+        {
+          "name": "Liam Jacqmin",
+          "character": "Blanckaert"
+        },
+        {
+          "name": "Mistral Guidotti",
+          "character": "Gustaaf Cooreman"
+        },
+        {
+          "name": "Jonas Wertz",
+          "character": "Jozef"
+        },
+        {
+          "name": "Boris Bouchat",
+          "character": "Thomas"
+        }
+      ],
+      "trailer": "J8SRHXrQSb8",
+      "watch": null
+    },
+    "fetchedAt": "2027-01-01T12:50:43.854Z"
   },
   "coyote vs acme|dave green 2026": {
     "value": {
@@ -25225,6 +25415,72 @@
       "watch": null
     },
     "fetchedAt": "2026-10-18T09:33:07.841Z"
+  },
+  "la bola negra|javier ambrossi": {
+    "value": {
+      "tmdbId": 1422041,
+      "title": "La bola negra",
+      "overview": "Il film esplora cosa significa essere gay in diverse epoche, concentrandosi su “tre esistenze” collegate dai temi della sessualità, del desiderio, del dolore e dell’eredità.",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": null,
+      "genres": [
+        "Dramma",
+        "Guerra"
+      ],
+      "runtime": 159,
+      "released": "2026-12-31",
+      "vote": 7.8,
+      "votes": 467,
+      "poster": "https://image.tmdb.org/t/p/w500/bn8iuRIRUjt2JacUroWQzbEqf0U.jpg",
+      "directors": [
+        {
+          "id": 95606,
+          "name": "Javier Ambrossi"
+        },
+        {
+          "id": 1443615,
+          "name": "Javier Calvo"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Guitarricadelafuente",
+          "character": "Sebastián"
+        },
+        {
+          "name": "Miguel Bernardeau",
+          "character": "Rafael"
+        },
+        {
+          "name": "Carlos González",
+          "character": "Alberto"
+        },
+        {
+          "name": "Milo Quifes",
+          "character": "Carlos"
+        },
+        {
+          "name": "Lola Dueñas",
+          "character": "Teresa"
+        },
+        {
+          "name": "Penélope Cruz",
+          "character": "Nené Romero"
+        },
+        {
+          "name": "Glenn Close",
+          "character": "Isabelle Durand"
+        },
+        {
+          "name": "Julio Torres",
+          "character": "Juan Pablo"
+        }
+      ],
+      "trailer": "9b9WSl7_GmA",
+      "watch": null
+    },
+    "fetchedAt": "2027-01-01T12:50:43.853Z"
   },
   "la calda notte dell ispettore tibbs|norman jewison 1967": {
     "value": {

@@ -12368,6 +12368,92 @@
     },
     "fetchedAt": "2026-11-11T05:20:44.753Z"
   },
+  "javier ambrossi": {
+    "value": {
+      "tmdbId": 95606,
+      "wiki": {
+        "lang": "it",
+        "title": "Javier Ambrossi",
+        "url": "https://it.wikipedia.org/wiki/Javier_Ambrossi",
+        "extract": "Javier Ambrossi, nato Francisco Javier García de la Camacha Gutiérrez-Ambrossi (Madrid, 24 giugno 1984), è un attore, produttore televisivo, sceneggiatore e conduttore televisivo spagnolo."
+      },
+      "bio": null,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Javier_Ambrossi_-_Tribute_Awards_-_TIFF_2026-2.jpg/500px-Javier_Ambrossi_-_Tribute_Awards_-_TIFF_2026-2.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Javier_Ambrossi_-_Tribute_Awards_-_TIFF_2026-2.jpg",
+        "author": "Sarran Hamilton",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "tmdbPhoto": null,
+      "films": [
+        {
+          "id": 1422041,
+          "title": "La bola negra",
+          "year": "2026"
+        },
+        {
+          "id": 900459,
+          "title": "Más de Veneno: El Documental",
+          "year": "2020"
+        },
+        {
+          "id": 426338,
+          "title": "La chiamata",
+          "year": "2017"
+        },
+        {
+          "id": 1742998,
+          "title": "Paquita Salas",
+          "year": "2016"
+        }
+      ]
+    },
+    "fetchedAt": "2027-01-01T12:50:44.264Z"
+  },
+  "javier calvo": {
+    "value": {
+      "tmdbId": 1443615,
+      "wiki": {
+        "lang": "it",
+        "title": "Javier Calvo",
+        "url": "https://it.wikipedia.org/wiki/Javier_Calvo",
+        "extract": "Javier Calvo Guirao, meglio conosciuto come Javier Calvo, (Murcia, 21 gennaio 1991) è un attore, regista, conduttore televisivo, sceneggiatore e produttore cinematografico spagnolo, famoso per aver interpretato il ruolo di Fer nella serie televisiva Fisica o chimica."
+      },
+      "bio": null,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/M%C3%A1laga_Film_Festival_2026_-_Javier_Calvo_-_1_%28cropped%29.jpg/500px-M%C3%A1laga_Film_Festival_2026_-_Javier_Calvo_-_1_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:M%C3%A1laga_Film_Festival_2026_-_Javier_Calvo_-_1_(cropped).jpg",
+        "author": "Pedro J Pacheco",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "tmdbPhoto": null,
+      "films": [
+        {
+          "id": 1422041,
+          "title": "La bola negra",
+          "year": "2026"
+        },
+        {
+          "id": 900459,
+          "title": "Más de Veneno: El Documental",
+          "year": "2020"
+        },
+        {
+          "id": 426338,
+          "title": "La chiamata",
+          "year": "2017"
+        },
+        {
+          "id": 1742998,
+          "title": "Paquita Salas",
+          "year": "2016"
+        }
+      ]
+    },
+    "fetchedAt": "2027-01-01T12:50:45.255Z"
+  },
   "jean claude rozec": {
     "value": {
       "tmdbId": 1156321,

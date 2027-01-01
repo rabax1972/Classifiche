@@ -379,6 +379,23 @@
     },
     "fetchedAt": "2026-10-17T07:30:39.854Z"
   },
+  "baile inolvidable|bad bunny": {
+    "value": {
+      "album": "DeBÍ TiRAR MáS FOToS",
+      "released": "2025-01-05",
+      "genre": "Latina",
+      "durationMs": 367725,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/90/5e/7e/905e7ed5-a8fa-a8f3-cd06-0028fdf3afaa/199066342442.jpg/600x600bb.jpg",
+      "appleUrl": "https://music.apple.com/it/album/baile-inolvidable/1787022393?i=1787022842",
+      "wiki": {
+        "lang": "it",
+        "title": "Baile inolvidable",
+        "url": "https://it.wikipedia.org/wiki/Baile_inolvidable",
+        "extract": "Baile Inolvidable è un singolo del rapper portoricano Bad Bunny, pubblicato il 9 gennaio 2025 come terzo estratto dal sesto album in studio Debí tirar más fotos."
+      }
+    },
+    "fetchedAt": "2027-01-01T12:50:00.855Z"
+  },
   "balorda nostalgia|olly": {
     "value": {
       "album": "Balorda nostalgia",
@@ -1614,6 +1631,23 @@
       }
     },
     "fetchedAt": "2026-11-04T05:13:58.594Z"
+  },
+  "l anno che verra|lucio dalla": {
+    "value": {
+      "album": "12000 Lune",
+      "released": "1978-03-10",
+      "genre": "Pop",
+      "durationMs": 266160,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/af/5b/58/mzi.aolotngp.jpg/600x600bb.jpg",
+      "appleUrl": "https://music.apple.com/it/album/lanno-che-verr%C3%A0/200934389?i=200935723",
+      "wiki": {
+        "lang": "it",
+        "title": "L'anno che verrà (brano musicale)",
+        "url": "https://it.wikipedia.org/wiki/L'anno_che_verr%C3%A0_(brano_musicale)",
+        "extract": "L'anno che verrà è un brano di Lucio Dalla scritto nel 1978 e pubblicato nell'album Lucio Dalla nel febbraio del 1979. È stato scritto (testo) da Dalla e fu cantato per la prima volta nel 1978. Dalla suonò e cantò anche in duetto con Francesco De Gregori. L'arrangiamento fu in seguito integrato da Gian Piero Reverberi."
+      }
+    },
+    "fetchedAt": "2027-01-01T12:50:03.708Z"
   },
   "l ultimo a cadere|kid yugi": {
     "value": {

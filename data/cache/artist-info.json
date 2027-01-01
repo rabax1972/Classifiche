@@ -1744,6 +1744,25 @@
     },
     "fetchedAt": "2026-10-17T07:59:20.561Z"
   },
+  "lucio dalla": {
+    "value": {
+      "wiki": {
+        "lang": "it",
+        "title": "Lucio Dalla",
+        "url": "https://it.wikipedia.org/wiki/Lucio_Dalla",
+        "extract": "Lucio Dalla (Bologna, 4 marzo 1943 – Montreux, 1º marzo 2012) è stato un cantautore, compositore, polistrumentista, produttore discografico e attore italiano.\n\nMusicista di formazione jazz, è considerato uno dei maggiori cantautori italiani. Nel corso della sua carriera ha spaziato tra diversi generi musicali e ha collaborato e duettato con numerosi artisti italiani e internazionali, tra cui Francesco De Gregori, Mina, Gianni Morandi, Luciano Pavarotti, Zucchero e Sting.\n\nInizialmente autore delle sole musiche, in una fase successiva della carriera si affermò anche come autore dei testi delle proprie canzoni, diventando negli anni uno degli artisti musicali più influenti e innovativi del Novecento italiano. Nell'arco della sua carriera, durata cinquant'anni, ha sempre suonato il pianoforte, il sassofono e il clarinetto, strumenti che praticava fin da giovanissimo."
+      },
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Lucio_Dalla_1.JPG/500px-Lucio_Dalla_1.JPG?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Lucio_Dalla_1.JPG",
+        "author": "Lucarelli",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "appleUrl": "https://music.apple.com/it/artist/lucio-dalla/1120830"
+    },
+    "fetchedAt": "2027-01-01T12:50:06.478Z"
+  },
   "mace": {
     "value": {
       "wiki": {

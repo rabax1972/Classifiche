@@ -293,52 +293,6 @@
     },
     "fetchedAt": "2026-12-27T11:12:18.540Z"
   },
-  "podcast:bazar atomico": {
-    "value": {
-      "appleUrl": "https://podcasts.apple.com/it/podcast/bazar-atomico/id1540120931",
-      "genres": [
-        "Cultura e società"
-      ],
-      "episodes": 322,
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/7a/70/55/7a705582-d7c2-98c0-2402-7e5593a499cb/mza_5407313341553441524.jpg/600x600bb.jpg",
-      "feedUrl": "https://anchor.fm/s/dde6124c/podcast/rss",
-      "description": "Esperimenti mistici, imprenditoria eroica, neuroscienze, body & mind hacking, arte, natura selvaggia, supercibi, survivalism, magia, geopolitica e altre deflagrazioni. Interviste condotte da Davide Francesco Sada.\n•\n🎟️ Abbonati al BAZAR CLUB: https://members.spotify.com/to/bazar-atomico\nContatti: info@bazaratomico.com Instagram: @ilbazaratomico",
-      "website": "https://ilbazaratomico.com/",
-      "latest": [
-        {
-          "title": "SABRINE EL MAYEL | Un quadro può guarirti? | Bazar Atomico Ep. 257",
-          "date": "2026-12-20",
-          "seconds": 5477,
-          "url": "https://podcasters.spotify.com/pod/show/il-bazar-atomico/episodes/SABRINE-EL-MAYEL--Un-quadro-pu-guarirti---Bazar-Atomico-Ep--257-e3uia4s"
-        },
-        {
-          "title": "SIMONE REGAZZONI | Filosofia, combattimento e superare i propri limiti | Bazar Atomico Ep. 256",
-          "date": "2026-12-13",
-          "seconds": 6395,
-          "url": "https://podcasters.spotify.com/pod/show/il-bazar-atomico/episodes/SIMONE-REGAZZONI--Filosofia--combattimento-e-superare-i-propri-limiti--Bazar-Atomico-Ep--256-e3u33db"
-        },
-        {
-          "title": "NOAH TUFFANELLI | Parlare con i morti | Bazar Atomico Ep. 255",
-          "date": "2026-12-06",
-          "seconds": 7193,
-          "url": "https://podcasters.spotify.com/pod/show/il-bazar-atomico/episodes/NOAH-TUFFANELLI--Parlare-con-i-morti--Bazar-Atomico-Ep--255-e3tinah"
-        },
-        {
-          "title": "STEFANO MASSINI | Come raccontare una storia che tutti ascoltano | Bazar Atomico Ep. 254",
-          "date": "2026-11-29",
-          "seconds": 6397,
-          "url": "https://podcasters.spotify.com/pod/show/il-bazar-atomico/episodes/STEFANO-MASSINI--Come-raccontare-una-storia-che-tutti-ascoltano--Bazar-Atomico-Ep--254-e3t4ght"
-        },
-        {
-          "title": "FABIANA SPAGNUOLO: liberarsi dai genitori per trovare la propria strada | Bazar Atomico Ep. 253",
-          "date": "2026-11-22",
-          "seconds": 6531,
-          "url": "https://podcasters.spotify.com/pod/show/il-bazar-atomico/episodes/FABIANA-SPAGNUOLO-liberarsi-dai-genitori-per-trovare-la-propria-strada--Bazar-Atomico-Ep--253-e3som9b"
-        }
-      ]
-    },
-    "fetchedAt": "2026-12-25T11:32:14.686Z"
-  },
   "podcast:black box": {
     "value": {
       "appleUrl": "https://podcasts.apple.com/it/podcast/black-box-la-scatola-nera-della-finanza/id1648334875",
@@ -863,12 +817,18 @@
       "genres": [
         "Istruzione"
       ],
-      "episodes": 9,
+      "episodes": 10,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/84/4a/c9/844ac9ef-5322-5963-1b5c-3fd7fdbece86/mza_17197939684205953792.jpg/600x600bb.jpg",
       "feedUrl": "https://feeds.megaphone.fm/SIS6074934384",
       "description": "Le relazioni, i sentimenti, le fragilità e i desideri non si rivelano mai tutti\ninsieme.\nCome una cipolla, si scoprono strato dopo strato. In ogni episodio, la\npsicoterapeuta e scrittrice Stefania Andreoli parte da storie vere e domande universali per esplorare ciò che ci muove davvero: l'amore, la famiglia, la crescita, il dolore, il cambiamento.\nUn video podcast che aiuta a guardarsi\ndentro con sincerità, senza giudizio e senza scorciatoie.\nCon la partecipazione della giornalista di SkyTG24 Federica De Lillis.",
       "website": null,
       "latest": [
+        {
+          "title": "Ep. 9 - Invisibilità in famiglia",
+          "date": "2026-12-28",
+          "seconds": 1949,
+          "url": null
+        },
         {
           "title": "Ep. 8 - Depressione post-partum",
           "date": "2026-12-21",
@@ -892,16 +852,10 @@
           "date": "2026-11-30",
           "seconds": 2056,
           "url": null
-        },
-        {
-          "title": "Ep.4 - Omosessualità e accettazione",
-          "date": "2026-11-23",
-          "seconds": 1831,
-          "url": null
         }
       ]
     },
-    "fetchedAt": "2026-12-25T11:32:02.831Z"
+    "fetchedAt": "2027-01-01T12:51:05.717Z"
   },
   "podcast:cose molto umane di gianpiero kesten": {
     "value": {
@@ -1841,12 +1795,18 @@
         "Automiglioramento",
         "Istruzione"
       ],
-      "episodes": 40,
+      "episodes": 41,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/a6/c5/ed/a6c5edd4-045e-3ee2-2e66-cdb5b37e765e/mza_17752716226410775507.jpg/600x600bb.jpg",
       "feedUrl": "https://feeds.megaphone.fm/AMCS8077634226",
       "description": "Torna Fuori dal Buio.\nPer questa seconda stagione Luca Casadei, ideatore del format, affida la conduzione alla psicoterapeuta Daniela Uslenghi. Al suo fianco ci saranno Giulia Boverio, già presente nella scorsa stagione, e Sarah Borruso.\nSarà un viaggio attraverso le dipendenze e i disturbi che condizionano e segnano le vite di tanti. Conosceremo le storie di trenta persone comuni: non solo di chi ha attraversato un buio, ma anche di chi ha accompagnato da vicino il percorso di una persona cara.\nUna nuova puntata ogni mercoledì.",
       "website": null,
       "latest": [
+        {
+          "title": "Nicolò, alcol e cocaina",
+          "date": "2026-12-29",
+          "seconds": 4257,
+          "url": null
+        },
         {
           "title": "Simone, anoressia",
           "date": "2026-12-22",
@@ -1870,16 +1830,10 @@
           "date": "2026-12-01",
           "seconds": 3073,
           "url": null
-        },
-        {
-          "title": "Francesca, sorella di un ragazzo con psicosi",
-          "date": "2026-11-24",
-          "seconds": 4651,
-          "url": null
         }
       ]
     },
-    "fetchedAt": "2026-12-25T11:31:59.844Z"
+    "fetchedAt": "2027-01-01T12:51:02.756Z"
   },
   "podcast:geopop": {
     "value": {
@@ -1984,45 +1938,45 @@
         "Notizie del giorno",
         "News"
       ],
-      "episodes": 3141,
+      "episodes": 3154,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f1/4f/d1/f14fd1cf-7b5c-0bb7-683d-325c83bb089e/mza_17540730169954302156.jpg/600x600bb.jpg",
       "feedUrl": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
       "description": "The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight. Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment. Get in touch: globalpodcast@bbc.co.uk",
       "website": "http://www.bbc.co.uk/programmes/p02nq0gn",
       "latest": [
         {
-          "title": "Netherlands bans Meta smart glasses",
-          "date": "2026-12-25",
-          "seconds": 1659,
-          "url": "http://www.bbc.co.uk/programmes/p0pw246q"
+          "title": "Putin and Zelensky thank troops as brief ceasefire holds",
+          "date": "2027-01-01",
+          "seconds": 1680,
+          "url": "http://www.bbc.co.uk/programmes/p0pwwpjg"
         },
         {
-          "title": "Ukraine and Russia accuse each other of ceasefire violations",
-          "date": "2026-12-24",
-          "seconds": 1579,
-          "url": "http://www.bbc.co.uk/programmes/p0pw06ky"
+          "title": "Dozens killed in Kashmir avalanche",
+          "date": "2026-12-31",
+          "seconds": 1846,
+          "url": "http://www.bbc.co.uk/programmes/p0pwtl0w"
         },
         {
-          "title": "Ukraine-Russia Christmas ceasefire begins",
-          "date": "2026-12-24",
-          "seconds": 1722,
-          "url": "http://www.bbc.co.uk/programmes/p0pvxkjz"
+          "title": "Second Ukraine Russia ceasefire underway",
+          "date": "2026-12-31",
+          "seconds": 1535,
+          "url": "http://www.bbc.co.uk/programmes/p0pwqx28"
         },
         {
-          "title": "Hezbollah attempts to shut down Lebanon's capital",
-          "date": "2026-12-23",
-          "seconds": 1670,
-          "url": "http://www.bbc.co.uk/programmes/p0pvtzzg"
+          "title": "Russia bombards Ukraine before New Year ceasefire",
+          "date": "2026-12-30",
+          "seconds": 1729,
+          "url": "http://www.bbc.co.uk/programmes/p0pwp4hx"
         },
         {
-          "title": "Clint Eastwood dies aged 96",
-          "date": "2026-12-23",
-          "seconds": 1598,
-          "url": "http://www.bbc.co.uk/programmes/p0pvrdtr"
+          "title": "US isolated at emergency UN meeting on Cuba",
+          "date": "2026-12-30",
+          "seconds": 1731,
+          "url": "http://www.bbc.co.uk/programmes/p0pwlkyn"
         }
       ]
     },
-    "fetchedAt": "2026-12-25T11:32:08.746Z"
+    "fetchedAt": "2027-01-01T12:51:14.821Z"
   },
   "podcast:globally": {
     "value": {
@@ -2303,7 +2257,7 @@
         }
       ]
     },
-    "fetchedAt": "2026-12-25T08:12:49.182Z"
+    "fetchedAt": "2027-01-01T12:50:57.067Z"
   },
   "podcast:katia": {
     "value": {
@@ -2538,6 +2492,52 @@
     },
     "fetchedAt": "2026-12-26T11:03:15.015Z"
   },
+  "podcast:limes": {
+    "value": {
+      "appleUrl": "https://podcasts.apple.com/it/podcast/limes-il-podcast-di-geopolitica/id1796846274",
+      "genres": [
+        "News"
+      ],
+      "episodes": 94,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/47/51/15/47511540-c7e6-2d50-3f24-ca5a2051e49f/mza_12795103877660738491.jpg/600x600bb.jpg",
+      "feedUrl": "https://feeds.megaphone.fm/AMCS5327056248",
+      "description": "È in corso una rivoluzione geopolitica globale che cambia gli assetti di potere in tutto il mondo. Il podcast di Limes - rivista italiana di geopolitica diretta da Lucio Caracciolo, vi permette di seguirne in tempo reale lo svolgimento, illuminando aree di crisi, guerre in corso o in preparazione, competizioni strategiche, economiche e tecnologiche dal punto di vista dei protagonisti. Ogni settimana, il giovedì mattina, un nuovo appuntamento sul sito e sulla app di Limes e sulle piattaforme streaming.",
+      "website": "https://video.repubblica.it/rss/limes-il-podcast-di-geopolitica.rss",
+      "latest": [
+        {
+          "title": "Il 2026 con gli occhi di Limes - a cura della redazione",
+          "date": "2026-12-30",
+          "seconds": 6108,
+          "url": null
+        },
+        {
+          "title": "Morire per Kaliningrad? - di Fabrizio Maronta",
+          "date": "2026-12-23",
+          "seconds": 868,
+          "url": null
+        },
+        {
+          "title": "La guerra segreta tra Berlino e Magdeburgo - Giacomo Mariotto",
+          "date": "2026-12-16",
+          "seconds": 692,
+          "url": null
+        },
+        {
+          "title": "La Cina avanza, l'America arretra: il nuovo disordine dell'Indo-Pacifico - di Lorenzo Di Muro",
+          "date": "2026-12-09",
+          "seconds": 809,
+          "url": null
+        },
+        {
+          "title": "A Roma e Parigi serve una nuova intesa per il Mediterraneo - di Agnese Rossi",
+          "date": "2026-12-02",
+          "seconds": 795,
+          "url": null
+        }
+      ]
+    },
+    "fetchedAt": "2027-01-01T12:51:17.919Z"
+  },
   "podcast:lo zoo di 105": {
     "value": {
       "appleUrl": "https://podcasts.apple.com/it/podcast/lo-zoo-di-105/id1591647170",
@@ -2584,6 +2584,48 @@
       ]
     },
     "fetchedAt": "2026-12-26T11:04:00.005Z"
+  },
+  "podcast:ma io dove ti cerco": {
+    "value": {
+      "appleUrl": "https://podcasts.apple.com/it/podcast/ma-io-dove-ti-cerco/id6852543403",
+      "genres": [
+        "Documentari",
+        "Cultura e società",
+        "News"
+      ],
+      "episodes": 4,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/b4/6a/6d/b46a6da6-0d09-3710-52d7-8fbc3ab50e32/mza_6901667819385529382.jpg/600x600bb.jpg",
+      "feedUrl": "https://feeds.megaphone.fm/maiodoveticerco",
+      "description": "Daniele, Valeria, Alberto e Michela sono quattro amici che, nell’estate del 2015, partono insieme per una vacanza da sogno in Indonesia. Il 15 agosto, nelle acque di Sangalaki, nell’arcipelago di Derawan, tre di loro si immergono insieme a una turista belga e a una guida locale. E poi, semplicemente, spariscono nel nulla.\nA distanza di anni le voci di chi li ha amati e di chi non ha mai smesso di cercarli - tra cui quella della stessa Valeria, l'unica del gruppo ad essere tornata da quella vacanza - ricostruiscono la storia di quel viaggio e di quel giorno e la dolorosa ricerca della verità. Ma questo è anche il crudo racconto delle insidie che si nascondono nella meraviglia del mare.\nMa io dove ti cerco? è un podcast di Selvaggia Lucarelli e Marco Cribari, in tre episodi.\nLa sigla e il sound design sono di Luca Micheli.\nLe riprese audio sono di Simone Bertorello e di Giancarlo Pagano. Assistente di studio: Alessandra Orlandi.\nLa copertina è di Aronne Comai.\nUna produzione Boutade.\nDal 28 dicembre su Spotify.",
+      "website": null,
+      "latest": [
+        {
+          "title": "Ep. 3 - Un eterno forse",
+          "date": "2026-12-27",
+          "seconds": 3537,
+          "url": null
+        },
+        {
+          "title": "Ep. 2 - Il mare è troppo grande",
+          "date": "2026-12-27",
+          "seconds": 2640,
+          "url": null
+        },
+        {
+          "title": "Ep. 1 - Dove nuotano le mante",
+          "date": "2026-12-27",
+          "seconds": 2903,
+          "url": null
+        },
+        {
+          "title": "Trailer",
+          "date": "2026-12-25",
+          "seconds": 202,
+          "url": null
+        }
+      ]
+    },
+    "fetchedAt": "2027-01-01T12:50:59.756Z"
   },
   "podcast:ma perche": {
     "value": {
@@ -2861,6 +2903,22 @@
     },
     "fetchedAt": "2026-12-29T12:34:35.547Z"
   },
+  "podcast:noir italiano": {
+    "value": {
+      "appleUrl": "https://podcasts.apple.com/it/podcast/noir-italiano/id6813530494",
+      "genres": [
+        "True crime",
+        "Storia"
+      ],
+      "episodes": 93,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/PodcastContent211/v4/2e/b3/03/2eb303eb-a53f-7d4a-39b6-cf1b8536cd09/AIS_15917230721207499013.jpg/600x600bb.jpg",
+      "feedUrl": null,
+      "description": null,
+      "website": null,
+      "latest": []
+    },
+    "fetchedAt": "2027-01-01T12:51:08.567Z"
+  },
   "podcast:non aprite quella podcast": {
     "value": {
       "appleUrl": "https://podcasts.apple.com/it/podcast/non-aprite-quella-podcast/id1708281258",
@@ -3047,53 +3105,6 @@
       ]
     },
     "fetchedAt": "2026-12-26T11:03:54.072Z"
-  },
-  "podcast:non spegnere la luce": {
-    "value": {
-      "appleUrl": "https://podcasts.apple.com/it/podcast/non-spegnere-la-luce/id1615616960",
-      "genres": [
-        "True crime",
-        "Storia"
-      ],
-      "episodes": 214,
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/e7/ad/8d/e7ad8da0-cfd4-488c-0e44-390525f965e6/mza_15534059736221650931.jpg/600x600bb.jpg",
-      "feedUrl": "https://www.spreaker.com/show/6165187/episodes/feed",
-      "description": "Un viaggio verso le profondità più oscure della mente criminale, in compagnia delle voci di Michele D’Innella e di Giacomo Giaquinto, che ogni settimana proveranno a far luce sui misteri irrisolti della cronaca nera moderna. Iscriviti al canale Telegram per non perderti nessuno degli approfondimenti e delle novità in anteprima sulle prossime puntate: https://t.me/LucePodcast",
-      "website": "https://www.spreaker.com/podcast/non-spegnere-la-luce--6165187",
-      "latest": [
-        {
-          "title": "Il delitto irrisolto di Clusone - Chi uccise davvero Laura Bigoni?",
-          "date": "2026-12-23",
-          "seconds": 4122,
-          "url": "https://www.spreaker.com/episode/il-delitto-irrisolto-di-clusone-chi-uccise-davvero-laura-bigoni--77203845"
-        },
-        {
-          "title": "Il caso Alessia Pifferi - La madre che lasció morire di stenti la figlia di 18 mesi",
-          "date": "2026-12-16",
-          "seconds": 4659,
-          "url": "https://www.spreaker.com/episode/il-caso-alessia-pifferi-la-madre-che-lascio-morire-di-stenti-la-figlia-di-18-mesi--77087956"
-        },
-        {
-          "title": "Il caso di Kris e Lisanne - Le turiste olandesi scomparse a Panama",
-          "date": "2026-12-09",
-          "seconds": 5426,
-          "url": "https://www.spreaker.com/episode/il-caso-di-kris-e-lisanne-le-turiste-olandesi-scomparse-a-panama--76938297"
-        },
-        {
-          "title": "Il mostro di Modena é esistito davvero? - Otto donne uccise da una sola mano",
-          "date": "2026-12-02",
-          "seconds": 4064,
-          "url": "https://www.spreaker.com/episode/il-mostro-di-modena-e-esistito-davvero-otto-donne-uccise-da-una-sola-mano--76751997"
-        },
-        {
-          "title": "Il vampiro di Düsseldorf - Dentro la mente del serial killer Peter Kürten",
-          "date": "2026-11-25",
-          "seconds": 5699,
-          "url": "https://www.spreaker.com/episode/il-vampiro-di-dusseldorf-dentro-la-mente-del-serial-killer-peter-kurten--76575612"
-        }
-      ]
-    },
-    "fetchedAt": "2026-12-25T11:32:11.602Z"
   },
   "podcast:notizie a colazione": {
     "value": {
@@ -4578,6 +4589,24 @@
       "website": "https://tutti-convocati.simplecast.com",
       "latest": [
         {
+          "title": "Puntata del 31/12/2026",
+          "date": "2026-12-31",
+          "seconds": 3005,
+          "url": "https://tutti-convocati.simplecast.com/episodes/puntata-del-31-12-2026-Rq5xrdSv"
+        },
+        {
+          "title": "Serata di rivincite",
+          "date": "2026-12-30",
+          "seconds": 2315,
+          "url": "https://tutti-convocati.simplecast.com/episodes/puntata-del-30-12-2026-h_eXIFv0"
+        },
+        {
+          "title": "Questioni d’infermeria",
+          "date": "2026-12-29",
+          "seconds": 2908,
+          "url": "https://tutti-convocati.simplecast.com/episodes/puntata-del-29-12-2026-FkT9veDs"
+        },
+        {
           "title": "Un Natale da Mister",
           "date": "2026-12-24",
           "seconds": 3132,
@@ -4588,28 +4617,10 @@
           "date": "2026-12-23",
           "seconds": 2902,
           "url": "https://tutti-convocati.simplecast.com/episodes/puntata-del-23-12-2026-x_BAc9Vt"
-        },
-        {
-          "title": "Coppe e Supercoppe",
-          "date": "2026-12-22",
-          "seconds": 2967,
-          "url": "https://tutti-convocati.simplecast.com/episodes/puntata-del-22-12-2026-I2r57rni"
-        },
-        {
-          "title": "Natale con Allegri",
-          "date": "2026-12-21",
-          "seconds": 2991,
-          "url": "https://tutti-convocati.simplecast.com/episodes/puntata-del-21-12-2026-Hx1O_Z4i"
-        },
-        {
-          "title": "Crollo Roma, risorge la Juve!",
-          "date": "2026-12-20",
-          "seconds": 5896,
-          "url": "https://tutti-convocati.simplecast.com/episodes/puntata-del-20-12-2026-GWAAMMQI"
         }
       ]
     },
-    "fetchedAt": "2026-12-25T11:32:05.729Z"
+    "fetchedAt": "2027-01-01T12:51:11.660Z"
   },
   "podcast:un avvertimento prima di iniziare": {
     "value": {

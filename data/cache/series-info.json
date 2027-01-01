@@ -8229,6 +8229,112 @@
     },
     "fetchedAt": "2026-10-28T05:07:57.101Z"
   },
+  "frieren oltre la fine del viaggio|2023": {
+    "value": {
+      "tmdbId": 209867,
+      "title": "Frieren - Oltre la Fine del Viaggio",
+      "overview": "Sconfitto il Re Demone dopo un'impresa durata dieci anni, la maga elfica Frieren e la sua compagnia di eroi si sciolgono per tornare alla vita di tutti i giorni. Dotata di una longevità straordinaria, Frieren vede gli anni scorrere in un soffio finché la morte del compagno Himmel non la travolge dal rimpianto. Decisa a comprendere gli esseri umani, l'elfa intraprende un nuovo viaggio attraverso le terre del nord per ripercorrere i passi del suo passato.",
+      "overviewLang": "it",
+      "tagline": "Vivere significa essere conosciuti e ricordati da qualcuno.",
+      "originalTitle": "葬送のフリーレン",
+      "genres": [
+        "Animazione",
+        "Action & Adventure",
+        "Dramma",
+        "Sci-Fi & Fantasy"
+      ],
+      "episodeRuntime": 25,
+      "firstAired": "2023-09-29",
+      "lastAired": "2026-03-27",
+      "status": "Returning Series",
+      "seasons": 1,
+      "episodes": 38,
+      "seasonList": [
+        {
+          "n": 1,
+          "name": "Stagione 1",
+          "date": "2023-09-29",
+          "episodes": 38
+        },
+        {
+          "n": 0,
+          "name": "Speciali",
+          "date": "2023-10-11",
+          "episodes": 26
+        }
+      ],
+      "nextEpisode": null,
+      "networks": [
+        "Nippon TV",
+        "YTV",
+        "FBS"
+      ],
+      "vote": 8.8,
+      "votes": 1074,
+      "poster": "https://image.tmdb.org/t/p/w500/8R68IpqR97EOxlKb6KgLsBAudsy.jpg",
+      "creators": [],
+      "cast": [
+        {
+          "name": "Atsumi Tanezaki",
+          "character": "Frieren (voice)"
+        },
+        {
+          "name": "市ノ瀬加那",
+          "character": "Fern (voice)"
+        },
+        {
+          "name": "小林千晃",
+          "character": "Stark (voice)"
+        },
+        {
+          "name": "Nobuhiko Okamoto",
+          "character": "Himmel (voice)"
+        },
+        {
+          "name": "東地宏樹",
+          "character": "Heiter (voice)"
+        },
+        {
+          "name": "Yōji Ueda",
+          "character": "Eisen (voice)"
+        },
+        {
+          "name": "三井好美",
+          "character": "Funeral Attendee (voice)"
+        },
+        {
+          "name": "川﨑芽衣子",
+          "character": "Funeral Attendee (voice)"
+        }
+      ],
+      "trailer": "027YMuKPnxk",
+      "watch": {
+        "link": "https://www.themoviedb.org/tv/209867-zang-song-nofuriren/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/w92/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
+          },
+          {
+            "name": "Crunchyroll",
+            "logo": "https://image.tmdb.org/t/p/w92/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
+          },
+          {
+            "name": "Crunchyroll Amazon Channel",
+            "logo": "https://image.tmdb.org/t/p/w92/gvP8rDAjZuScR8KGlsSMgax3uFJ.png"
+          }
+        ],
+        "rent": [],
+        "buy": [
+          {
+            "name": "Amazon Video",
+            "logo": "https://image.tmdb.org/t/p/w92/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
+          }
+        ]
+      }
+    },
+    "fetchedAt": "2027-01-01T12:50:55.016Z"
+  },
   "from|john griffin 2022": {
     "value": {
       "tmdbId": 124364,
@@ -11720,6 +11826,122 @@
       }
     },
     "fetchedAt": "2026-10-21T04:53:24.879Z"
+  },
+  "jujutsu kaisen|2020": {
+    "value": {
+      "tmdbId": 95479,
+      "title": "Jujutsu Kaisen",
+      "overview": "Dotato di una straordinaria forza fisica, il liceale Yuji Itadori ingoia il dito dello Spettro  Bifronte per salvare il suo amico, diventando l'ospite di Ryomen Sukuna, il Re delle Maledizioni. Sotto la tutela del potente stregone Satoru Gojo, Yuji entra nell'Istituto di Magia di Tokyo. Il ragazzo intraprenderà un pericoloso cammino per raccogliere tutte le dita di Sukuna ed esorcizzarlo per sempre.",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": "呪術廻戦",
+      "genres": [
+        "Animazione",
+        "Sci-Fi & Fantasy",
+        "Action & Adventure"
+      ],
+      "episodeRuntime": 24,
+      "firstAired": "2020-10-03",
+      "lastAired": "2026-03-27",
+      "status": "Returning Series",
+      "seasons": 1,
+      "episodes": 59,
+      "seasonList": [
+        {
+          "n": 1,
+          "name": "Stagione 1",
+          "date": "2020-10-03",
+          "episodes": 59
+        },
+        {
+          "n": 0,
+          "name": "Speciali",
+          "date": "2021-01-09",
+          "episodes": 10
+        }
+      ],
+      "nextEpisode": null,
+      "networks": [
+        "MBS",
+        "TBS",
+        "CBC"
+      ],
+      "vote": 8.6,
+      "votes": 4793,
+      "poster": "https://image.tmdb.org/t/p/w500/zKFkzRn1UyE11Jv9CJjVmvmQFvR.jpg",
+      "creators": [],
+      "cast": [
+        {
+          "name": "中島ヨシキ",
+          "character": "Student Council President (voice)"
+        },
+        {
+          "name": "杉村憲司",
+          "character": "Takagi (voice)"
+        },
+        {
+          "name": "小松奈生子",
+          "character": "Nurse (voice)"
+        },
+        {
+          "name": "斎藤こず恵",
+          "character": "Nurse (voice)"
+        },
+        {
+          "name": "小若和郁那",
+          "character": "Nurse (voice)"
+        },
+        {
+          "name": "森野彰太",
+          "character": "Student (voice)"
+        },
+        {
+          "name": "丹羽正人",
+          "character": "Student (voice)"
+        },
+        {
+          "name": "兼政郁人",
+          "character": "Student (voice)"
+        }
+      ],
+      "trailer": "tmGLFXiSsbo",
+      "watch": {
+        "link": "https://www.themoviedb.org/tv/95479-zhou-shu-hui-zhan/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/w92/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
+          },
+          {
+            "name": "Amazon Prime Video",
+            "logo": "https://image.tmdb.org/t/p/w92/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
+          },
+          {
+            "name": "Disney Plus",
+            "logo": "https://image.tmdb.org/t/p/w92/iLCmLLMD70OxdD9URgc9pHUpwV.png"
+          },
+          {
+            "name": "Timvision",
+            "logo": "https://image.tmdb.org/t/p/w92/pMJUOa4EsdXjcVhwiWrMpEJDOxw.png"
+          },
+          {
+            "name": "Crunchyroll",
+            "logo": "https://image.tmdb.org/t/p/w92/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
+          },
+          {
+            "name": "Crunchyroll Amazon Channel",
+            "logo": "https://image.tmdb.org/t/p/w92/gvP8rDAjZuScR8KGlsSMgax3uFJ.png"
+          },
+          {
+            "name": "Amazon Prime Video with Ads",
+            "logo": "https://image.tmdb.org/t/p/w92/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png"
+          }
+        ],
+        "rent": [],
+        "buy": []
+      }
+    },
+    "fetchedAt": "2027-01-01T12:50:54.982Z"
   },
   "kamen rider|1971": {
     "value": {
