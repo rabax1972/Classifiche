@@ -932,6 +932,44 @@
     },
     "fetchedAt": "2026-10-17T12:49:44.293Z"
   },
+  "bill prady": {
+    "value": {
+      "tmdbId": 163528,
+      "wiki": {
+        "lang": "it",
+        "title": "Bill Prady",
+        "url": "https://it.wikipedia.org/wiki/Bill_Prady",
+        "extract": "Bill Prady, all'anagrafe William Scott Prady (Detroit, 7 giugno 1960), è uno sceneggiatore e produttore televisivo statunitense."
+      },
+      "bio": null,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Bill_Prady_at_San_Diego_Comic_Con_2026.jpg/500px-Bill_Prady_at_San_Diego_Comic_Con_2026.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Bill_Prady_at_San_Diego_Comic_Con_2026.jpg",
+        "author": "Kevin Paul",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "tmdbPhoto": null,
+      "series": [
+        {
+          "id": 287620,
+          "title": "Stuart Fails to Save the Universe",
+          "year": "2026"
+        },
+        {
+          "id": 62815,
+          "title": "I Muppet",
+          "year": "2015"
+        },
+        {
+          "id": 1418,
+          "title": "The Big Bang Theory",
+          "year": "2007"
+        }
+      ]
+    },
+    "fetchedAt": "2027-01-02T11:31:17.739Z"
+  },
   "brad caleb kane": {
     "value": {
       "tmdbId": 228428,

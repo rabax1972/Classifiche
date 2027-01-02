@@ -15314,6 +15314,48 @@
     },
     "fetchedAt": "2026-10-17T09:37:16.935Z"
   },
+  "kalina alabrudzinska": {
+    "value": {
+      "tmdbId": 2539493,
+      "wiki": null,
+      "bio": null,
+      "photo": null,
+      "tmdbPhoto": null,
+      "films": [
+        {
+          "id": 1620334,
+          "title": "Zemsta – Vendetta",
+          "year": "2026"
+        },
+        {
+          "id": 1043912,
+          "title": "Teściowie 2",
+          "year": "2023"
+        },
+        {
+          "id": 673082,
+          "title": "Nic nie ginie",
+          "year": "2020"
+        },
+        {
+          "id": 1651221,
+          "title": "Niestrudzeni wędrowcy",
+          "year": "2016"
+        },
+        {
+          "id": 1353108,
+          "title": "Lena i ja",
+          "year": "2014"
+        },
+        {
+          "id": 1117617,
+          "title": "Nieumialek",
+          "year": "2013"
+        }
+      ]
+    },
+    "fetchedAt": "2027-01-02T11:30:56.761Z"
+  },
   "kane parsons": {
     "value": {
       "tmdbId": 3688382,
@@ -21528,6 +21570,54 @@
       ]
     },
     "fetchedAt": "2026-10-30T08:47:27.050Z"
+  },
+  "pavan sadineni": {
+    "value": {
+      "tmdbId": 1651660,
+      "wiki": {
+        "lang": "en",
+        "title": "Pavan Sadineni",
+        "url": "https://en.wikipedia.org/wiki/Pavan_Sadineni",
+        "extract": "Pavan Sadineni is a film director and screenwriter associated with Telugu cinema. His directorial credits include films Prema Ishq Kaadhal (2013), Savitri (2016) and Senapathi (2021). Additionally, he has directed web series PillA (2017), Ee Office Lo (2018), Commitmental (2020), and Dayaa (2023)."
+      },
+      "bio": null,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Pavan-sadineni_1.jpg/500px-Pavan-sadineni_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Pavan-sadineni_1.jpg",
+        "author": "Pavanpik",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "tmdbPhoto": null,
+      "films": [
+        {
+          "id": 1746768,
+          "title": "#Akhil untitled",
+          "year": null
+        },
+        {
+          "id": 1322273,
+          "title": "ఆకాశం లో ఒక తార",
+          "year": "2026"
+        },
+        {
+          "id": 914880,
+          "title": "సేనాపతి",
+          "year": "2021"
+        },
+        {
+          "id": 406784,
+          "title": "సావిత్రి",
+          "year": "2016"
+        },
+        {
+          "id": 253579,
+          "title": "ప్రేమ ఇష్క్ కాదల్",
+          "year": "2013"
+        }
+      ]
+    },
+    "fetchedAt": "2027-01-02T11:30:57.822Z"
   },
   "pawe pawlikowski": {
     "value": {

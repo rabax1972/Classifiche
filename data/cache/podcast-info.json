@@ -147,12 +147,18 @@
         "Storia",
         "Cultura e società"
       ],
-      "episodes": 389,
+      "episodes": 390,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/da/02/33/da0233dd-ef86-70cb-24ab-fcac60726033/mza_4711954230342366404.jpeg/600x600bb.jpg",
       "feedUrl": "https://feeds.megaphone.fm/FRANCD9181985431",
       "description": "Canale Podcast dedicato al professor Alessandro Barbero focalizzato su interventi brevi, conferenze inedite e podcast non reperibili su altri canali. (Non ufficiale - come tutti)\n.\n.\n// Disclaimer //\nTutti gli audio disponibili sono utilizzati negli episodi dopo previo consenso e accordo con i distributori originali di altre piattaforme e/o comunque distribuiti liberamente e originariamente con licenze CC BY 4.0 e affini (o registrati in loco), viene sempre riportata la fonte principale.\nI titoli potrebbero differire in caso di titoli originali troppo lunghi o estratti brevi.\nPer qualsiasi dubbio o problema contattateci PER FAVORE prima alla nostra mail: vassallidibarbero[@]gmail[dot]com",
       "website": "https://www.spreaker.com/show/alessandro-barbero-podcast-la-storia",
       "latest": [
+        {
+          "title": "1848: quando l'ITALIA provò a DIVENTARE UNA NAZIONE - Alessandro Barbero",
+          "date": "2026-12-30",
+          "seconds": 4654,
+          "url": null
+        },
         {
           "title": "Quando l'EUROPA era CRISTIANA: il Natale che cambiò la STORIA",
           "date": "2026-12-24",
@@ -176,16 +182,10 @@
           "date": "2026-12-08",
           "seconds": 2544,
           "url": null
-        },
-        {
-          "title": "Riscaldamento, igiene e giustizia nel Medioevo: la lezione di Alessandro Barbero",
-          "date": "2026-12-04",
-          "seconds": 6501,
-          "url": null
         }
       ]
     },
-    "fetchedAt": "2026-12-26T11:04:03.005Z"
+    "fetchedAt": "2027-01-02T11:32:02.517Z"
   },
   "podcast:altre storie americane": {
     "value": {
@@ -234,52 +234,6 @@
     },
     "fetchedAt": "2026-12-27T11:12:03.705Z"
   },
-  "podcast:altri orienti": {
-    "value": {
-      "appleUrl": "https://podcasts.apple.com/it/podcast/altri-orienti/id1648645980",
-      "genres": [
-        "News"
-      ],
-      "episodes": 296,
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts122/v4/25/bf/d9/25bfd9a8-a5eb-4e3a-18b2-10cccd770423/mza_15100382235722530193.jpg/600x600bb.jpg",
-      "feedUrl": "https://feeds.megaphone.fm/BCS4111321912",
-      "description": "I paesi asiatici hanno una vita politica e culturale che ne determina l'identità e la proposizione internazionale. Solo che il più delle volte siamo portati a parlarne sulla base di immagini stereotipate, superficiali e che non rappresentano la realtà. Anziché considerare gli Stati asiatici pedine in mano alle principali potenze, paesi esotici e misteriosi, “Altri Orienti” propone una narrazione asiatica dei fatti del mondo per gettare uno squarcio approfondito su quanto accade all'interno di quei mondi, come evolvono i loro conflitti sociali, le novità tecnologiche, le tendenze culturali e la propria “visione del mondo”. L'Asia è ormai una grande potenza demografica, economica, culturale e militare: quello che succede in quella parte del mondo finirà per avere delle conseguenze anche sulle nostre società e le nostre vite.\nALTRI ORIENTI è un podcast di Chora News prodotto da Chora Media.\nScritto e raccontato da Simone Pieranni.\nIl Sound Design è a cura di Daniele Marinello e di Filippo Mainardi.\nLa producer è Martina Conte.\nLa fonica di studio è Lucrezia Marcelli.\nIl coordinamento della post-produzione è di Matteo Scelsa.",
-      "website": "https://www.spreaker.com/show/altri-orienti",
-      "latest": [
-        {
-          "title": "Ep.90: Come una giacca è diventata il simbolo della Cina cool",
-          "date": "2026-12-21",
-          "seconds": 1395,
-          "url": null
-        },
-        {
-          "title": "Ep.197: Il complotto indonesiano",
-          "date": "2026-12-18",
-          "seconds": 1960,
-          "url": null
-        },
-        {
-          "title": "Ep.89: Sull'AGI Usa e Cina la pensano in modo diverso",
-          "date": "2026-12-14",
-          "seconds": 1000,
-          "url": null
-        },
-        {
-          "title": "Ep.196: I treni dei Kim",
-          "date": "2026-12-11",
-          "seconds": 1974,
-          "url": null
-        },
-        {
-          "title": "Ep.88: I giovani cinesi e l'AI",
-          "date": "2026-12-07",
-          "seconds": 1160,
-          "url": null
-        }
-      ]
-    },
-    "fetchedAt": "2026-12-26T11:04:26.894Z"
-  },
   "podcast:amo ape": {
     "value": {
       "appleUrl": null,
@@ -301,12 +255,18 @@
         "News",
         "News - Affari"
       ],
-      "episodes": 835,
+      "episodes": 836,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/90/88/14/908814d0-8247-b44c-ba9d-ef6ecdc12be0/mza_6576642666295733018.png/600x600bb.jpg",
       "feedUrl": "https://feeds.megaphone.fm/BCS7148028594",
       "description": "Black Box, la scatola nera della finanza. Ogni giorno raccontiamo i mercati globali e le forze che li muovono.\nBLACK BOX: Guido Brera e Raffaele Coriglione analizzano ogni giorno i meccanismi della finanza globale, per entrare nel cuore della sua scatola nera.\nMORNING FINANCE: Ogni mattina Silvia Berzoni racconta l’essenziale della finanza internazionale: storie, driver e analisi. Autorevole per i professionisti, chiaro per chi vuole capire.\nOUT OF THE BOX: Gian Luca Comandini esplora le frontiere del futuro e le storie di chi sta rivoluzionando l’economia per generare un impatto positivo e duraturo.\nTHE MARKET DISPATCH: Ogni mese Silvia Berzoni e Monica Defend, Head of Amundi Investment Institute e Chief Strategist di Amundi, vanno dietro le quinte dei mercati finanziari tra scenari, insight e strategie d’investimento.\n---\n\"Black Box\" è un podcast di Chora News prodotto da Chora Media.",
       "website": "https://www.spreaker.com/show/black-box_2",
       "latest": [
+        {
+          "title": "La finanza al servizio dell'impresa",
+          "date": "2026-12-28",
+          "seconds": 2091,
+          "url": null
+        },
         {
           "title": "Il lato oscuro dell'AI | Intervista a Fausto Boni di 360 Capital | Black Box Talk",
           "date": "2026-12-23",
@@ -330,16 +290,10 @@
           "date": "2026-12-21",
           "seconds": 1268,
           "url": null
-        },
-        {
-          "title": "Fine sell-off Tech? Asia in verde. Attesa CPE. Chip, limiti export. Da #DEClaude ai di OpenAI | Morning Finance",
-          "date": "2026-12-21",
-          "seconds": 1869,
-          "url": null
         }
       ]
     },
-    "fetchedAt": "2026-12-26T11:04:14.954Z"
+    "fetchedAt": "2027-01-02T11:32:23.387Z"
   },
   "podcast:bouquet of madness": {
     "value": {
@@ -1198,7 +1152,7 @@
         }
       ]
     },
-    "fetchedAt": "2026-12-26T11:04:05.923Z"
+    "fetchedAt": "2027-01-02T11:32:20.379Z"
   },
   "podcast:dentro il caso": {
     "value": {
@@ -1206,12 +1160,18 @@
       "genres": [
         "True crime"
       ],
-      "episodes": 66,
+      "episodes": 67,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a0/3f/27/a03f27ba-309e-42ac-d5d7-6e55ecc8c118/mza_4419122163191998716.jpg/600x600bb.jpg",
       "feedUrl": "https://feeds.megaphone.fm/AMCS3037670685",
       "description": "Ogni settimana raccontiamo la cronaca nera italiana: i fatti che hanno segnato il nostro Paese, le storie che continuano a far discutere e le domande che restano sospese anche quando i riflettori si spengono.\nLo facciamo con un obiettivo chiaro: provare a capire cosa è successo davvero e come funziona — o non funziona — la giustizia italiana. Analizziamo i casi, ricostruiamo le indagini, ripercorriamo i processi. Entriamo nelle scelte degli inquirenti, nelle ipotesi rimaste sul tavolo, nelle verità che ancora oggi fanno discutere. Ci chiediamo cosa si sarebbe potuto fare meglio e cosa si può ancora cambiare, senza inseguire risposte facili o verità assolute.\nIn questo podcast troverete solo i fatti, spiegati con chiarezza.",
       "website": null,
       "latest": [
+        {
+          "title": "Il massacro del Circeo - I tre della \"Roma bene\" | Seconda parte",
+          "date": "2026-12-29",
+          "seconds": 1399,
+          "url": null
+        },
         {
           "title": "Il massacro del Circeo - La ferocia | Prima parte",
           "date": "2026-12-22",
@@ -1235,63 +1195,10 @@
           "date": "2026-12-01",
           "seconds": 1368,
           "url": null
-        },
-        {
-          "title": "Gianfranco Stevanin - Il mostro di Terrazzo | Prima parte",
-          "date": "2026-11-24",
-          "seconds": 1460,
-          "url": null
         }
       ]
     },
-    "fetchedAt": "2026-12-26T11:04:33.052Z"
-  },
-  "podcast:dentro il mistero": {
-    "value": {
-      "appleUrl": "https://podcasts.apple.com/it/podcast/dentro-il-mistero/id1823679448",
-      "genres": [
-        "True crime",
-        "Storia"
-      ],
-      "episodes": 61,
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/2f/cd/2a/2fcd2a18-63bb-c96c-6808-cd7efc606572/mza_378064537378505191.jpg/600x600bb.jpg",
-      "feedUrl": "https://feeds.megaphone.fm/MNTHA1677259258",
-      "description": "Un podcast di giornalismo investigativo (o true crime, se preferite) che non si limita a raccontare una storia, ma compie un'analisi di ciò che è successo. Scomponendo e ricomponendo i pezzi, le verità, le possibilità, le psicologie, per cercare una risposta a ciò che accadde, per entrare dentro il mistero.\nForse hai paura di diventare una vittima. Forse hai paura di diventare un assassino. Quello che troverai qui sono tutte le risposte possibili al perché alcuni lo divennero.\nSenza dimenticare questo: che non avremo mai tutte le risposte.\n\"Dentro il mistero\" esce ogni due settimane, di sabato, per la precisione alle 7 di mattina.\nFabio Sanvitale è un giornalista investigativo, criminologo, scrittore di true crime e docente.\nPer contatti: dentroilmistero@hotmail.com YouTube\nLinkedinInstagramFacebook\nSubstack“Dentro il Mistero” ha finalità informative, giornalistiche, di intrattenimento e viene realizzato nell'esercizio del diritto di cronaca e critica tutelato dall'art. 21 della Costituzione.",
-      "website": "https://www.spreaker.com/podcast/dentro-il-mistero--6661956",
-      "latest": [
-        {
-          "title": "Maddie McCann. Perché non hanno preso l'assassino?",
-          "date": "2026-12-26",
-          "seconds": 3437,
-          "url": null
-        },
-        {
-          "title": "Buone Feste!",
-          "date": "2026-12-23",
-          "seconds": 48,
-          "url": null
-        },
-        {
-          "title": "Artemus Ogletree. Chi era nella stanza 1046?",
-          "date": "2026-12-19",
-          "seconds": 2146,
-          "url": null
-        },
-        {
-          "title": "Oki. La terza vittima di Danilo Restivo?",
-          "date": "2026-12-12",
-          "seconds": 1857,
-          "url": null
-        },
-        {
-          "title": "Monica Busetto. Un clamoroso errore giudiziario.",
-          "date": "2026-12-05",
-          "seconds": 2696,
-          "url": null
-        }
-      ]
-    },
-    "fetchedAt": "2026-12-26T11:04:39.126Z"
+    "fetchedAt": "2027-01-02T11:32:26.352Z"
   },
   "podcast:di nuovo barbero": {
     "value": {
@@ -1580,14 +1487,20 @@
       "genres": [
         "True crime"
       ],
-      "episodes": 198,
+      "episodes": 199,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/88/3b/26/883b2605-134d-9394-7c2e-741d6bde7549/mza_4189239204302403626.jpg/600x600bb.jpg",
       "feedUrl": "https://anchor.fm/s/113597d60/podcast/rss",
-      "description": "OGNI MERCOLEDÌ UN NUOVO CASO DI TRUE CRIME!\nNel 2020 Elisa De Marco ha aperto il canale Youtube “ElisaTrueCrime” che oggi conta più di 1 milione di iscritti in cui racconta storie di crimini efferati, enigmi irrisolti e misteriose sparizioni.\nNel 2022 il canale è diventato un podcast confermandosi per 3 anni consecutivi il podcast più ascoltato in Italia\nPuoi ascoltare e guardare il podcast Elisa True Crime su Spotify e su tutte le principali piattaforme.",
+      "description": "OGNI MERCOLEDÌ UN NUOVO CASO DI TRUE CRIME!\nNel 2020 Elisa De Marco ha aperto il canale Youtube “ElisaTrueCrime” che oggi conta più di 1 milione di iscritti in cui racconta storie di crimini efferati, enigmi irrisolti e misteriose sparizioni.\nNel 2022 il canale è diventato un podcast confermandosi per 4 anni consecutivi il podcast più ascoltato in Italia\nPuoi ascoltare e guardare il podcast Elisa True Crime su Spotify e su tutte le principali piattaforme.",
       "website": "https://elisatruecrime.com/",
       "latest": [
         {
-          "title": "EP.192: LE BESTIE DI SATANA",
+          "title": "EP. 193: COS’È SUCCESSO A JENNIFER DULOS?",
+          "date": "2026-12-30",
+          "seconds": 4124,
+          "url": "https://podcasters.spotify.com/pod/show/partners-in-true-crime0/episodes/EP--193-COS-SUCCESSO-A-JENNIFER-DULOS-e3tgv0p"
+        },
+        {
+          "title": "EP.192: LE \"BESTIE DI SATANA\"",
           "date": "2026-12-23",
           "seconds": 5830,
           "url": "https://podcasters.spotify.com/pod/show/partners-in-true-crime0/episodes/EP-192-LE-BESTIE-DI-SATANA-e3tbigs"
@@ -1609,16 +1522,10 @@
           "date": "2026-12-02",
           "seconds": 3826,
           "url": "https://podcasters.spotify.com/pod/show/partners-in-true-crime0/episodes/EP-189-IL-LATO-OSCURO-DI-UN-MATRIMONIO-PERFETTO-CLARA-E-DAVID-HARRIS-e3t86k4"
-        },
-        {
-          "title": "Ep.188: PIETRO MASO: IL DELITTO CHE SCONVOLSE L'ITALIA",
-          "date": "2026-11-25",
-          "seconds": 4482,
-          "url": "https://podcasters.spotify.com/pod/show/partners-in-true-crime0/episodes/Ep-188-PIETRO-MASO-IL-DELITTO-CHE-SCONVOLSE-LITALIA-e3su9im"
         }
       ]
     },
-    "fetchedAt": "2026-12-26T11:03:17.936Z"
+    "fetchedAt": "2027-01-02T11:31:20.461Z"
   },
   "podcast:empowering innovators": {
     "value": {
@@ -1788,6 +1695,52 @@
     },
     "fetchedAt": "2026-12-28T13:08:48.348Z"
   },
+  "podcast:fuori da qui": {
+    "value": {
+      "appleUrl": "https://podcasts.apple.com/it/podcast/fuori-da-qui/id1691855830",
+      "genres": [
+        "News"
+      ],
+      "episodes": 168,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/02/ed/cf/02edcf91-1943-0cbe-fb9d-bb9a12f9feb5/mza_12980534058933573539.jpeg/600x600bb.jpg",
+      "feedUrl": "https://feeds.megaphone.fm/BCS7597999447",
+      "description": "Fuori da qui è un podcast settimanale per tutti quelli che vogliono uscire dalla bolla, quelli che sono stanchi del sovranismo delle notizie e vogliono aprire gli occhi per accorgersi di cosa succede intorno a noi. Fuori da qui è per chi ha uno sguardo curioso sul mondo e vuole capire di cosa si discute fuori dei nostri confini. Fuori da qui è un podcast di Chora News, condotto da Simone Pieranni, con Mario Calabresi, Cecilia Sala, Francesca Milano, Guido Brera e tanti ospiti che ci daranno il loro contribuito per allargare i nostri orizzonti.\nFUORI DA QUI è un podcast di Chora News, prodotto da Chora Media.\nScritto e raccontato da Simone Pieranni.\nIl Sound Design è a cura di Mattia Liciotti, Emanuele Moscatelli e Aurora Ricci.\nIn redazione Flavia Bevilacqua, Ilaria Ferraresi e Chiara Godino.\nLa producer è Martina Conte.\nIl coordinamento della post-produzione è di Matteo Scelsa.\nLa fonica di studio e Lucrezia Marcelli.\nIl progetto grafico è di Rebecca Grassi.\nMusiche su licenza di Universal Music Publishing Ricordi Srl e di Machiavelli Music.",
+      "website": "https://www.spreaker.com/show/fuori-da-qui",
+      "latest": [
+        {
+          "title": "Ep.159: In piena facoltà",
+          "date": "2027-01-02",
+          "seconds": 1546,
+          "url": null
+        },
+        {
+          "title": "Ep.158: Robin H.",
+          "date": "2026-12-19",
+          "seconds": 2185,
+          "url": null
+        },
+        {
+          "title": "Ep.157: \"The primary contact\"",
+          "date": "2026-12-12",
+          "seconds": 2314,
+          "url": null
+        },
+        {
+          "title": "Ep.156: Dedicato a tutti quelli che non stanno scappando",
+          "date": "2026-12-05",
+          "seconds": 1748,
+          "url": null
+        },
+        {
+          "title": "Ep.155: Quante vite stanno dentro a una casa",
+          "date": "2026-11-28",
+          "seconds": 1638,
+          "url": null
+        }
+      ]
+    },
+    "fetchedAt": "2027-01-02T11:32:35.756Z"
+  },
   "podcast:fuori dal buio": {
     "value": {
       "appleUrl": "https://podcasts.apple.com/it/podcast/fuori-dal-buio/id1849180145",
@@ -1843,12 +1796,30 @@
         "Scienze",
         "Cultura e società"
       ],
-      "episodes": 471,
+      "episodes": 474,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/70/b5/36/70b5363c-0ca2-2bfd-f93d-58859959ddd0/mza_18014205878257080970.jpg/600x600bb.jpg",
       "feedUrl": "https://feeds.megaphone.fm/CPS2408869581",
       "description": "'Le Scienze nella vita di tutti i giorni’ è il podcast di divulgazione scientifica di Geopop.\nOgni settimana, attraverso episodi della durata media tra i 5 e i 10 minuti, parleremo di energia, geopolitica, ambiente, tecnologia, fenomeni naturali, curiosità, ricostruzione di disastri e approfondimenti sull’attualità. Tutti temi legati, in un modo o nell'altro, alla nostra quotidianità - perché sì, le scienze sono nella vita di tutti i giorni!\nGeopop è un canale presente su tutti i social, con oltre 15 milioni di follower, il cui obiettivo principale è stimolare la curiosità e la passione per la conoscenza.\nBenvenuti a bordo!",
       "website": "https://www.geopop.it/",
       "latest": [
+        {
+          "title": "463 - L’assurda storia del Killdozer: dalla creazione del mezzo alla distruzione della città",
+          "date": "2027-01-01",
+          "seconds": 1032,
+          "url": null
+        },
+        {
+          "title": "462 - Perché abbiamo paura di investire? Ci manca l'educazione finanziaria, e ci costa cara",
+          "date": "2026-12-30",
+          "seconds": 1343,
+          "url": null
+        },
+        {
+          "title": "461 - La “tosse con urlo” può durare mesi. Ecco perché la pertosse è detta anche “tosse dei cento giorni”",
+          "date": "2026-12-28",
+          "seconds": 756,
+          "url": null
+        },
         {
           "title": "460 - 22 mila regali al secondo, come farebbe Babbo Natale a consegnare tutti i regali in una notte?",
           "date": "2026-12-25",
@@ -1860,76 +1831,10 @@
           "date": "2026-12-23",
           "seconds": 6940,
           "url": null
-        },
-        {
-          "title": "458 - La storia geologica della Sicilia (spoiler, è fatta di 3 pezzi diversi)",
-          "date": "2026-12-21",
-          "seconds": 1269,
-          "url": null
-        },
-        {
-          "title": "457 - Come torneremo sulla Luna? Ce lo racconta l'astronauta Luca Parmitano, pilota di Artemis III",
-          "date": "2026-12-18",
-          "seconds": 4529,
-          "url": null
-        },
-        {
-          "title": "456 - Se hai avuto la varicella, il virus può riattivarsi come fuoco di Sant’Antonio: sintomi e contagio",
-          "date": "2026-12-16",
-          "seconds": 911,
-          "url": null
         }
       ]
     },
-    "fetchedAt": "2026-12-26T11:04:20.947Z"
-  },
-  "podcast:giorno per giorno": {
-    "value": {
-      "appleUrl": "https://podcasts.apple.com/it/podcast/giorno-per-giorno/id1522058082",
-      "genres": [
-        "Notizie del giorno",
-        "News",
-        "Politica"
-      ],
-      "episodes": 1000,
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/67/22/18/672218e0-9ac3-ca3d-e6ae-0a98c122d816/mza_13765113294021382142.jpg/600x600bb.jpg",
-      "feedUrl": "https://www.spreaker.com/show/4487282/episodes/feed",
-      "description": "Il podcast quotidiano sui fatti più importanti per orientarsi nel mondo, con le voci dei giornalisti del Corriere della Sera.",
-      "website": "https://www.spreaker.com/show/corriere-daily_1",
-      "latest": [
-        {
-          "title": "Doppio femminicidio. Bombe russe all'ultimo. Clint Eastwood, il cinema",
-          "date": "2026-12-23",
-          "seconds": 1309,
-          "url": "https://www.spreaker.com/episode/doppio-femminicidio-bombe-russe-all-ultimo-clint-eastwood-il-cinema--77216779"
-        },
-        {
-          "title": "Habemus Campo largo (forse). Biblioteca Trump. Il processo Maradona",
-          "date": "2026-12-22",
-          "seconds": 1403,
-          "url": "https://www.spreaker.com/episode/habemus-campo-largo-forse-biblioteca-trump-il-processo-maradona--77199697"
-        },
-        {
-          "title": "L'idroelettrico della discordia. Eisenkot da Trump. Il Cio e i russi",
-          "date": "2026-12-21",
-          "seconds": 1416,
-          "url": "https://www.spreaker.com/episode/l-idroelettrico-della-discordia-eisenkot-da-trump-il-cio-e-i-russi--77180795"
-        },
-        {
-          "title": "I dubbi su Lampedusa. Ombre russe in Serbia. Un calcio agli ayatollah",
-          "date": "2026-12-20",
-          "seconds": 1440,
-          "url": "https://www.spreaker.com/episode/i-dubbi-su-lampedusa-ombre-russe-in-serbia-un-calcio-agli-ayatollah--77161978"
-        },
-        {
-          "title": "Masochismo largo: «Radio Italians», Beppe Severgnini risponde ai vostri vocali",
-          "date": "2026-12-19",
-          "seconds": 1491,
-          "url": "https://www.spreaker.com/episode/masochismo-largo-radio-italians-beppe-severgnini-risponde-ai-vostri-vocali--77146589"
-        }
-      ]
-    },
-    "fetchedAt": "2026-12-26T11:04:36.051Z"
+    "fetchedAt": "2027-01-02T11:32:11.361Z"
   },
   "podcast:global news podcast": {
     "value": {
@@ -2118,7 +2023,7 @@
         }
       ]
     },
-    "fetchedAt": "2026-12-26T11:04:18.021Z"
+    "fetchedAt": "2027-01-02T11:32:47.397Z"
   },
   "podcast:il podcast di alessandro barbero": {
     "value": {
@@ -2173,12 +2078,24 @@
       "genres": [
         "True crime"
       ],
-      "episodes": 137,
+      "episodes": 139,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/15/9a/22/159a2270-f9ba-8ffd-e59f-e5019e34739a/mza_1382028849317377661.jpg/600x600bb.jpg",
       "feedUrl": "https://feeds.megaphone.fm/IPS8860333488",
       "description": "Tutto quello che è successo dopo alcuni dei più noti casi di cronaca nera italiana. Una storia ogni mese, il primo del mese. Un podcast del Post, scritto e raccontato da Stefano Nazzi.",
       "website": "https://www.spreaker.com/show/indagini",
       "latest": [
+        {
+          "title": "Bolzano – 4 gennaio 2021 – Prima parte",
+          "date": "2027-01-01",
+          "seconds": 2966,
+          "url": null
+        },
+        {
+          "title": "Bolzano – 4 gennaio 2021 – Seconda parte",
+          "date": "2027-01-01",
+          "seconds": 3966,
+          "url": null
+        },
         {
           "title": "Miami - 16 febbraio 1998 - Prima parte",
           "date": "2026-12-01",
@@ -2196,22 +2113,10 @@
           "date": "2026-11-10",
           "seconds": 85,
           "url": null
-        },
-        {
-          "title": "Milano - 24 luglio 1971 - Prima parte",
-          "date": "2026-11-01",
-          "seconds": 2437,
-          "url": null
-        },
-        {
-          "title": "Milano - 24 luglio 1971 - Seconda parte",
-          "date": "2026-11-01",
-          "seconds": 2371,
-          "url": null
         }
       ]
     },
-    "fetchedAt": "2026-12-26T11:03:50.912Z"
+    "fetchedAt": "2027-01-02T11:31:50.385Z"
   },
   "podcast:jeantoneria": {
     "value": {
@@ -2258,53 +2163,6 @@
       ]
     },
     "fetchedAt": "2027-01-01T12:50:57.067Z"
-  },
-  "podcast:katia": {
-    "value": {
-      "appleUrl": "https://podcasts.apple.com/it/podcast/katia/id1603246523",
-      "genres": [
-        "Umorismo: improvvisazione",
-        "Umorismo"
-      ],
-      "episodes": 157,
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/b2/20/4b/b2204b39-bcb6-882b-890f-442bc8abf24c/mza_4166308076567935706.jpg/600x600bb.jpg",
-      "feedUrl": "https://anchor.fm/s/fbcf52f0/podcast/rss",
-      "description": "Benvenut* a Katia!\nL'unico podcast che si chiama come l'amica pettegola di tua mamma.\nLei arriva, si fa offrire il caffè, ti parla per quattro ore dei suoi problemi e se ne va senza chiederti come stai.",
-      "website": "https://www.spreaker.com/podcast/katia--5338354",
-      "latest": [
-        {
-          "title": "Katia va in pausa: ci rivediamo nel 2027 😭💖 - Katia Ep. 157",
-          "date": "2026-12-18",
-          "seconds": 3799,
-          "url": "https://podcasters.spotify.com/pod/show/edoardo-zaggia1/episodes/Katia-va-in-pausa-ci-rivediamo-nel-2027----Katia-Ep--157-e3ubqj4"
-        },
-        {
-          "title": "Gira voce che la Befana sia lesbica 👀🧙🏻‍♀️ - Katia Ep. 156",
-          "date": "2026-12-11",
-          "seconds": 4053,
-          "url": "https://podcasters.spotify.com/pod/show/edoardo-zaggia1/episodes/Gira-voce-che-la-Befana-sia-lesbica----Katia-Ep--156-e3tuded"
-        },
-        {
-          "title": "Un annuncio importante 👀🤫 - Katia Ep. 155",
-          "date": "2026-12-04",
-          "seconds": 4483,
-          "url": "https://podcasters.spotify.com/pod/show/edoardo-zaggia1/episodes/Un-annuncio-importante----Katia-Ep--155-e3tfkln"
-        },
-        {
-          "title": "Il prossimo GTA sarà ambientato in Italia?! (Genova Torino Ancona) 🚗🔫 - Katia Ep. 154",
-          "date": "2026-11-27",
-          "seconds": 4537,
-          "url": "https://podcasters.spotify.com/pod/show/edoardo-zaggia1/episodes/Il-prossimo-GTA-sar-ambientato-in-Italia---Genova-Torino-Ancona----Katia-Ep--154-e3t153g"
-        },
-        {
-          "title": "Il Mondiale clandestino di aspirapolvere a Las Vegas 🧹🎰 - Katia Ep. 153",
-          "date": "2026-11-20",
-          "seconds": 4251,
-          "url": "https://podcasters.spotify.com/pod/show/edoardo-zaggia1/episodes/Il-Mondiale-clandestino-di-aspirapolvere-a-Las-Vegas----Katia-Ep--153-e3sm6pk"
-        }
-      ]
-    },
-    "fetchedAt": "2026-12-26T11:04:30.100Z"
   },
   "podcast:la buona e la cattiva stella": {
     "value": {
@@ -2490,7 +2348,7 @@
         }
       ]
     },
-    "fetchedAt": "2026-12-26T11:03:15.015Z"
+    "fetchedAt": "2027-01-02T11:31:23.421Z"
   },
   "podcast:limes": {
     "value": {
@@ -2583,7 +2441,7 @@
         }
       ]
     },
-    "fetchedAt": "2026-12-26T11:04:00.005Z"
+    "fetchedAt": "2027-01-02T11:31:56.325Z"
   },
   "podcast:ma io dove ti cerco": {
     "value": {
@@ -2718,6 +2576,52 @@
       ]
     },
     "fetchedAt": "2026-12-28T13:08:57.199Z"
+  },
+  "podcast:marco montemagno": {
+    "value": {
+      "appleUrl": "https://podcasts.apple.com/it/podcast/marco-montemagno-il-podcast/id1214715973",
+      "genres": [
+        "Economia"
+      ],
+      "episodes": 1480,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/ec/18/5a/ec185a2e-e5e2-fd58-13fe-c10489a510da/mza_7872659363094505635.jpeg/600x600bb.jpg",
+      "feedUrl": "https://anchor.fm/s/13d94c8/podcast/rss",
+      "description": "Tutti gli audio dei video dello Zio Monty (Marco Montemagno).\nThat's it.",
+      "website": "https://www.spreaker.com/show/montemagno",
+      "latest": [
+        {
+          "title": "Lo Scandalo Di Anthropic",
+          "date": "2027-01-01",
+          "seconds": 297,
+          "url": "https://podcasters.spotify.com/pod/show/montemagno/episodes/Lo-Scandalo-Di-Anthropic-e3virsh"
+        },
+        {
+          "title": "Andiamoci A Prendere Il 2027",
+          "date": "2026-12-29",
+          "seconds": 1384,
+          "url": "https://podcasters.spotify.com/pod/show/montemagno/episodes/Andiamoci-A-Prendere-Il-2027-e3vajnn"
+        },
+        {
+          "title": "Il Prossimo Padel Esiste Già E Nessuno Lo Sa Ancora",
+          "date": "2026-12-27",
+          "seconds": 3142,
+          "url": "https://podcasters.spotify.com/pod/show/montemagno/episodes/Il-Prossimo-Padel-Esiste-Gi-E-Nessuno-Lo-Sa-Ancora-e3v509a"
+        },
+        {
+          "title": "Nessuno Si Rende Conto Del Casino Che Sta Per Succedere",
+          "date": "2026-12-23",
+          "seconds": 751,
+          "url": "https://podcasters.spotify.com/pod/show/montemagno/episodes/Nessuno-Si-Rende-Conto-Del-Casino-Che-Sta-Per-Succedere-e3usa6v"
+        },
+        {
+          "title": "7 Errori Da Evitare Se Costruisci Un'App Con L'AI",
+          "date": "2026-12-21",
+          "seconds": 1048,
+          "url": "https://podcasters.spotify.com/pod/show/montemagno/episodes/7-Errori-Da-Evitare-Se-Costruisci-UnApp-Con-LAI-e3uoasd"
+        }
+      ]
+    },
+    "fetchedAt": "2027-01-02T11:32:38.421Z"
   },
   "podcast:market mover": {
     "value": {
@@ -2926,12 +2830,18 @@
         "True crime",
         "Umorismo"
       ],
-      "episodes": 161,
+      "episodes": 162,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/3f/c9/b4/3fc9b40d-45ef-ae70-3338-8937296501c0/mza_6083382353737839463.jpg/600x600bb.jpg",
       "feedUrl": "https://feeds.megaphone.fm/naqp",
       "description": "Non Aprite Quella Podcast è uno show creato da J-Ax e condotto insieme al rapper Pedar e al giornalista e autore Matteo Lenardon. Tre persone che non hanno nulla in comune, che non la pensano mai allo stesso modo e che amano insultarsi in continuazione a vicenda. Ridi con noi mentre ti sveliamo, in maniera non morbosa e con ironia, il surreale che nessuno ha mai avuto il coraggio di raccontarti nascosto tra fatti di cronaca realmente accaduti in Italia e nel mondo.\nSeguici su Instagram: @nonapritequellapodcast\nSponsor e collaborazioni: nonapritequellapodcast@gmail.com\nSegui Matteo su Instagram: @matteo.lenardon\nSegui Pedar su Instagram: @iosonopedar\nSegui J-Ax su Instagram: @j.axofficial",
       "website": "https://nonapritequellapodcast.com",
       "latest": [
+        {
+          "title": "S16 E05 Il Caso Malatesta",
+          "date": "2026-12-30",
+          "seconds": 4724,
+          "url": null
+        },
         {
           "title": "S16 E04 XMas Special '26 - Il Natale Medievale",
           "date": "2026-12-23",
@@ -2955,16 +2865,10 @@
           "date": "2026-12-02",
           "seconds": 4795,
           "url": null
-        },
-        {
-          "title": "S15 E10 Il Caso Benatti",
-          "date": "2026-11-04",
-          "seconds": 4626,
-          "url": null
         }
       ]
     },
-    "fetchedAt": "2026-12-26T11:03:56.883Z"
+    "fetchedAt": "2027-01-02T11:31:47.290Z"
   },
   "podcast:non hanno un amico": {
     "value": {
@@ -3012,7 +2916,7 @@
         }
       ]
     },
-    "fetchedAt": "2026-12-26T11:03:32.936Z"
+    "fetchedAt": "2027-01-02T11:32:29.404Z"
   },
   "podcast:non ho mai con rockandfiocc e claves": {
     "value": {
@@ -3058,7 +2962,7 @@
         }
       ]
     },
-    "fetchedAt": "2026-12-26T11:04:11.978Z"
+    "fetchedAt": "2027-01-02T11:32:05.634Z"
   },
   "podcast:non lo faccio x moda": {
     "value": {
@@ -3104,7 +3008,7 @@
         }
       ]
     },
-    "fetchedAt": "2026-12-26T11:03:54.072Z"
+    "fetchedAt": "2027-01-02T11:32:14.363Z"
   },
   "podcast:notizie a colazione": {
     "value": {
@@ -3283,16 +3187,22 @@
       "genres": [
         "Cultura e società"
       ],
-      "episodes": 224,
+      "episodes": 225,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/70/0f/39/700f3933-f3bb-7280-dc87-55c187fa5d42/mza_2627686113178304361.jpg/600x600bb.jpg",
       "feedUrl": "https://feeds.megaphone.fm/AMCS3259806673",
       "description": "Storie di vita raccontate da persone che le hanno vissute pienamente. In One More Time Luca affronta, insieme ai suoi ospiti, la rinascita passando dalle cadute.\nL'host è Luca Casadei, 49 anni, nato a Parigi. È un imprenditore nel mondo della comunicazione. La sua storia la trovi qui: https://open.spotify.com/episode/0XMlRP8EKJxliUWlhvwUqi?si=a3683a2a8c2a44e4",
       "website": "https://www.OnePodcast.it",
       "latest": [
         {
+          "title": "Simone D’Ercole, come appassionarsi alla lettura",
+          "date": "2026-12-31",
+          "seconds": 4417,
+          "url": null
+        },
+        {
           "title": "Alessandra Calò, mamma di 14 figli",
           "date": "2026-12-24",
-          "seconds": 5801,
+          "seconds": 5798,
           "url": null
         },
         {
@@ -3312,16 +3222,10 @@
           "date": "2026-12-03",
           "seconds": 4412,
           "url": null
-        },
-        {
-          "title": "Davide Cavallo, acc0ltellat0 per 50 euro",
-          "date": "2026-11-26",
-          "seconds": 7458,
-          "url": null
         }
       ]
     },
-    "fetchedAt": "2026-12-26T11:03:39.229Z"
+    "fetchedAt": "2027-01-02T11:31:44.557Z"
   },
   "podcast:otto e mezzo": {
     "value": {
@@ -3555,6 +3459,53 @@
     },
     "fetchedAt": "2026-12-28T13:09:00.248Z"
   },
+  "podcast:pillole di storia": {
+    "value": {
+      "appleUrl": "https://podcasts.apple.com/it/podcast/pillole-di-storia/id1571275972",
+      "genres": [
+        "Storia",
+        "Narrativa"
+      ],
+      "episodes": 1471,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/9f/36/21/9f3621bc-01e1-9ffc-13e2-fe4ec130a923/mza_3391158818081070135.jpg/600x600bb.jpg",
+      "feedUrl": "https://feeds.megaphone.fm/pilloledistoria",
+      "description": "Il podcast per chi ama la Storia con la S maiuscola! La nostra community nasce su Youtube da un gruppo di appassionati per raccontare e divulgare piccole e grandi storie del nostro passato.\nSe volete unirvi a noi, per suggerire pillole o per scriverle direttamente voi, vi aspettiamo sui nostri canali Telegram, Instagram e Facebook.\nQuesto podcast fa parte dell'universo di VOIS. Per scoprire di più, segui @vois.fm su Instagram o visita il sito https://vois.fm/ — 📩 Per Collaborazioni o Sponsorship: sales@vois.fm",
+      "website": null,
+      "latest": [
+        {
+          "title": "Perchè la Groenlandia è danese? - AperiStoria #349",
+          "date": "2027-01-02",
+          "seconds": 1094,
+          "url": null
+        },
+        {
+          "title": "La Camera del Soldato : dove il tempo è sospeso - AperiStoria #348",
+          "date": "2027-01-01",
+          "seconds": 937,
+          "url": null
+        },
+        {
+          "title": "#888 - Quali eventi storici rimarranno del 2026?",
+          "date": "2026-12-31",
+          "seconds": 1814,
+          "url": null
+        },
+        {
+          "title": "La \"Tregua dei Lupi\" : quando la guerra si interrompe a causa della natura - AperiStoria #347",
+          "date": "2026-12-29",
+          "seconds": 901,
+          "url": null
+        },
+        {
+          "title": "Iwao Hakamata, l'uomo che passò la vita nel braccio della morte - AperiStoria #346",
+          "date": "2026-12-28",
+          "seconds": 1464,
+          "url": null
+        }
+      ]
+    },
+    "fetchedAt": "2027-01-02T11:32:41.384Z"
+  },
   "podcast:poretcast di giacomo poretti": {
     "value": {
       "appleUrl": "https://podcasts.apple.com/it/podcast/poretcast-di-giacomo-poretti/id1661637004",
@@ -3694,7 +3645,7 @@
         }
       ]
     },
-    "fetchedAt": "2026-12-26T11:03:23.906Z"
+    "fetchedAt": "2027-01-02T11:31:53.485Z"
   },
   "podcast:qui si fa l italia": {
     "value": {
@@ -3845,45 +3796,45 @@
         "News",
         "Notizie del giorno"
       ],
-      "episodes": 627,
+      "episodes": 639,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d8/62/a8/d862a8ac-2081-0d7b-b83d-434ce2bd8e79/mza_17048215969736777163.jpg/600x600bb.jpg",
       "feedUrl": "https://feeds.megaphone.fm/BCS7205693947",
       "description": "SEIETRENTA è il podcast che tutti i giorni racconta le storie più importanti dai giornali, dai siti e dai social media. Una rassegna stampa quotidiana e contemporanea, che attinge da tutti i mezzi di informazione per spiegare il mondo che cambia.\nPerché ogni giorno nel mondo succedono tantissime cose, ma fatichiamo a seguirle tutte e veniamo travolti da un rumore assordante in cui è difficile capire cosa è davvero importante. Un rumore che a volte può anche fare paura e spingerci a spegnere tutto.\nMa c'è un'alternativa tra il rumore e il silenzio: SEIETRENTA, il podcast quotidiano di Chora News.",
       "website": null,
       "latest": [
         {
-          "title": "Natale in carcere: il bilancio di un altro anno | VIVAVOCE",
-          "date": "2026-12-26",
-          "seconds": 1858,
+          "title": "Il futuro della politica | VIVAVOCE Live Predictions 2027",
+          "date": "2026-12-31",
+          "seconds": 2335,
           "url": null
         },
         {
-          "title": "Matteo Zuppi: “Gesù oggi nascerebbe anche a Gaza” | VIVAVOCE",
-          "date": "2026-12-24",
-          "seconds": 1804,
+          "title": "31/12: La soffiata di Israele a Trump su Cuba",
+          "date": "2026-12-31",
+          "seconds": 1574,
           "url": null
         },
         {
-          "title": "24/12: La strage in Ucraina prima della tregua di Natale",
-          "date": "2026-12-24",
-          "seconds": 1145,
+          "title": "Il futuro del clima | VIVAVOCE Live Predictions 2027",
+          "date": "2026-12-30",
+          "seconds": 1742,
           "url": null
         },
         {
-          "title": "23/12: La Camera ha dato il via libera alla Legge di Bilancio",
-          "date": "2026-12-23",
-          "seconds": 1329,
+          "title": "30/12: La legge di bilancio 2027 è stata approvata, finalmente",
+          "date": "2026-12-30",
+          "seconds": 1531,
           "url": null
         },
         {
-          "title": "Perché serve una patrimoniale sui super ricchi | VIVAVOCE",
-          "date": "2026-12-22",
-          "seconds": 1353,
+          "title": "Legge di bilancio: chi ci guadagna e chi ci perde | VIVAVOCE",
+          "date": "2026-12-29",
+          "seconds": 1838,
           "url": null
         }
       ]
     },
-    "fetchedAt": "2026-12-26T11:03:47.887Z"
+    "fetchedAt": "2027-01-02T11:31:38.307Z"
   },
   "podcast:shot sports": {
     "value": {
@@ -3975,7 +3926,7 @@
         }
       ]
     },
-    "fetchedAt": "2026-12-26T11:04:24.081Z"
+    "fetchedAt": "2027-01-02T11:32:17.642Z"
   },
   "podcast:start": {
     "value": {
@@ -4022,6 +3973,53 @@
       ]
     },
     "fetchedAt": "2026-12-28T13:08:42.242Z"
+  },
+  "podcast:storia dell antico egitto": {
+    "value": {
+      "appleUrl": "https://podcasts.apple.com/it/podcast/storia-dellantico-egitto/id6785467956",
+      "genres": [
+        "Storia",
+        "Cultura e società"
+      ],
+      "episodes": 29,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/04/6e/94/046e9420-1a2b-86fb-2863-ce26e591e946/mza_14908854220707403380.jpg/600x600bb.jpg",
+      "feedUrl": "https://www.spreaker.com/show/7128106/episodes/feed",
+      "description": "Ammettiamolo: chi non rimane affascinato dall'Antico Egitto? Solo a pronunciarne il nome vengono in mente le piramidi, o le magnifiche tombe della Valle dei Re e delle Regine o, ancora, la maschera di Tutankhamon. Ma quanto ne sappiamo in realtà sulla storia dell'Antico Egitto?\nIn questo podcast ripercorreremo insieme tutta la storia dell'Antico Egitto, dagli albori dell'epopea faraonica nel V millennio a.C. fino a Cleopatra. Ma non parleremo solo di storia: daremo grande spazio all'archeologia, alla mitologia, alla società, all'economia e, più nel complesso, tutto quello che costituisce la millenaria civiltà egizia. Lo sguardo sarà esteso anche ai popoli confinanti: non mancheranno episodi di approfondimento sui popoli nubiani, sui popoli mesopotamici e, più in generale, sugli stati con cui i faraoni ebbero a che fare.\nPer quale motivo nasce questo podcast? Mi sono accorto che non esistono in italiano podcast che trattino la storia egizia dalle origini sino alla sua fine. Ci sono alcuni podcast, fatti molto bene tra l'altro, che parlano di Antico Egitto, ma nessuno di essi lo fa ripercorrendo l'evoluzione della storia egizia.",
+      "website": "https://www.spreaker.com/podcast/storia-dell-antico-egitto--7128106",
+      "latest": [
+        {
+          "title": "Egitto e Levante nel IV millennio ep. 28",
+          "date": "2026-12-29",
+          "seconds": 1534,
+          "url": "https://www.spreaker.com/episode/egitto-e-levante-nel-iv-millennio-ep-28--77075366"
+        },
+        {
+          "title": "Tarkhan: la più grande necropoli dell'antichità ep. 27",
+          "date": "2026-12-22",
+          "seconds": 1557,
+          "url": "https://www.spreaker.com/episode/tarkhan-la-piu-grande-necropoli-dell-antichita-ep-27--76987357"
+        },
+        {
+          "title": "I centri urbani del Predinastico ep. 26",
+          "date": "2026-12-15",
+          "seconds": 1312,
+          "url": "https://www.spreaker.com/episode/i-centri-urbani-del-predinastico-ep-26--76986913"
+        },
+        {
+          "title": "Gli dei e la religione nell'Egitto predinastico ep. 25",
+          "date": "2026-12-08",
+          "seconds": 2139,
+          "url": "https://www.spreaker.com/episode/gli-dei-e-la-religione-nell-egitto-predinastico-ep-25--76855316"
+        },
+        {
+          "title": "L'aldilà nell'Egitto predinastico ep. 24",
+          "date": "2026-12-01",
+          "seconds": 1729,
+          "url": "https://www.spreaker.com/episode/l-aldila-nell-egitto-predinastico-ep-24--76421350"
+        }
+      ]
+    },
+    "fetchedAt": "2027-01-02T11:32:44.414Z"
   },
   "podcast:storie di brand": {
     "value": {
@@ -4131,7 +4129,7 @@
         }
       ]
     },
-    "fetchedAt": "2026-12-26T11:03:30.127Z"
+    "fetchedAt": "2027-01-02T11:31:59.427Z"
   },
   "podcast:streetsmart": {
     "value": {
@@ -4188,12 +4186,24 @@
         "Musica",
         "Cultura e società"
       ],
-      "episodes": 233,
+      "episodes": 235,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/27/a8/4e/27a84eb3-8c88-2157-fc65-21339f6e2d28/mza_16913523098004666719.jpg/600x600bb.jpg",
       "feedUrl": "https://feeds.megaphone.fm/BCS5151209180",
       "description": "Un vivace e avvincente podcast di interviste a personaggi straordinari o – come preferisce definirlo il suo conduttore Alessandro Cattelan – l’ennesimo podcast. Lunghe conversazioni dirette e informali che spaziano dai più insignificanti dettagli della quotidianità alle riflessioni sul senso della vita.",
       "website": null,
       "latest": [
+        {
+          "title": "L’OROSCOPO DEL 2027 CON SIMON & THE STARS",
+          "date": "2026-12-31",
+          "seconds": 3685,
+          "url": null
+        },
+        {
+          "title": "SERENA GIACOMIN – IL CALDO CHE VERRÀ",
+          "date": "2026-12-28",
+          "seconds": 4324,
+          "url": null
+        },
         {
           "title": "LINUS: UN UOMO SOLO AL COMANDO",
           "date": "2026-12-24",
@@ -4211,22 +4221,10 @@
           "date": "2026-12-19",
           "seconds": 4059,
           "url": null
-        },
-        {
-          "title": "GIUSEPPE CONTE: DALLA CATTEDRA ALLA POLITICA",
-          "date": "2026-12-17",
-          "seconds": 4101,
-          "url": null
-        },
-        {
-          "title": "GIOCA CON NOI… IVA ZANICCHI",
-          "date": "2026-12-14",
-          "seconds": 3883,
-          "url": null
         }
       ]
     },
-    "fetchedAt": "2026-12-26T11:03:21.019Z"
+    "fetchedAt": "2027-01-02T11:31:26.959Z"
   },
   "podcast:tavolo parcheggio": {
     "value": {
@@ -4235,12 +4233,18 @@
         "Cultura e società",
         "Umorismo"
       ],
-      "episodes": 166,
+      "episodes": 167,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/fc/03/12/fc03125e-7cb5-6698-e944-b8152874d3b7/mza_10838300630453033831.jpg/600x600bb.jpg",
       "feedUrl": "https://feeds.megaphone.fm/BACIONESSRLS8915424455",
       "description": "Benvenuti a \"Tavolo Parcheggio\", il podcast scatenato dove Gianmarco Zagato e Nicole Pallado, il duo più affiatato del web, portano il caos direttamente dai parcheggi delle discoteche! Conosciuti come la versione vivente di Barbie e Ken su TikTok, questi due personaggi eclettici non hanno paura di dire la loro su tutto.Gianmarco, l'uomo dietro la telecamera da ben 7 anni, ha abbandonato la sua brillante carriera in tecniche della radiologia medica per inseguire il sogno di diventare una superstar dei social media. Chi avrebbe mai pensato che giocare con i filtri radiologici sarebbe stato solo l'inizio della sua avventura digitale? Nicole Pallado, l'influencer del \"tutto\", ci fa entrare nel suo mondo ed è pronta a svelare tutti i segreti di bellezza, anche se a volte sembra che la sua definizione di \"naturale\" differisca leggermente da quella comune.In \"Tavolo Parcheggio\", Gianmarco e Nicole abbandonano ogni filtro, sia sulle telecamere che nella loro conversazione. Si scatenano in discussioni senza senso, scherzi e racconti imbarazzanti delle loro serate pazze. Se avete il coraggio di ascoltare, siete avvertiti: la verità sarà servita senza alcun addolcimento!",
       "website": null,
       "latest": [
+        {
+          "title": "Esorcismi, Malocchio E Biscotti Della Discordia - EP.177",
+          "date": "2026-12-27",
+          "seconds": 4071,
+          "url": null
+        },
         {
           "title": "Il Disastro Aereo Di Nicole : Storia Di Un Incubo - EP.176",
           "date": "2026-12-20",
@@ -4264,16 +4268,10 @@
           "date": "2026-12-10",
           "seconds": 3746,
           "url": null
-        },
-        {
-          "title": "Fuga a Madrid, Scandali e Paparazzi - Ep.172",
-          "date": "2026-12-06",
-          "seconds": 3538,
-          "url": null
         }
       ]
     },
-    "fetchedAt": "2026-12-26T11:03:35.994Z"
+    "fetchedAt": "2027-01-02T11:31:35.332Z"
   },
   "podcast:terruzzi racconta": {
     "value": {
@@ -4337,6 +4335,12 @@
       "website": "https://thats-america.simplecast.com",
       "latest": [
         {
+          "title": "Il 2026 in dieci notizie a stelle e strisce",
+          "date": "2026-12-30",
+          "seconds": 1329,
+          "url": "https://thats-america.simplecast.com/episodes/il-2026-in-dieci-notizie-a-stelle-e-strisce-8M_fEwGI"
+        },
+        {
           "title": "Leggi curiose",
           "date": "2026-12-23",
           "seconds": 1256,
@@ -4359,16 +4363,10 @@
           "date": "2026-12-02",
           "seconds": 1173,
           "url": "https://thats-america.simplecast.com/episodes/tassare-i-ricchi-lBExmt_P"
-        },
-        {
-          "title": "Il Trialogo",
-          "date": "2026-11-25",
-          "seconds": 1182,
-          "url": "https://thats-america.simplecast.com/episodes/il-trialogo-1LyB0OoT"
         }
       ]
     },
-    "fetchedAt": "2026-12-26T11:04:41.949Z"
+    "fetchedAt": "2027-01-02T11:32:32.479Z"
   },
   "podcast:the bsmt by gianluca gazzoli": {
     "value": {
@@ -4425,12 +4423,24 @@
         "Economia",
         "Carriere"
       ],
-      "episodes": 410,
+      "episodes": 412,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts122/v4/a1/56/32/a1563245-6ddf-5edc-86aa-ca502724bc7f/mza_8400204383607900715.jpeg/600x600bb.jpg",
       "feedUrl": "https://feeds.megaphone.fm/RICCARDOSPADA2271908995",
       "description": "The Bull - Il tuo podcast di Finanza Personale.\nTutto, ma proprio tutto, quello che devi sapere su risparmio e investimenti, senza fronzoli e tecnicismi inutili ma solo l'essenziale per imparare a gestire sul serio i tuoi soldi e costruire un passo per volta un futuro finanziario migliore per te e per la tua famiglia.\nSettimana dopo settimana, con The Bull imparerai a gestire con semplicità il tuo budet personale, ad aumentare i tuoi risparmi senza compromettere il tuo stile di vita, ad incrementare i tuoi guadagni prendendo decisioni migliori sulla tua carriera professionale.\nMa soprattutto imparerai come investire davvero i tuoi soldi, con una prospettiva di lungo termine, solida e realistica, che ti porterà a rivoluzionare il tuo intero rapporto con il denaro e ad aprirti strade che non avresti mai immaginato.\nUna produzione Corax.\n💬 Hai un dubbio? Chiedi a Riccardo. A qualunque ora.\nUn assistente AI costruito sui contenuti e sui principi di The Bull. Gli scrivi una domanda, ti risponde con la voce di Riccardo.\nProvalo direttamente su WhatsApp: https://wa.me/393783106780\n📩 The Bull, anche nella tua casella di posta.",
       "website": "https://www.spreaker.com/podcast/the-bull-il-tuo-podcast-di-finanza-personale--5880075",
       "latest": [
+        {
+          "title": "384. Conviene investire quando il mercato sale o quando scende?",
+          "date": "2026-12-31",
+          "seconds": 1456,
+          "url": null
+        },
+        {
+          "title": "383. 3 portafogli da tenere per sempre",
+          "date": "2026-12-28",
+          "seconds": 1434,
+          "url": null
+        },
         {
           "title": "382. Ti chiederanno dove mettere i soldi: a Natale rispondi così",
           "date": "2026-12-24",
@@ -4448,22 +4458,10 @@
           "date": "2026-12-17",
           "seconds": 1554,
           "url": null
-        },
-        {
-          "title": "379. L'oro è crollato: perché continuo a investirci",
-          "date": "2026-12-14",
-          "seconds": 1543,
-          "url": null
-        },
-        {
-          "title": "378. Perché non devi investire come Warren Buffett",
-          "date": "2026-12-10",
-          "seconds": 1641,
-          "url": null
         }
       ]
     },
-    "fetchedAt": "2026-12-26T11:04:08.953Z"
+    "fetchedAt": "2027-01-02T11:32:08.568Z"
   },
   "podcast:the crime": {
     "value": {
@@ -4497,6 +4495,24 @@
       "website": "https://www.spreaker.com/show/the-essential",
       "latest": [
         {
+          "title": "Le 10 notizie ESSENZIALI del 2027, dalla corsa all’AGI alle elezioni in Italia e Francia",
+          "date": "2026-12-30",
+          "seconds": 1131,
+          "url": null
+        },
+        {
+          "title": "Attacco USA a Cuba, divisioni sulle armi a Kiev, Ozempic allunga la vita",
+          "date": "2026-12-29",
+          "seconds": 681,
+          "url": null
+        },
+        {
+          "title": "Trump minaccia Cuba, missili russi in Finlandia, elezioni in Serbia e proteste in Israele",
+          "date": "2026-12-28",
+          "seconds": 695,
+          "url": null
+        },
+        {
           "title": "Le notizie che hanno segnato il 2026 e che ci aiutano a capire il 2027",
           "date": "2026-12-23",
           "seconds": 774,
@@ -4507,28 +4523,10 @@
           "date": "2026-12-22",
           "seconds": 757,
           "url": null
-        },
-        {
-          "title": "Le novità della manovra 2027: chi pagherà meno tasse, assunzioni e nuovi bonus",
-          "date": "2026-12-21",
-          "seconds": 708,
-          "url": null
-        },
-        {
-          "title": "AFD vietata in Germania, bollette più basse e l’IA europea",
-          "date": "2026-12-19",
-          "seconds": 753,
-          "url": null
-        },
-        {
-          "title": "Trump contro gli Epstein Files, privilegi aristocratici in UK e reddito di restanza",
-          "date": "2026-12-18",
-          "seconds": 750,
-          "url": null
         }
       ]
     },
-    "fetchedAt": "2026-12-26T11:03:27.159Z"
+    "fetchedAt": "2027-01-02T11:31:32.406Z"
   },
   "podcast:tintoria": {
     "value": {
@@ -4536,12 +4534,24 @@
       "genres": [
         "Umorismo"
       ],
-      "episodes": 486,
+      "episodes": 488,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/61/cc/47/61cc4761-550c-2e15-8bde-96ebe3d71b42/mza_9135649439104772256.jpg/600x600bb.jpg",
       "feedUrl": "https://feeds.megaphone.fm/AMCS7780999547",
       "description": "Due stand-up comedian e tantissimi ospiti d'eccezione in oltre 250 puntate con più di 100 milioni di visualizzazioni su YouTube. Questo è Tintoria, il talk di Daniele Tinti e Stefano Rapone prodotto da THE COMEDY CLUB.\nNato nel 2018, Tintoria è il primo podcast italiano condotto da comici. Le nuove puntate di Tintoria sono disponibili ogni martedì su Spotify, YouTube e sulle principali piattaforme di streaming audio con OnePodcast.",
       "website": "https://www.onepodcast.it",
       "latest": [
+        {
+          "title": "Giochi di società - TINTORIA #294 Roberto Lipari - HIGHLIGHTS",
+          "date": "2027-01-01",
+          "seconds": 332,
+          "url": null
+        },
+        {
+          "title": "Tintoria #328 Ivano Bisi",
+          "date": "2026-12-29",
+          "seconds": 5805,
+          "url": null
+        },
         {
           "title": "Perché sono della Roma - TINTORIA #295 Lino Banfi - HIGHLIGHTS",
           "date": "2026-12-25",
@@ -4559,22 +4569,10 @@
           "date": "2026-12-19",
           "seconds": 140,
           "url": null
-        },
-        {
-          "title": "Non facevo mai ridere - TINTORIA #276 Nathan Kiboba - HIGHLIGHTS",
-          "date": "2026-12-11",
-          "seconds": 242,
-          "url": null
-        },
-        {
-          "title": "Tintoria #326 Alessandro Barbero",
-          "date": "2026-12-08",
-          "seconds": 5908,
-          "url": null
         }
       ]
     },
-    "fetchedAt": "2026-12-26T11:03:42.053Z"
+    "fetchedAt": "2027-01-02T11:31:41.346Z"
   },
   "podcast:tutti convocati": {
     "value": {
@@ -4630,12 +4628,18 @@
         "News",
         "Notizie: approfondimenti"
       ],
-      "episodes": 29,
+      "episodes": 30,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/7d/98/0a/7d980a8a-c467-b29c-c38f-38ae91e355f9/mza_9965989366806717502.jpg/600x600bb.jpg",
       "feedUrl": "https://feeds.megaphone.fm/SIS8663705044",
       "description": "Il nuovo vodcast Sky “Un avvertimento prima di iniziare”, condotto da Pablo Trincia, racconta storie che mettono al centro le parole delle vittime, dei sopravvissuti, dei loro familiari e dei professionisti coinvolti nelle indagini.\nIn ogni puntata, Pablo Trincia incontra i protagonisti delle storie, esplorando le zone d’ombra, “la storia dietro la storia” di chi ha subito ingiustizie, abusi, violenze o peggio.",
       "website": null,
       "latest": [
+        {
+          "title": "Cronaca di una scomparsa: Il caso di Fabrizio Catalano | S2",
+          "date": "2026-12-29",
+          "seconds": 3898,
+          "url": null
+        },
         {
           "title": "Il caso Jeffrey Epstein: Le origini | S2",
           "date": "2026-12-22",
@@ -4659,16 +4663,10 @@
           "date": "2026-12-01",
           "seconds": 4510,
           "url": null
-        },
-        {
-          "title": "Uccisa due volte - Femminicidio Carol Maltesi | S2",
-          "date": "2026-11-24",
-          "seconds": 2960,
-          "url": null
         }
       ]
     },
-    "fetchedAt": "2026-12-26T11:03:44.884Z"
+    "fetchedAt": "2027-01-02T11:31:29.282Z"
   },
   "podcast:visto da vicino": {
     "value": {

@@ -210,6 +210,78 @@
     },
     "fetchedAt": "2026-10-21T04:48:55.680Z"
   },
+  "|pavan sadineni 2026": {
+    "value": {
+      "tmdbId": 1322273,
+      "title": "ఆకాశం లో ఒక తార",
+      "overview": "A girl from a remote village dreams of becoming an astronaut and wishes to defy the odds and doubts from those around her.",
+      "overviewLang": "en",
+      "tagline": null,
+      "originalTitle": null,
+      "genres": [
+        "Dramma",
+        "Romance"
+      ],
+      "runtime": 159,
+      "released": "2026-11-20",
+      "vote": 8.2,
+      "votes": 21,
+      "poster": "https://image.tmdb.org/t/p/w500/tN7NLrqxwhDsAgXuJSMg3CPmtTj.jpg",
+      "directors": [
+        {
+          "id": 1651660,
+          "name": "Pavan Sadineni"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Dulquer Salmaan",
+          "character": "Krishna 'Kannan'"
+        },
+        {
+          "name": "Satvika Veeravalli",
+          "character": "Kalpana 'Ammu'"
+        },
+        {
+          "name": "Shruti Haasan",
+          "character": "Rohini Cariappa"
+        },
+        {
+          "name": "Ruhani Sharma",
+          "character": "Bijili"
+        },
+        {
+          "name": "Swasika",
+          "character": "Saraswati"
+        },
+        {
+          "name": "మురళీ శర్మ",
+          "character": "Shankar Narayan"
+        },
+        {
+          "name": "Gautham Vasudev Menon",
+          "character": "Dean Viswanath"
+        },
+        {
+          "name": "Nassar",
+          "character": "Space Expo Teacher"
+        }
+      ],
+      "trailer": "qeKB7vEpcM8",
+      "watch": {
+        "link": "https://www.themoviedb.org/movie/1322273-akasm-lo-ok-tar/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/w92/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
+          }
+        ],
+        "rent": [],
+        "buy": []
+      }
+    },
+    "fetchedAt": "2027-01-02T11:30:56.477Z"
+  },
   "|ritesh shah 2026": {
     "value": {
       "tmdbId": 1453407,
@@ -49431,6 +49503,79 @@
       }
     },
     "fetchedAt": "2026-11-18T13:09:39.494Z"
+  },
+  "zemsta vendetta|kalina alabrudzinska 2026": {
+    "value": {
+      "tmdbId": 1620334,
+      "title": "Zemsta – Vendetta",
+      "overview": "Una moglie si allea con l’ex amante del marito e la loro vendetta si trasforma in un percorso complicato ma commovente verso l’amicizia e l’accettazione di sé…",
+      "overviewLang": "it",
+      "tagline": null,
+      "originalTitle": "Zemsta",
+      "genres": [
+        "Commedia",
+        "Thriller",
+        "Crime"
+      ],
+      "runtime": 96,
+      "released": "2026-12-23",
+      "vote": 5.7,
+      "votes": 23,
+      "poster": "https://image.tmdb.org/t/p/w500/pyCzaGyT1DBy8sjVweglAd1Ev1f.jpg",
+      "directors": [
+        {
+          "id": 2539493,
+          "name": "Kalina Alabrudzińska"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Vanessa Aleksander",
+          "character": "Agata"
+        },
+        {
+          "name": "Izabela Kuna",
+          "character": "Helena"
+        },
+        {
+          "name": "Michał Żebrowski",
+          "character": "Jerzy Herman"
+        },
+        {
+          "name": "Stanisław Linowski",
+          "character": "Kacper"
+        },
+        {
+          "name": "Zuzanna Lit",
+          "character": "Baśka"
+        },
+        {
+          "name": "Dawid Ptak",
+          "character": "Seba"
+        },
+        {
+          "name": "Zbigniew Zamachowski",
+          "character": "Janusz"
+        },
+        {
+          "name": "Filip Gurłacz",
+          "character": "Michał, the computer guy"
+        }
+      ],
+      "trailer": null,
+      "watch": {
+        "link": "https://www.themoviedb.org/movie/1620334-zemsta/watch?locale=IT",
+        "flatrate": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/w92/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
+          }
+        ],
+        "rent": [],
+        "buy": []
+      }
+    },
+    "fetchedAt": "2027-01-02T11:30:56.359Z"
   },
   "zootropolis 2|jared bush": {
     "value": {
